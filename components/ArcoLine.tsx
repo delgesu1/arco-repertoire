@@ -1,20 +1,15 @@
 import type { PieceBase } from "@/lib/types";
 import { arcoUrl } from "@/lib/arco";
+import { sectionOfId } from "@/lib/sections";
+import { soloOf } from "@/lib/solo/config";
 import { ExternalIcon } from "./icons";
-
-// the sets whose studies are listed one by one
-const STUDY_SETS: Record<string, string> = {
-  kreutzer: "Kreutzer",
-  rode: "Rode",
-  dont: "Dont",
-  gavinies: "Gaviniès",
-  fiorillo: "Fiorillo",
-};
 
 /** One quiet line under a piece: Arco begins after the choice of piece, with the lessons on it. */
 export function ArcoLine({ piece }: { piece: PieceBase }) {
+  // the sets whose studies are listed one by one, in the section that owns the work
+  const sets = soloOf(sectionOfId(piece.id)?.key)?.studySets ?? {};
   const n = piece.title.match(/^(?:Étude|Caprice|Matinée) No\. (\d+)/)?.[1];
-  const who = n && piece.set ? STUDY_SETS[piece.composerSlug.split("-")[0]] : undefined;
+  const who = n && piece.set ? sets[piece.composerSlug.split("-")[0]] : undefined;
   return (
     <aside className="arco-line" aria-label="About Arco">
       <div>

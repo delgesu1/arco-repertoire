@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { arcoUrl } from "@/lib/arco";
+import { sectionOfPath } from "@/lib/sections";
+import { DEFAULT_SOLO, SOLO, soloOf } from "@/lib/solo/config";
 import { ExternalIcon } from "./icons";
 
 /**
@@ -37,6 +39,8 @@ export function ArcoPeek() {
   const pathname = usePathname();
   const params = useSearchParams();
   const piece = params.get("piece") ?? (pathname.startsWith("/piece/") ? pathname.split("/")[2] : null);
+  // the instrument of the section the page is in (the chamber pages keep the default section's line)
+  const question = (soloOf(sectionOfPath(pathname).key) ?? SOLO[DEFAULT_SOLO]).peek;
 
   // second (or later) visit: count it once per browser session
   useEffect(() => {
@@ -85,7 +89,7 @@ export function ArcoPeek() {
   return (
     <aside className="arco-peek" aria-label="Arco">
       <p>
-        <b>Teaching or learning violin?</b> Arco turns every lesson into notes.
+        <b>{question}</b> Arco turns every lesson into notes.
       </p>
       <a className="link-underline" href={arcoUrl("peek")} target="_blank" rel="noopener" onClick={() => close(true)}>
         Try Arco for free <ExternalIcon />

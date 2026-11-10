@@ -2,10 +2,12 @@ import { describe, expect, it } from "vitest";
 import catalogue from "../data/build/catalogue.json";
 import type { Catalogue } from "./types";
 import { groupResults, sortPieces } from "./filter";
-import { indexPieces, normalize, search } from "./search";
+import { indexPieces, normalize, search as searchIn, soloOptional } from "./search";
+import { VIOLIN } from "./solo/violin";
 
 const { pieces } = catalogue as unknown as Catalogue;
-const index = indexPieces(pieces);
+const index = indexPieces(pieces, VIOLIN);
+const search = (ix: typeof index, q: string) => searchIn(ix, q, soloOptional(VIOLIN));
 const titles = (q: string) => search(index, q).map((r) => `${r.piece.composerName} — ${r.piece.title}`);
 
 describe("normalize", () => {

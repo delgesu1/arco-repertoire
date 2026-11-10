@@ -2,28 +2,30 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { ChamberDetail } from "@/components/chamber/ChamberDetail";
-import { PieceDetail } from "@/components/PieceDetail";
+import { OG_IMAGE, SoloPiecePage, soloPieceMetadata } from "@/components/SoloPiece";
 import { smartBanner } from "@/lib/arco";
-import { catalogue, composers, getPiece, levelInfo, OG_ALT, pieceUrl, pieces, SITE_URL } from "@/lib/catalogue";
+import { catalogue, composers, getPiece, levelInfo, pieceUrl, pieces, SITE_URL } from "@/lib/catalogue";
 import { chamberOnly, chamberPieces, getChamberPiece } from "@/lib/chamber/catalogue";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
 import { workDetails } from "@/lib/details-server";
 import type { ChamberPiece } from "@/lib/chamber/types";
 import { ensembleLabel, instrumentList } from "@/lib/chamber/vocab";
-import { settingLabel, typeSingular } from "@/lib/vocab";
+import { hasComposerPage, section, sectionOfId } from "@/lib/sections";
+import { SOLO_CATALOGUES, getSoloPiece } from "@/lib/solo/catalogue";
+
+const CHAMBER_LIVE = section("chamber").live;
 
 export const dynamicParams = false;
 
-// chamber works that are also violin works keep their violin page; the others (ids from 100001) get one of their own
+// chamber works that are also violin works keep their violin page; the others (ids from 100001) get one of their own, and
+// so do the cello's own works (ids from 200001; hidden or not, reachable by address: lib/sections.ts)
+const celloOwn = SOLO_CATALOGUES.cello.pieces.filter((p) => sectionOfId(p.id)?.key === "cello");
 export function generateStaticParams() {
-  return [...pieces, ...chamberOnly].map((p) => ({ id: String(p.id), slug: p.slug }));
+  return [...pieces, ...chamberOnly, ...celloOwn].map((p) => ({ id: String(p.id), slug: p.slug }));
 }
 
 type Props = { params: Promise<{ id: string; slug: string }> };
 
 const violinComposers = new Set(composers.map((c) => c.slug));
-// a page that sets its own openGraph loses the root segment's card, so piece pages name it (app/opengraph-image.tsx)
-const OG_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: OG_ALT };
 
 function chamberMetadata(p: ChamberPiece): Metadata {
   const l = levelInfo(p.level);
@@ -36,7 +38,7 @@ function chamberMetadata(p: ChamberPiece): Metadata {
     alternates: { canonical: pieceUrl(p) },
     openGraph: { title: `${p.composerName}: ${p.title}`, description, images: [OG_IMAGE] },
     other: smartBanner(`${SITE_URL}${pieceUrl(p)}`),
-    // hidden if the section is switched off (lib/chamber/launch.ts)
+    // hidden if the section is switched off (lib/sections.ts)
     ...(CHAMBER_LIVE ? {} : { robots: { index: false, follow: false } }),
   };
 }
@@ -45,48 +47,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const p = getPiece(id);
   if (!p) {
+    const cello = sectionOfId(Number(id))?.key === "cello" ? getSoloPiece("cello", id) : null;
+    if (cello) return soloPieceMetadata(cello, "cello");
     const cp = getChamberPiece(id);
     return cp ? chamberMetadata(cp) : {};
   }
-  const l = levelInfo(p.level);
-  const description = `${p.composerName}: ${p.title}. ${typeSingular(p.type)}, ${settingLabel(p.settings[0]).toLowerCase()}. Level ${p.level} (${l.name}, about ${l.exam})${p.minutes ? `, about ${p.minutes} minutes` : ""}.${p.notes ? ` ${p.notes}` : ""}`;
-  return {
-    title: `${p.title} — ${p.composerName}`,
-    description,
-    alternates: { canonical: pieceUrl(p) },
-    openGraph: { title: `${p.composerName}: ${p.title}`, description, images: [OG_IMAGE] },
-    other: smartBanner(`${SITE_URL}${pieceUrl(p)}`),
-  };
+  return soloPieceMetadata(p, "violin");
 }
 
 export default async function PiecePage({ params }: Props) {
   const { id, slug } = await params;
   const p = getPiece(id);
-  if (!p) return <ChamberPiecePage id={id} slug={slug} />;
+  if (!p) {
+    const cello = sectionOfId(Number(id))?.key === "cello" ? getSoloPiece("cello", id) : null;
+    if (!cello) return <ChamberPiecePage id={id} slug={slug} />;
+    if (slug !== cello.slug) permanentRedirect(pieceUrl(cello));
+    return (
+      <SoloPiecePage piece={cello} all={SOLO_CATALOGUES.cello.pieces} section="cello" composerLink={hasComposerPage(cello.composerSlug)} />
+    );
+  }
   if (slug !== p.slug) permanentRedirect(pieceUrl(p));
-
-  const ld = {
-    "@context": "https://schema.org",
-    "@type": "MusicComposition",
-    name: p.title,
-    composer: { "@type": "Person", name: p.composerName },
-    url: `${SITE_URL}${pieceUrl(p)}`,
-    genre: typeSingular(p.type),
-    ...(p.minutes ? { timeRequired: `PT${p.minutes}M` } : {}),
-    ...(p.mode && /\bin [A-G]/.test(p.title) ? { musicalKey: p.title.match(/in ([A-G](?:-flat|-sharp)? (?:major|minor))/)?.[1] } : {}),
-  };
-
-  return (
-    <main className="wrap">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
-      <div className="page-detail">
-        <Link className="label" href="/violin">
-          ← All repertoire
-        </Link>
-        <PieceDetail piece={p} all={pieces} levels={catalogue.levels} details={workDetails(p.id)} />
-      </div>
-    </main>
-  );
+  return <SoloPiecePage piece={p} all={pieces} section="violin" />;
 }
 
 function ChamberPiecePage({ id, slug }: { id: string; slug: string }) {

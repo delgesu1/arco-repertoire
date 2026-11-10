@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { arcoUrl } from "@/lib/arco";
-import { isChamberPath } from "@/lib/chamber/launch";
+import { sectionByPath, sectionOfPath } from "@/lib/sections";
 import { writeUrl } from "@/lib/url-state";
 import { InstrumentSwitcher } from "./InstrumentSwitcher";
 
@@ -47,10 +47,10 @@ export function Header() {
   const pathname = usePathname();
   const router = useRouter();
   const sp = useSearchParams();
-  // each section has its own list (/violin, /chamber), piece pages (chamber ids from 100001) and advisor
-  const chamber = isChamberPath(pathname ?? "/");
-  const listPath = chamber ? "/chamber" : "/violin";
-  const onList = pathname === "/violin" || pathname === "/chamber";
+  // each section has its own list (/violin, /chamber), piece pages (by id range: lib/sections.ts) and advisor
+  const current = sectionOfPath(pathname ?? "/");
+  const listPath = current.path;
+  const onList = !!sectionByPath(pathname ?? "");
   const urlQ = onList ? (sp.get("q") ?? "") : "";
   const [q, setQ] = useState(urlQ);
   const [lastUrlQ, setLastUrlQ] = useState(urlQ);
@@ -154,14 +154,16 @@ export function Header() {
           </form>
         )}
         <div className="actions">
-          <button
-            className="btn-ink ask-btn"
-            onClick={() =>
-              pathname === listPath ? window.dispatchEvent(new Event("advisor:open")) : router.push(`${listPath}?ask=1`)
-            }
-          >
-            Ask
-          </button>
+          {current.advisor && (
+            <button
+              className="btn-ink ask-btn"
+              onClick={() =>
+                pathname === listPath ? window.dispatchEvent(new Event("advisor:open")) : router.push(`${listPath}?ask=1`)
+              }
+            >
+              Ask
+            </button>
+          )}
           <ThemeToggle />
         </div>
       </div>

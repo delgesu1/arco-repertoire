@@ -3,8 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CHAMBER_LIVE, isChamberPath } from "@/lib/chamber/launch";
+import { SECTIONS, sectionOfPath } from "@/lib/sections";
 
+// the instruments still to come; one with a section of its own leaves this list once it shows in the menu
 const SOON = ["Viola", "Cello", "Double bass", "Piano", "Flute", "Guitar"];
 
 const Check = () => (
@@ -14,14 +15,17 @@ const Check = () => (
 );
 
 /**
- * One list: chamber music first, then violin and the instruments still to come. Until the chamber section launches
- * (lib/chamber/launch.ts) the violin pages keep the menu without it; the chamber pages already show it.
+ * One list: chamber music first, then violin and the instruments still to come. A section that has not launched
+ * (lib/sections.ts `live`) is left out of the menu, except on its own pages.
  */
 export function InstrumentSwitcher() {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-  const chamber = isChamberPath(usePathname() ?? "/");
-  const showChamber = CHAMBER_LIVE || chamber;
+  const current = sectionOfPath(usePathname() ?? "/");
+  const shown = SECTIONS.filter((s) => s.live || s === current);
+  const soon = SOON.filter((name) => !shown.some((s) => s.label === name));
+  // "Chamber music" shortens to "Chamber" on a narrow screen
+  const [first, ...rest] = current.label.split(" ");
   useEffect(() => {
     if (!open) return;
     const close = (e: MouseEvent) => !ref.current?.contains(e.target as Node) && setOpen(false);
@@ -37,39 +41,38 @@ export function InstrumentSwitcher() {
   return (
     <div className="instrument" ref={ref}>
       <button className="instrument-btn" aria-haspopup="menu" aria-expanded={open} onClick={() => setOpen(!open)}>
-        {chamber ? (
+        {rest.length ? (
           <span>
-            Chamber<span className="instrument-full"> music</span>
+            {first}
+            <span className="instrument-full">{` ${rest.join(" ")}`}</span>
           </span>
         ) : (
-          "Violin"
+          current.label
         )}
       </button>
       {open && (
         <div className="instrument-menu" role="menu" aria-label="Instrument">
-          {showChamber &&
-            (chamber ? (
-              <div className="instrument-item current" role="menuitemradio" aria-checked="true">
-                <span>Chamber music</span>
+          {shown.map((s) =>
+            s === current ? (
+              <div key={s.key} className="instrument-item current" role="menuitemradio" aria-checked="true">
+                <span>{s.label}</span>
                 <Check />
               </div>
             ) : (
-              <Link className="instrument-item link" href="/chamber" role="menuitemradio" aria-checked="false" onClick={() => setOpen(false)}>
-                <span>Chamber music</span>
-                <small>2–12 players</small>
+              <Link
+                key={s.key}
+                className="instrument-item link"
+                href={s.path}
+                role="menuitemradio"
+                aria-checked="false"
+                onClick={() => setOpen(false)}
+              >
+                <span>{s.label}</span>
+                {s.note && <small>{s.note}</small>}
               </Link>
-            ))}
-          {chamber ? (
-            <Link className="instrument-item link" href="/violin" role="menuitemradio" aria-checked="false" onClick={() => setOpen(false)}>
-              <span>Violin</span>
-            </Link>
-          ) : (
-            <div className="instrument-item current" role="menuitemradio" aria-checked="true">
-              <span>Violin</span>
-              <Check />
-            </div>
+            ),
           )}
-          {SOON.map((name) => (
+          {soon.map((name) => (
             <div key={name} className="instrument-item" role="menuitemradio" aria-checked="false" aria-disabled="true">
               <span>{name}</span>
               <small>Coming soon</small>

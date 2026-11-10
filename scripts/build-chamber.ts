@@ -250,7 +250,7 @@ writeFileSync(
 );
 console.log(`chamber advisor prompt lists ${listed.size} of ${pieces.length} works (${catalogueText.length} chars)`);
 
-// the header treats their composer pages as chamber pages (lib/chamber/launch.ts isChamberPath); it ships to the browser, so
+// the header treats their composer pages as chamber pages (lib/sections.ts sectionOfPath); it ships to the browser, so
 // it holds the slugs alone
 const violinSlugs = new Set(violin.map((p) => p.composerSlug));
 const chamberOnlyComposers = [...new Set(pieces.map((p) => p.composerSlug))].filter((s) => !violinSlugs.has(s)).sort();

@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
+import { VIOLIN } from "./solo/violin";
+import { soloVocab } from "./solo/vocab";
 import type { SettingKey, TypeKey } from "./types";
-import { SETTINGS, TYPES, finderSentence, resultsHeading } from "./vocab";
+import { SETTING_KEYS, TYPES } from "./vocab";
+
+const { finderSentence, resultsHeading, settings: SETTINGS } = soloVocab(VIOLIN);
 
 // the wording is written out here on purpose, not derived from the code under test
 const TYPE_WORDS: Record<TypeKey, string> = {
@@ -33,6 +37,7 @@ describe("finder sentence", () => {
   it("has wording for every type and setting in the vocabulary", () => {
     expect(TYPES.map((t) => t.key).sort()).toEqual(Object.keys(TYPE_WORDS).sort());
     expect(SETTINGS.map((s) => s.key).sort()).toEqual(Object.keys(SETTING_WORDS).sort());
+    expect([...SETTING_KEYS].sort()).toEqual(Object.keys(SETTING_WORDS).sort());
   });
 
   const types: (TypeKey | null)[] = [null, ...TYPES.map((t) => t.key)];
