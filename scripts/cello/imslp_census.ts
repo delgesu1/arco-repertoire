@@ -66,7 +66,8 @@ const resolve: Record<string, { category?: string }> = read("data/cache/imslp-al
 const imslpToCatalogue = new Map<string, string>();
 for (const [name, v] of Object.entries(resolve)) if (v.category) imslpToCatalogue.set(v.category, name);
 const aliases: Record<string, string> = read("data/chamber/imslp-composers.json");
-for (const [imslp, name] of Object.entries(aliases)) if (imslp !== "_about") imslpToCatalogue.set(imslp, name);
+const celloAliases: Record<string, string> = read("data/cello/imslp-composers.json");
+for (const [imslp, name] of [...Object.entries(aliases), ...Object.entries(celloAliases)]) if (imslp !== "_about") imslpToCatalogue.set(imslp, name);
 const excluded: Record<string, string> = read("data/chamber/excluded-composers.json");
 const composerEra = new Map<string, EraKey>();
 {
@@ -199,7 +200,7 @@ for (const row of rows.values()) {
     groups,
     arrGroups,
     alsoFor: cats
-      .filter((x) => /^For (?!\d+ players)/.test(x) && !x.endsWith("(arr)") && !groupOf.has(x))
+      .filter((x) => /^For (?!\d+ players?\b)/.test(x) && !/with soloists|with continuo$/.test(x) && !x.endsWith("(arr)") && !groupOf.has(x))
       .map((x) => x.slice(4)),
     workTitle: info["Work Title"] ?? "",
     opus: info["Opus/Catalogue Number"] ?? "",

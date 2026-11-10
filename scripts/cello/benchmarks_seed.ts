@@ -32,7 +32,7 @@ Crumb, George | Sonata for Solo Cello | solo | solo | vc | 1955 | 11 | 7 | |
 Dutilleux, Henri | Trois strophes sur le nom de Sacher | solo | solo | vc | 1976–82 | 10 | 9 | Lower strings retuned |
 Ysaÿe, Eugène | Sonata for Solo Cello in C minor, Op. 28 | solo | solo | vc | 1923 | 13 | 8 | |
 Gabrielli, Domenico | Ricercar No. 1 in G minor | solo | solo | vc | 1689 | 2 | 3 | Among the earliest music for cello alone |
-Dall'Abaco, Joseph-Marie-Clément | Capriccio No. 1 in C minor | solo | solo | vc | c. 1770 | 4 | 5 | |
+Dall'Abaco, Joseph | Capriccio No. 1 in C minor | solo | solo | vc | c. 1770 | 4 | 5 | |
 Penderecki, Krzysztof | Per Slava | solo | solo | vc | 1986 | 6 | 8 | |
 Sollima, Giovanni | Lamentatio | solo | solo | vc | 1998 | 6 | 8 | The cellist also sings |
 Tcherepnin, Alexander | Suite for Solo Cello, Op. 76 | solo | solo | vc | 1946 | 7 | 6 | |
@@ -143,7 +143,7 @@ Goltermann, Georg | Concerto No. 4 in G major, Op. 65 | concerto | orchestra | o
 Goltermann, Georg | Concerto No. 1 in A minor, Op. 14 | concerto | orchestra | orch | 1852 | 22 | 6 | |
 Klengel, Julius | Concertino No. 1 in C major, Op. 7 | concerto | piano | pf | 1885 | 12 | 3 | Student concertino |
 Bach, Johann Christian | Concerto in C minor (arr. Casadesus) | concerto | orchestra | orch | 1947 | 15 | 5 | Written by Henri Casadesus in J. C. Bach's name |
-Davidov, Karl | Concerto No. 2 in A minor, Op. 14 | concerto | orchestra | orch | 1863 | 22 | 8 | |
+Davydov, Karl | Concerto No. 2 in A minor, Op. 14 | concerto | orchestra | orch | 1863 | 22 | 8 | |
 Herbert, Victor | Concerto No. 2 in E minor, Op. 30 | concerto | orchestra | orch | 1894 | 23 | 8 | |
 Gulda, Friedrich | Concerto for Cello and Wind Orchestra | concerto | orchestra | orch | 1980 | 30 | 8 | With wind band, guitar, bass and drums |
 Monn, Georg Matthias | Concerto in G minor | concerto | orchestra | str | c. 1745 | 20 | 6 | |
@@ -163,7 +163,7 @@ Popper, David | Spinning Song, Op. 55 No. 1 | showpiece | piano | pf | 1887 | 3 
 Squire, William Henry | Tarantella, Op. 23 | short | piano | pf | 1896 | 3 | 3 | |
 Squire, William Henry | Danse rustique, Op. 20 No. 5 | short | piano | pf | 1895 | 3 | 2 | |
 Squire, William Henry | Bourrée, Op. 24 | short | piano | pf | 1897 | 3 | 2 | |
-Davidov, Karl | At the Fountain, Op. 20 No. 2 | showpiece | piano | pf | 1873 | 4 | 8 | |
+Davydov, Karl | At the Fountain, Op. 20 No. 2 | showpiece | piano | pf | 1873 | 4 | 8 | |
 Rachmaninoff, Sergei | Vocalise, Op. 34 No. 14 (arr. for cello) | short | piano | pf | 1915 | 6 | 5 | From the wordless song | Leonard Rose
 Glazunov, Alexander | Sérénade espagnole, Op. 20 No. 2 | short | piano,orchestra | pf/orch | 1888 | 3 | 5 | |
 Granados, Enrique | Intermezzo from Goyescas (arr. for cello) | short | piano | pf | 1916 | 5 | 6 | From the opera | Gaspar Cassadó

@@ -60,7 +60,7 @@ A page in several settings is counted under the first in this order.
 ## Flags
 - 105 candidate pages look pedagogical or easy by their title (checked against the floor in curation).
 - 7 look like fragments; 552 are collections or multi-work pages.
-- 2,158 carry another original scoring as well ("for violin or cello"): possible duplicates of violin entries.
+- 909 carry another original scoring as well ("for violin or cello"): possible duplicates of violin entries.
 - Arrangement leads: 1,298 pages, 825 with a linked commercial recording, 935 with a named arranger on a cello heading.
 
 ## The composers with most candidates
@@ -81,7 +81,7 @@ A page in several settings is counted under the first in this order.
 | Oudshoorn, Anton | 38 | 38 | 0 | 1 |  |
 | Servais, Adrien-François | 36 | 36 | 8 | 4 |  |
 | Gross, Johann Benjamin | 35 | 12 | 0 | 1 |  |
-| Piatti, Alfredo Carlo | 34 | 31 | 7 | 6 |  |
+| Piatti, Alfredo | 34 | 31 | 7 | 6 |  |
 | Boismortier, Joseph Bodin de | 32 | 6 | 12 | 0 | yes |
 | Dall'Abaco, Joseph | 32 | 5 | 0 | 2 |  |
 | Danzi, Franz | 32 | 7 | 2 | 0 | yes |
@@ -104,5 +104,5 @@ A page in several settings is counted under the first in this order.
 | Various | 24 | 19 | 1 | 4 |  |
 | Cervetto, James | 23 | 6 | 0 | 0 |  |
 | Galeotti, Stefano | 23 | 6 | 0 | 0 |  |
-| Goens, Daniel Van | 23 | 23 | 1 | 0 |  |
+| Goens, Daniel van | 23 | 23 | 1 | 0 |  |
 | Marcello, Benedetto | 23 | 4 | 22 | 0 | yes |

@@ -70,5 +70,10 @@ __pycache__/
 
 # chamber curation: per-slice agent inputs (regenerate with npx tsx scripts/chamber/curation_slices.ts --inputs)
 /data/chamber/curation/input/
+# cello curation and merge: per-slice agent inputs (regenerate with npx tsx scripts/cello/curation_slices.ts --inputs,
+# npx tsx scripts/cello/reference_merge.ts prep)
+/data/cello/curation/input/
+/data/cello/reference/merge/in-*.json
+/data/cello/PAUSE
 # chamber recordings: the judges' inputs, built from the git-ignored YouTube cache (npx tsx scripts/chamber/recordings.ts export)
 /data/chamber/recordings/to-judge/
