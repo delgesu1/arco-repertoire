@@ -46,6 +46,7 @@ for (const f of existsSync(verifyDir) ? readdirSync(verifyDir).filter((x) => x.e
   }
   for (const c of v.composers ?? []) composers[c.name] = c;
 }
+const overrides: Record<string, Record<string, unknown>> = existsSync(join(DIR, "overrides.json")) ? read("overrides.json") : {};
 const FIXABLE = new Set(["composer", "title", "arranger", "type", "settings", "instruments", "alternatives", "year", "minutes", "set", "notes"]);
 
 const median3 = (xs: number[]) => [...xs].sort((a, b) => a - b)[Math.floor((xs.length - 1) / 2)];
@@ -59,6 +60,8 @@ const out = works.map((w) => {
   const s = syllabus[w.key];
   const fixed: Record<string, unknown> = {};
   for (const [k, v] of Object.entries(fixes.get(w.key) ?? {})) if (FIXABLE.has(k)) fixed[k] = v;
+  // decisions taken after the fact-check win over it (overrides.json); null removes the field
+  for (const [k, v] of Object.entries(overrides[w.key] ?? {})) fixed[k] = v === null ? undefined : v;
   const [a, b] = graders.map((n) => g[n]);
   const pick = picks[w.key];
   const status = pick ? "approved" : levels.length < 2 ? "proposed" : spread <= 1 ? "agreed" : "disputed";
