@@ -1,0 +1,19 @@
+{
+ "key": "ameb",
+ "source": "AMEB (Australian Music Examinations Board)",
+ "edition": "2026 Cello syllabus (announced as a free PDF download by AMEB Victoria, 26 Nov 2025); not obtained",
+ "urls": [
+  "https://ameb.vic.edu.au/news/free-ameb-syllabuses-now-available/",
+  "https://www.ameb.edu.au/syllabuses"
+ ],
+ "fetched": "2026-11-10",
+ "access": "none",
+ "accessNote": "AMEB says the 2026 syllabuses are free PDFs, but they sit on ameb.edu.au behind a Cloudflare bot challenge (HTTP 403 to curl and to the fetch tool) and are released through a download form; no form was submitted and the challenge was not bypassed, so no cello list could be read.",
+ "gaps": [
+  "All of Gr 3-8, CertPerf, AMusA, LMusA: nothing collected.",
+  "ameb.edu.au (including the Cello Series 1/2 grade-book contents pages) and www.utas.edu.au (AMEB Tasmania) returned 403 bot challenges; ameb.vic.edu.au is readable but only links onward to ameb.edu.au.",
+  "Third-party copies (Scribd 'Cello Syllabus 2026', shop listings of the grade books) exist but are excluded by the brief's rules.",
+  "Next step for the owner: download the 2026 Cello syllabus PDF from ameb.edu.au/syllabuses in a browser (free form) and place it in data/cache/cello-reference/; the extraction can then be run."
+ ],
+ "entries": []
+}

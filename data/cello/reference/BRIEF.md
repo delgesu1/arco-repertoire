@@ -81,6 +81,15 @@ You collect the sources named in your task. One JSON file per source in `data/ce
   cello count as arrangements only if the source calls them that.
 - `asPrinted`: the source's line, verbatim, short. This is the evidence; always fill it.
 
+## Sources without grades (competitions, auditions, encyclopaedic lists)
+
+Same file format, with `placement: null` and `list` naming where the work stands in the source ("Queen Elisabeth 2022,
+semi-final", "Juilliard MM audition", "Wikipedia: List of compositions for cello and piano"). `part` is `whole` unless
+the source asks for a movement. For a long encyclopaedic list, parse it by script from the page's own markup (for
+Wikipedia: the MediaWiki API, `action=parse` or `prop=revisions`), keep the composer's full name as the page gives it,
+and put the page's own line in `asPrinted`. Where a source says "a concerto of the candidate's choice" or names only a
+category, record nothing for it. Collect named works only.
+
 ## What to return
 
 A short report, not the data: per source, the `access` verdict, the edition and URL used, how many entries by
