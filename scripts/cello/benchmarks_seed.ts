@@ -78,7 +78,7 @@ Bridge, Frank | Sonata in D minor, H. 125 | sonata | piano | pf | 1913–17 | 23
 Boëllmann, Léon | Sonata in A minor, Op. 40 | sonata | piano | pf | 1897 | 22 | 7 | |
 Hindemith, Paul | Sonata, Op. 11 No. 3 | sonata | piano | pf | 1919 | 22 | 8 | |
 Vivaldi, Antonio | Sonata in E minor, RV 40 | sonata | continuo | bc | c. 1740 | 11 | 3 | |
-Vivaldi, Antonio | Sonata in B-flat major, RV 47 | sonata | continuo | bc | c. 1740 | 10 | 3 | |
+Vivaldi, Antonio | Sonata in B-flat major, RV 46 | sonata | continuo | bc | c. 1740 | 10 | 4 | |
 Marcello, Benedetto | Sonata in F major, Op. 1 No. 1 | sonata | continuo | bc | c. 1732 | 7 | 2 | |
 Marcello, Benedetto | Sonata in E minor, Op. 1 No. 2 | sonata | continuo | bc | c. 1732 | 7 | 2 | |
 Sammartini, Giovanni Battista | Sonata in G major | sonata | continuo | bc | c. 1742 | 10 | 6 | Attribution doubtful; thumb position and double stops |
@@ -178,17 +178,17 @@ Bach, Johann Sebastian | Arioso, from Cantata BWV 156 (arr. for cello) | short |
 Marie, Gabriel | La cinquantaine | short | piano | pf | 1887 | 3 | 2 | |
 Bridge, Frank | Scherzo, H. 19a | short | piano | pf | 1902 | 3 | 5 | |
 Elgar, Edward | Salut d'amour, Op. 12 (version for cello) | short | piano | pf | 1888 | 3 | 3 | |
-Nölck, August | Ten Original Pieces, Op. 116 | suite | piano | pf | c. 1910 | 20 | 1 | Easy pieces in the lower positions |
-Trowell, Arnold | Twelve Morceaux faciles, Op. 4 | suite | piano | pf | 1908 | 25 | 2 | Graded recital pieces |
+Nölck, August | Herbstblume, Op. 116 No. 6 | short | piano | pf | c. 1910 | 2 | 1 | Easy piece in the lower positions | | Ten Original Pieces, Op. 116
+Trowell, Arnold | Arioso, Op. 4 No. 7 | short | piano | pf | 1908 | 3 | 2 | | | Twelve Morceaux faciles, Op. 4
 Goltermann, Georg | Étude-Caprice, Op. 54 No. 4 | showpiece | piano | pf | c. 1870 | 3 | 5 | |
 Tchaikovsky, Pyotr Ilyich | Chanson triste, Op. 40 No. 2 (arr. for cello) | short | piano | pf | 1878 | 3 | 2 | From the piano piece |
 Schumann, Robert | Träumerei, Op. 15 No. 7 (arr. for cello) | short | piano | pf | 1838 | 3 | 2 | From Kinderszenen |
 
 # duos and ensembles of cellos
 Kodály, Zoltán | Duo for Violin and Cello, Op. 7 | duet | other | vn+vc | 1914 | 25 | 9 | |
-Ravel, Maurice | Sonata for Violin and Cello, M. 73 | duet | other | vn+vc | 1920–22 | 20 | 9 | |
+Ravel, Maurice | Sonata for Violin and Cello in A minor, M. 73 | duet | other | vn+vc | 1920–22 | 20 | 9 | |
 Handel, George Frideric | Passacaglia (arr. Halvorsen, version for violin and cello) | duet | other | vn+vc | 1894 | 7 | 8 | After the harpsichord Suite HWV 432 | Johan Halvorsen
-Glière, Reinhold | Eight Duets for Violin and Cello, Op. 39 | duet | other | vn+vc | 1909 | 18 | 6 | |
+Glière, Reinhold | 8 Pieces for Violin and Cello, Op. 39 | duet | other | vn+vc | 1909 | 18 | 4 | |
 Beethoven, Ludwig van | Duet for Viola and Cello in E-flat major, WoO 32 ("Eyeglasses") | duet | other | va+vc | 1796 | 9 | 6 | |
 Rossini, Gioachino | Duetto for Cello and Double Bass in D major | duet | other | vc+db | 1824 | 15 | 7 | |
 Barrière, Jean-Baptiste | Sonata for Two Cellos in G major | duet | duo | 2vc | c. 1740 | 10 | 7 | Book 4 No. 4 |
@@ -198,7 +198,7 @@ Popper, David | Suite for Two Cellos, Op. 16 | duet | duo | 2vc | 1876 | 15 | 7 
 Boccherini, Luigi | Sonata for Two Cellos in C major, G. 74 | duet | duo | 2vc | c. 1770 | 12 | 7 | |
 Kummer, Friedrich August | Duet for Two Cellos in C major, Op. 22 No. 1 | duet | duo | 2vc | c. 1830 | 9 | 3 | |
 Glière, Reinhold | Ten Duets for Two Cellos, Op. 53 | duet | duo | 2vc | 1911 | 20 | 5 | |
-Martinů, Bohuslav | Duo No. 1 for Violin and Cello, H. 157 | duet | other | vn+vc | 1927 | 12 | 8 | |
+Martinů, Bohuslav | Duo No. 1 for Violin and Cello, H. 157 (Preludium – Rondo) | duet | other | vn+vc | 1927 | 12 | 7 | |
 
 # studies
 Popper, David | Étude No. 1 in C major | etude | solo | vc | 1901 | 2 | 6 | Bow distribution across the strings | | Hohe Schule des Violoncello-Spiels, Op. 73
@@ -228,7 +228,48 @@ Feuillard, Louis R. | Daily Exercises | technique | solo | vc | 1919 | | 5 | Lef
 Ševčík, Otakar | 40 Variations, Op. 3 (arr. for cello) | technique | solo | vc | 1893 | | 5 | Bowing variations | Louis R. Feuillard
 Klengel, Julius | Technical Studies, Volume 1 | technique | solo | vc | 1909 | | 5 | Scales and arpeggios in all keys |
 Starker, János | An Organized Method of String Playing | technique | solo | vc | 1965 | | 6 | Left-hand exercises |
+
+# added after the syllabus comparison: works at levels 1–4 that two or more boards place (rows are only ever added at the end, so keys stay)
+Vivaldi, Antonio | Concerto in C major, RV 399 | concerto | orchestra | str | c. 1720 | 9 | 1 | |
+Webster, Carl | Scherzo | short | piano | pf | c. 1900 | 2 | 2 | |
+Squire, William Henry | Minuet, Op. 19 No. 3 | short | piano | pf | 1894 | 3 | 2 | |
+Goltermann, Georg | Notturno, Op. 43 No. 3 | short | piano | pf | c. 1865 | 4 | 2 | | | Quatre morceaux caractéristiques, Op. 43
+Bridge, Frank | Spring Song, H. 104 | short | piano | pf | 1912 | 3 | 2 | |
+Bazelaire, Paul | Suite française, Op. 114 | suite | piano | pf | 1934 | 10 | 2 | Five pieces on old French airs |
+Bloch, Ernest | Supplication, from From Jewish Life | short | piano | pf | 1924 | 3 | 3 | |
+Davydov, Karl | Romance sans paroles, Op. 23 | short | piano | pf | 1877 | 4 | 3 | |
+Saint-Saëns, Camille | Romance in F major, Op. 36 | short | piano,orchestra | pf/orch | 1874 | 4 | 3 | Written for horn or cello |
+Popper, David | Wie einst in schöner'n Tagen, Op. 64 No. 1 | short | piano | pf | 1892 | 4 | 3 | |
+Squire, William Henry | Humoresque, Op. 26 | short | piano | pf | 1897 | 3 | 3 | |
+Villa-Lobos, Heitor | O canto do cisne negro | short | piano | pf | 1917 | 3 | 3 | The Song of the Black Swan |
+Boismortier, Joseph Bodin de | Sonata in G minor, Op. 26 No. 5 | sonata | continuo | bc | 1729 | 8 | 3 | |
+Marcello, Benedetto | Sonata in G major, Op. 1 No. 6 | sonata | continuo | bc | c. 1732 | 8 | 3 | |
+Mendelssohn, Felix | Song without Words in D major, Op. 109 | short | piano | pf | 1845 | 5 | 4 | |
+Bréval, Jean-Baptiste | Concerto No. 2 in D major | concerto | orchestra | orch | c. 1784 | 13 | 4 | Student concerto |
+Popper, David | Gnomentanz, Op. 50 No. 2 | short | piano | pf | 1880 | 3 | 4 | |
+Vivaldi, Antonio | Sonata in F major, RV 41 | sonata | continuo | bc | c. 1740 | 9 | 4 | |
+Minsky, Aaron | The Train Whistle | etude | solo | vc | 1985 | 3 | 4 | | | Ten American Cello Études
+Paradis, Maria Theresia von | Sicilienne (arr. for cello) | short | piano | pf | 1924 | 3 | 3 | Attributed to Paradis; probably by Samuel Dushkin |
+Cui, César | Orientale, Op. 50 No. 9 (arr. for cello) | short | piano | pf | 1893 | 3 | 3 | From Kaleidoscope, for violin |
+Dvořák, Antonín | Humoresque in G-flat major, Op. 101 No. 7 (arr. for cello) | short | piano | pf | 1894 | 3 | 2 | From the piano piece |
+Boccherini, Luigi | Minuet, from String Quintet in E major, G. 275 (arr. for cello) | short | piano | pf | 1771 | 4 | 2 | |
 `;
+
+/** Second pass, 2026-11-10: the first proposals ran high. Set beside the syllabus levels (data/cello/benchmarks/
+ * syllabus.json: exact for half the violin catalogue, within one level for nine in ten) and the violin catalogue's own
+ * anchors (Mozart No. 3 = 6, Bruch and Mendelssohn = 7, the Beethoven concerto and the "Kreutzer" = 8, Brahms and
+ * Tchaikovsky = 9), 15 of 87 well-placed works sat two levels above their syllabus level and 27 one above. A proposal two
+ * or more above moves to one above; a short piece that a board sets whole takes that grade's level; the works no
+ * board places were read again against their corrected neighbours; the studies against the violin's Kreutzer (RCM 10 =
+ * 5–6) and Rode (RCM 9 = 6). Entries shared with the violin catalogue take its cello part level. */
+const ADJUST: Record<string, number> = {
+  b008: 8, b028: 6, b029: 7, b035: 7, b036: 7, b042: 7, b044: 7, b045: 7, b047: 6, b048: 7, b049: 7, b051: 8, b052: 7,
+  b058: 7, b087: 8, b096: 8, b098: 7, b122: 5, b137: 7, b145: 4, b147: 6, b148: 8,
+  b141: 3, b142: 3, b154: 3, b150: 5, b070: 6, b086: 6, b094: 6,
+  b023: 8, b054: 7, b057: 7, b059: 6, b089: 6, b100: 8, b104: 9, b105: 8, b106: 9, b107: 9, b108: 9, b120: 6, b125: 7,
+  b126: 7, b165: 7, b171: 5, b173: 6,
+  b178: 7, b183: 5, b184: 6, b185: 6, b190: 2, b191: 4, b195: 7,
+};
 
 type Scoring = Record<string, number>;
 const SCORING: Record<string, { instruments: Scoring; alternatives?: Record<string, string[]> }> = {
@@ -256,8 +297,9 @@ const works = ROWS.split("\n")
     const s = SCORING[scoring];
     if (!s) throw new Error(`row ${i + 1}: unknown scoring "${scoring}" (${title})`);
     if (!composer || !title || !Number(level)) throw new Error(`row ${i + 1}: incomplete (${l})`);
+    const key = `b${String(i + 1).padStart(3, "0")}`;
     return {
-      key: `b${String(i + 1).padStart(3, "0")}`,
+      key,
       composer,
       title,
       ...(arranger ? { arranger } : {}),
@@ -269,7 +311,8 @@ const works = ROWS.split("\n")
       minutes: minutes ? Number(minutes) : null,
       set: set || null,
       notes,
-      proposed: Number(level),
+      proposed: ADJUST[key] ?? Number(level),
+      ...(ADJUST[key] != null && ADJUST[key] !== Number(level) ? { first: Number(level) } : {}),
     };
   });
 

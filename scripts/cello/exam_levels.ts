@@ -112,6 +112,9 @@ export function placementLevel(t: ExamTable, pl: Placement): number | null {
   const row = t.table[pl.label];
   const own = row?.[pl.part];
   if (own && own.n >= t.min) return own.level;
+  // too few violin works of its own kind: a whole work takes the scale's stated meaning (the pooled line is mostly
+  // movements of bigger works and would read too high); a movement takes the pooled line
+  if (pl.part === "whole" && t.fallback[pl.label] != null) return t.fallback[pl.label];
   if (row && row.all.n >= t.min) return row.all.level;
   return t.fallback[pl.label] ?? null;
 }

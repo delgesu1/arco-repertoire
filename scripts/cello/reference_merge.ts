@@ -120,13 +120,21 @@ if (cmd === "prep") {
   });
   const missing = [...all.keys()].filter((id) => !seen.has(id));
   if (missing.length) problems.push(`${missing.length} entries in no work: ${missing.slice(0, 12).join(", ")}${missing.length > 12 ? " …" : ""}`);
-  const partOf = (e: Entry): Placement["part"] => (e.part === "whole" ? "whole" : e.part === "movement" ? "part" : "set");
+  const plain = (s: string) => fold(s).replace(/[^a-z0-9]+/g, " ").trim();
+  /** a board that sets "Prayer, from From Jewish Life" sets the whole of a work that IS that piece: the movement it
+   * names is the work's own title, so the placement counts as whole */
+  const partOf = (e: Entry, title: string): Placement["part"] => {
+    if (e.part === "whole") return "whole";
+    if (e.part === "selection") return "set";
+    const m = plain((e.movement ?? "").replace(/\b(no|nr)\.?\s*\d+\b|\(.*?\)|\d+(st|nd|rd|th) (movt|movement)/gi, ""));
+    return m.length >= 4 && plain(title).includes(m) ? "whole" : "part";
+  };
   const out = works
     .filter((w) => w.ids.some((id) => all.has(id)))
     .sort((a, b) => a.composer.localeCompare(b.composer) || a.title.localeCompare(b.title))
     .map((w, i) => {
       const es = w.ids.map((id) => all.get(id)).filter((e): e is Entry & { id: string } => !!e);
-      const placements = es.map((e) => ({ label: e.placement!, part: partOf(e), movement: e.movement ?? undefined, id: e.id }));
+      const placements = es.map((e) => ({ label: e.placement!, part: partOf(e, w.title), movement: e.movement ?? undefined, id: e.id }));
       const s = syllabusLevel(table, placements);
       return {
         key: `r${String(i + 1).padStart(4, "0")}`,

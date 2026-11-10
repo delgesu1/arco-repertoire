@@ -1,0 +1,393 @@
+<title>Cello Benchmark Levels</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,500..800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column of work rows grouped by kind; each row carries its ten level pebbles; a sticky bar keeps progress and filters in reach. */
+:root {
+  --linen: #f2ede3; --sheet: #f8f5ee; --wash: #e9e2d4; --ink: #1b1a17; --muted: #6b655b;
+  --rule: rgba(27, 26, 23, 0.13); --rule-2: rgba(27, 26, 23, 0.3);
+  --terra: #c45b3d; --cobalt: #30508f; --sage: #5d7050; --on-accent: #fffaf2;
+  --l1: #8fa37e; --l2: #6e7f5e; --l3: #b39b47; --l4: #c99a3f; --l5: #c45b3d;
+  --l6: #a3453a; --l7: #30508f; --l8: #263f72; --l9: #4a3b4c; --l10: #1b1a17; --on-l10: #fffaf2;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --linen: #171613; --sheet: #1f1e1a; --wash: #2a2823; --ink: #ece6da; --muted: #a39b8d;
+    --rule: rgba(236, 230, 218, 0.12); --rule-2: rgba(236, 230, 218, 0.3);
+    --terra: #d9714f; --cobalt: #7f9ddb; --sage: #9fb38e; --on-accent: #171613;
+    --l10: #ece6da; --on-l10: #171613; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --linen: #171613; --sheet: #1f1e1a; --wash: #2a2823; --ink: #ece6da; --muted: #a39b8d;
+  --rule: rgba(236, 230, 218, 0.12); --rule-2: rgba(236, 230, 218, 0.3);
+  --terra: #d9714f; --cobalt: #7f9ddb; --sage: #9fb38e; --on-accent: #171613;
+  --l10: #ece6da; --on-l10: #171613; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--linen); color: var(--ink); font: 400 15px/1.5 var(--body); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--linen); }
+.wrap { max-width: 880px; margin: 0 auto; padding-block: 28px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1 { font: 800 clamp(28px, 6vw, 44px)/1.02 var(--display); font-stretch: 85%; letter-spacing: -0.01em; margin: 0 0 10px; text-wrap: balance; }
+.eyebrow { font: 600 12px/1 var(--body); letter-spacing: 0.09em; text-transform: uppercase; color: var(--terra); margin-bottom: 12px; }
+.lede { max-width: 62ch; margin: 0 0 8px; }
+.lede + .lede { color: var(--muted); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+
+.who { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 18px 0 6px; }
+.who label { font-weight: 600; }
+.who input { flex: 1 1 220px; min-width: 0; max-width: 340px; padding: 8px 10px; background: var(--sheet); border: 1px solid var(--rule-2); border-radius: 6px; }
+
+details.key { margin: 14px 0 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+details.key summary { padding: 10px 0; font-weight: 600; cursor: pointer; }
+.scale { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 18px; padding: 2px 0 14px; }
+.scale div { display: flex; gap: 9px; align-items: baseline; min-width: 0; }
+.scale small { color: var(--muted); }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--linen); margin: 18px 0 0; padding: 10px 0; border-bottom: 1px solid var(--rule-2); display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.count { font: 700 15px/1.2 var(--display); font-variant-numeric: tabular-nums; margin-right: auto; }
+.count small { font: 400 13px var(--body); color: var(--muted); margin-left: 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { padding: 5px 11px; border: 1px solid var(--rule-2); border-radius: 999px; background: transparent; font-size: 13px; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--linen); border-color: var(--ink); }
+.save { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+.save b { color: var(--ink); font-weight: 600; }
+
+h2 { font: 700 20px/1.15 var(--display); font-stretch: 90%; margin: 34px 0 2px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; }
+h2 small { font: 400 13px var(--body); color: var(--muted); }
+h2 button { margin-left: auto; font: 500 13px var(--body); background: none; border: 0; padding: 4px 0; color: var(--cobalt); text-decoration: underline; text-underline-offset: 3px; }
+
+.row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 18px; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--rule); }
+.row.done .what { opacity: 0.72; }
+.what { min-width: 0; }
+.what b { font-weight: 600; }
+.what .t { display: block; overflow-wrap: anywhere; }
+.what small { display: block; color: var(--muted); font-size: 12.5px; line-height: 1.4; overflow-wrap: anywhere; }
+.what .flag { color: var(--terra); font-weight: 600; }
+.pick { display: flex; flex-direction: column; gap: 5px; align-items: flex-end; }
+.pebbles { display: flex; gap: 3px; }
+.pb { width: 29px; height: 29px; padding: 0; border-radius: 9px 5px 8px 6px; border: 1px solid var(--rule-2); background: transparent; font: 700 13px/1 var(--display); font-variant-numeric: tabular-nums; color: var(--muted); }
+.pb.proposed { border: 2px dashed var(--ink); color: var(--ink); }
+.pb.on { border: 2px solid transparent; color: var(--on-accent); }
+.pb.on.l10 { color: var(--on-l10); }
+.pb.was { border: 2px dashed var(--muted); color: var(--muted); }
+.l1 { background: var(--l1); } .l2 { background: var(--l2); } .l3 { background: var(--l3); } .l4 { background: var(--l4); } .l5 { background: var(--l5); }
+.l6 { background: var(--l6); } .l7 { background: var(--l7); } .l8 { background: var(--l8); } .l9 { background: var(--l9); } .l10 { background: var(--l10); }
+.under { display: flex; gap: 12px; align-items: center; font-size: 12.5px; color: var(--muted); min-height: 20px; }
+.under button { background: none; border: 0; padding: 2px 0; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; font-size: 12.5px; }
+.under button[aria-pressed="true"] { color: var(--ink); font-weight: 600; text-decoration: none; }
+.verdict { font-weight: 600; }
+.verdict.same { color: var(--sage); }
+.verdict.moved { color: var(--terra); }
+.note { grid-column: 1 / -1; }
+.note input { width: 100%; padding: 7px 10px; background: var(--sheet); border: 1px solid var(--rule-2); border-radius: 6px; font-size: 14px; }
+.empty { padding: 26px 0; color: var(--muted); }
+
+.finish { margin-top: 40px; padding: 18px; background: var(--sheet); border: 1px solid var(--rule-2); border-radius: 10px; }
+.finish h3 { font: 700 18px/1.2 var(--display); margin: 0 0 6px; }
+.finish p { margin: 0 0 12px; max-width: 62ch; }
+.go { padding: 9px 16px; border: 0; border-radius: 8px; background: var(--ink); color: var(--linen); font-weight: 600; }
+.finish textarea { display: block; width: 100%; margin-top: 12px; min-height: 150px; padding: 10px; background: var(--linen); color: var(--ink); border: 1px solid var(--rule-2); border-radius: 6px; font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; }
+@media (max-width: 640px) {
+  .row { grid-template-columns: minmax(0, 1fr); }
+  .pick { align-items: flex-start; }
+  h2 button { margin-left: 0; }
+}
+@media (prefers-reduced-motion: no-preference) { .pb { transition: background-color 0.12s, color 0.12s; } }
+</style>
+
+<div class="wrap">
+  <div class="eyebrow">Arco Atlas · cello section</div>
+  <h1>Are these levels right?</h1>
+  <p class="lede">These works will set the level scale for the whole cello catalogue: every other piece is graded by comparison with them. Each one shows a proposed level for the <b>cello part</b>, for the whole work as usually performed.</p>
+  <p class="lede">Tap the dashed number if you agree, or tap the level you think is right. Skip anything you do not know well. A short note helps where you disagree. You can stop and come back: your answers are kept as you go.</p>
+
+  <div class="who">
+    <label for="who-name">Your name</label>
+    <input id="who-name" type="text" autocomplete="name" placeholder="So we know whose answers these are" maxlength="80">
+  </div>
+
+  <details class="key" id="key">
+    <summary>What the ten levels mean</summary>
+    <div class="scale" id="scale"></div>
+  </details>
+
+  <div class="bar" role="region" aria-label="Progress and filters">
+    <div class="count" id="count" aria-live="polite"></div>
+    <div class="chips" id="filters" role="group" aria-label="Show"></div>
+    <div class="chips" id="sorts" role="group" aria-label="Order"></div>
+    <div class="save" id="save" aria-live="polite"></div>
+  </div>
+
+  <div id="list"></div>
+
+  <section class="finish" aria-labelledby="finish-h">
+    <h3 id="finish-h">When you are done</h3>
+    <p id="finish-p"></p>
+    <button class="go" id="copy" type="button">Copy my answers</button>
+    <textarea id="out" readonly hidden aria-label="Your answers as text"></textarea>
+  </section>
+</div>
+
+<script type="application/json" id="data">{"version":"draft","levels":[{"level":1,"name":"Early intermediate","exam":"ABRSM 3–4 · RCM 4–5"},{"level":2,"name":"Intermediate","exam":"ABRSM 5 · RCM 6"},{"level":3,"name":"Upper intermediate","exam":"ABRSM 6 · RCM 7"},{"level":4,"name":"Early advanced","exam":"ABRSM 7 · RCM 8"},{"level":5,"name":"Advanced","exam":"ABRSM 8 · RCM 9"},{"level":6,"name":"Pre-diploma","exam":"ARSM · RCM 10"},{"level":7,"name":"Diploma","exam":"DipABRSM / ATCL · RCM ARCT"},{"level":8,"name":"Professional","exam":"LRSM / LTCL · RCM LRCM"},{"level":9,"name":"Virtuoso","exam":"FRSM / FTCL"},{"level":10,"name":"Extreme virtuoso","exam":"Beyond the exam systems"}],"groups":[{"key":"solo","label":"Cello alone"},{"key":"sonata","label":"Sonatas and suites"},{"key":"concerto","label":"Concertos and concert pieces"},{"key":"short","label":"Short pieces and showpieces"},{"key":"duet","label":"Duos and double concertos"},{"key":"study","label":"Studies and technique"}],"items":[{"key":"b001","composer":"Johann Sebastian Bach","title":"Suite No. 1 for Solo Cello in G major, BWV 1007","group":"solo","level":5,"notes":"The best-known suite; open-string resonance"},{"key":"b002","composer":"Johann Sebastian Bach","title":"Suite No. 2 for Solo Cello in D minor, BWV 1008","group":"solo","level":5},{"key":"b003","composer":"Johann Sebastian Bach","title":"Suite No. 3 for Solo Cello in C major, BWV 1009","group":"solo","level":6},{"key":"b004","composer":"Johann Sebastian Bach","title":"Suite No. 4 for Solo Cello in E-flat major, BWV 1010","group":"solo","level":7,"notes":"Awkward key; wide extensions in the Prelude"},{"key":"b005","composer":"Johann Sebastian Bach","title":"Suite No. 5 for Solo Cello in C minor, BWV 1011","group":"solo","level":7,"notes":"Written with the A string tuned down to G"},{"key":"b006","composer":"Johann Sebastian Bach","title":"Suite No. 6 for Solo Cello in D major, BWV 1012","group":"solo","level":9,"notes":"For a five-string instrument; very high on four strings"},{"key":"b007","composer":"Zoltán Kodály","title":"Sonata for Solo Cello, Op. 8","group":"solo","level":10,"notes":"Lower strings retuned to B and F-sharp"},{"key":"b008","composer":"Benjamin Britten","title":"Suite No. 1 for Solo Cello, Op. 72","group":"solo","level":9},{"key":"b009","composer":"Benjamin Britten","title":"Suite No. 3 for Solo Cello, Op. 87","group":"solo","level":9},{"key":"b010","composer":"Gaspar Cassadó","title":"Suite for Solo Cello","group":"solo","level":8},{"key":"b011","composer":"Paul Hindemith","title":"Sonata for Solo Cello, Op. 25 No. 3","group":"solo","level":8},{"key":"b012","composer":"Max Reger","title":"Suite No. 1 for Solo Cello in G major, Op. 131c No. 1","group":"solo","level":7},{"key":"b013","composer":"György Ligeti","title":"Sonata for Solo Cello","group":"solo","level":8},{"key":"b014","composer":"George Crumb","title":"Sonata for Solo Cello","group":"solo","level":7},{"key":"b015","composer":"Henri Dutilleux","title":"Trois strophes sur le nom de Sacher","group":"solo","level":9,"notes":"Lower strings retuned"},{"key":"b016","composer":"Eugène Ysaÿe","title":"Sonata for Solo Cello in C minor, Op. 28","group":"solo","level":8},{"key":"b017","composer":"Domenico Gabrielli","title":"Ricercar No. 1 in G minor","group":"solo","level":3,"notes":"Among the earliest music for cello alone"},{"key":"b018","composer":"Joseph Dall'Abaco","title":"Capriccio No. 1 in C minor","group":"solo","level":5},{"key":"b019","composer":"Krzysztof Penderecki","title":"Per Slava","group":"solo","level":8},{"key":"b020","composer":"Giovanni Sollima","title":"Lamentatio","group":"solo","level":8,"notes":"The cellist also sings"},{"key":"b021","composer":"Alexander Tcherepnin","title":"Suite for Solo Cello, Op. 76","group":"solo","level":6},{"key":"b022","composer":"Ernest Bloch","title":"Suite No. 1 for Solo Cello","group":"solo","level":6},{"key":"b023","composer":"Kaija Saariaho","title":"Sept papillons","group":"solo","level":9,"notes":"Harmonics and bow-pressure colours throughout"},{"key":"b024","composer":"Iannis Xenakis","title":"Kottos","group":"solo","level":10},{"key":"b025","composer":"Mark Summer","title":"Julie-O","group":"solo","level":6,"notes":"Pizzicato and percussive techniques"},{"key":"b026","composer":"Sulkhan Tsintsadze","title":"Chonguri","group":"solo","level":5,"notes":"Pizzicato throughout"},{"key":"b027","composer":"Ludwig van Beethoven","title":"Sonata No. 1 in F major, Op. 5 No. 1","group":"sonata","level":7},{"key":"b028","composer":"Ludwig van Beethoven","title":"Sonata No. 2 in G minor, Op. 5 No. 2","group":"sonata","level":7},{"key":"b029","composer":"Ludwig van Beethoven","title":"Sonata No. 3 in A major, Op. 69","group":"sonata","level":8},{"key":"b030","composer":"Ludwig van Beethoven","title":"Sonata No. 4 in C major, Op. 102 No. 1","group":"sonata","level":7},{"key":"b031","composer":"Ludwig van Beethoven","title":"Sonata No. 5 in D major, Op. 102 No. 2","group":"sonata","level":8,"notes":"Ends with a fugue"},{"key":"b032","composer":"Johannes Brahms","title":"Sonata No. 1 in E minor, Op. 38","group":"sonata","level":7},{"key":"b033","composer":"Johannes Brahms","title":"Sonata No. 2 in F major, Op. 99","group":"sonata","level":8},{"key":"b034","composer":"Felix Mendelssohn","title":"Sonata No. 1 in B-flat major, Op. 45","group":"sonata","level":7},{"key":"b035","composer":"Felix Mendelssohn","title":"Sonata No. 2 in D major, Op. 58","group":"sonata","level":8},{"key":"b036","composer":"Frédéric Chopin","title":"Sonata in G minor, Op. 65","group":"sonata","level":8},{"key":"b037","composer":"Franz Schubert","title":"Sonata in A minor, D. 821 (\"Arpeggione\")","group":"sonata","level":8,"notes":"Written for the arpeggione; lies high on the cello"},{"key":"b038","composer":"Robert Schumann","title":"Fantasiestücke, Op. 73","group":"sonata","level":7,"notes":"Written for clarinet, with cello or violin as the composer's alternatives"},{"key":"b039","composer":"Robert Schumann","title":"Adagio and Allegro in A-flat major, Op. 70","group":"short","level":7,"notes":"Written for horn, with cello or violin as the composer's alternatives"},{"key":"b040","composer":"Robert Schumann","title":"Fünf Stücke im Volkston, Op. 102","group":"sonata","level":6},{"key":"b041","composer":"Edvard Grieg","title":"Sonata in A minor, Op. 36","group":"sonata","level":7},{"key":"b042","composer":"Sergei Rachmaninoff","title":"Sonata in G minor, Op. 19","group":"sonata","level":8,"notes":"The piano part is the harder"},{"key":"b043","composer":"César Franck","title":"Sonata in A major, FWV 8 (arr. for cello)","arranger":"Jules Delsart","group":"sonata","level":8,"notes":"The violin sonata in the cello version Franck approved"},{"key":"b044","composer":"Gabriel Fauré","title":"Sonata No. 1 in D minor, Op. 109","group":"sonata","level":8},{"key":"b045","composer":"Gabriel Fauré","title":"Sonata No. 2 in G minor, Op. 117","group":"sonata","level":8},{"key":"b046","composer":"Claude Debussy","title":"Sonata in D minor, L. 135","group":"sonata","level":8},{"key":"b047","composer":"Camille Saint-Saëns","title":"Sonata No. 1 in C minor, Op. 32","group":"sonata","level":7},{"key":"b048","composer":"Richard Strauss","title":"Sonata in F major, Op. 6","group":"sonata","level":8},{"key":"b049","composer":"Dmitri Shostakovich","title":"Sonata in D minor, Op. 40","group":"sonata","level":8},{"key":"b050","composer":"Sergei Prokofiev","title":"Sonata in C major, Op. 119","group":"sonata","level":7},{"key":"b051","composer":"Benjamin Britten","title":"Sonata in C major, Op. 65","group":"sonata","level":9},{"key":"b052","composer":"Samuel Barber","title":"Sonata, Op. 6","group":"sonata","level":8},{"key":"b053","composer":"Zoltán Kodály","title":"Sonata, Op. 4","group":"sonata","level":7},{"key":"b054","composer":"Bohuslav Martinů","title":"Sonata No. 2, H. 286","group":"sonata","level":8},{"key":"b055","composer":"Francis Poulenc","title":"Sonata, FP 143","group":"sonata","level":8},{"key":"b056","composer":"Elliott Carter","title":"Sonata","group":"sonata","level":9,"notes":"Metric modulation between the two players"},{"key":"b057","composer":"Alfred Schnittke","title":"Sonata No. 1","group":"sonata","level":8},{"key":"b058","composer":"Frank Bridge","title":"Sonata in D minor, H. 125","group":"sonata","level":8},{"key":"b059","composer":"Léon Boëllmann","title":"Sonata in A minor, Op. 40","group":"sonata","level":7},{"key":"b060","composer":"Paul Hindemith","title":"Sonata, Op. 11 No. 3","group":"sonata","level":8},{"key":"b061","composer":"Antonio Vivaldi","title":"Sonata in E minor, RV 40","group":"sonata","level":3},{"key":"b062","composer":"Antonio Vivaldi","title":"Sonata in B-flat major, RV 47","group":"sonata","level":3},{"key":"b063","composer":"Benedetto Marcello","title":"Sonata in F major, Op. 1 No. 1","group":"sonata","level":2},{"key":"b064","composer":"Benedetto Marcello","title":"Sonata in E minor, Op. 1 No. 2","group":"sonata","level":2},{"key":"b065","composer":"Giovanni Battista Sammartini","title":"Sonata in G major","group":"sonata","level":6,"notes":"Attribution doubtful; thumb position and double stops"},{"key":"b066","composer":"Luigi Boccherini","title":"Sonata in A major, G. 4","group":"sonata","level":7},{"key":"b067","composer":"Jean-Baptiste Bréval","title":"Sonata in C major, Op. 40 No. 1","group":"sonata","level":2,"notes":"The standard first sonata"},{"key":"b068","composer":"Henry Eccles","title":"Sonata in G minor (arr. for cello)","group":"sonata","level":4,"notes":"From a violin sonata"},{"key":"b069","composer":"Bernhard Romberg","title":"Sonata in E minor, Op. 38 No. 1","group":"sonata","level":3,"notes":"Teaching sonata"},{"key":"b070","composer":"François Francoeur","title":"Sonata in E major (arr. for cello)","arranger":"Arnold Trowell","group":"sonata","level":5,"notes":"From a violin sonata"},{"key":"b071","composer":"Pietro Locatelli","title":"Sonata in D major (arr. for cello)","arranger":"Alfredo Piatti","group":"sonata","level":8,"notes":"From a violin sonata; high passagework"},{"key":"b072","composer":"Joseph Haydn","title":"Divertimento in D major (arr. for cello)","arranger":"Gregor Piatigorsky","group":"sonata","level":5,"notes":"From a baryton trio"},{"key":"b073","composer":"François Couperin","title":"Pièces en concert","arranger":"Paul Bazelaire","group":"sonata","level":5,"notes":"Five pieces from Les goûts-réunis"},{"key":"b074","composer":"Igor Stravinsky","title":"Suite italienne (version for cello and piano)","group":"sonata","level":8,"notes":"From Pulcinella, made with Piatigorsky"},{"key":"b075","composer":"Manuel de Falla","title":"Suite populaire espagnole","arranger":"Maurice Maréchal","group":"sonata","level":7,"notes":"From the Seven Spanish Folksongs"},{"key":"b076","composer":"Felix Mendelssohn","title":"Variations concertantes, Op. 17","group":"short","level":7},{"key":"b077","composer":"Ludwig van Beethoven","title":"Seven Variations on \"Bei Männern, welche Liebe fühlen\", WoO 46","group":"short","level":6},{"key":"b078","composer":"Ludwig van Beethoven","title":"Twelve Variations on \"See the conqu'ring hero comes\", WoO 45","group":"short","level":6},{"key":"b079","composer":"Frédéric Chopin","title":"Introduction and Polonaise brillante in C major, Op. 3","group":"short","level":8,"notes":"Usually played in Feuermann's or Gendron's virtuoso version"},{"key":"b080","composer":"Bohuslav Martinů","title":"Variations on a Theme of Rossini, H. 290","group":"short","level":8},{"key":"b081","composer":"Astor Piazzolla","title":"Le Grand Tango","group":"short","level":8},{"key":"b082","composer":"Alberto Ginastera","title":"Pampeana No. 2, Op. 21","group":"short","level":8},{"key":"b083","composer":"Anton Webern","title":"Three Little Pieces, Op. 11","group":"short","level":7},{"key":"b084","composer":"Arvo Pärt","title":"Spiegel im Spiegel (version for cello and piano)","group":"short","level":2,"notes":"Slow sustained lines; bow control and intonation"},{"key":"b085","composer":"Arvo Pärt","title":"Fratres (version for cello and piano)","group":"short","level":8},{"key":"b086","composer":"Joseph Haydn","title":"Concerto No. 1 in C major, Hob. VIIb:1","group":"concerto","level":7},{"key":"b087","composer":"Joseph Haydn","title":"Concerto No. 2 in D major, Hob. VIIb:2","group":"concerto","level":9,"notes":"Very high and exposed"},{"key":"b088","composer":"Luigi Boccherini","title":"Concerto in B-flat major, G. 482 (arr. Grützmacher)","arranger":"Friedrich Grützmacher","group":"concerto","level":7,"notes":"Grützmacher's Romantic compilation from several Boccherini works"},{"key":"b089","composer":"Luigi Boccherini","title":"Concerto No. 7 in G major, G. 480","group":"concerto","level":7},{"key":"b090","composer":"Antonio Vivaldi","title":"Concerto in C minor, RV 401","group":"concerto","level":5},{"key":"b091","composer":"Antonio Vivaldi","title":"Concerto for Two Cellos in G minor, RV 531","group":"duet","level":5},{"key":"b092","composer":"Carl Philipp Emanuel Bach","title":"Concerto in A major, Wq. 172","group":"concerto","level":7},{"key":"b093","composer":"Robert Schumann","title":"Concerto in A minor, Op. 129","group":"concerto","level":8},{"key":"b094","composer":"Camille Saint-Saëns","title":"Concerto No. 1 in A minor, Op. 33","group":"concerto","level":7},{"key":"b095","composer":"Édouard Lalo","title":"Concerto in D minor","group":"concerto","level":7},{"key":"b096","composer":"Antonín Dvořák","title":"Concerto in B minor, Op. 104, B. 191","group":"concerto","level":9},{"key":"b097","composer":"Pyotr Ilyich Tchaikovsky","title":"Variations on a Rococo Theme, Op. 33","group":"concerto","level":9,"notes":"Usually played in Fitzenhagen's version"},{"key":"b098","composer":"Edward Elgar","title":"Concerto in E minor, Op. 85","group":"concerto","level":8},{"key":"b099","composer":"Johannes Brahms","title":"Double Concerto in A minor, Op. 102","group":"duet","level":9},{"key":"b100","composer":"Ludwig van Beethoven","title":"Triple Concerto in C major, Op. 56","group":"duet","level":9,"notes":"The cello has the hardest of the three solo parts"},{"key":"b101","composer":"Dmitri Shostakovich","title":"Concerto No. 1 in E-flat major, Op. 107","group":"concerto","level":9},{"key":"b102","composer":"Dmitri Shostakovich","title":"Concerto No. 2, Op. 126","group":"concerto","level":9},{"key":"b103","composer":"Sergei Prokofiev","title":"Sinfonia concertante in E minor, Op. 125","group":"concerto","level":10},{"key":"b104","composer":"Samuel Barber","title":"Concerto, Op. 22","group":"concerto","level":10},{"key":"b105","composer":"William Walton","title":"Concerto","group":"concerto","level":9},{"key":"b106","composer":"Benjamin Britten","title":"Symphony for Cello and Orchestra, Op. 68","group":"concerto","level":10},{"key":"b107","composer":"Henri Dutilleux","title":"Tout un monde lointain…","group":"concerto","level":10},{"key":"b108","composer":"Witold Lutosławski","title":"Concerto","group":"concerto","level":10},{"key":"b109","composer":"Dmitri Kabalevsky","title":"Concerto No. 1 in G minor, Op. 49","group":"concerto","level":6,"notes":"Written for young players"},{"key":"b110","composer":"Aram Khachaturian","title":"Concerto in E minor","group":"concerto","level":8},{"key":"b111","composer":"Ernest Bloch","title":"Schelomo","group":"concerto","level":8,"notes":"Hebraic Rhapsody"},{"key":"b112","composer":"Max Bruch","title":"Kol Nidrei, Op. 47","group":"concerto","level":6},{"key":"b113","composer":"Gabriel Fauré","title":"Élégie, Op. 24","group":"concerto","level":5},{"key":"b114","composer":"Camille Saint-Saëns","title":"Allegro appassionato, Op. 43","group":"concerto","level":5},{"key":"b115","composer":"Antonín Dvořák","title":"Silent Woods, Op. 68 No. 5, B. 182","group":"concerto","level":5},{"key":"b116","composer":"Antonín Dvořák","title":"Rondo in G minor, Op. 94, B. 181","group":"concerto","level":7},{"key":"b117","composer":"Pyotr Ilyich Tchaikovsky","title":"Pezzo capriccioso, Op. 62","group":"short","level":8},{"key":"b118","composer":"Pyotr Ilyich Tchaikovsky","title":"Nocturne in D minor, Op. 19 No. 4 (version for cello)","group":"short","level":4,"notes":"The composer's own arrangement of the piano piece"},{"key":"b119","composer":"Alexander Glazunov","title":"Chant du ménestrel, Op. 71","group":"concerto","level":5},{"key":"b120","composer":"Ottorino Respighi","title":"Adagio con variazioni","group":"concerto","level":7},{"key":"b121","composer":"Georg Goltermann","title":"Concerto No. 4 in G major, Op. 65","group":"concerto","level":4,"notes":"The standard student concerto"},{"key":"b122","composer":"Georg Goltermann","title":"Concerto No. 1 in A minor, Op. 14","group":"concerto","level":6},{"key":"b123","composer":"Julius Klengel","title":"Concertino No. 1 in C major, Op. 7","group":"concerto","level":3,"notes":"Student concertino"},{"key":"b124","composer":"Johann Christian Bach","title":"Concerto in C minor (arr. Casadesus)","group":"concerto","level":5,"notes":"Written by Henri Casadesus in J. C. Bach's name"},{"key":"b125","composer":"Karl Davydov","title":"Concerto No. 2 in A minor, Op. 14","group":"concerto","level":8},{"key":"b126","composer":"Victor Herbert","title":"Concerto No. 2 in E minor, Op. 30","group":"concerto","level":8},{"key":"b127","composer":"Friedrich Gulda","title":"Concerto for Cello and Wind Orchestra","group":"concerto","level":8,"notes":"With wind band, guitar, bass and drums"},{"key":"b128","composer":"Georg Matthias Monn","title":"Concerto in G minor","group":"concerto","level":6},{"key":"b129","composer":"Carl Stamitz","title":"Concerto No. 2 in A major","group":"concerto","level":6},{"key":"b130","composer":"Giuseppe Tartini","title":"Concerto in A major","group":"concerto","level":6,"notes":"Written for viola da gamba or cello"},{"key":"b131","composer":"Camille Saint-Saëns","title":"The Swan, from The Carnival of the Animals","group":"short","level":4,"notes":"Sustained tone and shifting in the upper register"},{"key":"b132","composer":"Gabriel Fauré","title":"Après un rêve, Op. 7 No. 1 (arr. for cello)","arranger":"Pablo Casals","group":"short","level":4,"notes":"From the song"},{"key":"b133","composer":"Gabriel Fauré","title":"Sicilienne, Op. 78","group":"short","level":4},{"key":"b134","composer":"Gabriel Fauré","title":"Papillon, Op. 77","group":"short","level":6},{"key":"b135","composer":"David Popper","title":"Elfentanz, Op. 39","group":"short","level":8,"notes":"Fast spiccato in thumb position throughout"},{"key":"b136","composer":"David Popper","title":"Tarantella, Op. 33","group":"short","level":7},{"key":"b137","composer":"David Popper","title":"Hungarian Rhapsody, Op. 68","group":"short","level":8},{"key":"b138","composer":"David Popper","title":"Gavotte No. 2 in D major, Op. 23","group":"short","level":5},{"key":"b139","composer":"David Popper","title":"Spinning Song, Op. 55 No. 1","group":"short","level":8},{"key":"b140","composer":"William Henry Squire","title":"Tarantella, Op. 23","group":"short","level":3},{"key":"b141","composer":"William Henry Squire","title":"Danse rustique, Op. 20 No. 5","group":"short","level":2},{"key":"b142","composer":"William Henry Squire","title":"Bourrée, Op. 24","group":"short","level":2},{"key":"b143","composer":"Karl Davydov","title":"At the Fountain, Op. 20 No. 2","group":"short","level":8},{"key":"b144","composer":"Sergei Rachmaninoff","title":"Vocalise, Op. 34 No. 14 (arr. for cello)","arranger":"Leonard Rose","group":"short","level":5,"notes":"From the wordless song"},{"key":"b145","composer":"Alexander Glazunov","title":"Sérénade espagnole, Op. 20 No. 2","group":"short","level":5},{"key":"b146","composer":"Enrique Granados","title":"Intermezzo from Goyescas (arr. for cello)","arranger":"Gaspar Cassadó","group":"short","level":6,"notes":"From the opera"},{"key":"b147","composer":"Gaspar Cassadó","title":"Requiebros","group":"short","level":7},{"key":"b148","composer":"Niccolò Paganini","title":"Variations on One String on a Theme from Rossini's \"Moses\" (arr. for cello)","arranger":"Pierre Fournier","group":"short","level":9,"notes":"Played on the A string alone"},{"key":"b149","composer":"Gioachino Rossini","title":"Une larme","group":"short","level":6,"notes":"Theme and variations"},{"key":"b150","composer":"Ernest Bloch","title":"Prayer, from From Jewish Life","group":"short","level":4},{"key":"b151","composer":"Daniel van Goens","title":"Scherzo, Op. 12","group":"short","level":6},{"key":"b152","composer":"Jean-Baptiste Senaillé","title":"Allegro spiritoso (arr. for cello)","arranger":"Joseph Salmon","group":"short","level":5,"notes":"From a violin sonata"},{"key":"b153","composer":"Girolamo Frescobaldi","title":"Toccata (arr. Cassadó)","group":"short","level":6,"notes":"Written by Cassadó in Frescobaldi's name"},{"key":"b154","composer":"Johann Sebastian Bach","title":"Arioso, from Cantata BWV 156 (arr. for cello)","group":"short","level":2},{"key":"b155","composer":"Gabriel Marie","title":"La cinquantaine","group":"short","level":2},{"key":"b156","composer":"Frank Bridge","title":"Scherzo, H. 19a","group":"short","level":5},{"key":"b157","composer":"Edward Elgar","title":"Salut d'amour, Op. 12 (version for cello)","group":"short","level":3},{"key":"b158","composer":"August Nölck","title":"Ten Original Pieces, Op. 116","group":"sonata","level":1,"notes":"Easy pieces in the lower positions"},{"key":"b159","composer":"Arnold Trowell","title":"Twelve Morceaux faciles, Op. 4","group":"sonata","level":2,"notes":"Graded recital pieces"},{"key":"b160","composer":"Georg Goltermann","title":"Étude-Caprice, Op. 54 No. 4","group":"short","level":5},{"key":"b161","composer":"Pyotr Ilyich Tchaikovsky","title":"Chanson triste, Op. 40 No. 2 (arr. for cello)","group":"short","level":2,"notes":"From the piano piece"},{"key":"b162","composer":"Robert Schumann","title":"Träumerei, Op. 15 No. 7 (arr. for cello)","group":"short","level":2,"notes":"From Kinderszenen"},{"key":"b163","composer":"Zoltán Kodály","title":"Duo for Violin and Cello, Op. 7","group":"duet","level":9},{"key":"b164","composer":"Maurice Ravel","title":"Sonata for Violin and Cello, M. 73","group":"duet","level":9},{"key":"b165","composer":"George Frideric Handel","title":"Passacaglia (arr. Halvorsen, version for violin and cello)","arranger":"Johan Halvorsen","group":"duet","level":8,"notes":"After the harpsichord Suite HWV 432"},{"key":"b166","composer":"Reinhold Glière","title":"Eight Duets for Violin and Cello, Op. 39","group":"duet","level":6},{"key":"b167","composer":"Ludwig van Beethoven","title":"Duet for Viola and Cello in E-flat major, WoO 32 (\"Eyeglasses\")","group":"duet","level":6},{"key":"b168","composer":"Gioachino Rossini","title":"Duetto for Cello and Double Bass in D major","group":"duet","level":7},{"key":"b169","composer":"Jean-Baptiste Barrière","title":"Sonata for Two Cellos in G major","group":"duet","level":7,"notes":"Book 4 No. 4"},{"key":"b170","composer":"Jacques Offenbach","title":"Duo for Two Cellos in C major, Op. 49 No. 1","group":"duet","level":1,"notes":"First of the progressive duets"},{"key":"b171","composer":"Jacques Offenbach","title":"Duo for Two Cellos in A minor, Op. 53 No. 2","group":"duet","level":6},{"key":"b172","composer":"David Popper","title":"Suite for Two Cellos, Op. 16","group":"duet","level":7},{"key":"b173","composer":"Luigi Boccherini","title":"Sonata for Two Cellos in C major, G. 74","group":"duet","level":7},{"key":"b174","composer":"Friedrich August Kummer","title":"Duet for Two Cellos in C major, Op. 22 No. 1","group":"duet","level":3},{"key":"b175","composer":"Reinhold Glière","title":"Ten Duets for Two Cellos, Op. 53","group":"duet","level":5},{"key":"b176","composer":"Bohuslav Martinů","title":"Duo No. 1 for Violin and Cello, H. 157","group":"duet","level":8},{"key":"b177","composer":"David Popper","title":"Étude No. 1 in C major, from Hohe Schule des Violoncello-Spiels, Op. 73","group":"study","level":6,"notes":"Bow distribution across the strings"},{"key":"b178","composer":"David Popper","title":"Étude No. 9 in E-flat major, from Hohe Schule des Violoncello-Spiels, Op. 73","group":"study","level":8,"notes":"Double stops in thirds, sixths and octaves"},{"key":"b179","composer":"David Popper","title":"Étude No. 22 in G major, from Hohe Schule des Violoncello-Spiels, Op. 73","group":"study","level":7,"notes":"Thumb-position passagework"},{"key":"b180","composer":"David Popper","title":"Étude No. 38 in D major, from Hohe Schule des Violoncello-Spiels, Op. 73","group":"study","level":8,"notes":"Staccato and thumb position"},{"key":"b181","composer":"David Popper","title":"Ten Medium-Difficult Studies, Op. 76","group":"study","level":5,"notes":"Preparation for the High School"},{"key":"b182","composer":"David Popper","title":"Fifteen Easy Studies, Op. 76a","group":"study","level":2,"notes":"In the first position, with an optional second cello"},{"key":"b183","composer":"Jean-Louis Duport","title":"Étude No. 7 in G minor, from 21 Études","group":"study","level":6,"notes":"String crossings"},{"key":"b184","composer":"Jean-Louis Duport","title":"Étude No. 8 in D major, from 21 Études","group":"study","level":7,"notes":"Double stops"},{"key":"b185","composer":"Alfredo Piatti","title":"Caprice No. 1 in G minor, from 12 Caprices, Op. 25","group":"study","level":8,"notes":"Self-accompanying string crossings"},{"key":"b186","composer":"Alfredo Piatti","title":"Caprice No. 12 in E minor, from 12 Caprices, Op. 25","group":"study","level":9},{"key":"b187","composer":"Friedrich Dotzauer","title":"113 Studies, Book 1 (Nos. 1–34)","group":"study","level":2,"notes":"The standard first study book, in Klingenberg's selection"},{"key":"b188","composer":"Friedrich Dotzauer","title":"113 Studies, Book 2 (Nos. 35–62)","group":"study","level":4},{"key":"b189","composer":"Friedrich Dotzauer","title":"113 Studies, Book 4 (Nos. 86–113)","group":"study","level":7},{"key":"b190","composer":"Sebastian Lee","title":"40 Melodic and Progressive Studies, Op. 31, Book 1 (Nos. 1–22)","group":"study","level":3},{"key":"b191","composer":"Sebastian Lee","title":"40 Melodic and Progressive Studies, Op. 31, Book 2 (Nos. 23–40)","group":"study","level":5},{"key":"b192","composer":"Auguste Franchomme","title":"12 Caprices, Op. 7","group":"study","level":7,"notes":"With an optional second cello"},{"key":"b193","composer":"Friedrich Grützmacher","title":"Technology of Cello Playing, Op. 38, Book 1 (Nos. 1–12)","group":"study","level":6},{"key":"b194","composer":"Friedrich Grützmacher","title":"Technology of Cello Playing, Op. 38, Book 2 (Nos. 13–24)","group":"study","level":9},{"key":"b195","composer":"Adrien-François Servais","title":"Six Caprices, Op. 11","group":"study","level":8,"notes":"With an optional second cello"},{"key":"b196","composer":"Alwin Schroeder","title":"170 Foundation Studies, Volume 1","group":"study","level":3,"notes":"An anthology from Dotzauer, Lee, Franchomme and others"},{"key":"b197","composer":"Friedrich August Kummer","title":"Ten Melodic Studies, Op. 57","group":"study","level":3,"notes":"With an optional second cello"},{"key":"b198","composer":"Joseph Merk","title":"20 Studies, Op. 11","group":"study","level":6},{"key":"b199","composer":"Bernhard Cossmann","title":"Studies for Developing Agility","group":"study","level":6,"notes":"Trill and finger-strength exercises"},{"key":"b200","composer":"Louis R. Feuillard","title":"Daily Exercises","group":"study","level":5,"notes":"Left-hand and bowing exercises across all positions"},{"key":"b201","composer":"Otakar Ševčík","title":"40 Variations, Op. 3 (arr. for cello)","arranger":"Louis R. Feuillard","group":"study","level":5,"notes":"Bowing variations"},{"key":"b202","composer":"Julius Klengel","title":"Technical Studies, Volume 1","group":"study","level":5,"notes":"Scales and arpeggios in all keys"},{"key":"b203","composer":"János Starker","title":"An Organized Method of String Playing","group":"study","level":6,"notes":"Left-hand exercises"}]}</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById("data").textContent);
+  const ITEMS = DATA.items;
+  const BY_KEY = new Map(ITEMS.map((i) => [i.key, i]));
+  const LS = "atlas-cello-benchmarks-" + DATA.version;
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  };
+
+  // ---- state: what this reviewer has said so far ----
+  // picks[key] = {level: 1–10} (agreeing is choosing the proposed level), {unknown: true}, each with an optional note
+  let state = { rid: "", name: "", picks: {} };
+  try {
+    const saved = JSON.parse(localStorage.getItem(LS) || "null");
+    if (saved && typeof saved === "object") state = { rid: saved.rid || "", name: saved.name || "", picks: saved.picks || {} };
+  } catch (e) {}
+  if (!state.rid) state.rid = "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  let filter = "all";
+  let sort = "level";
+  const openNotes = new Set();
+
+  // ---- saving: this device always; the shared page when this viewer may write to it ----
+  let shared = "checking"; // checking | yes | no
+  let docRef = null;
+  let dirty = false;
+  let writing = false;
+  let timer = null;
+  const keepLocal = () => {
+    try { localStorage.setItem(LS, JSON.stringify(state)); } catch (e) {}
+  };
+  const body = () => ({ name: state.name, picks: state.picks, version: DATA.version, updated: new Date().toISOString() });
+  async function flush() {
+    if (!docRef || writing || !dirty) return;
+    writing = true;
+    dirty = false;
+    try {
+      await docRef.set(body());
+      shared = "yes";
+    } catch (e) {
+      // a refused write means this viewer reads the page but cannot change its shared data
+      if (e && (e.code === "invalid_argument" || e.code === "not_granted" || e.code === "revoked")) { shared = "no"; docRef = null; }
+      else dirty = true;
+    }
+    writing = false;
+    status();
+    if (dirty && docRef) timer = setTimeout(flush, 4000);
+  }
+  function changed() {
+    keepLocal();
+    dirty = true;
+    clearTimeout(timer);
+    timer = setTimeout(flush, 900);
+    status();
+  }
+  (async () => {
+    let db = null;
+    let user = null;
+    try {
+      db = window.claude && window.claude.use ? await window.claude.use("db") : null;
+      user = window.claude && window.claude.use ? await window.claude.use("user") : null;
+    } catch (e) {}
+    const may = user ? await user.can("data.write") : null;
+    if (!db || may === false) { shared = "no"; status(); return; }
+    docRef = db.doc("reviews/" + state.rid);
+    shared = may === true ? "yes" : "checking";
+    if (Object.keys(state.picks).length) { dirty = true; flush(); }
+    status();
+  })();
+
+  // ---- what a pick means ----
+  const pickOf = (key) => state.picks[key] || null;
+  const verdict = (item) => {
+    const p = pickOf(item.key);
+    if (!p) return "open";
+    if (p.unknown) return "unknown";
+    return p.level === item.level ? "same" : "moved";
+  };
+  function setLevel(item, level) {
+    const p = pickOf(item.key);
+    const note = p && p.note ? { note: p.note } : {};
+    if (p && p.level === level) delete state.picks[item.key];
+    else state.picks[item.key] = { level, ...note };
+    changed();
+    render();
+  }
+  function setUnknown(item) {
+    const p = pickOf(item.key);
+    if (p && p.unknown) delete state.picks[item.key];
+    else state.picks[item.key] = { unknown: true };
+    changed();
+    render();
+  }
+
+  // ---- drawing ----
+  const FILTERS = [["all", "All"], ["open", "Not checked"], ["moved", "Changed"], ["flag", "Graders disagreed"]];
+  const SORTS = [["level", "By level"], ["composer", "By composer"]];
+  function chips(host, defs, get, set) {
+    host.textContent = "";
+    for (const [k, label] of defs) {
+      const b = el("button", "chip", label);
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(get() === k));
+      b.addEventListener("click", () => { set(k); render(); });
+      host.append(b);
+    }
+  }
+  function status() {
+    const checked = ITEMS.filter((i) => verdict(i) !== "open").length;
+    const moved = ITEMS.filter((i) => verdict(i) === "moved").length;
+    const count = $("count");
+    count.textContent = checked + " of " + ITEMS.length + " checked";
+    count.append(el("small", null, moved ? moved + " changed" : ""));
+    const s = $("save");
+    s.textContent = "";
+    if (shared === "yes") s.append(el("b", null, dirty || writing ? "Saving…" : "Saved to this page."), document.createTextNode(" Whoever sent it to you can see your answers here."));
+    else if (shared === "no") s.append(el("b", null, "Kept on this device."), document.createTextNode(" When you finish, press “Copy my answers” at the bottom and send the text back."));
+    else s.append(document.createTextNode("Your answers are kept on this device as you go."));
+    $("finish-p").textContent =
+      shared === "yes"
+        ? "Nothing more to do: your answers are saved on this page. If you like, copy them as text for your own record."
+        : "Press the button and send the copied text to whoever asked you to review (an email or a message is fine). It holds every answer you gave.";
+  }
+  function row(item) {
+    const v = verdict(item);
+    const p = pickOf(item.key);
+    const r = el("div", "row" + (v !== "open" ? " done" : ""));
+    const what = el("div", "what");
+    const t = el("span", "t");
+    t.append(el("b", null, item.composer), document.createTextNode(" · " + item.title));
+    what.append(t);
+    const facts = [item.arranger ? "arr. " + item.arranger : "", item.notes || ""].filter(Boolean).join(" · ");
+    if (facts) what.append(el("small", null, facts));
+    if (item.exams) what.append(el("small", null, "Exam syllabuses: " + item.exams));
+    if (item.flag) what.append(el("small", "flag", item.flag));
+    r.append(what);
+
+    const pick = el("div", "pick");
+    const pebbles = el("div", "pebbles");
+    pebbles.setAttribute("role", "group");
+    pebbles.setAttribute("aria-label", "Level for " + item.title);
+    for (let n = 1; n <= 10; n++) {
+      const chosen = p && p.level === n;
+      const b = el("button", "pb" + (chosen ? " on l" + n : n === item.level ? (v === "moved" ? " was" : " proposed") : ""), String(n));
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(!!chosen));
+      b.title = n === item.level ? "Proposed level " + n : "Level " + n;
+      b.addEventListener("click", () => setLevel(item, n));
+      pebbles.append(b);
+    }
+    pick.append(pebbles);
+    const under = el("div", "under");
+    if (v === "same") under.append(el("span", "verdict same", "Agreed"));
+    if (v === "moved") under.append(el("span", "verdict moved", item.level + " → " + p.level));
+    const dk = el("button", null, "Don’t know it");
+    dk.type = "button";
+    dk.setAttribute("aria-pressed", String(v === "unknown"));
+    dk.addEventListener("click", () => setUnknown(item));
+    under.append(dk);
+    if (p && !p.unknown) {
+      const nb = el("button", null, p.note ? "Edit note" : "Add a note");
+      nb.type = "button";
+      nb.addEventListener("click", () => { openNotes.has(item.key) ? openNotes.delete(item.key) : openNotes.add(item.key); render(); const i = $("note-" + item.key); if (i) i.focus(); });
+      under.append(nb);
+    }
+    pick.append(under);
+    r.append(pick);
+    if (p && !p.unknown && (openNotes.has(item.key) || p.note)) {
+      const wrap = el("div", "note");
+      const input = el("input");
+      input.type = "text";
+      input.id = "note-" + item.key;
+      input.maxLength = 300;
+      input.placeholder = "Why? (optional)";
+      input.value = p.note || "";
+      input.setAttribute("aria-label", "Note on " + item.title);
+      input.addEventListener("input", () => {
+        const cur = pickOf(item.key);
+        if (!cur) return;
+        if (input.value.trim()) cur.note = input.value; else delete cur.note;
+        changed();
+      });
+      wrap.append(input);
+      r.append(wrap);
+    }
+    return r;
+  }
+  function render() {
+    chips($("filters"), FILTERS, () => filter, (k) => { filter = k; });
+    chips($("sorts"), SORTS, () => sort, (k) => { sort = k; });
+    const list = $("list");
+    const y = window.scrollY;
+    list.textContent = "";
+    let shown = 0;
+    for (const g of DATA.groups) {
+      const all = ITEMS.filter((i) => i.group === g.key);
+      const items = all
+        .filter((i) => filter === "all" || (filter === "flag" ? !!i.flag : verdict(i) === filter))
+        .sort((a, b) => (sort === "level" ? a.level - b.level || a.composer.localeCompare(b.composer) : a.composer.localeCompare(b.composer)) || a.title.localeCompare(b.title));
+      if (!items.length) continue;
+      shown += items.length;
+      const h = el("h2", null, g.label);
+      const open = all.filter((i) => verdict(i) === "open");
+      h.append(el("small", null, all.length - open.length + " of " + all.length + " checked"));
+      if (open.length && filter !== "moved") {
+        const b = el("button", null, "Agree with the rest of this section");
+        b.type = "button";
+        b.addEventListener("click", () => { for (const i of open) state.picks[i.key] = { level: i.level }; changed(); render(); });
+        h.append(b);
+      }
+      list.append(h);
+      for (const i of items) list.append(row(i));
+    }
+    if (!shown) list.append(el("p", "empty", filter === "open" ? "Everything is checked. Thank you." : "Nothing here yet."));
+    status();
+    window.scrollTo(0, y);
+  }
+
+  // ---- the level key, the name, the copy button ----
+  for (const l of DATA.levels) {
+    const d = el("div");
+    d.append(el("b", null, String(l.level)), document.createTextNode(l.name), el("small", null, l.exam));
+    $("scale").append(d);
+  }
+  const nameInput = $("who-name");
+  nameInput.value = state.name;
+  nameInput.addEventListener("input", () => { state.name = nameInput.value; changed(); });
+
+  function asText() {
+    const lines = ["Arco Atlas · cello benchmark review (" + DATA.version + ")", "Reviewer: " + (state.name || "(no name given)")];
+    const moved = ITEMS.filter((i) => verdict(i) === "moved");
+    const same = ITEMS.filter((i) => verdict(i) === "same").length;
+    const unknown = ITEMS.filter((i) => verdict(i) === "unknown").length;
+    lines.push("Agreed: " + same + " · changed: " + moved.length + " · not known: " + unknown + " · not checked: " + (ITEMS.length - same - moved.length - unknown), "");
+    for (const i of moved) lines.push(i.composer + ", " + i.title + ": " + i.level + " → " + state.picks[i.key].level + (state.picks[i.key].note ? "  (" + state.picks[i.key].note + ")" : ""));
+    for (const i of ITEMS) if (verdict(i) === "same" && state.picks[i.key].note) lines.push(i.composer + ", " + i.title + ": agreed at " + i.level + "  (" + state.picks[i.key].note + ")");
+    const compact = {};
+    for (const [k, p] of Object.entries(state.picks)) if (BY_KEY.has(k)) compact[k] = p.unknown ? "?" : p.note ? [p.level, p.note] : p.level;
+    lines.push("", "ATLAS-REVIEW " + JSON.stringify({ v: DATA.version, name: state.name, picks: compact }));
+    return lines.join("\n");
+  }
+  $("copy").addEventListener("click", () => {
+    const text = asText();
+    const out = $("out");
+    const show = () => { out.hidden = false; out.value = text; out.focus(); out.select(); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => { $("copy").textContent = "Copied"; setTimeout(() => { $("copy").textContent = "Copy my answers"; }, 2200); out.hidden = false; out.value = text; }, show);
+    } else show();
+  });
+
+  render();
+})();
+</script>
