@@ -107,7 +107,7 @@ Pärt, Arvo | Fratres (version for cello and piano) | short | piano | pf | 1989 
 Haydn, Joseph | Concerto No. 1 in C major, Hob. VIIb:1 | concerto | orchestra | orch | c. 1765 | 25 | 7 | |
 Haydn, Joseph | Concerto No. 2 in D major, Hob. VIIb:2 | concerto | orchestra | orch | 1783 | 25 | 9 | Very high and exposed |
 Boccherini, Luigi | Concerto in B-flat major, G. 482 (arr. Grützmacher) | concerto | orchestra | orch | 1895 | 21 | 7 | Grützmacher's Romantic compilation from several Boccherini works | Friedrich Grützmacher
-Boccherini, Luigi | Concerto No. 7 in G major, G. 480 | concerto | orchestra | orch | c. 1770 | 18 | 7 | |
+Boccherini, Luigi | Concerto in G major, G. 480 | concerto | orchestra | orch | c. 1770 | 18 | 7 | |
 Vivaldi, Antonio | Concerto in C minor, RV 401 | concerto | orchestra | str | c. 1725 | 11 | 5 | |
 Vivaldi, Antonio | Concerto for Two Cellos in G minor, RV 531 | duet | orchestra | 2vc+str | c. 1720 | 10 | 5 | |
 Bach, Carl Philipp Emanuel | Concerto in A major, Wq. 172 | concerto | orchestra | str | 1753 | 20 | 7 | |
