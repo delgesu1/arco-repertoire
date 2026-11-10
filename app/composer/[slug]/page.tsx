@@ -4,20 +4,23 @@ import { ChamberRow } from "@/components/chamber/ChamberRow";
 import { Row } from "@/components/Row";
 import { composers, getComposer } from "@/lib/catalogue";
 import { chamberOnly, chamberWorksBy } from "@/lib/chamber/catalogue";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
+import { section } from "@/lib/sections";
 import { compareTitle } from "@/lib/filter";
-import { typeLabel } from "@/lib/vocab";
+import { SOLO } from "@/lib/solo/config";
+import { soloVocab } from "@/lib/solo/vocab";
 import type { TypeKey } from "@/lib/types";
 
 export const dynamicParams = false;
 
-// from the chamber section's launch (lib/chamber/launch.ts) a composer's page lists their chamber works too, and composers
+const { typeLabel } = soloVocab(SOLO.violin);
+
+// from the chamber section's launch (lib/sections.ts) a composer's page lists their chamber works too, and composers
 // with chamber works only get a page; before it, composer pages are the violin catalogue's alone
-const chamberBy = (slug: string) => (CHAMBER_LIVE ? chamberWorksBy(slug) : []);
+const chamberBy = (slug: string) => (section("chamber").live ? chamberWorksBy(slug) : []);
 
 export function generateStaticParams() {
   const slugs = new Set(composers.map((c) => c.slug));
-  if (CHAMBER_LIVE) for (const p of chamberOnly) slugs.add(p.composerSlug);
+  if (section("chamber").live) for (const p of chamberOnly) slugs.add(p.composerSlug);
   return [...slugs].map((slug) => ({ slug }));
 }
 

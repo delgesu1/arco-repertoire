@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { composers } from "@/lib/catalogue";
 import { chamberOnly } from "@/lib/chamber/catalogue";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
+import { section } from "@/lib/sections";
 
 export const metadata: Metadata = {
   title: "Composers",
@@ -19,7 +19,7 @@ function entries(): Entry[] {
       { slug: c.slug, sortName: c.sortName, gender: c.gender, violin: c.pieces.length, chamber: 0 },
     ]),
   );
-  if (CHAMBER_LIVE)
+  if (section("chamber").live)
     for (const p of chamberOnly) {
       const e = m.get(p.composerSlug) ?? { slug: p.composerSlug, sortName: p.composer, gender: p.gender, violin: 0, chamber: 0 };
       e.chamber++;

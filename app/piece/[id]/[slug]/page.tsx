@@ -3,14 +3,19 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { ChamberDetail } from "@/components/chamber/ChamberDetail";
 import { PieceDetail } from "@/components/PieceDetail";
+import { scoped } from "@/components/scoped";
 import { smartBanner } from "@/lib/arco";
 import { catalogue, composers, getPiece, levelInfo, OG_ALT, pieceUrl, pieces, SITE_URL } from "@/lib/catalogue";
 import { chamberOnly, chamberPieces, getChamberPiece } from "@/lib/chamber/catalogue";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
 import { workDetails } from "@/lib/details-server";
 import type { ChamberPiece } from "@/lib/chamber/types";
 import { ensembleLabel, instrumentList } from "@/lib/chamber/vocab";
-import { settingLabel, typeSingular } from "@/lib/vocab";
+import { section, type SoloKey } from "@/lib/sections";
+import { SOLO } from "@/lib/solo/config";
+import { soloVocab } from "@/lib/solo/vocab";
+import type { Piece } from "@/lib/types";
+
+const CHAMBER_LIVE = section("chamber").live;
 
 export const dynamicParams = false;
 
@@ -36,8 +41,24 @@ function chamberMetadata(p: ChamberPiece): Metadata {
     alternates: { canonical: pieceUrl(p) },
     openGraph: { title: `${p.composerName}: ${p.title}`, description, images: [OG_IMAGE] },
     other: smartBanner(`${SITE_URL}${pieceUrl(p)}`),
-    // hidden if the section is switched off (lib/chamber/launch.ts)
+    // hidden if the section is switched off (lib/sections.ts)
     ...(CHAMBER_LIVE ? {} : { robots: { index: false, follow: false } }),
+  };
+}
+
+/** A solo section's work: its page's metadata (`section` the solo section it is shown in) */
+function soloMetadata(p: Piece, key: SoloKey): Metadata {
+  const { typeSingular, settingLabel } = soloVocab(SOLO[key]);
+  const l = levelInfo(p.level);
+  const description = `${p.composerName}: ${p.title}. ${typeSingular(p.type)}, ${settingLabel(p.settings[0]).toLowerCase()}. Level ${p.level} (${l.name}, about ${l.exam})${p.minutes ? `, about ${p.minutes} minutes` : ""}.${p.notes ? ` ${p.notes}` : ""}`;
+  return {
+    title: `${p.title} — ${p.composerName}`,
+    description,
+    alternates: { canonical: pieceUrl(p) },
+    openGraph: { title: `${p.composerName}: ${p.title}`, description, images: [OG_IMAGE] },
+    other: smartBanner(`${SITE_URL}${pieceUrl(p)}`),
+    // hidden until its section launches (lib/sections.ts)
+    ...(section(key).live ? {} : { robots: { index: false, follow: false } }),
   };
 }
 
@@ -48,15 +69,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const cp = getChamberPiece(id);
     return cp ? chamberMetadata(cp) : {};
   }
-  const l = levelInfo(p.level);
-  const description = `${p.composerName}: ${p.title}. ${typeSingular(p.type)}, ${settingLabel(p.settings[0]).toLowerCase()}. Level ${p.level} (${l.name}, about ${l.exam})${p.minutes ? `, about ${p.minutes} minutes` : ""}.${p.notes ? ` ${p.notes}` : ""}`;
-  return {
-    title: `${p.title} — ${p.composerName}`,
-    description,
-    alternates: { canonical: pieceUrl(p) },
-    openGraph: { title: `${p.composerName}: ${p.title}`, description, images: [OG_IMAGE] },
-    other: smartBanner(`${SITE_URL}${pieceUrl(p)}`),
-  };
+  return soloMetadata(p, "violin");
 }
 
 export default async function PiecePage({ params }: Props) {
@@ -64,14 +77,19 @@ export default async function PiecePage({ params }: Props) {
   const p = getPiece(id);
   if (!p) return <ChamberPiecePage id={id} slug={slug} />;
   if (slug !== p.slug) permanentRedirect(pieceUrl(p));
+  return <SoloPiecePage piece={p} all={pieces} section="violin" />;
+}
 
+/** A solo section's work: the page, with the section's back link and words (`all`: the section's works, for its lists) */
+function SoloPiecePage({ piece: p, all, section: key }: { piece: Piece; all: Piece[]; section: SoloKey }) {
+  const solo = SOLO[key];
   const ld = {
     "@context": "https://schema.org",
     "@type": "MusicComposition",
     name: p.title,
     composer: { "@type": "Person", name: p.composerName },
     url: `${SITE_URL}${pieceUrl(p)}`,
-    genre: typeSingular(p.type),
+    genre: soloVocab(solo).typeSingular(p.type),
     ...(p.minutes ? { timeRequired: `PT${p.minutes}M` } : {}),
     ...(p.mode && /\bin [A-G]/.test(p.title) ? { musicalKey: p.title.match(/in ([A-G](?:-flat|-sharp)? (?:major|minor))/)?.[1] } : {}),
   };
@@ -80,10 +98,10 @@ export default async function PiecePage({ params }: Props) {
     <main className="wrap">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
       <div className="page-detail">
-        <Link className="label" href="/violin">
-          ← All repertoire
+        <Link className="label" href={section(key).path}>
+          {`← ${solo.backLabel}`}
         </Link>
-        <PieceDetail piece={p} all={pieces} levels={catalogue.levels} details={workDetails(p.id)} />
+        {scoped(key, <PieceDetail piece={p} all={all} levels={catalogue.levels} details={workDetails(p.id)} section={key} />)}
       </div>
     </main>
   );

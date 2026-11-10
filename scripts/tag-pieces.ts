@@ -17,7 +17,11 @@ import Anthropic from "@anthropic-ai/sdk";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Catalogue, Piece } from "../lib/types";
-import { CHARACTER, eraLabel, settingLabel, typeSingular } from "../lib/vocab";
+import { VIOLIN } from "../lib/solo/violin";
+import { soloVocab } from "../lib/solo/vocab";
+import { CHARACTER, eraLabel } from "../lib/vocab";
+
+const { settingLabel, typeSingular } = soloVocab(VIOLIN);
 
 const ROOT = join(__dirname, "..");
 const STATE = join(ROOT, "data/cache/tag-batch.json");

@@ -75,9 +75,10 @@ export function levelRange(ps: PieceBase[]): string {
   return lo === hi ? `level ${lo}` : `levels ${lo}–${hi}`;
 }
 
-// violin works get "violin" added to the query (a sonata's title rarely says what it is for); chamber works are found by name
-export const youtubeSearch = (p: PieceBase) =>
-  `https://www.youtube.com/results?search_query=${encodeURIComponent(`${p.composerName} ${p.title}${p.chamber || /violin/i.test(p.title) ? "" : " violin"}`)}`;
+// a solo section's works get its instrument added to the query (a sonata's title rarely says what it is for); chamber works
+// are found by name
+export const youtubeSearch = (p: PieceBase, instrument: string) =>
+  `https://www.youtube.com/results?search_query=${encodeURIComponent(`${p.composerName} ${p.title}${p.chamber || new RegExp(instrument, "i").test(p.title) ? "" : ` ${instrument}`}`)}`;
 
 /** the work's own page on IMSLP; pieces without a known page get no link (never a search) */
 /** "Violin 7 · Piano 9": each part's own level, the parts in their scoring order */

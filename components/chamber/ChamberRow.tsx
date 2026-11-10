@@ -2,7 +2,7 @@
 
 import type { ChamberFacts, ChamberPiece } from "@/lib/chamber/types";
 import { ensembleLabel, hardestPartTitle, instrumentParts } from "@/lib/chamber/vocab";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
+import { section } from "@/lib/sections";
 import { ComposerLine, LevelBadge, memberTitle, pieceHref, tagList } from "../pieces";
 import { isPlainClick } from "../Row";
 
@@ -70,8 +70,8 @@ export function ChamberRow({
         <a className="ttl" href={pieceHref(p)} onClick={(e) => onOpen && isPlainClick(e) && e.preventDefault()}>
           {member ? memberTitle(p) : p.title}
         </a>
-        {/* composer pages list chamber works only from launch (lib/chamber/launch.ts) */}
-        {showComposer && <ComposerLine p={p} href={CHAMBER_LIVE ? `/composer/${p.composerSlug}` : null} />}
+        {/* composer pages list chamber works only from launch (lib/sections.ts) */}
+        {showComposer && <ComposerLine p={p} href={section("chamber").live ? `/composer/${p.composerSlug}` : null} />}
         {!member && (
           <div className="scoring">
             <Scoring c={p.chamber} />

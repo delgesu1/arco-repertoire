@@ -1,6 +1,9 @@
 import type { WorkDetails } from "@/lib/details";
+import type { SoloKey } from "@/lib/sections";
+import { SOLO } from "@/lib/solo/config";
+import { soloVocab } from "@/lib/solo/vocab";
 import type { LevelInfo, Piece, PieceBase } from "@/lib/types";
-import { eraLabel, settingLabel, typeSingular } from "@/lib/vocab";
+import { eraLabel } from "@/lib/vocab";
 import { compareTitle, ladder } from "@/lib/filter";
 import { Character, DetailActions, DetailHead } from "./DetailParts";
 import { partLevelList } from "./pieces";
@@ -31,6 +34,7 @@ export function PieceDetail({
   onAsk,
   autoplay,
   details,
+  section,
 }: {
   piece: Piece;
   all: Piece[];
@@ -40,7 +44,11 @@ export function PieceDetail({
   autoplay?: boolean;
   /** the work's movements and history (a piece page passes them; the sheet fetches them) */
   details?: WorkDetails | null;
+  /** the solo section it is shown in (a server page has no SoloScope to read, so it says) */
+  section: SoloKey;
 }) {
+  const solo = SOLO[section];
+  const { settingLabel, typeSingular } = soloVocab(solo);
   const lvl = levels.find((l) => l.level === p.level);
   const setMembers = p.setKey
     ? all.filter((x) => x.setKey === p.setKey && x.id !== p.id).sort((a, b) => compareTitle(a.title, b.title))
@@ -58,7 +66,7 @@ export function PieceDetail({
       <DetailHead
         piece={p}
         lvl={lvl}
-        levelNote={p.partLevels ? ", for the violin part" : undefined}
+        levelNote={p.partLevels ? `, for the ${solo.instrument} part` : undefined}
         composer={<a href={`/composer/${p.composerSlug}`}>{p.composerName}</a>}
         dates={p.dates}
       />

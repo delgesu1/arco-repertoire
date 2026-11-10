@@ -30,19 +30,20 @@ export function roman(n: number): string {
 }
 
 /**
- * The work's title as a concert program prints it. The violin catalogue leaves the violin implicit ("Concerto in E minor,
- * Op. 64"); a program says "Violin Concerto in E minor, Op. 64". Chamber titles already name their ensemble.
+ * The work's title as a concert program prints it. A solo catalogue leaves its instrument implicit ("Concerto in E minor,
+ * Op. 64"); a program says "Violin Concerto in E minor, Op. 64" (`instrument`: the section's programName). Chamber titles
+ * already name their ensemble.
  */
-export function programTitle(p: PieceBase & { type?: string; settings?: string[] }): string {
+export function programTitle(p: PieceBase & { type?: string; settings?: string[] }, instrument: string): string {
   if (!p.type || /\bfor\b/i.test(p.title)) return p.title;
-  if (p.type === "concerto" && /^Concerto\b/.test(p.title)) return `Violin ${p.title}`;
-  if (p.type === "sonata" && /^Sonata\b/.test(p.title) && p.settings?.some((s) => s === "piano" || s === "continuo")) return `Violin ${p.title}`;
+  if (p.type === "concerto" && /^Concerto\b/.test(p.title)) return `${instrument} ${p.title}`;
+  if (p.type === "sonata" && /^Sonata\b/.test(p.title) && p.settings?.some((s) => s === "piano" || s === "continuo")) return `${instrument} ${p.title}`;
   return p.title;
 }
 
 /** Composer, program title, arranger when credited, then the movements. */
-export function programText(p: PieceBase & { type?: string; settings?: string[] }, d?: WorkDetails | null): string {
-  const lines = [`${p.composerName}${p.dates ? ` (${p.dates})` : ""}`, programTitle(p)];
+export function programText(p: PieceBase & { type?: string; settings?: string[] }, d: WorkDetails | null | undefined, instrument: string): string {
+  const lines = [`${p.composerName}${p.dates ? ` (${p.dates})` : ""}`, programTitle(p, instrument)];
   if (p.arranger) lines.push(`arr. ${p.arranger}`);
   if (d?.movements?.length) {
     const roman_ = isMovementList(d);

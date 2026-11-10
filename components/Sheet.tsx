@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { soloPieceHref } from "@/lib/solo/config";
 import type { LevelInfo, Piece, PieceBase } from "@/lib/types";
 import { PieceDetail } from "./PieceDetail";
 import { ExternalIcon } from "./icons";
 import { pieceHref } from "./pieces";
+import { useSolo } from "./SoloScope";
 
 export function Sheet({
   piece,
@@ -23,15 +25,27 @@ export function Sheet({
   onOpen: (p: Piece) => void;
   onAsk?: (p: Piece) => void;
 }) {
+  const solo = useSolo();
   return (
-    <SheetFrame piece={piece} onClose={onClose}>
-      <PieceDetail piece={piece} all={all} levels={levels} onOpen={onOpen} onAsk={onAsk} autoplay={autoplay} />
+    <SheetFrame piece={piece} onClose={onClose} href={soloPieceHref(solo, piece)}>
+      <PieceDetail piece={piece} all={all} levels={levels} onOpen={onOpen} onAsk={onAsk} autoplay={autoplay} section={solo.key} />
     </SheetFrame>
   );
 }
 
 /** The side sheet a piece opens in over the list (focus kept inside, Escape closes); any section's detail goes inside. */
-export function SheetFrame({ piece, onClose, children }: { piece: PieceBase; onClose: () => void; children: ReactNode }) {
+export function SheetFrame({
+  piece,
+  onClose,
+  href = pieceHref(piece),
+  children,
+}: {
+  piece: PieceBase;
+  onClose: () => void;
+  /** "Open as a page": the work's page, or the list's view of a work another section owns */
+  href?: string;
+  children: ReactNode;
+}) {
   const panel = useRef<HTMLDivElement>(null);
   const returnTo = useRef<Element | null>(null);
 
@@ -73,7 +87,7 @@ export function SheetFrame({ piece, onClose, children }: { piece: PieceBase; onC
       <div className="scrim" onClick={onClose} />
       <div className="sheet" role="dialog" aria-modal="true" aria-label={piece.title} ref={panel} tabIndex={-1}>
         <div className="sheet-top">
-          <a href={pieceHref(piece)}>Open as a page <ExternalIcon /></a>
+          <a href={href}>Open as a page <ExternalIcon /></a>
           <button className="close" onClick={onClose} aria-label="Close">
             ×
           </button>

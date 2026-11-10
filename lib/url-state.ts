@@ -1,5 +1,5 @@
 import { EMPTY_FILTERS, type Filters } from "./filter";
-import { ERAS, SETTINGS, TYPES } from "./vocab";
+import { ERAS, SETTING_KEYS, TYPES } from "./vocab";
 
 const num = (v: string | null) => (v != null && v !== "" && Number.isFinite(Number(v)) ? Number(v) : null);
 const oneOf = <T extends string>(v: string | null, allowed: readonly T[]): T | null =>
@@ -15,7 +15,7 @@ export function filtersFromParams(sp: URLSearchParams): Filters {
   return {
     q,
     type: oneOf(sp.get("type"), TYPES.map((t) => t.key)),
-    setting: oneOf(sp.get("set"), SETTINGS.map((s) => s.key)),
+    setting: oneOf(sp.get("set"), SETTING_KEYS),
     level: level != null && level >= 1 && level <= 10 ? Math.round(level) : null,
     exact: sp.get("exact") === "1",
     mode: oneOf(sp.get("mode"), ["major", "minor"] as const),
