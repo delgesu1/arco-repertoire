@@ -9,9 +9,10 @@
  * metadata and route bodies (sitemap, robots, icons) are compared.
  *
  * Normalised first, and nothing else: what the bundler names rather than what the page says. The build id (random per
- * build), the hashed file names of JS and CSS chunks, the numeric ids of client modules in the RSC payload
- * ("5:I[70119,…,"Brand"]": the export name stays compared) and the route cache's hash of the page module. Two builds of
- * the same commit compare equal under these rules; a moved module or a new import renames chunks without changing a page.
+ * build) and the hashed file names of JS and CSS chunks (a moved module or a new import renames them without changing a
+ * page; their number and order are still compared). Two builds of the same commit compare equal under these rules.
+ * Everything else counts, client module ids in the RSC payload included: if a refactor changes one, say so and why
+ * before adding a rule here.
  *
  * Prints every page that differs (with its first differing line), or is missing from B, or is new in B; exits 1 on any of
  * them. --allow-new lists pages new in B without failing (a hidden section added beside the existing ones).
@@ -55,10 +56,6 @@ function normalise(text: string, buildId: string): string {
       .replace(new RegExp(escape(buildId), "g"), "<build-id>")
       // chunk files are named by a hash of their contents and of how the bundler split the modules
       .replace(/\/_next\/static\/chunks\/[\w.~-]+?\.(js|css)\b/g, "/_next/static/chunks/<chunk>.$1")
-      // a client component's module id (the export name after it is still compared); in HTML the payload is escaped
-      .replace(/\bI\[\d+,/g, "I[<module>,")
-      // the route cache's key holds a hash of the page's module
-      .replace(/\/route-cache\/([A-Z_]+)\/[0-9a-f]{16,}\//g, "/route-cache/$1/<hash>/")
   );
 }
 
