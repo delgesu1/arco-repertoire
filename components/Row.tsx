@@ -1,6 +1,7 @@
 "use client";
 
 import type { MouseEvent } from "react";
+import { hasComposerPage } from "@/lib/sections";
 import { soloPieceHref } from "@/lib/solo/config";
 import { soloVocab } from "@/lib/solo/vocab";
 import type { Piece } from "@/lib/types";
@@ -48,7 +49,7 @@ export function Row({
         <a className="ttl" href={href} onClick={(e) => onOpen && isPlainClick(e) && e.preventDefault()}>
           {member ? memberTitle(p) : p.title}
         </a>
-        {showComposer && <ComposerLine p={p} href={`/composer/${p.composerSlug}`} />}
+        {showComposer && <ComposerLine p={p} href={hasComposerPage(p.composerSlug) ? `/composer/${p.composerSlug}` : null} />}
         {note && <div className="note">{note}</div>}
       </div>
       <div className="meta">

@@ -35,6 +35,7 @@ export function PieceDetail({
   autoplay,
   details,
   section,
+  composerLink = true,
 }: {
   piece: Piece;
   all: Piece[];
@@ -46,6 +47,8 @@ export function PieceDetail({
   details?: WorkDetails | null;
   /** the solo section it is shown in (a server page has no SoloScope to read, so it says) */
   section: SoloKey;
+  /** whether the composer has a page (a hidden section's composers may not yet) */
+  composerLink?: boolean;
 }) {
   const solo = SOLO[section];
   const { settingLabel, typeSingular } = soloVocab(solo);
@@ -67,7 +70,7 @@ export function PieceDetail({
         piece={p}
         lvl={lvl}
         levelNote={p.partLevels ? `, for the ${solo.instrument} part` : undefined}
-        composer={<a href={`/composer/${p.composerSlug}`}>{p.composerName}</a>}
+        composer={composerLink ? <a href={`/composer/${p.composerSlug}`}>{p.composerName}</a> : <b>{p.composerName}</b>}
         dates={p.dates}
       />
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { SECTIONS, section, sectionByPath, sectionOfId, sectionOfPath } from "./sections";
+import { SECTIONS, hasComposerPage, section, sectionByPath, sectionOfId, sectionOfPath } from "./sections";
 
 const keyOfPath = (path: string) => sectionOfPath(path).key;
 
@@ -14,7 +14,22 @@ describe("sections", () => {
     expect(sectionOfId(1)?.key).toBe("violin");
     expect(sectionOfId(99999)?.key).toBe("violin");
     expect(sectionOfId(100001)?.key).toBe("chamber");
+    expect(sectionOfId(199999)?.key).toBe("chamber");
+    expect(sectionOfId(200001)?.key).toBe("cello");
     expect(sectionOfId(0)).toBeNull();
+    expect(sectionOfId(300000)).toBeNull();
+  });
+
+  it("keep the cello hidden unless NEXT_PUBLIC_CELLO_LIVE=1, and without an advisor", () => {
+    expect(section("cello").live).toBe(process.env.NEXT_PUBLIC_CELLO_LIVE === "1");
+    expect(section("cello").advisor).toBe(false);
+    expect(section("cello").kind).toBe("solo");
+  });
+
+  it("give a composer with works in a hidden section only no page", () => {
+    expect(hasComposerPage("bruch-max")).toBe(true);
+    expect(hasComposerPage("davydov-karl")).toBe(section("cello").live);
+    expect(hasComposerPage("jenkins-john")).toBe(section("chamber").live);
   });
 
   it("find a section by its list's path", () => {
@@ -31,6 +46,13 @@ describe("sectionOfPath", () => {
     expect(keyOfPath("/piece/100098/schubert-piano-quintet-in-a-major-d-667-trout")).toBe("chamber");
     expect(keyOfPath("/piece/86/accolay-concerto-no-1-in-a-minor")).toBe("violin");
     expect(keyOfPath("/violin")).toBe("violin");
+  });
+
+  it("knows the cello section's pages, and the cello's views of other sections' works", () => {
+    expect(keyOfPath("/cello")).toBe("cello");
+    expect(keyOfPath("/piece/200001/bach-suite-no-1-in-g-major-bwv-1007")).toBe("cello");
+    expect(keyOfPath("/cello/piece/440/brahms-double-concerto-in-a-minor-op-102-violin-cello")).toBe("cello");
+    expect(keyOfPath("/piece/440/brahms-double-concerto-in-a-minor-op-102-violin-cello")).toBe("violin");
   });
 
   it("counts the pages of composers with chamber works only", () => {

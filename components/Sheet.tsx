@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { hasComposerPage } from "@/lib/sections";
 import { soloPieceHref } from "@/lib/solo/config";
 import type { LevelInfo, Piece, PieceBase } from "@/lib/types";
 import { PieceDetail } from "./PieceDetail";
@@ -28,7 +29,7 @@ export function Sheet({
   const solo = useSolo();
   return (
     <SheetFrame piece={piece} onClose={onClose} href={soloPieceHref(solo, piece)}>
-      <PieceDetail piece={piece} all={all} levels={levels} onOpen={onOpen} onAsk={onAsk} autoplay={autoplay} section={solo.key} />
+      <PieceDetail piece={piece} all={all} levels={levels} onOpen={onOpen} onAsk={onAsk} autoplay={autoplay} section={solo.key} composerLink={hasComposerPage(piece.composerSlug)} />
     </SheetFrame>
   );
 }

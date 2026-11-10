@@ -1,6 +1,7 @@
 import type { AskCopy } from "@/components/AskPanel";
 import { section, sectionOfId, type SectionKey, type SoloKey } from "../sections";
 import type { PieceBase, SettingKey, TypeKey } from "../types";
+import { CELLO } from "./cello";
 import { VIOLIN } from "./violin";
 
 /**
@@ -44,7 +45,7 @@ export interface SoloConfig {
   ask?: AskCopy;
 }
 
-export const SOLO: Record<SoloKey, SoloConfig> = { violin: VIOLIN };
+export const SOLO: Record<SoloKey, SoloConfig> = { violin: VIOLIN, cello: CELLO };
 
 /** the solo section of a section key, or null for an ensemble section */
 export const soloOf = (key: SectionKey | null | undefined): SoloConfig | null =>

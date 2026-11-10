@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import type { Catalogue, LevelInfo, Piece } from "@/lib/types";
-import { section } from "@/lib/sections";
+import { hasComposerPage, section } from "@/lib/sections";
 import type { SoloConfig } from "@/lib/solo/config";
 import { soloVocab } from "@/lib/solo/vocab";
 import { facetCounts, groupResults, matches, sortPieces, type Filters } from "@/lib/filter";
@@ -44,7 +44,7 @@ function soloRows(solo: SoloConfig): RowStyle<Piece> {
         {settingLabel(ps[0].settings[0])}
       </>
     ),
-    composerHref: (p) => `/composer/${p.composerSlug}`,
+    composerHref: (p) => (hasComposerPage(p.composerSlug) ? `/composer/${p.composerSlug}` : null),
   };
 }
 
