@@ -11,7 +11,11 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Catalogue } from "../../lib/types";
-import { CHARACTER, PACE, typeSingular } from "../../lib/vocab";
+import { SOLO } from "../../lib/solo/config";
+import { soloVocab } from "../../lib/solo/vocab";
+import { CHARACTER, PACE } from "../../lib/vocab";
+
+const { typeSingular } = soloVocab(SOLO.cello);
 
 const ROOT = join(__dirname, "..", "..");
 const read = (p: string) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
