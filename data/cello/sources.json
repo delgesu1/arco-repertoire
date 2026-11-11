@@ -45,6 +45,17 @@
    "https://www.deezer.com/album/1125187"
   ]
  },
+ "541": {
+  "slice": "m01_early-music-susa-mano",
+  "crossListed": true,
+  "levelGuess": 8,
+  "levelBasis": "complex rhythms, double stops, wide range",
+  "confidence": "high",
+  "sources": [
+   "https://imslp.org/wiki/Duo_for_Violin_and_Cello,_WV_74_(Schulhoff,_Erwin)",
+   "https://api.deezer.com/search/track?q=Schulhoff%20Duo%20for%20Violin%20and%20Cello%20WV%2074"
+  ]
+ },
  "585": {
   "slice": "c01_vivaldi-lanzetti",
   "crossListed": true,
@@ -204,6 +215,16 @@
   "sources": [
    "https://imslp.org/wiki/Po%C3%A8me_nocturne,_Op.29_(Ysa%C3%BFe,_Eug%C3%A8ne)",
    "https://www.deezer.com/album/663068321"
+  ]
+ },
+ "4402": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "crossListed": true,
+  "levelGuess": 6,
+  "levelBasis": "atonal writing, rhythmic independence",
+  "confidence": "high",
+  "sources": [
+   "https://api.deezer.com/album/ (Eisler: Duo for Violin and Cello, Op. 7/1)"
   ]
  },
  "4542": {
@@ -12684,11 +12705,21 @@
   "sources": []
  },
  "200782": {
-  "slice": "benchmarks",
+  "slice": "tech:british_american",
   "benchmark": "b196",
-  "confidence": "benchmark",
+  "levelGuess": 1,
+  "levelBasis": "first of three; Shar lists it Intermediate (3-4); benchmark anchor",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Carl Fischer, 1916 (IMSLP); Dover reprint"
+  },
+  "sources": [
+   "https://imslp.org/wiki/170_Foundation_Studies_for_Violoncello_(Schroeder,_Alwin)",
+   "https://www.sharmusic.com/products/schroeder-170-foundation-studies-volume-1-cello",
+   "https://www.jwpepper.com/170-foundation-studies-270181/p",
+   "https://juilliardstore.com/products/schroeder-v1-170-studies-cello-9780486842936"
+  ]
  },
  "200783": {
   "slice": "benchmarks",
@@ -13601,11 +13632,19 @@
   ]
  },
  "200843": {
-  "slice": "benchmarks",
+  "slice": "tech:british_american",
   "benchmark": "b203",
-  "confidence": "benchmark",
+  "levelGuess": 6,
+  "levelBasis": "advanced left-hand school used in conservatory studios; benchmark anchor",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Peer, 1965; Peermusic Classical/Hal Leonard reissue"
+  },
+  "sources": [
+   "https://search.ub.tum.de/vufind/Record/DE-604.BV007888026",
+   "https://www.sharmusic.com/products/starker-an-organized-method-of-string-playing"
+  ]
  },
  "200844": {
   "slice": "c17_martucci-strauss-grutzmacher",
@@ -24246,6 +24285,3921 @@
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata_in_G_major_(Zyka,_Joseph_Benedikt)",
    "https://itunes.apple.com/lookup?id=1692318157&entity=song"
+  ]
+ },
+ "201555": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 7,
+  "levelBasis": "full sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Sam Magill, Alfano: Cello Sonata / Concerto for Violin, Cello and Piano (Naxos)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Alfano,_Franco)",
+   "https://api.deezer.com/search/track?q=Alfano%20Cello%20Sonata%20Magill"
+  ]
+ },
+ "201556": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "early solo cello, double stops and high positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Alessandro Palmeri, Ricercate sopra il violoncello, Op. 1 (found on Deezer)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Ricercate_sopra_il_violoncello_o'_clavicembalo,_Op.1_(Antonii,_Giovanni_Battista_degli)",
+   "https://api.deezer.com/search/track?q=degli%20Antonii%20ricercate%20sopra%20il%20violoncello"
+  ]
+ },
+ "201557": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantabile with some upper-register writing",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Evva Mizerska, Ashton: Music for Cello & Piano, Vol. 1 (Toccata Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Arioso,_Op.43_(Ashton,_Algernon)",
+   "https://api.deezer.com/search/track?q=Ashton%20Arioso%20Op.%2043%20Mizerska"
+  ]
+ },
+ "201558": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing with a full piano part",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Evva Mizerska, Ashton: Music for Cello & Piano, Vol. 1 (Toccata Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/search/track?q=Ashton%20Cello%20Sonata%20No.%201%20Op.%206%20Mizerska"
+  ]
+ },
+ "201559": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing with a full piano part",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Evva Mizerska, Ashton: Music for Cello & Piano, Vol. 1 (Toccata Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.75_(Ashton,_Algernon)",
+   "https://api.deezer.com/search/track?q=Ashton%20Cello%20Sonata%20No.%202%20Op.%2075%20Mizerska"
+  ]
+ },
+ "201560": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "fast passagework, wide leaps",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "PWM 1953",
+   "recorded": "George Tchitchinadze, 'Bacewicz: Cello Concertos', DUX, 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/search (Deezer: Bacewicz: Cello Concertos)",
+   "https://imslp.org/wiki/Cello_Concerto_No.1_(Bacewicz,_Gra%C5%BCyna)"
+  ]
+ },
+ "201561": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "sustained lyrical line, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Murdoch, 1934",
+   "recorded": "Raphael Wallfisch and Bryden Thomson, Chandos (Bax: Cello Concerto and other Orchestral Works)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/6260712",
+   "https://api.deezer.com/album/8731007",
+   "https://imslp.org/wiki/Category:Bax,_Arnold"
+  ]
+ },
+ "201562": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "expressive, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1920",
+   "recorded": "Gregor-Smith (Decca, 2010); Lionel Handy (Sleeveless, 2012)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/6260712",
+   "https://api.deezer.com/album/8731007",
+   "https://imslp.org/wiki/Category:Bax,_Arnold"
+  ]
+ },
+ "201563": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "extended romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1944",
+   "recorded": "Gregor-Smith (Decca, 2010); Lionel Handy (Sleeveless, 2012)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/6260712",
+   "https://api.deezer.com/album/8731007",
+   "https://imslp.org/wiki/Category:Bax,_Arnold"
+  ]
+ },
+ "201564": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "unaccompanied, double stops, long span",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "1968",
+   "recorded": "Lionel Handy, 'Bax: Works for Cello and Piano', Sleeveless, 2012 (13:57)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/6260712",
+   "https://api.deezer.com/album/8731007",
+   "https://imslp.org/wiki/Category:Bax,_Arnold"
+  ]
+ },
+ "201565": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "large-scale romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Murdoch, 1925",
+   "recorded": "Bernard Gregor-Smith, 'The Complete Works for Cello & Piano', Decca, 2010 (about 30 min)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/6260712",
+   "https://api.deezer.com/album/8731007",
+   "https://imslp.org/wiki/Category:Bax,_Arnold"
+  ]
+ },
+ "201566": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "light sonatina, modest range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1934",
+   "recorded": "Gregor-Smith (Decca, 2010); Lionel Handy (Sleeveless, 2012)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/6260712",
+   "https://api.deezer.com/album/8731007",
+   "https://imslp.org/wiki/Category:Bax,_Arnold"
+  ]
+ },
+ "201567": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained lyrical writing, extended compass",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Alice Neary, Sonatas for Cello & Piano (Champs Hill Records)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_Duo_for_Piano_and_Cello,_Op.32_(Bennett,_William_Sterndale)",
+   "https://api.deezer.com/search/track?q=Sterndale%20Bennett%20Sonata%20Duo%20Op.%2032%20cello%20Neary"
+  ]
+ },
+ "201568": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "first thumb-position book in British teaching; leads to Popper and Piatti",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Oxford University Press (ISBN 9780193554672)"
+  },
+  "sources": [
+   "https://juilliardstore.com/products/intro-to-thumb-position-on-cel-9780193554672",
+   "https://boosey.com/shop/prod/Benoy-Arthur-William-Sutton-L-An-Introduction-to-Thumb-Position-for-cello/2182382",
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
+ },
+ "201569": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "Shar lists Intermediate (3-4); British graded scale book",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Paxton"
+  },
+  "sources": [
+   "https://www.sharmusic.com/products/benoy-burrowes-scales-and-arpeggoios-for-cello"
+  ]
+ },
+ "201570": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "Shar lists Intermediate (3-4); second-year course after the first-year tutor",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Paxton / Novello"
+  },
+  "sources": [
+   "https://www.sharmusic.com/products/benoy-burrowes-the-second-year-violoncello-method",
+   "https://www.musicroom.com/the-second-year-violoncello-method-musnov915969"
+  ]
+ },
+ "201571": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "Shar lists Intermediate (3-4); third-year course",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Paxton / Novello"
+  },
+  "sources": [
+   "https://www.sharmusic.com/products/benoy-burrowes-the-third-year-violoncello-method"
+  ]
+ },
+ "201572": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fifth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Andrea Fossa, Cello Sonatas Op. 1 (Dynamic); Alessandro Palmeri, Il Violoncello di Corelli",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_C_major,_Op.1_(Boni,_Pietro_Giuseppe_Gaetano)",
+   "https://api.deezer.com/search/track?q=Boni%20Cello%20Sonata%20Op.%201%20No.%2010%20cello"
+  ]
+ },
+ "201573": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Pilar Pena Queralt, Bonis & Beach: Musica para cello y piano (PPQ Musique)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.67_(Bonis,_Mel)",
+   "https://api.deezer.com/search/track?q=Mel%20Bonis%20Sonate%20pour%20cello%20et%20piano%20Op%2067"
+  ]
+ },
+ "201574": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, modest positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Anner Bylsma, Baroque Music for Cello; Marco Ceccato, Bononcini: Cello Sonatas (Alpha)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_A_minor_(Bononcini,_Giovanni)",
+   "https://api.deezer.com/search/track?q=Bononcini%20Cello%20Sonata%20in%20A%20minor%20Bylsma"
+  ]
+ },
+ "201575": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "cantabile, modest range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Henrik Brendstrup and Per Salo, Dacapo, 1998 (6:55)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/681323331"
+  ]
+ },
+ "201576": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Henrik Brendstrup and Per Salo, 'Cello Miniatures', Dacapo, 1998",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/681323331"
+  ]
+ },
+ "201577": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "character pieces, expressive",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Raphael Wallfisch, CPO, 2025 (Cortège, Nuit calme, En Espagne)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Bosmans: Cello Sonata, Nocturne & Impressions, CPO 2025)",
+   "https://imslp.org/wiki/Cello_Sonata_(Bosmans,_Henri%C3%ABtte)"
+  ]
+ },
+ "201578": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Raphael Wallfisch, CPO, 2025; Mayke Rademakers, Quintone, 2007",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Bosmans: Cello Sonata, Nocturne & Impressions, CPO 2025)",
+   "https://imslp.org/wiki/Cello_Sonata_(Bosmans,_Henri%C3%ABtte)"
+  ]
+ },
+ "201579": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "1922",
+   "recorded": "Jean-Guihen Queyras and Alexandre Tharaud, 'Moderne' (MusicBrainz recording)",
+   "performed": ""
+  },
+  "sources": [
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Sonate%20pour%20violoncelle%20et%20piano%22"
+  ]
+ },
+ "201580": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 7,
+  "levelBasis": "orchestral solo with cadenza, extended range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Nadege Rochat, Dvorak & Caplet: Cello Concertos (Ars Produktion); Frederic Lodeon",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Épiphanie_(Caplet,_André)",
+   "https://api.deezer.com/search/track?q=Caplet%20Epiphanie%20violoncelle%20Lodeon"
+  ]
+ },
+ "201581": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "fast tarantella, wide leaps",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Roberto Trainini (Tactus); Nikolay Shugaev (Naxos, with orchestra)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Notturno_e_Tarantella,_Op.54_(Casella,_Alfredo)",
+   "https://api.deezer.com/search/track?q=Casella%20Notturno%20e%20tarantella%20Op.%2054"
+  ]
+ },
+ "201582": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Roberto Trainini (Tactus); Duo Pepicelli, Casella: Cello and Piano Works (Dynamic)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.8_(Casella,_Alfredo)",
+   "https://api.deezer.com/search/track?q=Casella%20Cello%20Sonata%20No.%201%20Op.%208"
+  ]
+ },
+ "201583": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 7,
+  "levelBasis": "rhythmic and technical demands in both parts",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Duo Pepicelli, Casella: Cello and Piano Works (Dynamic); Andrea Favalessa",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.45_(Casella,_Alfredo)",
+   "https://api.deezer.com/search/track?q=Casella%20sonata%20cello%20piano%20Op.%2045"
+  ]
+ },
+ "201584": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "theme and virtuoso variations",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1928",
+   "recorded": "Enrico Dindo, Naxos, 2019; Bruno Isiola, Phoenix Classics; Nancy Green, JRI, 2012",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Castelnuovo-Tedesco: Works for Cello & Piano, Dindo, Naxos)"
+  ]
+ },
+ "201585": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantabile in upper register",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gary Hoffman, Chausson: Poeme, Piano Trio and Other Chamber Music (Hyperion); Truls Mork",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pièce,_Op.39_(Chausson,_Ernest)",
+   "https://api.deezer.com/search/track?q=Chausson%20Piece%20Op.%2039%20cello"
+  ]
+ },
+ "201586": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata writing, sustained passages",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Massimo Macri, Petrassi, Cilea & Fuga: Cello Sonatas (Naxos); Luca Signorini",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.38_(Cilea,_Francesco)",
+   "https://api.deezer.com/search/track?q=Cilea%20Cello%20Sonata%20Op.%2038"
+  ]
+ },
+ "201587": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 2,
+  "levelBasis": "baroque duo, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michelle Kesler et al., Les delices de la solitude, 6 Sonatas for 2 Cellos, Op. 20 (MSR Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Les_délices_de_la_solitude,_Op.20_(Corrette,_Michel)",
+   "https://api.deezer.com/search/track?q=Corrette%20Les%20delices%20de%20la%20solitude%20sonata"
+  ]
+ },
+ "201588": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 2,
+  "levelBasis": "baroque duo, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michelle Kesler et al., Les delices de la solitude, 6 Sonatas for 2 Cellos, Op. 20 (MSR Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Les_délices_de_la_solitude,_Op.20_(Corrette,_Michel)",
+   "https://api.deezer.com/search/track?q=Corrette%20Les%20delices%20de%20la%20solitude%20sonata"
+  ]
+ },
+ "201589": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 2,
+  "levelBasis": "baroque duo, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michelle Kesler et al., Les delices de la solitude, 6 Sonatas for 2 Cellos, Op. 20 (MSR Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Les_délices_de_la_solitude,_Op.20_(Corrette,_Michel)",
+   "https://api.deezer.com/search/track?q=Corrette%20Les%20delices%20de%20la%20solitude%20sonata"
+  ]
+ },
+ "201590": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 2,
+  "levelBasis": "baroque duo, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michelle Kesler et al., Les delices de la solitude, 6 Sonatas for 2 Cellos, Op. 20 (MSR Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Les_délices_de_la_solitude,_Op.20_(Corrette,_Michel)",
+   "https://api.deezer.com/search/track?q=Corrette%20Les%20delices%20de%20la%20solitude%20sonata"
+  ]
+ },
+ "201591": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 2,
+  "levelBasis": "baroque duo, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michelle Kesler et al., Les delices de la solitude, 6 Sonatas for 2 Cellos, Op. 20 (MSR Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_F_major,_Op.20_No.1_(Corrette,_Michel)",
+   "https://api.deezer.com/search/track?q=Corrette%20Les%20delices%20de%20la%20solitude%20sonata"
+  ]
+ },
+ "201592": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 2,
+  "levelBasis": "baroque duo, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michelle Kesler et al., Les delices de la solitude, 6 Sonatas for 2 Cellos, Op. 20 (MSR Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Les_délices_de_la_solitude,_Op.20_(Corrette,_Michel)",
+   "https://api.deezer.com/search/track?q=Corrette%20Les%20delices%20de%20la%20solitude%20sonata"
+  ]
+ },
+ "201593": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "full-scale sonata, long span",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Durand, 1920",
+   "recorded": "Aleksandr Khramouchin, Timpani, 2009",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Cras: Cello Sonata, Piano Trio in C Major & Largo, Timpani)"
+  ]
+ },
+ "201594": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "level not stated; placed by content (scale method)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Mel Bay"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=cello+scales+abrsm"
+  ]
+ },
+ "201595": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 3,
+  "levelBasis": "cantabile pieces, middle register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Paris, 1857 (IMSLP)",
+   "recorded": "Wen-Sinn Yang, Michael Schäfer; CPO (2022), Op. 39 in the cello version",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Morceaux_de_Salon,_Op.39_(Damcke,_Berthold)",
+   "https://itunes.apple.com/search?media=music&entity=album&term=Damcke+Piano+Trios+Nos.+1+2"
+  ]
+ },
+ "201596": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata, sustained high-register lines",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Wen-Sinn Yang, Michael Schäfer; CPO (2022), 'Damcke: Piano Trios Nos. 1 & 2 & Other Chamber Works'",
+   "performed": ""
+  },
+  "sources": [
+   "https://itunes.apple.com/search?media=music&entity=album&term=Damcke+Piano+Trios+Nos.+1+2"
+  ]
+ },
+ "201597": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "second volume; titled 26 Studies of Medium Difficulty",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Elkan-Vogel, 1930 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Modern_Method_for_the_Violoncello,_Vol.2_(De%27Ak,_Stephen)"
+  ]
+ },
+ "201598": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "lyrical with some brisk passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Barbara Thiem, Wolfgang Müller-Steinbach; AK Coburg DR 0002",
+   "performed": ""
+  },
+  "sources": [
+   "https://draeseke.org/akcoburg/AKCoburg002_notes.htm"
+  ]
+ },
+ "201599": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "cantabile line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Dresden, L. Hoffarth, 1873",
+   "recorded": "Barbara Thiem, Wolfgang Müller-Steinbach; AK Coburg DR 0002",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Barcarole,_Op.11_(Draeseke,_Felix)",
+   "https://draeseke.org/akcoburg/AKCoburg002_notes.htm"
+  ]
+ },
+ "201600": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 7,
+  "levelBasis": "long sonata, wide range and stamina",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Munich, Walter Wollenweber (modern edition, per Draeseke Society)",
+   "recorded": "Barbara Thiem, Wolfgang Müller-Steinbach; AK Coburg DR 0002",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.51_(Draeseke,_Felix)",
+   "https://draeseke.org/akcoburg/AKCoburg002_notes.htm"
+  ]
+ },
+ "201601": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 7,
+  "levelBasis": "extended concert work, expressive range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Andrew Shulman; Heritage Continuum (2020), 'Delius and Dyson: Works for Cello'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Prelude,_Fantasy_and_Chaconne_(Dyson,_George)",
+   "https://api.deezer.com/album/145681042"
+  ]
+ },
+ "201602": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "level not stated; guess from period",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Joseph Williams, 1916 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/17_Cello_Studies,_Op.47_(Earnshaw,_Alfred_H.)"
+  ]
+ },
+ "201603": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "level not stated; guess from period",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Joseph Williams, 1916 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/17_Cello_Studies,_Op.47_(Earnshaw,_Alfred_H.)"
+  ]
+ },
+ "201604": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, modal harmony",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Francis Gouton, Emmanuel: Cello Sonata Op. 2 - Pierne: Sonate en une partie (Deezer)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Emmanuel,_Maurice)",
+   "https://api.deezer.com/search/track?q=Emmanuel%20Cello%20Sonata%20Op.%202%20Gouton"
+  ]
+ },
+ "201605": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantabile, modest range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Aurelienne Brauner (Paraty); Henrik Brendstrup, Cello Miniatures (Dacapo)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Dormeuse_(Fabricius,_Jacob)",
+   "https://api.deezer.com/search/track?q=Fabricius%20Dormeuse%20violoncelle%20piano"
+  ]
+ },
+ "201606": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "agile modern sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Durand, 1933",
+   "recorded": "Astrig Siranossian and Nathanaël Gouin, 'Invisibles' (MusicBrainz recording)",
+   "performed": ""
+  },
+  "sources": [
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Sonata%20in%20A%20minor%22"
+  ]
+ },
+ "201607": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "long lyrical lines, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Boosey, 1956",
+   "recorded": "Raphael Wallfisch, Chandos, 1986; Yo-Yo Ma and Howard Griffiths on other issues",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Finzi: Cello Concerto - Leighton: Cello Concerto, Wallfisch, Chandos)"
+  ]
+ },
+ "201608": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "unaccompanied, modern",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "1948",
+   "recorded": "Tomasz Daroch, 'Monologue: Polish Solo Cello Works' (MusicBrainz recording)",
+   "performed": ""
+  },
+  "sources": [
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Sonata%3A%20I.%20Maestoso%22"
+  ]
+ },
+ "201609": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "cello version of the standard daily scale book",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Carl Fischer"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=cello+scales+abrsm"
+  ]
+ },
+ "201610": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "salon virtuosity, extended range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "c. 1864 (IMSLP)",
+   "recorded": "Carl Petersson; Sterling Records, 'Flotow and Offenbach: Works for Cello and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Ballade_du_Patre_(Flotow,_Friedrich_von)",
+   "https://api.deezer.com/album/13180774"
+  ]
+ },
+ "201611": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 3,
+  "levelBasis": "sustained cantabile",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "c. 1864 (IMSLP)",
+   "recorded": "Carl Petersson; Sterling Records, 'Flotow and Offenbach: Works for Cello and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_pri%C3%A8re_du_soir_(Flotow,_Friedrich_von)",
+   "https://api.deezer.com/album/13180774"
+  ]
+ },
+ "201612": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 6,
+  "levelBasis": "wide range, sustained passion",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Prague, Urbánek, 1905",
+   "recorded": "Duo Moravia; Tudor (2017), 'Foerster: The Cello Sonatas'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.45_(Foerster,_Josef_Bohuslav)",
+   "https://api.deezer.com/album/585004742"
+  ]
+ },
+ "201613": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 6,
+  "levelBasis": "wide range, expressive demands",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Duo Moravia; Tudor (2017), 'Foerster: The Cello Sonatas'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.130_(Foerster,_Josef_Bohuslav)",
+   "https://api.deezer.com/album/585004742"
+  ]
+ },
+ "201614": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "level not stated; general scale book",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Galaxy Music"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=cello+scales+abrsm"
+  ]
+ },
+ "201615": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Agustina Herrera et al., Gaito: Piano Trio - Piano Quintet (CPO)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.26_(Gaito,_Constantino)",
+   "https://api.deezer.com/search/track?q=Gaito%20Cello%20Sonata%20Op.%2026"
+  ]
+ },
+ "201616": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "Galamian-Jensen cello version; daily scale system",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "ECS / G. Schirmer"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=cello+scales+abrsm"
+  ]
+ },
+ "201617": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "second volume of the cello version",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "ECS / G. Schirmer"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=cello+scales+abrsm"
+  ]
+ },
+ "201618": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 4,
+  "levelBasis": "slow cantilena, some high passages",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Henri Demarquette, 'Gaubert: Works for Violin, Cello, and Piano', Timpani, 2014 (7:19)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Gaubert: Works for Violin, Cello, and Piano)"
+  ]
+ },
+ "201619": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "early-romantic, moderate range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Martin Seemann; Profil (2017), 'Gebel: String Quintet No. 8 and Cello Sonata'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_E-flat_major_(Gebel,_Franz_Xaver)",
+   "https://api.deezer.com/album/584051482"
+  ]
+ },
+ "201620": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "full-length romantic sonata, thumb position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Hamburg, D. Rahter, 1899",
+   "recorded": "Paula Barrientos Advis, Valeria Chacón Piñeiro; 'Violoncello Romántico Chileno' (2026)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.23_(Giarda,_Luigi_Stefano)",
+   "https://itunes.apple.com/search?media=music&entity=album&term=Violoncello+Rom%C3%A1ntico+Chileno"
+  ]
+ },
+ "201621": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Peter Szabo, Rozsa: Duo / Goldmark: Cello Sonata Op. 39 (Hungaroton); Christoph Stradner (Sono Luminus)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.39_(Goldmark,_Carl)",
+   "https://api.deezer.com/search/track?q=Goldmark%20Cello%20Sonata%20Op.%2039"
+  ]
+ },
+ "201622": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 7,
+  "levelBasis": "full concerto with exposed solo line",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Berlin, Simrock, 1927",
+   "recorded": "'Graener: Orchestral Works, Vol. 4', Munich Radio Orchestra, Uladzimir Sinkevich (2019)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.78_(Graener,_Paul)",
+   "https://itunes.apple.com/search?media=music&entity=song&term=Graener+Cello+Concerto+op.+78"
+  ]
+ },
+ "201623": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "cantabile, easy keys",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "1930",
+   "recorded": "Julian Lloyd Webber with the Academy of St Martin in the Fields (Philips, 'English Idyll'); Timothy Hugh, Chandos Grainger Edition vol. 9",
+   "performed": ""
+  },
+  "sources": [
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Youthful%20Rapture%22"
+  ]
+ },
+ "201624": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "lyrical movements, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Katharina Deserno, Grechaninov & Rachmaninoff: Russian Works for Cello & Piano (Kaleidos), cello and piano version",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_for_Cello_and_Orchestra,_Op.86_(Grechaninov,_Aleksandr)",
+   "https://api.deezer.com/search/track?q=Grechaninov%20Cello%20Suite%20Op.%2086%20Deserno"
+  ]
+ },
+ "201625": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "cantabile, modest range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Theodore Buchholz, 'Afterglow', Centaur, 2020 (3:59)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/583631552"
+  ]
+ },
+ "201626": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "baroque-style dances, easy keys",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Theodore Buchholz, 'Afterglow', Centaur, 2020 (about 12 min)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/583631552"
+  ]
+ },
+ "201627": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "easy keys, first to fourth position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Schirmer, 1909",
+   "recorded": "Theodore Buchholz and pianist, 'Afterglow: The Forgotten Works for Cello & Piano by Henry Hadley', Centaur, 2020",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/583631552"
+  ]
+ },
+ "201628": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 3,
+  "levelBasis": "short lyrical pieces",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Marc Tchalik, Dania Tchalik; Alkonost Classic (2020), 'Reynaldo Hahn: Quatuor Tchalik'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Improvisations_sur_des_airs_irlandais_(Hahn,_Reynaldo)",
+   "https://itunes.apple.com/search?media=music&entity=album&term=Reynaldo+Hahn+Quatuor+Tchalik"
+  ]
+ },
+ "201629": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "lyrical variations, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists a published edition (1905)",
+   "recorded": "Marc Tchalik, Dania Tchalik; Alkonost Classic (2020), 'Reynaldo Hahn: Quatuor Tchalik'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Variations_chantantes_sur_un_air_ancien_(Hahn,_Reynaldo)",
+   "https://itunes.apple.com/search?media=music&entity=album&term=Reynaldo+Hahn+Quatuor+Tchalik"
+  ]
+ },
+ "201630": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "lyrical solo, some upper-register work",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Danish Philharmonic, Asger & Ebbe Hamerik: Harmonious Families Vol. 3 (Danacord)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Concert-Romanze,_Op.27_(Hamerik,_Asger)",
+   "https://api.deezer.com/search/track?q=Hamerik%20Koncertromance%20cello%20orkester%20op.%2027"
+  ]
+ },
+ "201631": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "romantic concerto, passagework and thumb position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Stanimir Todorov, Hartmann: Violin Concerto in G minor / Cello Concerto in D minor (Dacapo)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.26_(Hartmann,_Emil)",
+   "https://api.deezer.com/search/track?q=Hartmann%20Cello%20Concerto%20in%20D%20minor%20Op.%2026"
+  ]
+ },
+ "201632": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "higher positions by arpeggios",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201633": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "intermediate; first to seventh positions",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201634": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced technique",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201635": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "described as intermediate or advanced",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201636": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "intermediate bow technique; 100 variations",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201637": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "described as early advanced",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201638": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "described as advanced",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201639": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "intermediate; shifting through fourth position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=1"
+  ]
+ },
+ "201640": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "'very advanced cellist'",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201641": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "'very advanced cellist'",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201642": {
+  "slice": "tech:british_american",
+  "levelGuess": 6,
+  "levelBasis": "'very advanced cellist'; later volume",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201643": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "intermediate; thirds and sixths, positions 1-4",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201644": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "pieces and exercises for fifth position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201645": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "intermediate; extended first to third position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201646": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "intermediate; positions 1-7",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201647": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "intermediate or advanced; positions 1-8 and basic thumb",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201648": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced; double stops in higher positions",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=2"
+  ]
+ },
+ "201649": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "intermediate; one-octave melodic minors on one string",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201650": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "daily octave exercises for the advanced cellist",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201651": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "distance shifting; level by series position",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201652": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "late-intermediate and early-advanced",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201653": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "advanced distance shifting",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201654": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "first of the octave series for advanced cellists",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201655": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "advanced cellists",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201656": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced cellists",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201657": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced cellists",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=4"
+  ]
+ },
+ "201658": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced; demanding left hand with sautillé",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=5"
+  ]
+ },
+ "201659": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "advanced cellist",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=5"
+  ]
+ },
+ "201660": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "advanced cellist",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201661": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced cellist",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201662": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "third-octave shifting; levels by series",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201663": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "third-octave shifting; later keys",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201664": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "intermediate; scales, arpeggios, thirds in second position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201665": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "intermediate shifting studies",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201666": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "studies through the positions in each key",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201667": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "late-intermediate; first book of sixths",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201668": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "intermediate; systematic tenor-clef reading",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201669": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced double stops",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201670": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced double stops",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201671": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "early intermediate; first higher positions",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=6"
+  ]
+ },
+ "201672": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "follows the C Major book",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=7"
+  ]
+ },
+ "201673": {
+  "slice": "tech:british_american",
+  "levelGuess": 6,
+  "levelBasis": "preparatory exercises for Popper Op. 73 Nos. 1-5",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=7"
+  ]
+ },
+ "201674": {
+  "slice": "tech:british_american",
+  "levelGuess": 6,
+  "levelBasis": "preparatory exercises for Popper Op. 73 Nos. 6-10",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=7"
+  ]
+ },
+ "201675": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "shifting to fourth and fifth position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=7"
+  ]
+ },
+ "201676": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "shifting to sixth and seventh position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=7"
+  ]
+ },
+ "201677": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "intermediate; scales, arpeggios and thirds in two octaves",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201678": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "46 studies in thumb-position thirds",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201679": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "46 more studies in thumb-position thirds",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201680": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "introduction to thumb-position thirds",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201681": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "teaches the scales and shifting",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201682": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "daily scale variations",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201683": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "more scale variations",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201684": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "advanced scale studies in all keys",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201685": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "continues Book 1; low second finger",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201686": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "method for the notes in thumb position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201687": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "daily thumb-position studies in six keys; later books harder",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201688": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "daily thumb-position studies in six keys; later books harder",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201689": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "daily thumb-position studies in six keys; later books harder",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201690": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "daily thumb-position studies in six keys; later books harder",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201691": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "daily thumb-position studies in six keys; later books harder",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201692": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "daily thumb-position studies in six keys; later books harder",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201693": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "daily thumb-position studies in six keys; later books harder",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201694": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "preparatory trill technique",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=8"
+  ]
+ },
+ "201695": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "warm-ups and pieces at fourth-year level",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "C. Harvey Publications"
+  },
+  "sources": [
+   "https://entirebooks.com/c-harvey-publications?page=9"
+  ]
+ },
+ "201696": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "cantabile then light rondo",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists a 1923 edition",
+   "recorded": "Michael Kevin Jones, Henry Wong Doe; HR Recordings, 'Cantabile, Vol. 2: Rediscovered Music for Cello and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cantabile_and_Rondo_Scherzando,_Op.3_(Herbst,_Fritz)",
+   "https://itunes.apple.com/search?media=music&entity=song&term=Herbst+Cantabile+Rondo+scherzando"
+  ]
+ },
+ "201697": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "concerto-scale writing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Clive Greensmith, Lviv International Symphony, 'Hermann: Complete Surviving Music, Vol. 1', Toccata Classics, 2021",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/584994032",
+   "https://api.deezer.com/album/579067071"
+  ]
+ },
+ "201698": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "equal partner, modernist writing",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Marko Komonko and Denys Lytvynenko, 'Hermann: Complete Surviving Music, Vol. 2', Toccata Classics, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/584994032",
+   "https://api.deezer.com/album/579067071"
+  ]
+ },
+ "201699": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 4,
+  "levelBasis": "short movements, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Komonko and Lytvynenko, Toccata Classics, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/584994032",
+   "https://api.deezer.com/album/579067071"
+  ]
+ },
+ "201700": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "sustained, expressive, high register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "1983",
+   "recorded": "Raphael Wallfisch, Nimbus, 2006 (Bridge, Elgar & Holst: Concertos for Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Bridge, Elgar & Holst: Concertos for Cello and Orchestra)"
+  ]
+ },
+ "201701": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "lyrical pieces",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Thomas Demenga, Jan Schultsz; BMN Audiophil 20143 (2013)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Romanzen,_Op.30_(Huber,_Hans)",
+   "https://www.opusklassiek.nl/cd-recensies/cd-sr/srhuber01.htm"
+  ]
+ },
+ "201702": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata, sustained range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Thomas Demenga, Jan Schultsz; BMN Audiophil 20143 (2013)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.33_(Huber,_Hans)",
+   "https://www.opusklassiek.nl/cd-recensies/cd-sr/srhuber01.htm"
+  ]
+ },
+ "201703": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 6,
+  "levelBasis": "late-romantic sonata, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Thomas Demenga, Jan Schultsz; BMN Audiophil 20143 (2013)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.4,_Op.130_(Huber,_Hans)",
+   "https://www.opusklassiek.nl/cd-recensies/cd-sr/srhuber01.htm"
+  ]
+ },
+ "201704": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "multi-movement suite, moderate virtuosity",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Thomas Demenga, Jan Schultsz; BMN Audiophil 20143 (2013)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_for_Cello_and_Piano,_Op.89_(Huber,_Hans)",
+   "https://www.opusklassiek.nl/cd-recensies/cd-sr/srhuber01.htm"
+  ]
+ },
+ "201705": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 6,
+  "levelBasis": "four-movement sonata, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "London, Goodwin and Tabb, 1909",
+   "recorded": "Andrew Fuller, Michael Dussek; Dutton Epoch (1999), 'The Romantic Cello'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Hurlstone,_William_Yeates)",
+   "https://itunes.apple.com/search?media=music&entity=album&term=The+Romantic+Cello+Andrew+Fuller"
+  ]
+ },
+ "201706": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantabile, expressive upper register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Julian Lloyd Webber (Decca), Saint-Saens: Cello Concerto No. 1; Allegro appassionato",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Lied_for_Cello_and_Orchestra,_Op.19_(Indy,_Vincent_d')",
+   "https://api.deezer.com/search/track?q=d%27Indy%20Lied%20Op.%2019%20Lloyd%20Webber"
+  ]
+ },
+ "201707": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Yvan Chiffoleau, d'Indy: Violin Sonata - Cello Sonata (Timpani); Marina Tarasova (Brilliant)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.84_(Indy,_Vincent_d')",
+   "https://api.deezer.com/search/track?q=d%27Indy%20Cello%20Sonata%20Op.%2084"
+  ]
+ },
+ "201708": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Paul Watkins (Chandos); Lionel Handy (Lyrita); Alice Neary",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Ireland,_John)",
+   "https://api.deezer.com/search/track?q=Ireland%20Cello%20Sonata%20in%20G%20minor%20Watkins"
+  ]
+ },
+ "201709": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "lyrical, moderate virtuosity",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1933",
+   "recorded": "Milken Family Foundation recording, 'Jacobi: Cello Concerto - Hagiographa - Sabbath Evening Service', 2005",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Jacobi: Cello Concerto, Milken Family Foundation)"
+  ]
+ },
+ "201710": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 6,
+  "levelBasis": "full concerto, lyrical and brilliant",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Xavier Phillips, Brussels Philharmonic; 'Jaëll: Musique symphonique et pour piano' (2016)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_(Ja%C3%ABll,_Marie)",
+   "https://itunes.apple.com/search?media=music&entity=song&term=Jaell+Concerto+violoncelle+fa+majeur"
+  ]
+ },
+ "201711": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "salon pieces, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Pi-Chin Chien, 'Jaques-Dalcroze: Works for Cello & Piano', TYXArt, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/581175221"
+  ]
+ },
+ "201712": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "short movements, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Pi-Chin Chien, TYXArt, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/581175221"
+  ]
+ },
+ "201713": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "title only; thumb-position introduction by level",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Shar Music"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=mooney+thumb+position+cello"
+  ]
+ },
+ "201714": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 7,
+  "levelBasis": "full concerto writing, thumb position, double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Henri Demarquette, Jongen: Oeuvres pour violoncelle et orchestre (Musique en Wallonie)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.18_(Jongen,_Joseph)",
+   "https://api.deezer.com/search/track?q=Jongen%20Concerto%20pour%20violoncelle%20Op.%2018"
+  ]
+ },
+ "201715": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "rhythmic character piece, harmonics and double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Mats Lidstrom, Smorgasbord: Encores and Short Pieces for Cello and Piano",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Habanera,_Op.86_(Jongen,_Joseph)",
+   "https://api.deezer.com/search/track?q=Jongen%20Habanera%20Op.%2086%20Lidstrom"
+  ]
+ },
+ "201716": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "lyrical solo with expressive upper register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Henri Demarquette, Jongen: Oeuvres pour violoncelle et orchestre (Musique en Wallonie)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Poème_No.1,_Op.16_(Jongen,_Joseph)",
+   "https://api.deezer.com/search/track?q=Jongen%20Poeme%20No.%201%20violoncelle%20orchestre%20Op.%2016"
+  ]
+ },
+ "201717": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "extended expressive solo, wide range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Henri Demarquette, Jongen: Oeuvres pour violoncelle et orchestre (Musique en Wallonie)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Poème_No.2,_Op.46_(Jongen,_Joseph)",
+   "https://api.deezer.com/search/track?q=Jongen%20Poeme%20No.%202%20violoncelle%20Op.%2046"
+  ]
+ },
+ "201718": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 7,
+  "levelBasis": "full sonata writing, thumb position and double stops",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Wesley Baldwin / Giuseppe De Luca, Ysaye: Cello Sonata Op. 28 / Jongen: Cello Sonata Op. 39 (Centaur)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.39_(Jongen,_Joseph)",
+   "https://api.deezer.com/search/track?q=Jongen%20Cello%20Sonata%20Op.%2039"
+  ]
+ },
+ "201719": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "short character pieces",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Berlin, 1903 (Op. 37); Bote and Bock, 1911 (Op. 56); Leuckart, 1897 (Op. 25)",
+   "recorded": "Torleif Thedéen; CPO (2019), 'Kahn: Works for Cello and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_St%C3%BCcke,_Op.25_(Kahn,_Robert)",
+   "https://api.deezer.com/album/578661371"
+  ]
+ },
+ "201720": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Berlin, 1903 (Op. 37); Bote and Bock, 1911 (Op. 56); Leuckart, 1897 (Op. 25)",
+   "recorded": "Torleif Thedéen; CPO (2019), 'Kahn: Works for Cello and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.37_(Kahn,_Robert)",
+   "https://api.deezer.com/album/578661371"
+  ]
+ },
+ "201721": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 6,
+  "levelBasis": "large-scale sonata, sustained passion",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Berlin, 1903 (Op. 37); Bote and Bock, 1911 (Op. 56); Leuckart, 1897 (Op. 25)",
+   "recorded": "Torleif Thedéen; CPO (2019), 'Kahn: Works for Cello and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.56_(Kahn,_Robert)",
+   "https://api.deezer.com/album/578661371"
+  ]
+ },
+ "201722": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata, sustained lines",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1963",
+   "recorded": "Mats Lidström, 'Hägg, Kallstenius, Norman: Cello Sonatas', Musica Sveciae, 2012",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/579380371"
+  ]
+ },
+ "201723": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "three-movement romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Błażej Goliński, Radosław Kurek; Anagram Records (2016), 'Wieniawski and Kania: Cello Sonatas'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Kania,_Emanuel)",
+   "https://www.prestomusic.com/classical/composers/14507--kania"
+  ]
+ },
+ "201724": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "polyphonic unaccompanied writing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Eduardo del Río Robles, 'Nicolas Karjinsky: Works for Cello Solo', Beatclap, 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/632796261"
+  ]
+ },
+ "201725": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "unaccompanied chaconne and fugue",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Eduardo del Río Robles, Beatclap, 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/632796261"
+  ]
+ },
+ "201726": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "fast perpetual motion",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Eduardo del Río Robles, Beatclap, 2024 (6:27)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/632796261"
+  ]
+ },
+ "201727": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "long four-movement sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "David Levi; own release (2021), 'Leokadiya Kashperova: Cello and Piano Sonata No. 1'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Cello_Sonatas,_Op.1_(Kashperova,_Leokadiya)",
+   "https://api.deezer.com/album/279066172"
+  ]
+ },
+ "201728": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "short romantic pieces in first to fourth positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Johannes Moser, Brahms and His Contemporaries Vol. 3 (SWR Classic)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/8_Pieces_for_Cello_and_Piano,_Op.79_(Kirchner,_Theodor)",
+   "https://api.deezer.com/search/track?q=Kirchner%208%20Pieces%20for%20cello%20and%20piano%20Op.%2079%20Moser"
+  ]
+ },
+ "201729": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 7,
+  "levelBasis": "full romantic concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Leipzig, E.W. Fritzsch, 1892",
+   "recorded": "NDR Radiophilharmonie; Sterling Records (2006), 'Klughardt: Concert Overture, Concert Piece for Oboe, Cello Concerto'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.59_(Klughardt,_August)",
+   "https://itunes.apple.com/search?media=music&entity=song&term=Klughardt+Cello+Concerto+op.+59"
+  ]
+ },
+ "201730": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "short lyrical pieces, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Mats Lidstrom / Bengt Forsberg (Hyperion); Peter Bruns (Haenssler)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Chansons_bretonnes,_Op.115_(Koechlin,_Charles)",
+   "https://api.deezer.com/search/track?q=Koechlin%20Chansons%20bretonnes%20cello"
+  ]
+ },
+ "201731": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Mats Lidstrom, Koechlin & Pierne: Cello Sonatas (Hyperion); Peter Bruns",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.66_(Koechlin,_Charles)",
+   "https://api.deezer.com/search/track?q=Koechlin%20Cello%20Sonata%20Op.%2066"
+  ]
+ },
+ "201732": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 4,
+  "levelBasis": "lyrical pieces, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1955",
+   "recorded": "Willy Müller-Crailsheim, SWR Classic Archive, 2013",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Kornauth: Violin Sonatina, Cello Sonata & 3 Pieces)"
+  ]
+ },
+ "201733": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "rhapsodic, high tessitura, double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1950",
+   "recorded": "Chandos, Matthias Bamert (Korngold: Military March, Cello Concerto, Symphonic Serenade)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Korngold: Military March, Cello Concerto, ... Bamert)"
+  ]
+ },
+ "201734": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "romantic sonata, big dynamic range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Belaieff, Frankfurt, 1991",
+   "recorded": "Duo Johannes Krebs and Olena Miso, iMusician, 2026",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Viktor Kosenko: Sonata for Cello and Piano in d-minor op. 10)"
+  ]
+ },
+ "201735": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "three-movement sonata, Russian romantic",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Leipzig, M.P. Belaieff, 1903",
+   "recorded": "Jarosław Domżał, Lubow Nawrocka; 'Ivan Krizhanovsky and Nikolai Potolovsky: Cello Sonatas (World Premiere Recording)'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.2_(Kryzhanovsky,_Ivan)",
+   "https://itunes.apple.com/search?media=music&entity=album&term=Krizhanovsky+Potolovsky+Cello+Sonatas"
+  ]
+ },
+ "201736": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ensemble Tris; CapriccioNR (2022), 'Labor: Clarinet Trio and Cello Sonata No. 2'",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/578700141"
+  ]
+ },
+ "201737": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 4,
+  "levelBasis": "short character pieces",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1882 (IMSLP)",
+   "recorded": "Thomas Blees; SWR Classic Archive (2015), 'Le Beau: Chamber Works for Cello, Viola and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_St%C3%BCcke,_Op.24_(Le_Beau,_Luise_Adolpha)",
+   "https://api.deezer.com/album/581681542"
+  ]
+ },
+ "201738": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata, lyrical and brisk",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Hamburg, August Cranz, 1883",
+   "recorded": "Thomas Blees; SWR Classic Archive (2015), 'Le Beau: Chamber Works for Cello, Viola and Piano'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.17_(Le_Beau,_Luise_Adolpha)",
+   "https://api.deezer.com/album/581681542"
+  ]
+ },
+ "201739": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 7,
+  "levelBasis": "long demanding sonata, passionate",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Marina Tarasova; Brilliant Classics, 'French Cello Sonatas, Vol. 5: Lekeu'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_F_major_(Lekeu,_Guillaume)",
+   "https://api.deezer.com/album/1101584122"
+  ]
+ },
+ "201740": {
+  "slice": "tech:british_american",
+  "levelGuess": 6,
+  "levelBasis": "virtuoso early-19th-century caprices; no syllabus placement found",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "J. B. Cramer, Addison & Beale, n.d. (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Capriccios_and_Exercises,_Op.15_(Lindley,_Robert)"
+  ]
+ },
+ "201741": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "lyrical solo, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Alban Gerhardt, Casals Encores; Aisling Drury Byrne (with orchestra)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Romanze,_Op.35_(MacDowell,_Edward)",
+   "https://api.deezer.com/search/track?q=MacDowell%20Romanze%20Op.%2035%20cello"
+  ]
+ },
+ "201742": {
+  "slice": "t05_late-romantic-curt-meye",
+  "levelGuess": 5,
+  "levelBasis": "three-movement romantic sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP lists a published edition",
+   "recorded": "Joseph Spooner, Michael Jones; Dutton Epoch CDLX 7225 (2008), 'Romantics in England'",
+   "performed": ""
+  },
+  "sources": [
+   "https://duttonvocalion.co.uk/proddetail.php?prod=CDLX7225",
+   "https://imslp.org/wiki/Cello_Sonata_in_E_minor_(Macfarren,_Walter)"
+  ]
+ },
+ "201743": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "advanced left-hand and bow technique book on studio lists",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Boelke-Bomart"
+  },
+  "sources": [
+   "https://juilliardstore.com/search?q=magg+cello+exercises",
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
+ },
+ "201744": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "ABRSM Grade 7-8 and Trinity Grade 6-7 pieces are taken from it",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Oxford University Press, 1988"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ten_American_Cello_Etudes",
+   "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/1340-ten-american-cello-etudes-minsky-aaron-9780193858176.html"
+  ]
+ },
+ "201745": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "lyrical, long solo lines",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Novello, 1947",
+   "recorded": "Peers Coetmore, Lyrita; Chandos; Naxos (JoAnn Falletta)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Moeran: Cello Concerto, Cello Sonata & Prelude, Lyrita)"
+  ]
+ },
+ "201746": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 4,
+  "levelBasis": "lyrical, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1972",
+   "recorded": "Peers Coetmore, Lyrita",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Moeran: Cello Concerto, Cello Sonata & Prelude, Lyrita)"
+  ]
+ },
+ "201747": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "romantic sonata, sustained lines",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1948",
+   "recorded": "Peers Coetmore, Lyrita (Moeran: Cello Concerto, Cello Sonata & Prelude)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Moeran: Cello Concerto, Cello Sonata & Prelude, Lyrita)"
+  ]
+ },
+ "201748": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "level not stated by publisher; placed by series position",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Alfred"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=mooney+thumb+position+cello",
+   "https://www.sharmusic.com/products/rick-mooney-double-stops-for-cello"
+  ]
+ },
+ "201749": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "supplement to Suzuki-level playing; learning the hand positions",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Alfred (Summy-Birchard), 1997"
+  },
+  "sources": [
+   "https://www.hebu-music.com/en/article/rick-mooney/alfred-publishing/position-pieces-vol-1--for-cello.346372/",
+   "https://www.ficksmusic.com/products/position-pieces-for-cello-book-1-alfred"
+  ]
+ },
+ "201750": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "follows Book 1; bridges to the Thumb Position books",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Alfred (Summy-Birchard)"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=mooney+thumb+position+cello"
+  ]
+ },
+ "201751": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "first thumb-position book in the Mooney series; Suzuki supplementary",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Alfred (Summy-Birchard); 72 pp."
+  },
+  "sources": [
+   "https://www.hebu-music.com/en/article/rick-mooney/alfred-publishing/thumb-position-for-cello-book-1.346373",
+   "https://www.sharmusic.com/search?q=mooney+thumb+position+cello"
+  ]
+ },
+ "201752": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "follows Book 1; chromatic patterns and extensions",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Alfred (Summy-Birchard)"
+  },
+  "sources": [
+   "https://www.sharmusic.com/search?q=mooney+thumb+position+cello"
+  ]
+ },
+ "201753": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "classical-romantic sonata, upper-register passages",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Suren Bagratuni, Franz Xaver Mozart: The Complete Piano Chamber Music",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_E_major,_Op.19_(Mozart,_Franz_Xaver_Wolfgang)",
+   "https://api.deezer.com/search/track?q=Franz%20Xaver%20Mozart%20cello%20sonata"
+  ]
+ },
+ "201754": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic concerto passagework, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Beate Altenburg, Neruda: Cello Concertos Nos. 1-5 (CPO)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.1,_Op.57_(Neruda,_Franz)",
+   "https://api.deezer.com/search/track?q=Neruda%20Cello%20Concerto%20Op.%2057"
+  ]
+ },
+ "201755": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic concerto passagework, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Beate Altenburg, Neruda: Cello Concertos Nos. 1-5 (CPO)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.2,_Op.59_(Neruda,_Franz)",
+   "https://api.deezer.com/search/track?q=Neruda%20Cello%20Concerto%20Op.%2059"
+  ]
+ },
+ "201756": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic concerto passagework, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Beate Altenburg, Neruda: Cello Concertos Nos. 1-5 (CPO)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.3,_Op.60_(Neruda,_Franz)",
+   "https://api.deezer.com/search/track?q=Neruda%20Cello%20Concerto%20Op.%2060"
+  ]
+ },
+ "201757": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic concerto passagework, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Beate Altenburg, Neruda: Cello Concertos Nos. 1-5 (CPO)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.4,_Op.61_(Neruda,_Franz)",
+   "https://api.deezer.com/search/track?q=Neruda%20Cello%20Concerto%20Op.%2061"
+  ]
+ },
+ "201758": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic concerto passagework, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Beate Altenburg, Neruda: Cello Concertos Nos. 1-5 (CPO)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.5,_Op.66_(Neruda,_Franz)",
+   "https://api.deezer.com/search/track?q=Neruda%20Cello%20Concerto%20Op.%2066"
+  ]
+ },
+ "201759": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "lyrical solo, modest range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Henrik Brendstrup, Cello Miniatures (Dacapo), cello and piano version",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Romance,_Op.11_(Nielsen,_Ludolf)",
+   "https://api.deezer.com/search/track?q=Ludolf%20Nielsen%20Romance%20Op.%2011%20cello"
+  ]
+ },
+ "201760": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large sonata, lyrical",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Ricordi, Milan, 1918",
+   "recorded": "Vermeer, 'Orefice: Piano Quintet, Cello Sonata & Musette', 2025 (31:41)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Orefice: Piano Quintet, Cello Sonata & Musette)"
+  ]
+ },
+ "201761": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 4,
+  "levelBasis": "classical concerto, positions up to thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Sebastian Comberti, Paxton: Cello Sonatas & Concerto (Cello Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_G_major_(Paxton,_Stephen)",
+   "https://api.deezer.com/search/track?q=Paxton%20cello%20concerto%20in%20G%20major"
+  ]
+ },
+ "201762": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 3,
+  "levelBasis": "galant sonata, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Sebastian Comberti, Paxton: Cello Sonatas & Concerto (Cello Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Paxton,_Stephen)",
+   "https://api.deezer.com/search/track?q=Paxton%20cello%20sonata%20Op.%201"
+  ]
+ },
+ "201763": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 3,
+  "levelBasis": "galant sonata, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Sebastian Comberti, Paxton: Cello Sonatas & Concerto (Cello Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Paxton,_Stephen)",
+   "https://api.deezer.com/search/track?q=Paxton%20cello%20sonata%20Op.%201"
+  ]
+ },
+ "201764": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1977",
+   "recorded": "Andrej Bielow et al., 'Pejacevic: Piano Trio - Cello Sonata' (Deezer album 580346081)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/580346081"
+  ]
+ },
+ "201765": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fourth positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Silete Venti!, Pergolesi: Stabat Mater, Sinfonia for Cello and Continuo (La Bottega Discantica)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sinfonia_for_Cello_and_Continuo_(Pergolesi,_Giovanni_Battista)",
+   "https://api.deezer.com/search/track?q=Pergolesi%20Sinfonia%20for%20Cello%20and%20Continuo"
+  ]
+ },
+ "201766": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 7,
+  "levelBasis": "sustained wide-ranging writing, thumb position",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Mats Lidstrom, Koechlin & Pierne: Cello Sonatas (Hyperion); Francis Gouton",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonate_en_une_partie,_Op.46_(Pierné,_Gabriel)",
+   "https://api.deezer.com/search/track?q=Pierne%20Sonate%20en%20une%20partie%20Op.%2046"
+  ]
+ },
+ "201767": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "modernist idiom, rhythmic",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Robert Moeling (piano) and cellist, Intermusic, 2016 (album title)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Pijper: Complete Music for Piano - Sonatas for Cello and Piano Nos. 1 & 2, Moeling)"
+  ]
+ },
+ "201768": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "modernist idiom, rhythmic",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "1925",
+   "recorded": "Robert Moeling and cellist, Intermusic, 2016 (album title)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Pijper: Complete Music for Piano - Sonatas for Cello and Piano Nos. 1 & 2, Moeling)"
+  ]
+ },
+ "201769": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Francesco Manara et al., 'Pilati: Chamber Music for Violin, Cello and Piano', Brilliant Classics, 2017",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/43907851",
+   "https://imslp.org/wiki/Cello_Sonata_in_A_major_(Pilati,_Mario)"
+  ]
+ },
+ "201770": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 7,
+  "levelBasis": "full sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Seeli Toivio, Ildebrando Pizzetti - World Premieres",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Pizzetti,_Ildebrando)",
+   "https://api.deezer.com/search/track?q=Pizzetti%20Sonata%20in%20Fa%20violoncello%20pianoforte"
+  ]
+ },
+ "201771": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large sonata, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "1922",
+   "recorded": "Sébastien Lépine, 'Romantic Sonatas for Cello and Piano: Rachmaninoff - Ponce - Coulthard', 2025",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/755558751"
+  ]
+ },
+ "201772": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Raphael Wallfisch, Weber, Spohr, Reicha & Danzi: Works for Cello and Orchestra (Nimbus)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_A_major_(Reicha,_Joseph)",
+   "https://api.deezer.com/search/track?q=Reicha%20Cello%20Concerto%20in%20A%20major%20Wallfisch"
+  ]
+ },
+ "201773": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large French sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Leonardo Micucci et al., Brilliant Classics, 2019",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/93989942",
+   "https://imslp.org/wiki/Cello_Sonata,_Op.28_(Rhen%C3%A9-Baton,_Emmanuel)"
+  ]
+ },
+ "201774": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantilena",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "1899",
+   "recorded": "Laurent Wagschal, Indésens Calliope, 'Adagio pour violoncelle et piano' (6:59)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Ropartz: Complete Works for Cello & Piano, Wagschal)"
+  ]
+ },
+ "201775": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large sonata, cyclic",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Durand, 1904",
+   "recorded": "Laurent Wagschal and cellist, Indésens Calliope; Phillips-Varjabédian, Timpani, 2016",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Ropartz: Complete Works for Cello & Piano, Wagschal)"
+  ]
+ },
+ "201776": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large sonata, slow cyclic",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Durand, 1919",
+   "recorded": "Laurent Wagschal and cellist, Indésens Calliope; Nicolas Dautricourt album",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Ropartz: Complete Works for Cello & Piano, Wagschal)"
+  ]
+ },
+ "201777": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained chromatic cantabile",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Alexander Ivashkin (Chandos); Lachezar Kostov (Naxos)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Meditation_(Roslavets,_Nikolay)",
+   "https://api.deezer.com/search/track?q=Roslavets%20Meditation%20cello"
+  ]
+ },
+ "201778": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 8,
+  "levelBasis": "complex chromatic writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Alexander Ivashkin (Chandos); Lachezar Kostov (Naxos); Marina Tarasova",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1_(Roslavets,_Nikolay)",
+   "https://api.deezer.com/search/track?q=Roslavets%20Cello%20Sonata%20No.%201"
+  ]
+ },
+ "201779": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "neoclassical, agile passages",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Durand, 1937",
+   "recorded": "Supraphon, 'Martinů, Roussel: Compositions for Cello and Orchestra', 2021",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Martinů, Roussel: Compositions for Cello and Orchestra)"
+  ]
+ },
+ "201780": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "by 1912",
+   "recorded": "Adam Krzeszowiec, 'Szalonek, Świder & Różycki: Cello Sonatas', CD Accord, 2026",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/893668552"
+  ]
+ },
+ "201781": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Colin Carr / Seta Tanyel, Scharwenka: The Complete Chamber Music (Hyperion)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.46_(Scharwenka,_Xaver)",
+   "https://api.deezer.com/search/track?q=Scharwenka%20Cello%20Sonata%20Op.%2046"
+  ]
+ },
+ "201782": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "second of three; Pepper level M; between intermediate and advanced",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Carl Fischer, 1916 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/170_Foundation_Studies_for_Violoncello_(Schroeder,_Alwin)",
+   "https://www.jwpepper.com/170-foundation-studies-270181/p"
+  ]
+ },
+ "201783": {
+  "slice": "tech:british_american",
+  "levelGuess": 4,
+  "levelBasis": "final volume, 'intermediate to difficult'; Pepper level MA",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Carl Fischer, 1916 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/170_Foundation_Studies_for_Violoncello_(Schroeder,_Alwin)",
+   "https://www.jwpepper.com/170-foundation-studies-270181/p",
+   "https://heidmusic.com/170-foundation-studies-for-violoncello-volume-3"
+  ]
+ },
+ "201784": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gerhard Zank, Georg Schumann: Piano Quartet Op. 29 & Cello Sonata Op. 19",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.19_(Schumann,_Georg)",
+   "https://api.deezer.com/search/track?q=Georg%20Schumann%20cello%20sonata%20op.%2019"
+  ]
+ },
+ "201785": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Noreen Silver, Sekles: Chamber Music (Toccata Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.28_(Sekles,_Bernhard)",
+   "https://api.deezer.com/search/track?q=Sekles%20Cello%20Sonata%20Op.%2028"
+  ]
+ },
+ "201786": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Joseph Spooner, Percy Sherwood: Complete Works for Cello and Piano (Toccata Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.10_(Sherwood,_Percy)",
+   "https://api.deezer.com/search/track?q=Sherwood%20Cello%20Sonata%20No.%201%20Op.%2010"
+  ]
+ },
+ "201787": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Joseph Spooner, Percy Sherwood: Complete Works for Cello and Piano (Toccata Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/search/track?q=Sherwood%20Cello%20Sonata%20No.%202%20Op.%2015"
+  ]
+ },
+ "201788": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Riccardo Pes (Tactus); Noreen Silver, Sinigaglia: Chamber Music (Toccata Classics)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.41_(Sinigaglia,_Leone)",
+   "https://api.deezer.com/search/track?q=Sinigaglia%20Cello%20Sonata%20Op.%2041"
+  ]
+ },
+ "201789": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata writing, moderate range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Petja Svensson, Emil Sjogren: 100 Year Commemorative Collection; Ola Karlsson (Bluebell)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.58_(Sjögren,_Emil)",
+   "https://api.deezer.com/search/track?q=Sjogren%20Cello%20Sonata%20Op.%2058"
+  ]
+ },
+ "201790": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 4,
+  "levelBasis": "rhythmic, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Universal Edition, 1959",
+   "recorded": "Georgios Demertzis, BIS, 2003 (6:31)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Skalkottas: Cello Works and Piano Trios, Demertzis, BIS)"
+  ]
+ },
+ "201791": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 4,
+  "levelBasis": "sustained line",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Universal Edition",
+   "recorded": "Georgios Demertzis, BIS, 2003 (7:21)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Skalkottas: Cello Works and Piano Trios, Demertzis, BIS)"
+  ]
+ },
+ "201792": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "modernist idiom, moderate range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Universal Edition, 1955",
+   "recorded": "Georgios Demertzis, BIS, 2003",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Skalkottas: Cello Works and Piano Trios, Demertzis, BIS)"
+  ]
+ },
+ "201793": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 3,
+  "levelBasis": "short, simple lines",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Universal Edition, 1955",
+   "recorded": "Georgios Demertzis, BIS, 2003 (2:44)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Skalkottas: Cello Works and Piano Trios, Demertzis, BIS)"
+  ]
+ },
+ "201794": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Stefan Koch, Stohr: Chamber Music, Vol. 1",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.49_(Stöhr,_Richard)",
+   "https://api.deezer.com/search/track?q=Stohr%20Cello%20Sonata%20Op.%2049"
+  ]
+ },
+ "201795": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "concert piece, virtuoso passages",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Joanna Ławrynowicz, Acte Préalable, 2020 (18:22)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Zygmunt Stojowski - Complete Works for Cello & Piano, Ławrynowicz, Acte Préalable)"
+  ]
+ },
+ "201796": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "romantic sonata, full range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "H. B. Stevens, 1896",
+   "recorded": "Joanna Ławrynowicz, Acte Préalable, 2020",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Zygmunt Stojowski - Complete Works for Cello & Piano, Ławrynowicz, Acte Préalable)"
+  ]
+ },
+ "201797": {
+  "slice": "tech:british_american",
+  "levelGuess": 1,
+  "levelBasis": "first of three; studio lists place it before Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Augener (later Stainer & Bell)"
+  },
+  "sources": [
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
+ },
+ "201798": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "studio list: study from p. 10 onward",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Stainer & Bell"
+  },
+  "sources": [
+   "https://www.ficksmusic.com/en-ca/collections/all/products/such-new-school-of-cello-studies-book-2-stainer",
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
+ },
+ "201799": {
+  "slice": "tech:british_american",
+  "levelGuess": 3,
+  "levelBasis": "third of three",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Stainer & Bell"
+  },
+  "sources": [
+   "https://www.ficksmusic.com/en-au/collections/all/products/such-new-school-of-cello-studies-book-3-stainer"
+  ]
+ },
+ "201800": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "classical-romantic concerto, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Julian Lloyd Webber (Decca); Martin Ostertag, Gulda & Sullivan: Cello Concertos (Amati)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_D_major_(Sullivan,_Arthur)",
+   "https://api.deezer.com/search/track?q=Sullivan%20Cello%20Concerto%20in%20D%20major"
+  ]
+ },
+ "201801": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata writing, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Einar Steen-Nokleberg, Thomas D.A. Tellefsen: Chamber Works (Simax)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.21_(Tellefsen,_Thomas_Dyke_Acland)",
+   "https://api.deezer.com/search/track?q=Tellefsen%20Sonata%20for%20Piano%20and%20Cello%20Op.%2021"
+  ]
+ },
+ "201802": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 7,
+  "levelBasis": "angular, rhythmic, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Schott, 1925",
+   "recorded": "Christian Poltera, Pan Classics, 2021; Mutare Ensemble, CPO",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Toch: Works for Cello, Christian Poltera, Pan Classics, 2021)"
+  ]
+ },
+ "201803": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "contrapuntal duo, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Christian Poltera and violinist, Pan Classics, 2021",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Toch: Works for Cello, Christian Poltera, Pan Classics, 2021)"
+  ]
+ },
+ "201804": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "unaccompanied, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1965",
+   "recorded": "Steven Honigberg, 2023 (about 8 min)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Toch: Works for Cello, Christian Poltera, Pan Classics, 2021)"
+  ]
+ },
+ "201805": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "quick passagework, modern idiom",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1929",
+   "recorded": "Christian Poltera, Pan Classics, 2021; Steven Honigberg, 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Toch: Works for Cello, Christian Poltera, Pan Classics, 2021)"
+  ]
+ },
+ "201806": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "modern sonata writing, extended range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ben Capps, Violette: Sonatas for Cello and Clarinet (Innova)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Violette,_Andrew)",
+   "https://api.deezer.com/search/track?q=Violette%20Cello%20Sonata%20Capps"
+  ]
+ },
+ "201807": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "virtuoso passagework, thumb position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Raphael Wallfisch, Weber, Spohr, Reicha & Danzi: Works for Cello and Orchestra (Nimbus)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Grand_potpourri,_Op.20_(Weber,_Carl_Maria_von)",
+   "https://api.deezer.com/search/track?q=Weber%20Grand%20potpourri%20Op.%2020%20cello%20Wallfisch"
+  ]
+ },
+ "201808": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "romantic sonata, sustained high writing",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Leipzig: Hermann Protze, 1889",
+   "recorded": "Zagorinsky and Shmitov, 'Romantic Music for Cello and Organ'; Vinzens and Safari, 'Complete Works for Violoncello and Organ' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_for_Cello_and_Organ,_Op.58_(Wermann,_Oskar)",
+   "Apple Music catalogue lookup (composer search) in the triage data"
+  ]
+ },
+ "201809": {
+  "slice": "tech:british_american",
+  "levelGuess": 2,
+  "levelBasis": "general-purpose scale album; level not stated",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott, n.d. (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Scale_and_Arpeggio_Album_for_the_Violoncello_(Whitehouse,_William_Edward)",
+   "https://www.sharmusic.com/search?q=cello+scales+abrsm"
+  ]
+ },
+ "201810": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "large romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1878",
+   "recorded": "Błażej Goliński, 'Wieniawski & Kania: Cello Sonatas', Anagram, 2016",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/224984402"
+  ]
+ },
+ "201811": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 6,
+  "levelBasis": "lyrical, concerto-scale",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Gustav Rivinius, CPO, 1996",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Wolf-Ferrari: Cello Concerto, Op. 31 / Sinfonia Brevis)"
+  ]
+ },
+ "201812": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 5,
+  "levelBasis": "lyrical, moderate virtuosity",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1985",
+   "recorded": "Quartetto Guadagnini et al., Brilliant Classics, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Wolf-Ferrari: Piano Quintet, Cello Sonata, Duo)"
+  ]
+ },
+ "201813": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, thumb position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Enrico Bronzi (Concerto Classics); Munich Chamber Orchestra (Sony Classical)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.27_(Wranitzky,_Paul)",
+   "https://api.deezer.com/search/track?q=Wranitzky%20Cello%20Concerto%20Op.%2027"
+  ]
+ },
+ "201814": {
+  "slice": "tech:british_american",
+  "levelGuess": 5,
+  "levelBasis": "three- and four-octave scale studies; used in advanced studios",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "MCA / Universal Music Publishing Group"
+  },
+  "sources": [
+   "https://www.sharmusic.com/products/yampollsky-violoncello-technique",
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
+ },
+ "201815": {
+  "slice": "m01_early-music-susa-mano",
+  "levelGuess": 6,
+  "levelBasis": "sustained sonata writing, wide range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Marco Rogliano, Zanella: Opere cameristiche (Tactus)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.72_(Zanella,_Amilcare)",
+   "https://api.deezer.com/search/track?q=Zanella%20Cello%20Sonata%20Op.%2072"
+  ]
+ },
+ "201816": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 8,
+  "levelBasis": "modern writing, long solo role",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1958",
+   "recorded": "Michael Gielen, Decca, 2016 (17:20)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Zimmermann: Cello, Oboe and Trumpet Concertos; Canto di speranza, Gielen)"
+  ]
+ },
+ "201817": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 9,
+  "levelBasis": "extreme modern techniques, large demands",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Schott, 1972",
+   "recorded": "Michael Gielen (conductor), Decca, 2016",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/ (Zimmermann: Cello, Oboe and Trumpet Concertos; Canto di speranza, Gielen)"
+  ]
+ },
+ "201818": {
+  "slice": "t07_late-romantic-wagh-arak",
+  "levelGuess": 9,
+  "levelBasis": "modern techniques, extreme range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1968",
+   "recorded": "Siegfried Palm and Aloys Kontarsky, 'Intercomunicazione' (MusicBrainz recording, 21:01)",
+   "performed": ""
+  },
+  "sources": [
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Intercomunicazione%22"
   ]
  }
 }
