@@ -49,6 +49,10 @@ session scratchpad. Shell commands that mix a heredoc with git are refused: writ
 - **Recording candidates** collected for 2,483 works (rerun `python3 scripts/cello/collect_recordings.py` for the added works: it skips what is cached).
 - **Second coverage measure** (see above) still to do, after the additions.
 
+## PAUSED at the owner's request, 2026-11-11 about 02:50 EST (window at about 85%; it resets 07:10 EST; one wake-up cron at 07:14)
+Nothing is half-done. All eleven audit slices (u01–u11) are imported: 553 entries, 157 skipped items awaiting a second look; catalogue about 3,130 works. Grader A for the added works: chunks a10, a11, a12 (a12 done; a10 and a11 were finishing when the pause was called: if `grading/grades/a10.json` or `a11.json` is missing or short, relaunch that chunk, the grader continues an existing file). No other agent is running. The YouTube collector for the added works runs in the background without usage (log `data/cache/cello-yt-2.log`; resumable).
+**Next, in this order:** (1) `npx tsx scripts/cello/grading.ts apply`, `prep b` → Opus graders, `disputes` → Opus arbiters, `apply`, import; record "gate, later works" in the plan. (2) Fact-check v022–v026 and v028–v039 (Sonnet, eight at a time), then `verify_prep.ts` for the added works. (3) Second look at the audit's skipped items. (4) Second coverage measure against boards not used so far. (5) Phases 7–9 as below.
+
 ## Still to do, in order
 1. Finish the dispute pass, the coverage audit and the fact-check (above); plan *Status* lines for phases 5 and 6.
 2. Phase 7, cross-listing: duo grading for cello and piano (decision 7) with `partLevels`; violin and cello duos, double concertos and cello ensembles gain the `cello` section; nine violin records of double concertos lack a cello in their scoring (`check.ts` warns). All writes to chamber and violin data in this one step. Adapt `scripts/chamber/duos.ts`.
