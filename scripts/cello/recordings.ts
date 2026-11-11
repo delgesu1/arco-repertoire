@@ -1,20 +1,27 @@
 /**
  * Phase 8 (docs/cello-plan.md): picks one YouTube recording per cello work from the candidates of
  * scripts/cello/collect_recordings.py, judged by reviewer agents (no API key; brief: data/cello/recordings/BRIEF.md).
- * Modelled on scripts/chamber/recordings.ts (first pass only).
+ * Modelled on scripts/chamber/recordings.ts.
  *
- * Reads   data/cello/works.json, data/cache/yt-cello/<id>.json
- * Writes  data/cello/recordings/to-judge/jNNN.json (export), data/cello/recordings-judged.json (apply)
+ * Reads   data/cello/works.json, data/cache/yt-cello/<id>.json, data/cache/yt-cello-2/ (second pass)
+ * Writes  data/cello/recordings/to-judge/jNNN.json, kNNN.json (export, export2), data/cello/recordings-judged.json (apply, apply2)
  *
- *   npx tsx scripts/cello/recordings.ts export    # works with candidates and no judgement yet -> data/cello/recordings/to-judge/jNNN.json
- *   npx tsx scripts/cello/recordings.ts apply     # data/cello/recordings/choices/jNNN.json -> data/cello/recordings-judged.json
+ *   npx tsx scripts/cello/recordings.ts export [--all]   # works with candidates and no judgement yet -> data/cello/recordings/to-judge/jNNN.json
+ *   npx tsx scripts/cello/recordings.ts apply            # data/cello/recordings/choices/jNNN.json -> data/cello/recordings-judged.json
  *
- * Export is incremental (it skips works already exported or judged), so it can run while collection is still going.
+ * Second pass, for the works still without a high- or medium-confidence video (candidates from collect_recordings2.py:
+ * a reworded search per work and a search per set; only videos the first pass did not see; brief: BRIEF2.md):
+ *   npx tsx scripts/cello/recordings.ts export2 [--all]  # -> data/cello/recordings/to-judge/kNNN.json
+ *   npx tsx scripts/cello/recordings.ts apply2           # choices/kNNN.json -> recordings-judged.json (a pick replaces the entry; otherwise it is marked pass2)
+ *
+ * Export is incremental (it skips works already exported or judged), so it can run while collection is still going; it
+ * holds back the last partial chunk while some works are not collected yet, unless called with --all.
  * Books of technique are never searched (collect_recordings.py skips them) and are left out here too. Cross-listed works
  * keep the owner's recording and are not in works.json. Apply checks that each chosen video can be embedded (YouTube
  * oEmbed); scripts/build-cello.ts attaches the high- and medium-confidence picks and drops a video that two works share
  * unless it is a compilation.
  */
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { INSTRUMENTS } from "../../lib/chamber/vocab";
@@ -25,9 +32,11 @@ import { featuresExcludedPerformer } from "../recording-rules";
 
 const ROOT = join(__dirname, "..", "..");
 const CACHE = join(ROOT, "data/cache/yt-cello");
+const CACHE2 = join(ROOT, "data/cache/yt-cello-2");
 const DIR = join(ROOT, "data/cello/recordings");
 const OUT = join(ROOT, "data/cello/recordings-judged.json");
 const CHUNK = 100;
+const ALL = process.argv.includes("--all"); // write the last partial chunk too
 
 interface Entry {
   id: string;
@@ -76,6 +85,18 @@ const rawEntries = (f: string): Entry[] => (existsSync(f) ? ((JSON.parse(readFil
 
 function candidates(w: SoloWork): Entry[] {
   return usable(w, rawEntries(join(CACHE, `${w.id}.json`)));
+}
+
+/** collect_recordings2.py's key for a set's search */
+const setKey = (w: SoloWork) => createHash("sha1").update(`${w.composer}|${w.set}`).digest("hex").slice(0, 16);
+
+/** second pass: the reworded work search and the set search, without any video the first pass already had */
+function candidates2(w: SoloWork): Entry[] {
+  const seen = new Set(rawEntries(join(CACHE, `${w.id}.json`)).map((e) => e.id));
+  const found = [...rawEntries(join(CACHE2, `${w.id}.json`)), ...(w.set ? rawEntries(join(CACHE2, "sets", `${setKey(w)}.json`)) : [])];
+  const out = new Map<string, Entry>();
+  for (const e of usable(w, found)) if (!seen.has(e.id) && !out.has(e.id)) out.set(e.id, e);
+  return [...out.values()];
 }
 
 /** the search results worth showing a judge: the composer named, not a lesson, a live stream or a short clip of a longer work */
@@ -147,7 +168,7 @@ function exportChunks() {
     items.push(judgeItem(w, c));
   }
   const full = Math.floor(items.length / CHUNK); // keep a partial chunk for the next export, unless nothing is left to collect
-  const n = notCollected ? full : Math.ceil(items.length / CHUNK);
+  const n = notCollected && !ALL ? full : Math.ceil(items.length / CHUNK);
   for (let i = 0; i < n; i++) {
     const name = `j${String(existing + i + 1).padStart(3, "0")}`;
     writeFileSync(join(DIR, "to-judge", `${name}.json`), JSON.stringify({ chunk: name, items: items.slice(i * CHUNK, (i + 1) * CHUNK) }, null, 1) + "\n");
@@ -206,7 +227,101 @@ async function apply() {
   console.log(`applied ${n} judgements, ${picked} with an embeddable video; ${Object.keys(out).length} works recorded in total`);
 }
 
+// ── second pass ─────────────────────────────────────────────────────
+type Judged = { confidence: string; video: unknown; pass2?: string } & Record<string, unknown>;
+const readJudged = (): Record<string, Judged> => (existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : {});
+const hasVideo = (j?: Judged) => !!j?.video && (j.confidence === "high" || j.confidence === "medium");
+
+function exportChunks2() {
+  mkdirSync(join(DIR, "to-judge"), { recursive: true });
+  mkdirSync(join(DIR, "choices"), { recursive: true });
+  const judged = readJudged();
+  const files = readdirSync(join(DIR, "to-judge")).filter((f) => /^k\d+\.json$/.test(f));
+  const exported = new Set(files.flatMap((f) => (JSON.parse(readFileSync(join(DIR, "to-judge", f), "utf8")).items as { id: number }[]).map((it) => String(it.id))));
+  // a set's size and total length tell a judge whether an upload of "the set" can hold it all
+  const sets = new Map<string, SoloWork[]>();
+  for (const w of works) if (w.set) sets.set(setKey(w), [...(sets.get(setKey(w)) ?? []), w]);
+  const items: unknown[] = [];
+  let none = 0;
+  let notCollected = 0;
+  for (const w of works) {
+    const j = judged[String(w.id)];
+    // a work with no judgement at all is the first pass's (collect_recordings2.py searches only judged works)
+    if (!j || hasVideo(j) || j.pass2 || exported.has(String(w.id))) continue;
+    if (!existsSync(join(CACHE2, `${w.id}.json`))) {
+      notCollected++;
+      continue;
+    }
+    const c = candidates2(w);
+    if (!c.length) {
+      none++;
+      continue;
+    }
+    const members = w.set ? (sets.get(setKey(w)) ?? []) : [];
+    const minutes = members.map((m) => m.minutes);
+    items.push({
+      ...judgeItem(w, c),
+      ...(w.set ? { set_works: members.length, set_minutes: minutes.every((m) => m != null) ? minutes.reduce((a, b) => a! + b!, 0) : null } : {}),
+    });
+  }
+  const full = Math.floor(items.length / CHUNK);
+  const n = notCollected && !ALL ? full : Math.ceil(items.length / CHUNK);
+  for (let i = 0; i < n; i++) {
+    const name = `k${String(files.length + i + 1).padStart(3, "0")}`;
+    writeFileSync(join(DIR, "to-judge", `${name}.json`), JSON.stringify({ chunk: name, items: items.slice(i * CHUNK, (i + 1) * CHUNK) }, null, 1) + "\n");
+  }
+  console.log(`exported ${Math.min(items.length, n * CHUNK)} works in ${n} new chunks; ${items.length - Math.min(items.length, n * CHUNK)} held back; ${none} without new usable candidates; ${notCollected} not searched yet`);
+}
+
+async function apply2() {
+  const out = readJudged();
+  const byId = new Map(works.map((w) => [String(w.id), w]));
+  const files = readdirSync(join(DIR, "choices")).filter((f) => /^k\d+\.json$/.test(f)).sort();
+  const jobs: [string, Choice][] = [];
+  for (const f of files)
+    for (const [id, ch] of Object.entries(JSON.parse(readFileSync(join(DIR, "choices", f), "utf8")) as Record<string, Choice>))
+      if (byId.has(id) && !hasVideo(out[id]) && !out[id]?.pass2) jobs.push([id, ch]);
+  let picked = 0;
+  for (let i = 0; i < jobs.length; i += 6) {
+    await Promise.all(
+      jobs.slice(i, i + 6).map(async ([id, ch]) => {
+        const cands = candidates2(byId.get(id)!);
+        const meta = (v: string) => cands.find((e) => e.id === v);
+        const ids = [ch.choice, ...(ch.alternates ?? [])].filter((v) => v && v !== "none" && meta(v));
+        const ok: string[] = [];
+        if (ch.choice !== "none" && ch.confidence !== "low") for (const v of ids) if (await embeddable(v)) ok.push(v);
+        const best = ok[0] ? meta(ok[0])! : null;
+        if (best) {
+          out[id] = {
+            confidence: ch.confidence,
+            reason: ch.reason ?? "",
+            video: { id: best.id, title: best.title, channel: best.channel, seconds: best.duration, views: best.view_count },
+            alternates: ok.slice(1),
+            maxViews: Math.max(0, ...cands.filter((e) => ids.includes(e.id)).map((e) => e.view_count ?? 0)),
+            ...(ch.compilation ? { compilation: true } : {}),
+            pass2: "picked",
+          };
+          picked++;
+        } else out[id] = { ...(out[id] ?? { confidence: "none", video: null, alternates: [], maxViews: 0 }), pass2: ch.choice === "none" ? "none" : "low or not embeddable" };
+      }),
+    );
+  }
+  // searched again but nothing new to judge: recorded, so the work is not exported again
+  let empty = 0;
+  for (const w of works) {
+    const j = out[String(w.id)];
+    if (j && !hasVideo(j) && !j.pass2 && existsSync(join(CACHE2, `${w.id}.json`)) && !candidates2(w).length) {
+      out[String(w.id)] = { ...j, pass2: "no new candidates" };
+      empty++;
+    }
+  }
+  writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
+  console.log(`second pass: applied ${jobs.length} judgements, ${picked} new videos; ${empty} works had no new candidates`);
+}
+
 const cmd = process.argv[2];
 if (cmd === "export") exportChunks();
 else if (cmd === "apply") apply();
-else throw new Error("usage: recordings.ts export|apply");
+else if (cmd === "export2") exportChunks2();
+else if (cmd === "apply2") apply2();
+else throw new Error("usage: recordings.ts export|apply|export2|apply2 [--all]");
