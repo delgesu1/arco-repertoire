@@ -75640,64 +75640,6 @@
    "note": "En dash per house style; four movements total 12:00"
   }
  },
- "203084": {
-  "slice": "u10",
-  "levelGuess": 7,
-  "levelBasis": "three-movement mid-century Soviet sonata, Largo centre",
-  "grading": {
-   "votes": {
-    "researcher": 7,
-    "a": 7,
-    "b": null
-   }
-  },
-  "confidence": "medium",
-  "duoPartner": true,
-  "refs": [
-   "wikipedia:2329"
-  ],
-  "floor": {
-   "published": "",
-   "recorded": "Christopher Marwood, Naxos 2018 (B. Tchaikovsky: Piano Trio, Cello Sonata & Solo Cello Suite)",
-   "performed": ""
-  },
-  "sources": [
-   "https://api.deezer.com/album/580111761"
-  ]
- },
- "203085": {
-  "slice": "u10",
-  "levelGuess": 6,
-  "levelBasis": "five short movements: Prelude, March, Aria, Capriccio, Intermezzo",
-  "grading": {
-   "votes": {
-    "researcher": 6,
-    "a": 7,
-    "b": 7
-   }
-  },
-  "confidence": "medium",
-  "duoPartner": false,
-  "refs": [
-   "wikipedia:2919"
-  ],
-  "floor": {
-   "published": "",
-   "recorded": "Christopher Marwood, Naxos 2018",
-   "performed": ""
-  },
-  "sources": [
-   "https://api.deezer.com/album/580111761"
-  ],
-  "verified": {
-   "chunk": "v049",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Boris_Tchaikovsky",
-    "https://www.qobuz.com/gb-en/album/b-tchaikovsky-piano-trio-cello-sonata-solo-cello-suite-christopher-marwood-haik-kazazyan-olga-solovieva/x6pppnz9vb97b"
-   ],
-   "note": "Naxos note: written 1946 for Rostropovich, revised 1960; Wikipedia gives 1960"
-  }
- },
  "203086": {
   "slice": "u10",
   "levelGuess": 1,
@@ -80159,6 +80101,2145 @@
    "https://raygum.com/releases/nyZVobiusLt7/chamber-works-for-cello",
    "https://imslp.org/wiki/Fantaisie,_Op.27_(Stojowski,_Sigismond)",
    "https://api.deezer.com/search?q=Stojowski%20Fantaisie%20cello"
+  ]
+ },
+ "203242": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "MTB Gr 6; slow lyrical movement",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "mtb:102"
+  ],
+  "floor": {
+   "published": "PWM, 9820",
+   "recorded": "",
+   "performed": "MTB Grade 6 syllabus (PWM 9820)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Bacewicz-Grazyna-Andante-sostenuto-for-Cello-and-Piano/2096578",
+   "https://pwm.com.pl/en/sklep/publikacja/andante-sostenuto,grazyna-bacewicz,1563,shop.htm"
+  ]
+ },
+ "203243": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; short dance trio",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:12"
+  ],
+  "floor": {
+   "published": "Cello and piano edition listed at Sheet Music Plus",
+   "recorded": "",
+   "performed": "Edexcel, NZMEB and RIAM syllabuses (per judge note)"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/polacca-from-brandenburg-1-21385960.html",
+   "https://www.estastrings.org.uk/repertoire/polacca/"
+  ]
+ },
+ "203244": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "RIAM Senior Certificate",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "riam:192"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland (web-shop score)",
+   "recorded": "",
+   "performed": "RIAM Senior Certificate syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/i-breathe-again"
+  ]
+ },
+ "203245": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "NZMEB Gr 6; Leduc piece in first to fourth position",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:131"
+  ],
+  "floor": {
+   "published": "Leduc, AL 19493",
+   "recorded": "Morten Zeuthen, Daniel Blumenthal, Simax PSC1355 (2016)",
+   "performed": "NZMEB Grade 6 syllabus"
+  },
+  "sources": [
+   "https://www.prestoclassical.co.uk/classical/works/286572--bazelaire-berceuse-chinoise-op-115/browse",
+   "https://boosey.com/shop/prod/Bazelaire-Paul-Berceuse-chinoise-Op-115-Cello-Piano/2275696",
+   "https://radiotimescds.com/classical/129593/Bazelaire_-_Complete_Works_for_Cello_and_Piano.htm"
+  ]
+ },
+ "203246": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; LCM; ABRSM Gr 3 (2024); easy song arrangement",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:58"
+  ],
+  "floor": {
+   "published": "ABRSM / Time Pieces",
+   "recorded": "",
+   "performed": "Edexcel and LCM syllabuses; ABRSM cello syllabus from 2024 (Grade 3)"
+  },
+  "sources": [
+   "https://www.stretta-music.dk/ludwig-van-beethoven-ich-liebe-dich-grade-3-b1-from-the-abrsm-cello-syllabus-from-2024-nr-2246156.html",
+   "https://wikipedia.com/wiki/Z%C3%A4rtliche_Liebe"
+  ]
+ },
+ "203247": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6; ABRSM Gr 7 per retailer; cantabile, shifting",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:63"
+  ],
+  "floor": {
+   "published": "Chester Music CH00945",
+   "recorded": "Schirmer Ensemble, Naxos 8.557324 (per Wise Music; not checked as this version)",
+   "performed": "Edexcel grade 6 syllabus"
+  },
+  "sources": [
+   "https://www.boosey.com/shop/prod/Andantino-Cello-Piano/644828",
+   "https://www.wisemusicclassical.com/work/12082/Andantino--Lennox-Berkeley"
+  ]
+ },
+ "203248": {
+  "slice": "y01",
+  "levelGuess": 4,
+  "levelBasis": "MTB Gr 7; short contrasting pieces with guitar",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "mtb:125"
+  ],
+  "floor": {
+   "published": "Belwin Mills / IMP, 1975",
+   "recorded": "",
+   "performed": "MTB Grade 7 syllabus"
+  },
+  "sources": [
+   "https://britishmusiccollection.org.uk/node/53352"
+  ]
+ },
+ "203249": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "NZMEB Gr 4 (Pizzicato and Interlude)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:31"
+  ],
+  "floor": {
+   "published": "SOUNZ hardcopy score",
+   "recorded": "",
+   "performed": "NZMEB Grade 4 syllabus; performed by Galina Zelinska, Christchurch"
+  },
+  "sources": [
+   "https://sounz.org.nz/works/18849"
+  ]
+ },
+ "203250": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; NZMEB; early-position piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:69"
+  ],
+  "floor": {
+   "published": "Oxford University Press, Cello Time Sprinters",
+   "recorded": "",
+   "performed": "Edexcel and NZMEB syllabuses"
+  },
+  "sources": [
+   "https://www.prestoclassical.co.uk/sheet-music/products/7079160--cello-time-sprinters",
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/226-cello-time-sprinters-9780193221154.html"
+  ]
+ },
+ "203251": {
+  "slice": "y01",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7; LCM Gr 7 (Jump); nine short jazz-style dances",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "edexcel:72"
+  ],
+  "floor": {
+   "published": "Highbridge Music",
+   "recorded": "Benedict Kloeckner, Howard Blake, Genuin",
+   "performed": "Edexcel and LCM grade 7 syllabuses"
+  },
+  "sources": [
+   "https://www.howardblake.com/works/jazz-dances-arranged-for-cello-and-piano/",
+   "https://archive.howardblake.com/music/Instrumental-Music/Cello/755/JAZZ-DANCES-ARRANGED-FOR-CELLO-AND-PIANO"
+  ]
+ },
+ "203252": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 4 (Dance of the Snowmen)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:71"
+  ],
+  "floor": {
+   "published": "Chester Music CH77099",
+   "recorded": "",
+   "performed": "Edexcel grade 4 syllabus"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/The-Snowman-Suite-Cello-Piano/677157",
+   "https://archive.howardblake.com/snowman-works"
+  ]
+ },
+ "203253": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "NZMEB Gr 8; solo piece of harmonics and overtone effects",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:224"
+  ],
+  "floor": {
+   "published": "Waiteata Music Press",
+   "recorded": "Alexander Ivashkin, Rattle RAT-D057",
+   "performed": "NZMEB Grade 8 syllabus"
+  },
+  "sources": [
+   "https://waiteatamusicpress.co.nz/body-aeolian-harp",
+   "https://sounz.org.nz/works/16231"
+  ]
+ },
+ "203254": {
+  "slice": "y01",
+  "levelGuess": 4,
+  "levelBasis": "MTB Gr 7 (Romance); lyrical, Romantic",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "mtb:130"
+  ],
+  "floor": {
+   "published": "Rahter, 1924; Simrock",
+   "recorded": "Reviewed recording of the Trois Morceaux (MusicWeb 2022)",
+   "performed": "MTB Grade 7 syllabus (Romance)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Morceaux,_Op.25_(Bortkiewicz,_Sergei)",
+   "https://www.musicweb-international.com/classrev/2022/Sep/Bortkiewicz-chamber-96586.htm"
+  ]
+ },
+ "203255": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; LCM; simple baroque dance",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:94"
+  ],
+  "floor": {
+   "published": "Boosey & Hawkes, Time Pieces for Cello, Vol. 3",
+   "recorded": "",
+   "performed": "Edexcel grade 4 and LCM syllabuses (Time Pieces for Cello, Vol. 3)"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/7126-time-pieces-for-cello-volume-3-9781854729507.html",
+   "https://www.prestoclassical.co.uk/sheet-music/products/7028923--catherine-black-time-pieces-for-cello-volume-3"
+  ]
+ },
+ "203256": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 6 (1st mvt Allegro); two fast movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "edexcel:105"
+  ],
+  "floor": {
+   "published": "Simrock (arr. Moffat); IMC (ed. Cassadó)",
+   "recorded": "",
+   "performed": "Edexcel grade 6 syllabus"
+  },
+  "sources": [
+   "https://blog.musicroom.com/en/product/sonata-op-28-no-4-in-g-major-for-cello-and-basso-21855645.html",
+   "https://juilliardstore.com/products/breval-sonata-g-maj-cello-48018072"
+  ]
+ },
+ "203257": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "RIAM Senior Certificate (1st and 3rd mvts)",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "riam:193"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland (web-shop score)",
+   "recorded": "",
+   "performed": "RIAM Senior Certificate syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/three-pieces-solo-cello"
+  ]
+ },
+ "203258": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6; sustained melody",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:121"
+  ],
+  "floor": {
+   "published": "S J Music (D1998-3)",
+   "recorded": "",
+   "performed": "Edexcel grade 6 syllabus"
+  },
+  "sources": [
+   "https://www.ficksmusic.com/collections/cello/products/bunting-elegy-sj",
+   "https://www.boosey.com/shop/prod/Elegy-cello-piano/678691"
+  ]
+ },
+ "203259": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 6; Schott young-cellist anthology",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:167"
+  ],
+  "floor": {
+   "published": "Schott ED 5533 (ed. Eugen Rapp)",
+   "recorded": "",
+   "performed": "Edexcel and NZMEB syllabuses (Melodies by Old Masters for Young Cellists, Vol. 2)"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/97650-melodies-by-old-masters-band-2-for-young-cellists-9790001062237.html"
+  ]
+ },
+ "203260": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "NZMEB Gr 8; long cantabile line with high shifts",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:232"
+  ],
+  "floor": {
+   "published": "PWM, Famous Transcriptions for Cello and Piano, Book 1",
+   "recorded": "",
+   "performed": "NZMEB Grade 8 syllabus (PWM Famous Transcriptions, Book 1)"
+  },
+  "sources": [
+   "https://www.boosey.com/shop/prod/Famous-Transcriptions-for-Cello-and-Piano-Book-1/903448",
+   "https://pwm.com.pl/index.php/en/sklep/publikacja/famous-transcriptions,fryderyk-chopin,15386,shop.htm"
+  ]
+ },
+ "203261": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "RIAM Gr 8 (Resolution)",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "riam:165"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland",
+   "recorded": "",
+   "performed": "RIAM Grade 8 syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/waterford-suite-resolution-and-carousel"
+  ]
+ },
+ "203262": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; MTB; First Repertoire Bk 3 finale",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:152"
+  ],
+  "floor": {
+   "published": "Faber Music, First Repertoire for Cello, Book 3",
+   "recorded": "",
+   "performed": "Edexcel grade 4 and MTB syllabuses (First Repertoire for Cello, Book 3)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/First-Repertoire-for-Cello-Book-III-Violoncello-Piano/690617",
+   "https://sheetmusicplus.com/en/product/first-repertoire-for-cello-book-3-5021372.html"
+  ]
+ },
+ "203263": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "RIAM Senior Certificate (1st and 2nd mvts)",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "riam:194"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland (web-shop score)",
+   "recorded": "",
+   "performed": "RIAM Senior Certificate syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/suite-violoncello-solo"
+  ]
+ },
+ "203264": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "RIAM Gr 6",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "riam:109"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland",
+   "recorded": "",
+   "performed": "RIAM Grade 6 syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/nocturne-cello-and-piano"
+  ]
+ },
+ "203265": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 7; NZMEB Gr 7; Schott young-cellist anthology",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:163"
+  ],
+  "floor": {
+   "published": "Schott ED 5533 (ed. Eugen Rapp)",
+   "recorded": "",
+   "performed": "Edexcel and NZMEB syllabuses (Melodies by Old Masters for Young Cellists, Vol. 2)"
+  },
+  "sources": [
+   "https://www.schott-music.com/en/melodies-by-old-masters-noc35926.html",
+   "https://justflutes.com/shop/product/melodies-old-masters-young-cellists-compilation"
+  ]
+ },
+ "203266": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6; LCM; sustained cantabile",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:179"
+  ],
+  "floor": {
+   "published": "Boosey & Hawkes (arr. Eric Fenby)",
+   "recorded": "",
+   "performed": "Edexcel and LCM syllabuses"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Serenade-from-Hassan-arr-cello-piano/638622",
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/323324-delius-frederick-a-hassan-sequence-5020679544297.html"
+  ]
+ },
+ "203267": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "Edexcel 8; light bowing figuration, concert piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:194"
+  ],
+  "floor": {
+   "published": "PWM / Willis editions",
+   "recorded": "",
+   "performed": "Edexcel grade 8 syllabus"
+  },
+  "sources": [
+   "https://www.boosey.com/shop/prod/La-Fileuse-Op-15-cello/2057133",
+   "https://www.prestomusic.com/sheet-music/products/7300085--dunkler-e-fileuse"
+  ]
+ },
+ "203269": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 5 (Allegro appassionato); four short pieces",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "edexcel:201"
+  ],
+  "floor": {
+   "published": "Simrock (original)",
+   "recorded": "Daniel Müller-Schott, Robert Kulek, Orfeo (The Cello Works)",
+   "performed": "Edexcel, LCM, NZMEB and RIAM syllabuses (no. 3, per judge note)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Romantic_Pieces,_Op.75_(Dvořák,_Antonín)",
+   "https://www.prestoclassical.co.uk/classical/products/8040348--dvorak-the-cello-works"
+  ]
+ },
+ "203270": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "NZMEB Gr 8; Dvořák's own cello arrangement",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:237"
+  ],
+  "floor": {
+   "published": "Bärenreiter BA 6962 (also in BA 9568)",
+   "recorded": "",
+   "performed": "NZMEB Grade 8 syllabus (Bärenreiter BA 6962)"
+  },
+  "sources": [
+   "https://www.ficksmusic.com/en-au/collections/all/products/dvorak-slavonic-dances-op-46-nos-3-and-8-arr-for-cello-piano-barenreiter",
+   "https://www.barenreiter.co.uk/slavonic-dances-op-46-3-46-8-for-violoncello-and-piano.html"
+  ]
+ },
+ "203271": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 5; LCM Gr 5; early Spanish pieces (Romanza)",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "edexcel:169"
+  ],
+  "floor": {
+   "published": "Ediciones Manuel de Falla / Unión Musical",
+   "recorded": "",
+   "performed": "Edexcel and LCM syllabuses (Romanza); ABRSM Grade 5 per retailer"
+  },
+  "sources": [
+   "https://halleonard.com/product/14010899/3-obras-para-violoncello-y-piano?menuid=958",
+   "https://trito.es/en/shop/article/2382/three-works-for-cello-and-piano"
+  ]
+ },
+ "203272": {
+  "slice": "y01",
+  "levelGuess": 4,
+  "levelBasis": "RIAM Gr 7",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "riam:137"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland (web-shop score)",
+   "recorded": "",
+   "performed": "RIAM Grade 7 syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/stillsong"
+  ]
+ },
+ "203273": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 5; NZMEB Gr 5; song transcription",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:225"
+  ],
+  "floor": {
+   "published": "S J Music D1996-8",
+   "recorded": "",
+   "performed": "Edexcel and NZMEB grade 5 syllabuses"
+  },
+  "sources": [
+   "https://www.chimesmusic.com/products/two-songs-laurore-au-bord-de-leau-cello-1.html",
+   "https://www.boosey.com/shop/prod/Faure-Gabriel-L-Aurore-Au-bord-de-l-eau-Cello-Piano/2141603"
+  ]
+ },
+ "203274": {
+  "slice": "y01",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7; NZMEB Gr 7; song transcription",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:224"
+  ],
+  "floor": {
+   "published": "Bärenreiter BA 6990",
+   "recorded": "",
+   "performed": "Edexcel and NZMEB grade 7 syllabuses"
+  },
+  "sources": [
+   "https://www.swstrings.com/product/music/cello/SH-BA6990",
+   "https://www.barenreiter.co.uk/4-melodies-arranged-for-violoncello-and-piano.html"
+  ]
+ },
+ "203275": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:227"
+  ],
+  "floor": {
+   "published": "Billaudot",
+   "recorded": "",
+   "performed": "Edexcel grade 6 syllabus"
+  },
+  "sources": [
+   "https://www.boosey.com/shop/prod/Finzi-Graciane-Game-Dans-La-Nuit/2289226"
+  ]
+ },
+ "203276": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 5; LCM Gr 5; NZMEB Gr 5 (Minuet and Variations)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:228"
+  ],
+  "floor": {
+   "published": "Schott (ED 11056 per syllabus note)",
+   "recorded": "",
+   "performed": "Edexcel, LCM and NZMEB grade 5 syllabuses"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Solos,_Op.2_(Flackton,_William)"
+  ]
+ },
+ "203277": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6; light dance character, tenor clef",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:240"
+  ],
+  "floor": {
+   "published": "Billaudot; Boosey & Hawkes",
+   "recorded": "",
+   "performed": "Edexcel grade 6 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Romance_(Marie,_Gabriel_Prosper)",
+   "https://boosey.com/shop/prod/Gabriel-Marie-Jean-Serenade-Badine-Cello-piano/674900"
+  ]
+ },
+ "203278": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 4-6 (movements); Faber First Repertoire (Hornpipe)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:241",
+   "edexcel:242",
+   "edexcel:243",
+   "edexcel:245"
+  ],
+  "floor": {
+   "published": "Schott CB 140; Accolade",
+   "recorded": "",
+   "performed": "Edexcel, MTB, NZMEB and RIAM syllabuses (Hornpipe a l'Inglese; movements of Nos. 1-3)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Six-Sonatas-Vol-1/924063",
+   "https://www.schott-music.com/en/six-sonatas-noc22451.html",
+   "https://8notes.com/scores/24881.asp"
+  ]
+ },
+ "203279": {
+  "slice": "y01",
+  "levelGuess": 5,
+  "levelBasis": "Edexcel 8; operatic duet line, expressive shifting",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:254"
+  ],
+  "floor": {
+   "published": "Chester Music, Encore!",
+   "recorded": "Julian Lloyd Webber, Philips (Travels with My Cello Vol. 2)",
+   "performed": "Edexcel grade 8 syllabus (Encore!, Chester)"
+  },
+  "sources": [
+   "https://www.lyreka.com/album/julian-lloyd-webber-royal-philharmonic-orchestra-nicholas-cleobury-travels-with-my-cello-vol-2-encore",
+   "https://www.sharmusic.com/products/lloyd-webber-encore-12-favorites-for-cello"
+  ]
+ },
+ "203280": {
+  "slice": "y01",
+  "levelGuess": 3,
+  "levelBasis": "RIAM Gr 6 (2nd mvt)",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "riam:111"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland",
+   "recorded": "",
+   "performed": "RIAM Grade 6 syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/sonatina-violoncello-and-piano"
+  ]
+ },
+ "203281": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; MTB; folk-dance tune",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:268"
+  ],
+  "floor": {
+   "published": "ABRSM, More Time Pieces for Cello, Vol. 2 (2009)",
+   "recorded": "",
+   "performed": "Edexcel and RIAM syllabuses (More Time Pieces for Cello, Vol. 2)"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/7936-more-time-pieces-for-cello-volume-2-9781848491632.html",
+   "https://imslp.org/wiki/Shepherd's_Hey_(Grainger,_Percy)"
+  ]
+ },
+ "203282": {
+  "slice": "y01",
+  "levelGuess": 1,
+  "levelBasis": "RIAM Gr 4 (3rd mvt, It Is Market Day in the Square)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "riam:46"
+  ],
+  "floor": {
+   "published": "Schott, ED 11047",
+   "recorded": "",
+   "performed": "RIAM Grade 4 syllabus"
+  },
+  "sources": [
+   "https://www.kotta.info//product/ED11047/GRAVES-JOHN-Cathedral-City",
+   "https://www.hebu-music.com/index.php/en/article/john-graves/schott-music-music-distribution-services/cathedral-city--fuer.448308"
+  ]
+ },
+ "203283": {
+  "slice": "y01",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7; NZMEB Gr 7; slow, rich double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:277"
+  ],
+  "floor": {
+   "published": "Fentone F203",
+   "recorded": "",
+   "performed": "Edexcel and NZMEB grade 7 syllabuses"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Sarabande-from-The-Holberg-Suite-cello/2016425",
+   "https://www.chimesmusic.com/products/sarabande-from-the-holberg-suite.html"
+  ]
+ },
+ "203284": {
+  "slice": "y01",
+  "levelGuess": 2,
+  "levelBasis": "RIAM Gr 5 (1st mvt Moderato)",
+  "confidence": "low",
+  "duoPartner": true,
+  "refs": [
+   "riam:78"
+  ],
+  "floor": {
+   "published": "Contemporary Music Centre, Ireland",
+   "recorded": "",
+   "performed": "RIAM Grade 5 syllabus"
+  },
+  "sources": [
+   "https://www.cmc.ie/music/sonata-3"
+  ]
+ },
+ "203285": {
+  "slice": "y02",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6, LCM Gr 6, NZMEB Gr 6; sustained cantabile",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:282"
+  ],
+  "floor": {
+   "published": "Schott ED 9610, ed. F. W. Franke (1976)",
+   "performed": "Edexcel 6; LCM Grade 6; NZMEB Grade 6; Trinity 2007 Grade 6"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/101655-handel-george-frideric---arioso-9790001091626.html"
+  ]
+ },
+ "203286": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4, NZMEB Gr 4, RIAM Gr 4",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:293"
+  ],
+  "floor": {
+   "published": "ABRSM, Time Pieces for Cello Vol. 3 (1997), ISBN 9781854729507",
+   "performed": "Edexcel 4; NZMEB Grade 4; RIAM Grade 4"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/time-pieces-for-cello-volume-3-5854811.html",
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/7126-time-pieces-for-cello-volume-3-9781854729507.html"
+  ]
+ },
+ "203287": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "NZMEB Gr 5, RIAM Gr 5",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:97"
+  ],
+  "floor": {
+   "published": "Cello Meets Piano, ed. Árpád Pejtsik (Kevin Mayhew edition)",
+   "performed": "NZMEB Grade 5; RIAM Grade 5"
+  },
+  "sources": [
+   "https://justflutes.com/shop/product/cello-piano-ii-arpad-pejtsik-1",
+   "https://thesoundpost.com/en/product/MAYHE001"
+  ]
+ },
+ "203288": {
+  "slice": "y02",
+  "levelGuess": 5,
+  "levelBasis": "Edexcel 8 (Minuet)",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:302"
+  ],
+  "floor": {
+   "published": "transcribed by Alfredo Piatti (IMC minuet edition IMC0551; Becker ed. of the whole)",
+   "performed": "Edexcel 8 (Minuet)"
+  },
+  "sources": [
+   "https://cellos2go.com/products/sheet-music/cello-with-piano/haydn-sonata-in-c-hob-vi-no-6/",
+   "https://boosey.com/shop/prod/Haydn-Franz-Joseph-Minuet-from-Sonata-C-Major-Hob-VI-No-6/2109539"
+  ]
+ },
+ "203289": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 8; lyrical short piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:318"
+  ],
+  "floor": {
+   "published": "Thames Publishing BP750 (with Rigaudon)",
+   "performed": "Edexcel 8"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/product-22051336.html"
+  ]
+ },
+ "203290": {
+  "slice": "y02",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6 (Presto)",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:320"
+  ],
+  "floor": {
+   "published": "Simrock/Boosey & Hawkes, ISMN M-2211-0856-2",
+   "performed": "Edexcel 6 (3rd mvt Presto)"
+  },
+  "sources": [
+   "https://bertoldhummel.de/en/work/op-19a"
+  ]
+ },
+ "203291": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 5; first position throughout",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:319"
+  ],
+  "floor": {
+   "published": "Simrock/Boosey & Hawkes EE 5465",
+   "performed": "Edexcel 5 (2nd mvt Elegie)"
+  },
+  "sources": [
+   "https://bertoldhummel.de/en/work/op-35c",
+   "https://www.boosey.com/shop/prod/Hummel-Bertold-Sonatina-1-Op35c/2365344"
+  ]
+ },
+ "203292": {
+  "slice": "y02",
+  "levelGuess": 6,
+  "levelBasis": "Edexcel 8 (Allegro vivace)",
+  "confidence": "low",
+  "duoPartner": true,
+  "refs": [
+   "edexcel:324"
+  ],
+  "floor": {
+   "published": "Stainer & Bell ST.2237",
+   "performed": "Edexcel 8 (2nd mvt Allegro vivace)"
+  },
+  "sources": [
+   "https://blog.musicroom.com/en/product/sonata-for-cello-and-piano-18532858.html",
+   "https://www.prestoclassical.co.uk/classical/genres/10016/composers/1014/browse"
+  ]
+ },
+ "203293": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4, LCM Gr 4",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:332"
+  ],
+  "floor": {
+   "published": "Fentone (Easy Tunes for Cello series)",
+   "performed": "Edexcel 4; LCM Grade 4"
+  },
+  "sources": [
+   "https://scorestore.co.uk/cello/10-easy-tunes-for-cello-published-by-fentone.html",
+   "https://www.justflutes.com/14-easy-tunes-cello-product1386080.html"
+  ]
+ },
+ "203294": {
+  "slice": "y02",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6, LCM Gr 6",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:331"
+  ],
+  "floor": {
+   "published": "Cello Meets Piano, Kevin Mayhew (ed. Pejtsik)",
+   "performed": "Edexcel 6; LCM Grade 6"
+  },
+  "sources": [
+   "https://thesoundpost.com/en/product/MAYHE001",
+   "https://justflutes.com/shop/product/cello-piano-ii-arpad-pejtsik-1"
+  ]
+ },
+ "203295": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "NZMEB Gr 4, RIAM Gr 4; jazzy beginner piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:52"
+  ],
+  "floor": {
+   "published": "Fentone, Mellow Cello (2003)",
+   "performed": "NZMEB Grade 4; RIAM Grade 4"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/product-5391231.html",
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/299071-kershaw-richard-mellow-cello-9790035256848.html"
+  ]
+ },
+ "203296": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4, LCM Gr 3",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:337"
+  ],
+  "floor": {
+   "published": "Studio Music Company, Six Elephant Dances (Studio Music for Strings, Difficulty C)",
+   "performed": "Edexcel 4; LCM Grade 3"
+  },
+  "sources": [
+   "https://www.hebu-music.com/en/article/richard-kershaw/studio-music-company/six-elephant-dances-for-cello-and-piano.658486"
+  ]
+ },
+ "203297": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; first position student sonatina",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:340"
+  ],
+  "floor": {
+   "published": "Breitkopf & Härtel EB 3481 (first ed. 1911)",
+   "performed": "Edexcel 4 (1st mvt Allegro comodo)"
+  },
+  "sources": [
+   "https://www.breitkopf.com/en/work/8097/sonatina-in-c-major-op.-47-1",
+   "https://imslp.org/wiki/3_Cello_Sonatinas,_Op.47_(Klengel,_Julius)"
+  ]
+ },
+ "203298": {
+  "slice": "y02",
+  "levelGuess": 5,
+  "levelBasis": "NZMEB Gr 8",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:251"
+  ],
+  "floor": {
+   "published": "Editio Musica Budapest Z.14333, ed. András Wilheim",
+   "performed": "NZMEB Grade 8"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Kodaly-Zoltan-Romance-Lyrique-1898-cello-piano/2198248"
+  ]
+ },
+ "203299": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7; cantabile Adagio",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:347"
+  ],
+  "floor": {
+   "published": "PWM Cello Miniatures, PWM9976",
+   "performed": "Edexcel 7"
+  },
+  "sources": [
+   "https://pwm.com.pl/en/sklep/publikacja/meditation-at-the-wandas-tomb,karol-kurpinski,13829,shop.htm",
+   "https://www.imslp.org/wiki/Dumanie_nad_mogi%C5%82%C4%85_Wandy_(Kurpi%C5%84ski,_Karol)"
+  ]
+ },
+ "203300": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 4-6 (Air)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:349"
+  ],
+  "floor": {
+   "published": "Chester Music CH56275-01 (bass clef edition)",
+   "performed": "Edexcel 4, 5 and 6"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Le-Fleming-Christopher-Air-and-Dance-Cello/644835",
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/220756-christopher-le-fleming-air-and-dance-bass-clef-5020679547908.html"
+  ]
+ },
+ "203301": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "RIAM Gr 3-4; 16 studies, Grades 1-3 per publisher",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "riam:22"
+  ],
+  "floor": {
+   "published": "Faber Music (ISBN 9780571513789)",
+   "performed": "RIAM Grade 3 and Grade 4"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/strings/cello-sheet-music/22836-legg-pat---superstudies-book-1-cello-9780571513789.html",
+   "https://caswells-strings.co.uk/product/superstudies-cello-book-1"
+  ]
+ },
+ "203302": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "NZMEB Gr 4; 15 studies, Grades 3-5",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:55"
+  ],
+  "floor": {
+   "published": "Faber Music (ISBN 9780571514458, 1993)",
+   "performed": "NZMEB Grade 4"
+  },
+  "sources": [
+   "https://imusic.si/books/9780571514458/patt-legg-1993-superstudies-cello-book-2-superstudies-sheet-music",
+   "https://performersmusicchicago.com/superstudies-for-cello-book-2"
+  ]
+ },
+ "203303": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4, NZMEB Gr 4",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:365"
+  ],
+  "floor": {
+   "published": "Faber Music, Play Showtime for Cello, arr. Pat Legg",
+   "performed": "Edexcel 4; NZMEB Grade 4; Trinity 2010-12"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/23139-legg-pat-arranger---play-showtime-cello-and-piano-9780571518517.html",
+   "https://boosey.com/shop/prod/Play-Showtime-Violoncello-Piano/678834"
+  ]
+ },
+ "203304": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 4 (Allegro); intermediate",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:371"
+  ],
+  "floor": {
+   "published": "Stainer & Bell SB2302",
+   "performed": "Edexcel 4 (2nd mvt Allegro)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Lloyd-Webber-William-A-Lyric-Suite-for-Cello/2016398",
+   "https://blog.musicroom.com/en/product/a-lyric-suite-for-cello-and-piano-18542440.html"
+  ]
+ },
+ "203305": {
+  "slice": "y02",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:372"
+  ],
+  "floor": {
+   "published": "Stainer & Bell H376 (Three Pieces)",
+   "recorded": "Julian Lloyd Webber, John Lill; Air varié and In the Half-Light on ASV DCA 961",
+   "performed": "Edexcel 6"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/165018-lloyd-webber-w-s---three-pieces-for-cello-and-piano-9790220217982.html",
+   "https://britishmusiccollection.org.uk/node/38192"
+  ]
+ },
+ "203306": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "MTB Gr 4",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "mtb:49"
+  ],
+  "floor": {
+   "published": "Verlag Dohr DOHR20702",
+   "performed": "MTB Grade 4 (3rd movement)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Lutter-Johann-Sonatine-Cello-Piano/2176202",
+   "https://www.sheetmusicplus.com/en/product/sonatine-fur-violoncello-und-klavier-1917-1937-19484736.html"
+  ]
+ },
+ "203307": {
+  "slice": "y02",
+  "levelGuess": 5,
+  "levelBasis": "Edexcel 6 (No. 1); modern studies",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:382"
+  ],
+  "floor": {
+   "published": "Schott ED 5764",
+   "performed": "Edexcel 6 (No. 1)"
+  },
+  "sources": [
+   "https://hsiaoya.com/en/products/sette-studi-brevi-ed5764",
+   "https://www.sheetmusicplus.com/en/product/studi-e-pezzi-21908874.html"
+  ]
+ },
+ "203308": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "NZMEB Gr 7, RIAM Gr 7",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:201"
+  ],
+  "floor": {
+   "published": "Faber Music, Unbeaten Tracks for cello (ed. Isserlis, ISBN 9780571519767)",
+   "performed": "NZMEB Grade 7; RIAM Grade 7"
+  },
+  "sources": [
+   "https://www.fabermusic.com/shop/tango-flageoletto-d43713",
+   "https://scorestore.co.uk/cello/unbeaten-tracks-cello-isserlis-cello.html"
+  ]
+ },
+ "203309": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 8 placement; publisher grade 3",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:421"
+  ],
+  "floor": {
+   "published": "Union Musical Ediciones; Hal Leonard Europe edition",
+   "performed": "Edexcel 8"
+  },
+  "sources": [
+   "https://blog.musicroom.com/en/product/evocacion-21251108.html",
+   "https://boosey.com/shop/prod/Montsalvatge-Xavier-Evocation-Cello-Piano/647198"
+  ]
+ },
+ "203310": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7; ABRSM 2016-19",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:435"
+  ],
+  "floor": {
+   "published": "Schott EE 3493 (Slavonic Cradle Song); Rahter 1883",
+   "performed": "Edexcel 7; ABRSM 2016-19 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Berceuse_Slave,_Op.11_(Neruda,_Franz)",
+   "https://www.schott-music.com/en/slavonic-cradle-song-no130767.html"
+  ]
+ },
+ "203311": {
+  "slice": "y02",
+  "levelGuess": 3,
+  "levelBasis": "NZMEB Gr 5, Edexcel 6",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:112",
+   "edexcel:436"
+  ],
+  "floor": {
+   "published": "Faber Music, Recital Repertoire for Cellists Book 2 (ed. Julian Lloyd Webber)",
+   "performed": "NZMEB Grade 5; Edexcel 6 (listed there under Neruda)"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/recital-repertoire-for-cello-book-2-5032157.html",
+   "https://www.boosey.com/shop/prod/Lloyd-Webber-Julian-ed-Recital-Repertoire-for-Cellists-Book-2/2494326"
+  ]
+ },
+ "203312": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 8 (No. 4); ABRSM 2010-11",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:438"
+  ],
+  "floor": {
+   "published": "Max Eschig ME2878",
+   "performed": "Edexcel 8; ABRSM 2010-11 syllabus"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/35290-nin-joaquin-quatre-commentaires-9790045014803.html"
+  ]
+ },
+ "203313": {
+  "slice": "y02",
+  "levelGuess": 5,
+  "levelBasis": "Edexcel 8, LCM Gr 8 (Miserere Paraphrase)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:442"
+  ],
+  "floor": {
+   "published": "Chester Music CH61478 (cello and piano)",
+   "performed": "Edexcel 8; LCM Grade 8"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/michael-nyman-on-the-fiddle-for-cello-and-piano-16643826.html",
+   "https://www.wisemusicclassical.com/work/11419/On-the-Fiddle--Michael-Nyman"
+  ]
+ },
+ "203314": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4; ESTA grades 5-6 for the whole",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:447"
+  ],
+  "floor": {
+   "published": "Schott ED 11057",
+   "performed": "Edexcel 4 (1st mvt Allegretto)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Paxton-Stephen-Sonata-Op-3-No-2-in-D-for-cello/2016344",
+   "https://www.estastrings.org.uk/repertoire/sonata-in-d-major-op-3-no-2/"
+  ]
+ },
+ "203315": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 5 (Allegro)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:453"
+  ],
+  "floor": {
+   "published": "Schott (Cello Library, 'Sonata in C')",
+   "performed": "Edexcel 5 (2nd mvt Allegro)"
+  },
+  "sources": [
+   "https://cn.imslp.org/wiki/Cello_Sonata_in_C_major_(Picinetti,_Giovanni_Felice_Maria)",
+   "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/25524-picinetti-fm-sonata-in-c-9790006484096.html"
+  ]
+ },
+ "203316": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7 (Toccatina)",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:455"
+  ],
+  "floor": {
+   "published": "Boosey & Hawkes, Sonatina for Cello and Piano",
+   "recorded": "Jennifer Walsh, Lionel Handy, Lyrita (2025)",
+   "performed": "Edexcel 7 (4th mvt Toccatina)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Pitfield-Thomas-Baron-Sonatina-for-Cello-Piano/687506",
+   "https://www.fabermusic.com/music/sonatina-for-cello-and-piano/discography"
+  ]
+ },
+ "203317": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 6 (Adagio, Allegro)",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:469"
+  ],
+  "floor": {
+   "published": "Faber, 2000 (ISBN 0-571-52059-6)",
+   "performed": "Edexcel 6"
+  },
+  "sources": [
+   "https://www.klassika.info/Komponisten/Porta_Bernardo/Cellosonate/B/index.html"
+  ]
+ },
+ "203318": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7, MTB Gr 7, RIAM Gr 6",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:470"
+  ],
+  "floor": {
+   "published": "Heugel HE31361 (transcribed Maurice Gendron)",
+   "performed": "Edexcel 7; MTB Grade 7; RIAM Grade 6"
+  },
+  "sources": [
+   "https://www.halleonard.com/product/48187593/serenade-transcribed-for-cello-and-piano-by-maurice-gendron",
+   "https://www.nesmslibrary.org/w-php/mas.php?ID=10202"
+  ]
+ },
+ "203319": {
+  "slice": "y02",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:479"
+  ],
+  "floor": {
+   "published": "Faber, Cello World (Isserlis, 1999); Bärenreiter Works for Cello and Piano; Sikorski",
+   "recorded": "Steven Isserlis with Thomas Adès, Cello World (1998)",
+   "performed": "Edexcel 6"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Lied_(Rachmaninoff,_Sergei)",
+   "https://boosey.com/shop/prod/Rachmaninoff-Sergei-Lied-Romance-in-F-minor-for-cello-piano/2015116"
+  ]
+ },
+ "203320": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4, LCM Gr 3",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:477"
+  ],
+  "floor": {
+   "published": "Universal Edition UE 16553, Jazzy Cello 1",
+   "performed": "Edexcel 4; LCM Grade 3"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/jazzy-cello-cello-piano-5508799.html",
+   "https://boosey.com/shop/prod/Jazzy-Cello-1/678245"
+  ]
+ },
+ "203321": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4, LCM Gr 4",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:484"
+  ],
+  "floor": {
+   "published": "Editio Musica Budapest Z14037, Violoncello Music for Beginners vol. 3 (ed. Lengyel, Pejtsik)",
+   "performed": "Edexcel 4; LCM Grade 4"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/violoncello-music-for-beginners-volume-3-4991253.html",
+   "https://scorestore.co.uk/cello/violoncello-music-for-beginners-3-cello.html"
+  ]
+ },
+ "203322": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:502"
+  ],
+  "floor": {
+   "published": "Faber, Complete Shorter Works for Cello and Piano (ed. Isserlis, Ratner, 1998)",
+   "performed": "Edexcel 7"
+  },
+  "sources": [
+   "https://www.ficksmusic.com/collections/cello/products/saint-saens-the-complete-shorter-works-for-cello-piano-faber",
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/108077-saint-saens-camille-complete-shorter-works-for-cello-9780571518074.html"
+  ]
+ },
+ "203323": {
+  "slice": "y02",
+  "levelGuess": 1,
+  "levelBasis": "Edexcel 4, MTB Gr 3",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:510"
+  ],
+  "floor": {
+   "published": "Fentone, 3 Gymnopédies arr. John Arkell; Tomplay edition",
+   "performed": "Edexcel 4; MTB Grade 3"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/3-Gymnopedies-Cello-piano/657013",
+   "https://tomplay.com/kr/composer/satie"
+  ]
+ },
+ "203324": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 5",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:514"
+  ],
+  "floor": {
+   "published": "Cello Meets Piano, ed. Pejtsik (Kevin Mayhew)",
+   "performed": "Edexcel 5"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Graz_Galop,_D.925_(Schubert,_Franz)",
+   "https://justflutes.com/shop/product/cello-piano-ii-arpad-pejtsik-1"
+  ]
+ },
+ "203325": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7, RIAM Gr 7",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:527"
+  ],
+  "floor": {
+   "published": "Faber, Steven Isserlis's Cello World (1999); IMC arr. Jeffrey Solow",
+   "performed": "Edexcel 7; RIAM Grade 7"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/118801-schumann-robert-intermezzo-from-fae-sonata-1853-9790220427978.html",
+   "https://librarycatalog.ecu.edu/catalog/5634277"
+  ]
+ },
+ "203326": {
+  "slice": "y02",
+  "levelGuess": 3,
+  "levelBasis": "Edexcel 6, LCM Gr 6",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:531"
+  ],
+  "floor": {
+   "published": "Faber, Learning the Tenor Clef (Pat Legg, arr. Alan Gout)",
+   "performed": "Edexcel 6; LCM Grade 6"
+  },
+  "sources": [
+   "https://crescendo-music.com/en_GB/shop/34217-learning-the-tenor-clef-36627",
+   "https://www.forsyths.co.uk/music/strings/cello-sheet-music/tutors-scales-sight-reading/23177-legg-pat-learning-the-tenor-clef-cello-a-piano-9780571519170.html"
+  ]
+ },
+ "203327": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 4, LCM Gr 4",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:534"
+  ],
+  "floor": {
+   "published": "Broadbent & Dunn, Five Scottish Dances",
+   "performed": "Edexcel 4; LCM Grade 4"
+  },
+  "sources": [
+   "https://broadbent-dunn.com/?p=1928"
+  ]
+ },
+ "203328": {
+  "slice": "y02",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel 7 (Springtime Waltz)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:538"
+  ],
+  "floor": {
+   "published": "Boosey & Hawkes; DSCH edition, arr. Levon Atovmyan",
+   "performed": "Edexcel 7"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Dmitri-Shostakovich-2-Pieces/675266",
+   "https://www.wisemusicclassical.com/work/46866/Two-Pieces-for-Cello-and-Piano--Dmitri-Shostakovich"
+  ]
+ },
+ "203329": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 5 (Andantino)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:540"
+  ],
+  "floor": {
+   "published": "Fennica Gehrman (ISMN 979-0-55009-278-5)",
+   "recorded": "Torleif Thedéen, Folke Gräsbeck (1996)",
+   "performed": "Edexcel 5"
+  },
+  "sources": [
+   "https://www.schott-music.com/en/three-early-pieces-no47946.html",
+   "https://musicbrainz.org/work/e8ae5927-10ab-4e0c-8f8a-ebcc6ef9362b"
+  ]
+ },
+ "203330": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 3 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "lcm:12"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "LCM Grade 3; ABRSM Grade 3 (More Time Pieces for Cello, Vol. 1)"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/7935-more-time-pieces-for-cello-volume-1-9781848491625.html"
+  ]
+ },
+ "203331": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 4 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:562"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4; NZMEB Grade 4; ABRSM Time Pieces for Cello Vol. 3"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/7126-time-pieces-for-cello-volume-3-9781854729507.html",
+   "https://nzmeb.org/syllabuses/cello/grade4"
+  ]
+ },
+ "203332": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 4 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:571"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4; NZMEB Grade 4; ABRSM Time Pieces for Cello Vol. 3"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade4",
+   "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/7126-time-pieces-for-cello-volume-3-9781854729507.html"
+  ]
+ },
+ "203333": {
+  "slice": "y03",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel Grade 8 list; sustained cantabile, high register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:565"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 8; recorded for cello and piano by Hee-Young Lim (Orchid Classics)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Souvenir_d'un_lieu_cher,_Op.42_(Tchaikovsky,_Pyotr)",
+   "https://www.jwpepper.com/melodie-op-42-no-3-10061206/p"
+  ]
+ },
+ "203334": {
+  "slice": "y03",
+  "levelGuess": 2,
+  "levelBasis": "Grade 5 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:569"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 5; MTB Grade 5; NZMEB Grade 5"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade5",
+   "https://www.kotta.info/product/14037"
+  ]
+ },
+ "203335": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 3 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "lcm:13"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "LCM Grade 3; NZMEB Grade 3 (Violoncello Music for Beginners Bk 3, EMB)"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade3",
+   "https://www.sheetmusicplus.com/en/product/violoncello-music-for-beginners-volume-3-4991253.html"
+  ]
+ },
+ "203336": {
+  "slice": "y03",
+  "levelGuess": 2,
+  "levelBasis": "Grade 5 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:121"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "NZMEB Grade 5; RIAM Grade 5 (Classic Experience: Encores for Cello, Cramer)"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade5",
+   "https://www.forsyths.co.uk/music/108054-classic-experience-encores-cello-9790220905582.html"
+  ]
+ },
+ "203337": {
+  "slice": "y03",
+  "levelGuess": 4,
+  "levelBasis": "NZMEB Grade 7 (Fantasia No. 1, Largo and Allegro)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:212"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "NZMEB Grades 6-7 (Twelve Fantasias, Moseler)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Fantasias_for_Violin_without_Bass,_TWV_40:14-25_(Telemann,_Georg_Philipp)",
+   "https://nzmeb.org/syllabuses/cello/grade7"
+  ]
+ },
+ "203338": {
+  "slice": "y03",
+  "levelGuess": 3,
+  "levelBasis": "Grade 6 list piece; Largo and Allegro",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "lcm:71"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "LCM Grade 6 (Largo and Allegro, Peters)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Viola_da_gamba_Sonata,_TWV_41:a6_(Telemann,_Georg_Philipp)"
+  ]
+ },
+ "203339": {
+  "slice": "y03",
+  "levelGuess": 4,
+  "levelBasis": "Grade 7 list piece; four short movements incl. Recitativo/Arioso, Vivace",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:576",
+   "lcm:92"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 8; LCM Grade 7; RIAM Grade 6 (Cello Meets Piano)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Viola_da_gamba_Sonata,_TWV_41:e5_(Telemann,_Georg_Philipp)",
+   "https://trevcomusic.com/products/cfp-5631-telemann-sonata-in-e-bsn-pn"
+  ]
+ },
+ "203340": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 4 list piece (4th movement)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:579"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4; NZMEB Grade 4 (Bärenreiter HM 69)"
+  },
+  "sources": [
+   "https://www.barenreiter.co.uk/sonata-in-g-major-for-violoncello-and-basso-continuo.html",
+   "https://nzmeb.org/syllabuses/cello/grade4"
+  ]
+ },
+ "203341": {
+  "slice": "y03",
+  "levelGuess": 5,
+  "levelBasis": "Edexcel Grade 8 list",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:580"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 8 syllabus; in print (Delrieu)"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/343875-tortelier-paul-elegie-9790231709797.html"
+  ]
+ },
+ "203342": {
+  "slice": "y03",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel list piece; easy salon piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:592"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4 syllabus; Schott edition in print"
+  },
+  "sources": [
+   "https://www.crescendo-music.com/shop/39097-12-morceaux-faciles-op-4-vol-4-10-12-41126"
+  ]
+ },
+ "203343": {
+  "slice": "y03",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel list piece; easy salon piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:593"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 5 syllabus; Schott edition in print"
+  },
+  "sources": [
+   "https://www.crescendo-music.com/shop/39097-12-morceaux-faciles-op-4-vol-4-10-12-41126"
+  ]
+ },
+ "203344": {
+  "slice": "y03",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel list piece; easy salon piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:594"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 5 syllabus; Schott edition in print"
+  },
+  "sources": [
+   "https://www.crescendo-music.com/shop/39097-12-morceaux-faciles-op-4-vol-4-10-12-41126"
+  ]
+ },
+ "203345": {
+  "slice": "y03",
+  "levelGuess": 3,
+  "levelBasis": "Grade 6 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:597"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 6; NZMEB Grade 6 (Old Master Melodies Bk 2, Schott)"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade6",
+   "https://en.wikipedia.org/wiki/Giorgio_Valensin",
+   "https://piatigorskyarchives.colburnschool.edu/portfolio_page/valensin-georges-menuet-arr-for-cello-and-piano-chester-1938/"
+  ]
+ },
+ "203346": {
+  "slice": "y03",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel Grade 7 list (Allegro moderato)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:599"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 7; Schott edition in print"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_G_major_(Vandini,_Antonio)"
+  ]
+ },
+ "203347": {
+  "slice": "y03",
+  "levelGuess": 3,
+  "levelBasis": "Grade 6 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:601"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 6; RIAM Grade 6 (OUP)"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Fantasia-on-Greensleeves-for-viola-or-cello/647873",
+   "https://www.sheetmusicplus.com/en/product/product-3629633.html"
+  ]
+ },
+ "203348": {
+  "slice": "y02",
+  "levelGuess": 2,
+  "levelBasis": "Edexcel 5, LCM Gr 5",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:369"
+  ],
+  "floor": {
+   "published": "Faber Music, Play Showtime for Cello, arr. Pat Legg",
+   "performed": "Edexcel 5; LCM Grade 5; Trinity 2010-12"
+  },
+  "sources": [
+   "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/23139-legg-pat-arranger---play-showtime-cello-and-piano-9780571518517.html"
+  ]
+ },
+ "203349": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 4 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:625"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4; NZMEB Grade 4"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade4"
+  ]
+ },
+ "203350": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 4 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:626"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4; LCM Grade 4; NZMEB Grade 4"
+  },
+  "sources": [
+   "https://www.waltons.ie/product/wedgwood-jazzin-about-for-cello",
+   "https://nzmeb.org/syllabuses/cello/grade4"
+  ]
+ },
+ "203351": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 3 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "lcm:21"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "LCM Grade 3; Trinity 2010-12 selected pieces"
+  },
+  "sources": [
+   "https://www.waltons.ie/product/wedgwood-jazzin-about-for-cello",
+   "https://www.whsmith.co.uk/products/jazzin-about-cello-fun-pieces-for-cello-jazzin-about/9780571513161"
+  ]
+ },
+ "203352": {
+  "slice": "y03",
+  "levelGuess": 2,
+  "levelBasis": "Grade 5 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:627"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 5; LCM Grade 5; NZMEB Grade 5"
+  },
+  "sources": [
+   "https://www.waltons.ie/product/wedgwood-jazzin-about-for-cello",
+   "https://nzmeb.org/syllabuses/cello/grade5"
+  ]
+ },
+ "203353": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 4 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:628"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4; NZMEB Grade 4"
+  },
+  "sources": [
+   "https://www.waltons.ie/product/wedgwood-jazzin-about-for-cello",
+   "https://nzmeb.org/syllabuses/cello/grade4"
+  ]
+ },
+ "203354": {
+  "slice": "y03",
+  "levelGuess": 1,
+  "levelBasis": "Grade 4 list piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:629"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 4; NZMEB Grade 4"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade4",
+   "https://imslp.org/wiki/6_Vortragsst%C3%BCcke,_Op.9_(Weissenborn,_Julius)"
+  ]
+ },
+ "203355": {
+  "slice": "y03",
+  "levelGuess": 4,
+  "levelBasis": "NZMEB Grade 7 list (Prelude or Gigue)",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:214"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "NZMEB Grade 7"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade7",
+   "https://sounz.org.nz/works/18091"
+  ]
+ },
+ "203356": {
+  "slice": "y03",
+  "levelGuess": 3,
+  "levelBasis": "NZMEB Grade 6 list",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "nzmeb:174"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "NZMEB Grade 6"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade6",
+   "https://sounz.org.nz/works/11283"
+  ]
+ },
+ "203357": {
+  "slice": "y03",
+  "levelGuess": 2,
+  "levelBasis": "Grade 5 list piece",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:633"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 5; NZMEB Grade 5"
+  },
+  "sources": [
+   "https://nzmeb.org/syllabuses/cello/grade5",
+   "https://www.prestoclassical.co.uk/sheet-music/works/273114--williams-john-fawkes-the-phoenix-from-harry-potter-and-the-chamber-of-secrets/browse"
+  ]
+ },
+ "203358": {
+  "slice": "y03",
+  "levelGuess": 4,
+  "levelBasis": "Edexcel Grade 7 list (No. 4)",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "edexcel:636"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Edexcel Grade 7; Simrock edition in print"
+  },
+  "sources": [
+   "https://www.prestomusic.com/sheet-music/products/7251786--zander-h-j-four-caprices"
   ]
  }
 }

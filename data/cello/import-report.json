@@ -1,6 +1,6 @@
 {
- "slices": 81,
- "curated": 3236,
+ "slices": 84,
+ "curated": 3353,
  "duplicatesAcrossSlices": [
   "Boccherini, Luigi: Concerto in B-flat major, G. 482 (arr. Grützmacher) (c06_boccherini-beethoven-graziani, c06_boccherini-beethoven-graziani)",
   "Cassadó, Gaspar: Toccata in the Style of Frescobaldi (c04_masse-canavas-vandini, c22_hindemith-cassado-martinu)",
@@ -15,6 +15,7 @@
   "Tchaikovsky, Pyotr Ilyich: Nocturne in D minor, Op. 19 No. 4 (arr. for cello and orchestra) (c17_martucci-strauss-grutzmacher, a05_sales-zwaag)",
   "Lutosławski, Witold: Grave (Metamorphoses) (x07_central-east-1, u07)",
   "Tan Dun: Crouching Tiger Concerto (x03_asia-other, u10)",
+  "Tchaikovsky, Boris: Sonata in E minor (x15_russia-1, u10)",
   "Chen, Yi: Romance of Hsiao and Ch'in (u02, u11)",
   "Servais, Adrien-François: Six Caprices, Op.11 (c15_servais-offenbach-piatti, tech:franco_belgian)",
   "Duport, Jean-Louis: Étude No. 7 in G minor (c11_pleyel-hummel-bach, tech:sets)",
@@ -298,6 +299,10 @@
    "why": "excluded: the same work as Casadesus's \"Concerto in C minor (in the style of J. C. Bach)\" (a benchmark)"
   },
   {
+   "title": "Dushkin, Samuel: Sicilienne",
+   "why": "excluded: the same piece as the benchmark listed under Paradis (\"Sicilienne (arr. for cello)\"); Dushkin's authorship is said in that entry's notes"
+  },
+  {
    "title": "Frescobaldi, Girolamo: Toccata (arr. for cello)",
    "why": "excluded: the same work as Cassadó's \"Toccata (in the style of Frescobaldi)\" (a benchmark)"
   },
@@ -316,6 +321,10 @@
   {
    "title": "Tan Dun: The Map: Concerto for Cello, Video and Orchestra",
    "why": "excluded: the same work as \"The Map\" (the modern track's entry is kept)"
+  },
+  {
+   "title": "Tchaikovsky, Boris: Suite for Solo Cello in D minor",
+   "why": "excluded: the same work as \"Suite in D minor for Solo Cello\" (the modern track's entry is kept)"
   },
   {
    "title": "Traditional: Stars, No Moon (Peruvian) (arr. for cello)",
@@ -357,7 +366,6 @@
   "Bernardi, Bartolomeo: Sonata in G minor: settings [\"continuo\",\"piano\"] → [\"piano\"]",
   "Bernardi, Bartolomeo: Sonata in G minor: alternative for \"continuo\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Bockmühl, Robert Emile: Études pour le développement du mécanisme, Op. 47: settings [] → [\"duo\"]",
-  "Boris Tchaikovsky: Partita: settings [\"orchestra\"] → [\"other\"]",
   "Brahms, Johannes: Double Concerto in A minor, Op. 102: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
   "Bréval, Jean-Baptiste: Concertino No. 1 in F major (arr. Feuillard): settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Concertino No. 4 in C major (arr. Feuillard): settings [\"piano\",\"orchestra\"] → [\"piano\"]",
@@ -372,6 +380,7 @@
   "Bréval, Jean-Baptiste: Sonata in F major, Op. 12 No. 2: settings [\"piano\",\"continuo\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Sonata in F major, Op. 40 No. 2: settings [\"piano\",\"duo\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Sonata in G major, Op. 12 No. 5: settings [\"piano\",\"continuo\"] → [\"piano\"]",
+  "Bréval, Jean-Baptiste: Sonata in G major, Op. 28 No. 4: settings [\"piano\",\"continuo\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Sonata in G major, Op. 40 No. 3: settings [\"piano\",\"duo\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Sonata in G minor, Op. 12 No. 3: settings [\"piano\",\"continuo\"] → [\"piano\"]",
   "Bryars, Gavin: Lauda (con sordino): alternative for \"viola\" dropped (no such part, or an instrument the vocabulary lacks)",
@@ -478,6 +487,7 @@
   "Fujikura, Dai: Concerto: alternative for \"ensemble\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Galamian, Ivan: Scale System, Volume 1: settings [] → [\"solo\"]",
   "Galamian, Ivan: Scale System, Volume 2: settings [] → [\"solo\"]",
+  "Galliard, Johann Ernst: Six Sonatas, Vol. 1 (Nos. 1–3): settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Galliard, Johann Ernst: Six Sonatas, Vol. 2 (Nos. 4–6): settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Gaubert, Philippe: Lamento: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Geminiani, Francesco: Sonata in A major, Op. 5 No. 1, H. 103: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
@@ -819,6 +829,7 @@
   "Szuk, Leopold: 6 Caprices, Op. 8: settings [] → [\"solo\"]",
   "Tan Dun: Symphony 1997 (Heaven Earth Mankind): settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
   "Tan Dun: The Map: Concerto for Cello, Video and Orchestra: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
+  "Tchaikovsky, Boris: Partita: settings [\"orchestra\"] → [\"other\"]",
   "Telemann, Georg Philipp: Sonata in D major, TWV 41:D6: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Theodorakis, Mikis: Rhapsody: settings [\"orchestra\",\"piano\",\"other\"] → [\"piano\",\"orchestra\"]",
   "Tishchenko, Boris: Concerto No. 1, Op. 23: settings [\"orchestra\"] → [\"other\"]",
@@ -865,19 +876,19 @@
   "Zwilich, Ellen Taaffe: Double Concerto for Violin and Cello: settings [\"orchestra\"] → [\"orchestra\",\"other\"]"
  ],
  "composersWithoutMetadata": [],
- "graded": 2941,
- "ungraded": 23,
+ "graded": 2939,
+ "ungraded": 139,
  "verify": {
   "counts": {
-   "confirmed": 1537,
-   "fixed": 673,
+   "confirmed": 1536,
+   "fixed": 672,
    "doubt": 260,
    "reject": 19
   },
   "fields": {
    "notes": 242,
    "minutes": 197,
-   "year": 331,
+   "year": 330,
    "aka": 20,
    "title": 30,
    "arranger": 24,
