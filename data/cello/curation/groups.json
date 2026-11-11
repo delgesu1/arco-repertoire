@@ -3,8 +3,8 @@
  "summary": {
   "core": {
    "slices": 22,
-   "composers": 167,
-   "works": 1846,
+   "composers": 168,
+   "works": 1849,
    "recorded": 679
   },
   "mid": {
@@ -15,8 +15,8 @@
   },
   "tail": {
    "slices": 8,
-   "composers": 1426,
-   "works": 3547,
+   "composers": 1425,
+   "works": 3544,
    "recorded": 2
   }
  },
@@ -274,6 +274,7 @@
  ],
  "slices": {
   "c01_vivaldi-lanzetti": {
+   "done": true,
    "kind": "core",
    "era": "baroque",
    "works": 80,
@@ -284,6 +285,7 @@
    ]
   },
   "c02_barriere-marcello-platti": {
+   "done": true,
    "kind": "core",
    "era": "baroque",
    "works": 92,
@@ -296,6 +298,7 @@
    ]
   },
   "c03_boismortier-cervetto-fesch": {
+   "done": true,
    "kind": "core",
    "era": "baroque",
    "works": 82,
@@ -307,6 +310,7 @@
    ]
   },
   "c04_masse-canavas-vandini": {
+   "done": true,
    "kind": "core",
    "era": "baroque",
    "works": 100,
@@ -327,6 +331,7 @@
    ]
   },
   "c05_gabrielli-jacchini-porpora": {
+   "done": true,
    "kind": "core",
    "era": "baroque",
    "works": 57,
@@ -342,6 +347,7 @@
    ]
   },
   "c06_boccherini-beethoven-graziani": {
+   "done": true,
    "kind": "core",
    "era": "classical",
    "works": 96,
@@ -355,6 +361,7 @@
    ]
   },
   "c07_cirri": {
+   "done": true,
    "kind": "core",
    "era": "classical",
    "works": 65,
@@ -364,6 +371,7 @@
    ]
   },
   "c08_breval-janson-ferrari": {
+   "done": true,
    "kind": "core",
    "era": "classical",
    "works": 99,
@@ -377,6 +385,7 @@
    ]
   },
   "c09_bruni-lolli-kraft": {
+   "done": true,
    "kind": "core",
    "era": "classical",
    "works": 45,
@@ -391,6 +400,7 @@
    ]
   },
   "c10_romberg-danzi": {
+   "done": true,
    "kind": "core",
    "era": "classical",
    "works": 95,
@@ -401,6 +411,7 @@
    ]
   },
   "c11_pleyel-hummel-bach": {
+   "done": true,
    "kind": "core",
    "era": "classical",
    "works": 74,
@@ -417,6 +428,7 @@
    ]
   },
   "c12_ries-mendelssohn-reinecke": {
+   "done": true,
    "kind": "core",
    "era": "early-romantic",
    "works": 93,
@@ -443,6 +455,7 @@
    ]
   },
   "c13_popper-gliere-kummer": {
+   "done": true,
    "kind": "core",
    "era": "late-romantic",
    "works": 99,
@@ -454,6 +467,7 @@
    ]
   },
   "c14_saint-saens-davydov-klengel": {
+   "done": true,
    "kind": "core",
    "era": "late-romantic",
    "works": 73,
@@ -467,6 +481,7 @@
    ]
   },
   "c15_servais-offenbach-piatti": {
+   "done": true,
    "kind": "core",
    "era": "late-romantic",
    "works": 83,
@@ -478,6 +493,7 @@
    ]
   },
   "c16_nolck-dubois-squire": {
+   "done": true,
    "kind": "core",
    "era": "late-romantic",
    "works": 100,
@@ -501,6 +517,7 @@
    ]
   },
   "c17_martucci-strauss-grutzmacher": {
+   "done": true,
    "kind": "core",
    "era": "late-romantic",
    "works": 56,
@@ -525,23 +542,17 @@
   "c18_goltermann-fitzenhagen-goens": {
    "kind": "core",
    "era": "late-romantic",
-   "works": 110,
-   "recorded": 11,
+   "works": 99,
+   "recorded": 4,
    "composers": [
     "Goltermann, Georg",
     "Fitzenhagen, Wilhelm",
     "Goens, Daniel van",
-    "Foote, Arthur",
-    "Tovey, Donald Francis",
-    "Vierne, Louis",
-    "Elgar, Edward",
-    "Magnard, Albéric",
-    "Rimsky-Korsakov, Nikolai",
-    "Thuille, Ludwig",
-    "Zemlinsky, Alexander von"
+    "Foote, Arthur"
    ]
   },
   "c19_dotzauer": {
+   "done": true,
    "kind": "core",
    "era": "late-romantic",
    "works": 109,
@@ -550,27 +561,34 @@
     "Dotzauer, Friedrich"
    ]
   },
-  "c20_lee-hollman-bantock": {
+  "c20_tovey-vierne-elgar": {
    "kind": "core",
    "era": "late-romantic",
-   "works": 97,
-   "recorded": 0,
+   "works": 98,
+   "recorded": 7,
    "composers": [
+    "Tovey, Donald Francis",
+    "Vierne, Louis",
+    "Elgar, Edward",
+    "Magnard, Albéric",
+    "Rimsky-Korsakov, Nikolai",
+    "Thuille, Ludwig",
+    "Zemlinsky, Alexander von",
     "Lee, Sebastian",
     "Hollman, Joseph",
     "Bantock, Granville",
     "Fischer, Adolphe",
-    "Godard, Benjamin",
-    "Boëllmann, Léon",
-    "Cossmann, Bernhard"
+    "Godard, Benjamin"
    ]
   },
-  "c21_lindner-becker-juon": {
+  "c21_boellmann-cossmann-lindner": {
    "kind": "core",
    "era": "late-romantic",
-   "works": 37,
+   "works": 47,
    "recorded": 0,
    "composers": [
+    "Boëllmann, Léon",
+    "Cossmann, Bernhard",
     "Lindner, August",
     "Becker, Hugo",
     "Juon, Paul",
@@ -591,7 +609,7 @@
   "c22_hindemith-cassado-martinu": {
    "kind": "core",
    "era": "20th-century",
-   "works": 104,
+   "works": 107,
    "recorded": 73,
    "composers": [
     "Hindemith, Paul",
@@ -613,7 +631,8 @@
     "Poulenc, Francis",
     "Ravel, Maurice",
     "Respighi, Ottorino",
-    "Huré, Jean"
+    "Huré, Jean",
+    "Bazelaire, Paul"
    ]
   },
   "m01_early-music-susa-mano": {
@@ -1750,10 +1769,10 @@
     "Wachtmeister, Axel Raoul"
    ]
   },
-  "t07_late-romantic-wagh-zimm": {
+  "t07_late-romantic-wagh-arak": {
    "kind": "tail",
    "era": "late-romantic",
-   "works": 448,
+   "works": 450,
    "recorded": 0,
    "composers": [
     "Waghalter, Ignatz",
@@ -1819,7 +1838,6 @@
     "Baum, Alfred",
     "Baumgartner, Hope Leroy",
     "Bax, Arnold",
-    "Bazelaire, Paul",
     "Benjamin, Arthur",
     "Biene, Auguste van",
     "Blech, Leo",
@@ -2034,18 +2052,18 @@
     "Zervigón, B.K.",
     "Zhelobinsky, Valery",
     "Zilcher, Hermann",
-    "Zimmermann, Bernd Alois"
-   ]
-  },
-  "t08_contemporary-albu-murp": {
-   "kind": "tail",
-   "era": "contemporary",
-   "works": 404,
-   "recorded": 0,
-   "composers": [
+    "Zimmermann, Bernd Alois",
     "Alburger, Mark",
     "Aponte, Gerardo",
-    "Arakelian, Grigor",
+    "Arakelian, Grigor"
+   ]
+  },
+  "t08_contemporary-aray-murp": {
+   "kind": "tail",
+   "era": "contemporary",
+   "works": 399,
+   "recorded": 0,
+   "composers": [
     "Araya, Samuel",
     "Argentesi, Dario",
     "Babaiee, Pedram",
