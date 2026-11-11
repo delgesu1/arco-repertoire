@@ -162,6 +162,30 @@ for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".js
     items.set(k, { c, slice: f.replace(/\.json$/, ""), b });
   }
 }
+// the technical track's groups (data/cello/technical/AGENT_BRIEF.md): the same flow, with the fields it names differently
+const techDir = join(ROOT, "data/cello/technical/out");
+interface Tech extends Omit<Curated, "popularity" | "settings"> {
+  well_known?: boolean;
+  edition?: string;
+  contents?: string;
+}
+for (const f of existsSync(techDir) ? readdirSync(techDir).filter((x) => x.endsWith(".json")).sort() : []) {
+  const d = JSON.parse(readFileSync(join(techDir, f), "utf8")) as { works: Tech[]; authors?: (SoloComposer & { name: string })[] };
+  report.slices++;
+  for (const a of d.authors ?? []) if (a.name && !known.has(a.name) && a.era) authors[a.name] = { dates: a.dates ?? "", nationality: a.nationality ?? "", gender: a.gender ?? "", era: a.era };
+  for (const t of d.works ?? []) {
+    report.curated++;
+    const b = (t.benchmark_key ? byBenchmark.get(t.benchmark_key) : undefined) ?? benchmarkByName.get(keyOf(t.composer, t.title));
+    // a single study's title ("Étude No. 9 in E-flat major") is only unique with its set
+    const k = b ? `benchmark:${b.key}` : keyOf(t.composer, `${t.title} ${t.set ?? ""}`);
+    if (items.has(k)) {
+      report.duplicatesAcrossSlices.push(`${t.composer}: ${t.title} (${items.get(k)!.slice}, tech:${f.replace(/\.json$/, "")})`);
+      if (!b) continue;
+    }
+    const c: Curated = { ...t, settings: [], popularity: t.well_known ? "well-known" : "lesser-known", floor: { published: t.edition ?? "" } };
+    if (!(b && items.has(k) && items.get(k)!.slice !== "benchmarks")) items.set(k, { c, slice: `tech:${f.replace(/\.json$/, "")}`, b });
+  }
+}
 for (const [name, a] of Object.entries(readIf<Record<string, SoloComposer & { name?: string }>>("data/cello/benchmarks/composers.json", {})))
   if (!known.has(name)) authors[name] = { dates: a.dates ?? "", nationality: a.nationality ?? "", gender: a.gender ?? "", era: a.era };
 // composers described by hand, where no agent did (data/cello/composers-extra.json)
@@ -214,9 +238,9 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     if (!others.length && instruments.cello === 1) derived.push("solo");
     if (instruments.cello > 1) derived.push("duo");
     if ("piano" in instruments) derived.push("piano");
-    if ("orchestra" in instruments || "string-orchestra" in instruments || "ensemble" in instruments) derived.push("orchestra");
+    if ("orchestra" in instruments || "string-orchestra" in instruments) derived.push("orchestra");
     if ("continuo" in instruments || "harpsichord" in instruments) derived.push("continuo");
-    if (others.some((k) => !["piano", "orchestra", "string-orchestra", "ensemble", "continuo", "harpsichord"].includes(k))) derived.push("other");
+    if (others.some((k) => !["piano", "orchestra", "string-orchestra", "continuo", "harpsichord"].includes(k))) derived.push("other");
     const backed = settings.filter(
       (s) => (s === "piano" && alt.has("piano")) || (s === "orchestra" && (alt.has("orchestra") || alt.has("string-orchestra"))) || (s === "continuo" && (alt.has("continuo") || alt.has("harpsichord"))),
     );

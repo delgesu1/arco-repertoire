@@ -7978,18 +7978,36 @@
   ]
  },
  "200489": {
-  "slice": "benchmarks",
+  "slice": "tech:sets",
   "benchmark": "b190",
-  "confidence": "benchmark",
+  "levelGuess": 2,
+  "levelBasis": "benchmark level",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Schirmer 1902 (ed. Leo Schulz) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
  },
  "200490": {
-  "slice": "benchmarks",
+  "slice": "tech:sets",
   "benchmark": "b191",
-  "confidence": "benchmark",
+  "levelGuess": 3,
+  "levelBasis": "benchmark level",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Carl Fischer 1907 (ed. Hugo Becker) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
  },
  "200491": {
   "slice": "c04_masse-canavas-vandini",
@@ -10610,32 +10628,72 @@
   ]
  },
  "200657": {
-  "slice": "benchmarks",
+  "slice": "tech:popper",
   "benchmark": "b177",
-  "confidence": "benchmark",
+  "levelGuess": 6,
+  "levelBasis": "benchmark level",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
  },
  "200658": {
-  "slice": "benchmarks",
+  "slice": "tech:popper",
   "benchmark": "b179",
-  "confidence": "benchmark",
+  "levelGuess": 7,
+  "levelBasis": "benchmark level",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
  },
  "200659": {
-  "slice": "benchmarks",
+  "slice": "tech:popper",
   "benchmark": "b180",
-  "confidence": "benchmark",
+  "levelGuess": 8,
+  "levelBasis": "benchmark level",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
  },
  "200660": {
-  "slice": "benchmarks",
+  "slice": "tech:popper",
   "benchmark": "b178",
-  "confidence": "benchmark",
+  "levelGuess": 7,
+  "levelBasis": "benchmark level",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
  },
  "200661": {
   "slice": "c13_popper-gliere-kummer",
@@ -10655,11 +10713,18 @@
   ]
  },
  "200662": {
-  "slice": "benchmarks",
+  "slice": "tech:popper",
   "benchmark": "b182",
-  "confidence": "benchmark",
+  "levelGuess": 3,
+  "levelBasis": "benchmark level; first-position studies",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Hofmeister, 1911 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/15_Cello_Etudes,_Op.76a_(Popper,_David)"
+  ]
  },
  "200663": {
   "slice": "c13_popper-gliere-kummer",
@@ -10968,11 +11033,19 @@
   ]
  },
  "200682": {
-  "slice": "benchmarks",
+  "slice": "tech:popper",
   "benchmark": "b181",
-  "confidence": "benchmark",
+  "levelGuess": 5,
+  "levelBasis": "benchmark level; preparatory to Op. 73",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Hofmeister, 1906 (IMSLP); International Music Company reprint"
+  },
+  "sources": [
+   "https://imslp.org/wiki/10_Mittelschwere_grosse_Et%C3%BCden,_Op.76_(Popper,_David)",
+   "https://en.wikipedia.org/wiki/David_Popper"
+  ]
  },
  "200683": {
   "slice": "c13_popper-gliere-kummer",
@@ -17772,6 +17845,1743 @@
   },
   "sources": [
    "https://www.deezer.com/album/587588502"
+  ]
+ },
+ "201123": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201124": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201125": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201126": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201127": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201128": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201129": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201130": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201131": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201132": {
+  "slice": "tech:sets",
+  "levelGuess": 6,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201133": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201134": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201135": {
+  "slice": "tech:sets",
+  "levelGuess": 6,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201136": {
+  "slice": "tech:sets",
+  "levelGuess": 6,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201137": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201138": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201139": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201140": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201141": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "placed against benchmarks Nos. 7 and 8 (level 5); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber/Hausmann c. 1900 (Nos. 1-13, 14-21); Litolff/Klingenberg 1893 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/21_Etüden_für_Violoncello_(Duport,_Jean-Louis)",
+   "https://www.musicaneo.com/sheetmusic/sm-16242_twenty-one_etudes_for_cello.html",
+   "https://itunes.apple.com/lookup?id=1636059025&entity=song"
+  ]
+ },
+ "201142": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "late melodic études; no edition seen to grade them",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Augener 1881; Schott 1911; Muzgiz 1940 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Études_mélodiques,_Op.113_(Lee,_Sebastian)"
+  ]
+ },
+ "201143": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "caprice-type studies; no edition seen to grade them",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Cranz, Hamburg, 1866 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Etudes-Caprices_caracteristiques,_Op.100_(Lee,_Sebastian)"
+  ]
+ },
+ "201144": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "'Perfectionnement' études; no edition seen to grade them",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP scan (publisher unrecorded)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Studies_for_Perfection_of_Technique,_Op.57_(Lee,_Sebastian)"
+  ]
+ },
+ "201145": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "a scale before each prelude, with and without thumb; unchecked",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Böhme, Hamburg, 1885 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/30_Präludien_in_allen_Tonarten,_Op.122_(Lee,_Sebastian)"
+  ]
+ },
+ "201146": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "caprices with a second cello; no edition seen to grade them",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Pohle, Hamburg, 1872 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Caprices,_Op.109_(Lee,_Sebastian)"
+  ]
+ },
+ "201147": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "title only; no edition seen to grade them",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Colombier, Paris, n.d. (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Etudes_mélodiques,_Op.76_(Lee,_Sebastian)"
+  ]
+ },
+ "201148": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "caprice-type studies; no edition seen to grade them",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Leduc, Paris, c. 1876 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/8_Etudes-Caprices_for_Cello,_Op.105_(Lee,_Sebastian)"
+  ]
+ },
+ "201149": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201150": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201151": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201152": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201153": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 2, Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201154": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 1 but late in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201155": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 2, Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201156": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 1 but late in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201157": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 2, Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201158": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 1 but late in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201159": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 2, Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201160": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201161": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 2, Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201162": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 2, Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201163": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "Henle level 1 but late in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201164": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201165": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "Henle level 3 within Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201166": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "Henle level 3 within Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201167": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "Henle level 3 within Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201168": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201169": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "Henle level 3 within Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201170": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201171": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201172": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201173": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201174": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201175": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201176": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "Henle level 3 within Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201177": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201178": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201179": {
+  "slice": "tech:sets",
+  "levelGuess": 3,
+  "levelBasis": "Henle level 2 within Book 2 (Book 2 benchmark 3)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201180": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "Henle level 3 within Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201181": {
+  "slice": "tech:sets",
+  "levelGuess": 4,
+  "levelBasis": "Henle level 3 within Book 2",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201182": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201183": {
+  "slice": "tech:sets",
+  "levelGuess": 5,
+  "levelBasis": "Henle level 4, the hardest of the set (octaves)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song"
+  ]
+ },
+ "201184": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201185": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201186": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201187": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201188": {
+  "slice": "tech:sets",
+  "levelGuess": 1,
+  "levelBasis": "Henle 'easy' level 1, early in Book 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1902 (Schulz, Book 1); Carl Fischer 1907 (Becker, Book 2); Henle HN 1519"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Études_mélodiques_et_progressives,_Op.31_(Lee,_Sebastian)",
+   "https://www.henle.de/40-Etudes-for-Violoncello-solo-op.-31/HN-1519",
+   "https://itunes.apple.com/lookup?id=1637055535&entity=song",
+   "https://www.all-sheetmusic.com/Strings/Cello/40-Melodic-Studies-Op-31-Vol-1.html"
+  ]
+ },
+ "201189": {
+  "slice": "tech:sets",
+  "levelGuess": 7,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201190": {
+  "slice": "tech:sets",
+  "levelGuess": 7,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201191": {
+  "slice": "tech:sets",
+  "levelGuess": 6,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201192": {
+  "slice": "tech:sets",
+  "levelGuess": 6,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201193": {
+  "slice": "tech:sets",
+  "levelGuess": 7,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201194": {
+  "slice": "tech:sets",
+  "levelGuess": 6,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201195": {
+  "slice": "tech:sets",
+  "levelGuess": 6,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201196": {
+  "slice": "tech:sets",
+  "levelGuess": 7,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201197": {
+  "slice": "tech:sets",
+  "levelGuess": 7,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201198": {
+  "slice": "tech:sets",
+  "levelGuess": 7,
+  "levelBasis": "placed between benchmarks No. 1 (6) and No. 12 (8); a cellist should confirm",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1874; Ricordi, 1939 (ed. Luigi Silva, with preparatory exercises) (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+   "https://www.musicaneo.com/sheetmusic/sm-18354_twelve_caprices_for_cello_op_25.html",
+   "https://itunes.apple.com/lookup?id=916322047&entity=song"
+  ]
+ },
+ "201199": {
+  "slice": "tech:sets",
+  "levelGuess": 2,
+  "levelBasis": "method from basics; only upper parts are above the floor; unchecked",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Augener (Whitehouse/Tabb) 1911; Schott ED 970 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Violoncello-Schule_(Piatti,_Alfredo_Carlo)"
+  ]
+ },
+ "201200": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201201": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201202": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201203": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201204": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201205": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201206": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201207": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201208": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201209": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201210": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201211": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201212": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201213": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201214": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201215": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201216": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201217": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201218": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201219": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201220": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201221": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201222": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201223": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201224": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201225": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201226": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201227": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201228": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201229": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201230": {
+  "slice": "tech:popper",
+  "levelGuess": 8,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201231": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201232": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201233": {
+  "slice": "tech:popper",
+  "levelGuess": 6,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201234": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201235": {
+  "slice": "tech:popper",
+  "levelGuess": 7,
+  "levelBasis": "placed between the benchmarks by thumb-position/difficulty orderings (Gerschefski 1983, Pais 1973)",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1901–05 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hohe_Schule_des_Violoncello-Spiels,_Op.73_(Popper,_David)",
+   "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
+   "https://api.deezer.com/album/586603612/tracks",
+   "https://api.deezer.com/album/584052482/tracks"
   ]
  }
 }
