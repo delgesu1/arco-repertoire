@@ -21,6 +21,30 @@
    "https://www.deezer.com/album/584266152"
   ]
  },
+ "484": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "crossListed": true,
+  "levelGuess": 9,
+  "levelBasis": "thumb position, double stops, folk-style virtuosity",
+  "confidence": "high",
+  "sources": [
+   "https://imslp.org/wiki/Duo_for_Violin_and_Cello,_Op.7_(Kod%C3%A1ly,_Zolt%C3%A1n)",
+   "https://www.deezer.com/album/681170721",
+   "https://www.deezer.com/album/328973"
+  ]
+ },
+ "529": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "crossListed": true,
+  "levelGuess": 8,
+  "levelBasis": "harmonics, double stops, rhythmic complexity",
+  "confidence": "high",
+  "sources": [
+   "https://imslp.org/wiki/Sonata_for_Violin_and_Cello,_M.73_(Ravel,_Maurice)",
+   "https://www.deezer.com/album/314309",
+   "https://www.deezer.com/album/1125187"
+  ]
+ },
  "585": {
   "slice": "c01_vivaldi-lanzetti",
   "crossListed": true,
@@ -43,6 +67,16 @@
    "https://imslp.org/wiki/8_Pieces,_Op.39_(Glière,_Reinhold)",
    "https://www.deezer.com/album/579302561",
    "https://www.deezer.com/album/584451232"
+  ]
+ },
+ "2461": {
+  "slice": "c20_tovey-vierne-elgar",
+  "crossListed": true,
+  "levelGuess": 3,
+  "levelBasis": "easy duo, simple lines",
+  "confidence": "medium",
+  "sources": [
+   "https://imslp.org/wiki/Aubade_for_Violin_and_Cello,_Op.133_(Godard,_Benjamin)"
   ]
  },
  "2627": {
@@ -159,6 +193,62 @@
    "https://imslp.org/wiki/Concerto_for_Violin_and_Cello_in_F_major,_RV_544_(Vivaldi,_Antonio)",
    "https://www.deezer.com/album/73988",
    "https://www.deezer.com/album/338923"
+  ]
+ },
+ "3135": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "crossListed": true,
+  "levelGuess": 8,
+  "levelBasis": "lyrical duet, high register, double stops",
+  "confidence": "high",
+  "sources": [
+   "https://imslp.org/wiki/Po%C3%A8me_nocturne,_Op.29_(Ysa%C3%BFe,_Eug%C3%A8ne)",
+   "https://www.deezer.com/album/663068321"
+  ]
+ },
+ "4542": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "crossListed": true,
+  "levelGuess": 6,
+  "levelBasis": "fast passagework, rhythmic precision",
+  "confidence": "high",
+  "sources": [
+   "https://imslp.org/wiki/Sonatine_for_Violin_and_Cello,_H.80_(Honegger,_Arthur)",
+   "https://www.deezer.com/album/538489632"
+  ]
+ },
+ "4647": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "crossListed": true,
+  "levelGuess": 6,
+  "levelBasis": "rhythmic complexity, fast passagework",
+  "confidence": "high",
+  "sources": [
+   "https://imslp.org/wiki/Duo_for_Violin_and_Cello,_H.157_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/684880",
+   "https://www.deezer.com/album/78668372"
+  ]
+ },
+ "4648": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "crossListed": true,
+  "levelGuess": 6,
+  "levelBasis": "rhythmic, moderate-high register",
+  "confidence": "high",
+  "sources": [
+   "https://imslp.org/wiki/Duo_for_Violin_and_Cello,_H.371_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/617966541",
+   "https://www.deezer.com/album/316628897"
+  ]
+ },
+ "4968": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "crossListed": true,
+  "levelGuess": 6,
+  "levelBasis": "rhythmic, moderate range",
+  "confidence": "medium",
+  "sources": [
+   "https://imslp.org/wiki/2_Ch%C3%B4ros_bis,_W227_(Villa-Lobos,_Heitor)"
   ]
  },
  "101391": {
@@ -803,11 +893,19 @@
   ]
  },
  "200036": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b209",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 2,
+  "levelBasis": "first to fourth position, simple rhythms",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (Paul Bazelaire: Complete Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_fran%C3%A7aise,_Op.114_(Bazelaire,_Paul)",
+   "https://www.deezer.com/album/79164162"
+  ]
  },
  "200037": {
   "slice": "c06_boccherini-beethoven-graziani",
@@ -1061,25 +1159,52 @@
   "sources": []
  },
  "200053": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b111",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 8,
+  "levelBasis": "wide range, double stops, sustained intensity",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Edgar Moreau (Transmission); Mstislav Rostropovich (Schumann/Bloch)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Schelomo,_B.39_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/268337412",
+   "https://www.deezer.com/album/15732294"
+  ]
  },
  "200054": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b022",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 6,
+  "levelBasis": "double stops, shifting, modal writing",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Emmanuelle Bertrand, Bloch: Cello Suites & Meditations"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_No.1_for_Solo_Cello,_B.93_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/274440982",
+   "https://www.deezer.com/album/46599702"
+  ]
  },
  "200055": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b210",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 4,
+  "levelBasis": "expressive lines, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Raphael Wallfisch, Nimbus (2017); Michal Kanka"
+  },
+  "sources": [
+   "https://imslp.org/wiki/From_Jewish_Life,_B.54_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/15545696",
+   "https://www.deezer.com/album/303314827"
+  ]
  },
  "200056": {
   "slice": "c06_boccherini-beethoven-graziani",
@@ -1569,11 +1694,22 @@
   ]
  },
  "200089": {
-  "slice": "benchmarks",
+  "slice": "c21_boellmann-cossmann-lindner",
   "benchmark": "b059",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 6,
+  "levelBasis": "sustained high writing, big piano part",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "first edition 1897 (IMSLP)",
+   "recorded": "Mats Lidström & Bengt Forsberg, Hyperion (1996); Michal Kaňka, Praga; Marina Tarasova, Brilliant Classics 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.40_(Boëllmann,_Léon)",
+   "https://music.apple.com/album/1708526469",
+   "https://music.apple.com/album/1689589826"
+  ]
  },
  "200090": {
   "slice": "c03_boismortier-cervetto-fesch",
@@ -2275,25 +2411,53 @@
   ]
  },
  "200131": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b156",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 4,
+  "levelBasis": "light spiccato, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014); David Apter; Steven Doane"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Scherzetto,_H.19_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802",
+   "https://www.deezer.com/album/681317971"
+  ]
  },
  "200132": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b058",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 7,
+  "levelBasis": "high register, wide shifts, double stops",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014); Christian Ihle Hadland"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_H.125_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802",
+   "https://www.deezer.com/album/496748071"
+  ]
  },
  "200133": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b208",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 3,
+  "levelBasis": "lyrical, modest range",
+  "confidence": "high",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014); Steven Doane; Christian Ihle Hadland"
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Short_Pieces_for_Violin_and_Piano,_H.104_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802",
+   "https://www.deezer.com/album/587532242"
+  ]
  },
  "200134": {
   "slice": "benchmarks",
@@ -2479,18 +2643,36 @@
   ]
  },
  "200148": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b147",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 6,
+  "levelBasis": "harmonics, double stops, fast passagework",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Marco Scano, ensayo (2013); Etxepare/Mosca, AYVA (2010)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Requiebros_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/579340191",
+   "https://www.deezer.com/album/665436"
+  ]
  },
  "200149": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b010",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 8,
+  "levelBasis": "double stops, harmonics, thumb position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Antonio Meneses (Cassadó: Cello Suite); Spanoghe, Etcetera"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_for_Cello_Solo_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/12162838",
+   "https://www.deezer.com/album/479959965"
+  ]
  },
  "200150": {
   "slice": "c04_masse-canavas-vandini",
@@ -3076,11 +3258,21 @@
   "sources": []
  },
  "200186": {
-  "slice": "benchmarks",
+  "slice": "c21_boellmann-cossmann-lindner",
   "benchmark": "b224",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 3,
+  "levelBasis": "slow lyrical melody, modest range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists a cello and piano arrangement (Skalmer; also an arrangement by Banks)",
+   "recorded": "Schrello Classic, 'Orientale No.9, Op. 50 from Kaleidoscope (Arr. cello & piano)' (Deezer 491168925)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Kaleidoscope,_Op.50_(Cui,_César)",
+   "https://www.deezer.com/album/491168925"
+  ]
  },
  "200187": {
   "slice": "c05_gabrielli-jacchini-porpora",
@@ -3649,11 +3841,20 @@
   ]
  },
  "200222": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b046",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 6,
+  "levelBasis": "harmonics, pizzicato, rapid shifts, rhythmic flexibility",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Lynn Harrell (Debussy: Violin Sonata; Cello Sonata/Ravel); Jules Eskin"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_CD_144_(Debussy,_Claude)",
+   "https://www.deezer.com/album/6520641",
+   "https://www.deezer.com/album/6404938"
+  ]
  },
  "200223": {
   "slice": "c17_martucci-strauss-grutzmacher",
@@ -4400,18 +4601,38 @@
   "sources": []
  },
  "200273": {
-  "slice": "benchmarks",
+  "slice": "c20_tovey-vierne-elgar",
   "benchmark": "b098",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 8,
+  "levelBasis": "benchmark; sustained expressive solo part",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Novello, 1919",
+   "recorded": "Jacqueline du Pré, Barbirolli (EMI); Gautier Capuçon, Pappano",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.85_(Elgar,_Edward)",
+   "https://itunes.apple.com/search?term=Elgar+Sospiri+cello&media=music&entity=song"
+  ]
  },
  "200274": {
-  "slice": "benchmarks",
+  "slice": "c20_tovey-vierne-elgar",
   "benchmark": "b157",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 3,
+  "levelBasis": "simple lyrical line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Schott, 1889",
+   "recorded": "Yo-Yo Ma and Kathryn Stott (Songs from the Arc of Life); Pablo Ferrández and Julien Quentin",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Salut_d'amour,_Op.12_(Elgar,_Edward)",
+   "https://itunes.apple.com/search?term=Elgar+Chanson+de+matin+cello&media=music&entity=song"
+  ]
  },
  "200275": {
   "slice": "benchmarks",
@@ -5665,46 +5886,105 @@
   ]
  },
  "200355": {
-  "slice": "benchmarks",
+  "slice": "c18_goltermann-fitzenhagen-goens",
   "benchmark": "b151",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 6,
+  "levelBasis": "quick spiccato and string crossing, high positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hamelle, Paris, 1895",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181); Anders Gron; Thomas Beckmann",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pieces_for_Cello_and_Piano,_Op.12_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
  },
  "200356": {
-  "slice": "benchmarks",
+  "slice": "c18_goltermann-fitzenhagen-goens",
   "benchmark": "b122",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 5,
+  "levelBasis": "long first movement with thumb position and fast passagework",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "19th-c. editions (Hofmeister-listed)",
+   "recorded": "Jamal Aliyev, CapriccioNR, 2023 (Deezer 579360851)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.1,_Op.14_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/579360851"
+  ]
  },
  "200357": {
-  "slice": "benchmarks",
+  "slice": "c18_goltermann-fitzenhagen-goens",
   "benchmark": "b121",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 4,
+  "levelBasis": "student concerto with some thumb position and shifts",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "PLAY IT study CD, Famiro Records, 2008 (Deezer 6095957)",
+   "performed": "ABRSM Cello Exam Pieces 2010-2015 Grade 7 (Andantino; Apple Music)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.4,_Op.65_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/6095957"
+  ]
  },
  "200358": {
-  "slice": "benchmarks",
+  "slice": "c18_goltermann-fitzenhagen-goens",
   "benchmark": "b160",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 5,
+  "levelBasis": "rapid figuration and string crossing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Susanne Basler and Karl-Andreas Kolly, 'Cello - Cello' (Apple Music, composer search Goltermann)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Morceaux_caractéristiques,_Op.54_(Goltermann,_Georg)"
+  ]
  },
  "200359": {
-  "slice": "benchmarks",
+  "slice": "c18_goltermann-fitzenhagen-goens",
   "benchmark": "b207",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 2,
+  "levelBasis": "cantabile line in first to fourth position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Morceaux_caractéristiques,_Op.43_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
  },
  "200360": {
-  "slice": "benchmarks",
+  "slice": "c21_boellmann-cossmann-lindner",
   "benchmark": "b146",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 5,
+  "levelBasis": "broad cantabile, high register, expressive vibrato",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists the cello and piano arrangement by Cassadó",
+   "recorded": "Harro Ruijsenaars & Erik Risberg, Intim Musik 2010 ('Moods for Cello and Piano', Intermezzo from Goyescas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Goyescas_(opera)_(Granados,_Enrique)",
+   "https://music.apple.com/album/402854749"
+  ]
  },
  "200361": {
   "slice": "c06_boccherini-beethoven-graziani",
@@ -6210,18 +6490,36 @@
   ]
  },
  "200394": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b011",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 8,
+  "levelBasis": "double stops, rapid shifts, rhythmic drive",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "David Geringas; Min-Ji Kim (Deezer 10582077, 208586562)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.25_No.3_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/10582077",
+   "https://www.deezer.com/album/208586562"
+  ]
  },
  "200395": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b060",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 7,
+  "levelBasis": "intense writing, high register, rhythmic complexity",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Frederick Steiner; Ensemble Villa Musica, Complete Sonatas Vol. 7"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.11_No.3_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/408133357",
+   "https://www.deezer.com/album/157295562"
+  ]
  },
  "200396": {
   "slice": "c11_pleyel-hummel-bach",
@@ -6858,26 +7156,37 @@
    "https://www.deezer.com/album/1265668"
   ]
  },
- "200436": {
-  "slice": "benchmarks",
-  "benchmark": "b163",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
- },
  "200437": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b007",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 10,
+  "levelBasis": "scordatura, thumb position, virtuoso double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Truls Mørk (Deezer 935812421); Natalie Clein; Antonio Meneses"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_for_Solo_Cello,_Op.8_(Kod%C3%A1ly,_Zolt%C3%A1n)",
+   "https://www.deezer.com/album/935812421",
+   "https://www.deezer.com/album/496748191"
+  ]
  },
  "200438": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b053",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 7,
+  "levelBasis": "thumb position, wide shifts, long lines",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Miklós Perényi, Hungaroton (2014); Lionel Handy"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.4_(Kod%C3%A1ly,_Zolt%C3%A1n)",
+   "https://www.deezer.com/album/579320001",
+   "https://www.deezer.com/album/1153318"
+  ]
  },
  "200439": {
   "slice": "c09_bruni-lolli-kraft",
@@ -7904,26 +8213,36 @@
    "https://api.deezer.com/album/41136431"
   ]
  },
- "200506": {
-  "slice": "benchmarks",
-  "benchmark": "b176",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
- },
  "200507": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b054",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 7,
+  "levelBasis": "rhythmic drive, high register, fast passagework",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Paul Watkins, Chandos; Stefan Popov"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_H.286_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/618068811",
+   "https://www.deezer.com/album/448183325"
+  ]
  },
  "200508": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b080",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 8,
+  "levelBasis": "virtuoso double stops, harmonics, fast passagework",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Paul Watkins, Chandos"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Variations_on_a_Theme_of_Rossini,_H.290_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/618068811"
+  ]
  },
  "200509": {
   "slice": "c17_martucci-strauss-grutzmacher",
@@ -10792,25 +11111,53 @@
   ]
  },
  "200692": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b055",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 6,
+  "levelBasis": "fast passagework, wide range, rhythmic",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Daniel Müller-Schott; Edgar Moreau (Franck, Poulenc & Strohl: Cello Sonatas)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_FP_143_(Poulenc,_Francis)",
+   "https://www.deezer.com/album/381925",
+   "https://www.deezer.com/album/53568232"
+  ]
  },
  "200693": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b103",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 10,
+  "levelBasis": "extreme virtuosity, cadenzas, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Rostropovich (Deezer 15731890); Truls Mørk"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sinfonia_concertante,_Op.125_(Prokofiev,_Sergey)",
+   "https://www.deezer.com/album/15731890",
+   "https://www.deezer.com/album/803608351"
+  ]
  },
  "200694": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b050",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 7,
+  "levelBasis": "lyrical high lines, fast passagework",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "David Geringas; Lynn Harrell; Johannes Moser"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.119_(Prokofiev,_Sergey)",
+   "https://www.deezer.com/album/9586834",
+   "https://www.deezer.com/album/14794571",
+   "https://www.deezer.com/album/544797392"
+  ]
  },
  "200695": {
   "slice": "c17_martucci-strauss-grutzmacher",
@@ -10970,13 +11317,6 @@
    "https://imslp.org/wiki/Cello_Sonata,_Op.183_(Raff,_Joachim)",
    "https://api.deezer.com/album/280979881"
   ]
- },
- "200705": {
-  "slice": "benchmarks",
-  "benchmark": "b164",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
  },
  "200706": {
   "slice": "c14_saint-saens-davydov-klengel",
@@ -13456,11 +13796,22 @@
   ]
  },
  "200867": {
-  "slice": "benchmarks",
+  "slice": "c21_boellmann-cossmann-lindner",
   "benchmark": "b159",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 2,
+  "levelBasis": "easy first-position style, simple bowing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Schott ED 21998 (12 Morceaux faciles, Op. 4, Vol. 3)",
+   "recorded": "",
+   "performed": "Grade 4 listing in 'Best of Cello Classics'"
+  },
+  "sources": [
+   "https://www.stretta-music.net/trowell-arioso-nr-724611.html",
+   "https://www.musicnotes.com/sheetmusic/mtd.asp?ppn=MN0161016",
+   "https://www.youronlinepianist.co.uk/index.php?route=yop/track&id=16627"
+  ]
  },
  "200868": {
   "slice": "benchmarks",
@@ -13616,11 +13967,21 @@
   ]
  },
  "200878": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b215",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 3,
+  "levelBasis": "lyrical lines, upper positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "relatedViolinId": 1330,
+  "floor": {
+   "recorded": "David Apter (Enescu / Villa-Lobos: O Canto); Bernd Brackman, Intermusic"
+  },
+  "sources": [
+   "https://imslp.org/wiki/O_canto_do_cisne_negro,_W122,_123_(Villa-Lobos,_Heitor)",
+   "https://www.deezer.com/album/579043431",
+   "https://www.deezer.com/album/13992440"
+  ]
  },
  "200879": {
   "slice": "c01_vivaldi-lanzetti",
@@ -14275,11 +14636,20 @@
   "sources": []
  },
  "200921": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b083",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 7,
+  "levelBasis": "extreme dynamics, harmonics, sul ponticello",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Torleif Thedéen; William Conway (Rachmaninoff, Lutosławski & Webern)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Kleine_St%C3%BCcke,_Op.11_(Webern,_Anton)",
+   "https://www.deezer.com/album/538433042",
+   "https://www.deezer.com/album/175761822"
+  ]
  },
  "200922": {
   "slice": "benchmarks",
@@ -14356,10 +14726,3052 @@
   "sources": []
  },
  "200928": {
-  "slice": "benchmarks",
+  "slice": "c22_hindemith-cassado-martinu",
   "benchmark": "b016",
-  "confidence": "benchmark",
-  "duoPartner": null,
-  "sources": []
+  "levelGuess": 8,
+  "levelBasis": "double stops, harmonics, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Simon Tetzlaff; Samuel Magill (The Genius of Ysaÿe); Ole-Eirik Ree"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_for_Solo_Cello,_Op.28_(Ysa%C3%BFe,_Eug%C3%A8ne)",
+   "https://www.deezer.com/album/870503842",
+   "https://www.deezer.com/album/587411012"
+  ]
+ },
+ "200929": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "concerto with cadenza-like writing, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP first edition 1900",
+   "recorded": "Alban Gerhardt, BBC Scottish SO, Hyperion (2005); Antonio Meneses, Pan Classics; David Pia, Farao",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.20_(Albert,_Eugen_d')",
+   "https://music.apple.com/album/1708524198",
+   "https://music.apple.com/album/982346426"
+  ]
+ },
+ "200930": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 3,
+  "levelBasis": "light salon style, moderate positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Jurgenson 1887 (IMSLP first edition)",
+   "recorded": "Dmitrii Khrychev & Olga Solovieva, Naxos 2019; Cheng² Duo, audite 2019",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Pieces,_Op.12_(Arensky,_Anton)",
+   "https://music.apple.com/album/1463451982",
+   "https://music.apple.com/album/1455087266"
+  ]
+ },
+ "200931": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 4,
+  "levelBasis": "salon pieces, moderate technique",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Jurgenson 1902 (IMSLP first edition)",
+   "recorded": "Dmitrii Khrychev & Olga Solovieva, Naxos 2019",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Morceaux,_Op.56_(Arensky,_Anton)",
+   "https://music.apple.com/album/1463451982"
+  ]
+ },
+ "200932": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 5,
+  "levelBasis": "sustained lyrical solo",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Breitkopf & Härtel, c. 1902",
+   "recorded": "Andrew Fuller and Michael Dussek, Dutton Epoch (piano version)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Elegiac_Poem_(Bantock,_Granville)",
+   "https://www.deezer.com/album/353542227"
+  ]
+ },
+ "200933": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 5,
+  "levelBasis": "lyrical Hebrew melody, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Andrew Fuller and Lucy Wakeford, Dutton; Ophélie Gaillard and Sandrine Chatron; Paul Watkins and Huw Watkins",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Hamabdil_(Bantock,_Granville)",
+   "https://www.deezer.com/album/353542227"
+  ]
+ },
+ "200934": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 5,
+  "levelBasis": "Scottish bagpipe-style ornamentation, expressive",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "c. 1918 (IMSLP)",
+   "recorded": "Andrew Fuller and Lucy Wakeford, Dutton Epoch",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pibroch_(Bantock,_Granville)",
+   "https://www.deezer.com/album/353542227"
+  ]
+ },
+ "200935": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "extended rhapsodic solo, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1908 (piano), 1909 (orchestra)",
+   "recorded": "Julian Lloyd Webber, Hyperion (Bantock: Sappho and Sapphic Poem)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sapphic_Poem_(Bantock,_Granville)",
+   "https://www.deezer.com/album/467099285"
+  ]
+ },
+ "200936": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "four-movement late sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1941 (IMSLP)",
+   "recorded": "Andrew Fuller and Michael Dussek, Dutton Epoch (Bantock: Cello Sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Bantock,_Granville)",
+   "https://www.deezer.com/album/353542227"
+  ]
+ },
+ "200937": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "three-movement late sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Andrew Fuller and Michael Dussek, Dutton Epoch (Bantock: Cello Sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/353542227"
+  ]
+ },
+ "200938": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "four movements incl. perpetual-motion finale",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1924 (IMSLP)",
+   "recorded": "Andrew Fuller, Dutton Epoch",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_in_G_minor_for_Cello_Solo_(Bantock,_Granville)",
+   "https://www.deezer.com/album/353542227"
+  ]
+ },
+ "200939": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "moderate positions, varied bowing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (Paul Bazelaire: Complete Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/79164162"
+  ]
+ },
+ "200940": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "moderate positions, varied bowing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (Paul Bazelaire: Complete Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/79164162"
+  ]
+ },
+ "200941": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "moderate positions, lyrical",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (2016)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Pi%C3%A8ces,_Op.109_(Bazelaire,_Paul)",
+   "https://www.deezer.com/album/79164162"
+  ]
+ },
+ "200942": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "moderate positions, varied bowing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (Paul Bazelaire: Complete Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/79164162"
+  ]
+ },
+ "200943": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "moderate positions, varied bowing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (Paul Bazelaire: Complete Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/79164162"
+  ]
+ },
+ "200944": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "moderate positions, varied bowing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (Paul Bazelaire: Complete Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/79164162"
+  ]
+ },
+ "200945": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "moderate positions, varied bowing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Daniel Blumenthal/Morten Zeuthen, Simax (Paul Bazelaire: Complete Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/79164162"
+  ]
+ },
+ "200946": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 5,
+  "levelBasis": "salon pieces for a virtuoso cellist",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP: 1894 print",
+   "recorded": "Adrian Bradbury & Andrew West, SOMM Recordings 2024 (Nos. 5-6 only)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Liebesleben,_Op.7_(Becker,_Hugo)",
+   "https://music.apple.com/album/1743371356"
+  ]
+ },
+ "200947": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "dance rhythms, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Zara Nelsova; Raphael Wallfisch, Nimbus (2017); Michal Kanka"
+  },
+  "sources": [
+   "https://imslp.org/wiki/From_Jewish_Life,_B.54_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/587400372",
+   "https://www.deezer.com/album/15545696"
+  ]
+ },
+ "200948": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "upper positions, expressive vibrato",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Raphael Wallfisch, Nimbus (2017); Emmanuelle Bertrand"
+  },
+  "sources": [
+   "https://imslp.org/wiki/M%C3%A9ditation_h%C3%A9bra%C3%AFque,_B.55_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/15545696",
+   "https://www.deezer.com/album/46599702"
+  ]
+ },
+ "200949": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "double stops, expressive upper register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Raphael Wallfisch, Nimbus (2017); Michal Kanka; Edgar Moreau"
+  },
+  "sources": [
+   "https://imslp.org/wiki/From_Jewish_Life,_B.54_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/15545696",
+   "https://www.deezer.com/album/303314827"
+  ]
+ },
+ "200950": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "romantic writing, high register",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Raphael Wallfisch, Nimbus (Music for Cello & Piano, 2017)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_B.8_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/15545696"
+  ]
+ },
+ "200951": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "double stops, thumb position, rhythmic complexity",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Natalie Clein, Bloch/Ligeti/Dallapiccola (Deezer 496744131)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_No.2_for_Solo_Cello,_B.94_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/496744131",
+   "https://www.deezer.com/album/274440982"
+  ]
+ },
+ "200952": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "double stops, thumb position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Emmanuelle Bertrand, Bloch: Cello Suites & Meditations"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_No.3_for_Solo_Cello,_B.97_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/274440982",
+   "https://www.deezer.com/album/46599702"
+  ]
+ },
+ "200953": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "high register, double stops, expressive range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Zara Nelsova (Decca Recordings 1950-1956; Lalo/Barber/Bloch)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Voice_in_the_Wilderness,_B.70_(Bloch,_Ernest)",
+   "https://www.deezer.com/album/6584766",
+   "https://www.deezer.com/album/368248607"
+  ]
+ },
+ "200954": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 4,
+  "levelBasis": "singing line, moderate positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP: 1896 print",
+   "recorded": "Mats Lidström & Bengt Forsberg, Hyperion (1996); Harro Ruijsenaars, Intim Musik (2010, Valse lente)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Pièces,_Op.31_(Boëllmann,_Léon)",
+   "https://music.apple.com/album/1708526469",
+   "https://music.apple.com/album/402854749"
+  ]
+ },
+ "200955": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "virtuoso passagework and high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP: cello and orchestra, piano reduction",
+   "recorded": "Paul Tortelier, Warner Classics (EMI), 1979 reissue",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Variations_symphoniques,_Op.23_(Boëllmann,_Léon)",
+   "https://www.deezer.com/album/174942022"
+  ]
+ },
+ "200956": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "relatedViolinId": 767,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014); Gerald Peregrine (Bridge: Berceuse)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Berceuse,_H.8d_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802",
+   "https://www.deezer.com/album/583668182"
+  ]
+ },
+ "200957": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 2,
+  "levelBasis": "first to third position, simple bowing",
+  "confidence": "high",
+  "duoPartner": false,
+  "relatedViolinId": 769,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014); Liubov Ulybysheva"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cradle_Song,_H.96_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802",
+   "https://www.deezer.com/album/145753432"
+  ]
+ },
+ "200958": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "sustained lines, positions up to fifth",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Elegy,_H.47_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802",
+   "https://www.deezer.com/album/711866"
+  ]
+ },
+ "200959": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, modest range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Short_Pieces_for_Violin_and_Piano,_H.104_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802"
+  ]
+ },
+ "200960": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014); David Apter; Steven Doane"
+  },
+  "sources": [
+   "https://imslp.org/wiki/M%C3%A9lodie,_H.99_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802",
+   "https://www.deezer.com/album/681317971"
+  ]
+ },
+ "200961": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "sustained lines, upper positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Morning_Song,_H.133_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802"
+  ]
+ },
+ "200962": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "long lines, high register, double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Steven Isserlis (Britten: Cello Symphony . Bridge: Oration); Raphael Wallfisch"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Oration,_H.180_(Bridge,_Frank)",
+   "https://www.deezer.com/album/311104",
+   "https://www.deezer.com/album/12868704"
+  ]
+ },
+ "200963": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "relatedViolinId": 773,
+  "floor": {
+   "recorded": "Penelope Lynex/Alexander Wells, SOMM (Frank Bridge: The Complete Music for Cello & Piano, 2014)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Serenade,_H.23_(Bridge,_Frank)",
+   "https://www.deezer.com/album/584438802"
+  ]
+ },
+ "200964": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "upper positions, singing line",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "János Starker (A Cello Recital); Marco Scano, ensayo (2013)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Allegretto_Grazioso_in_the_Style_of_Schubert_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/608404832",
+   "https://www.deezer.com/album/579340191"
+  ]
+ },
+ "200965": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "thumb position, double stops, Spanish idiom",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Gaspar Cassadó (Milestones of a Cello Legend Vol. 1; Deezer 583988912)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_D_minor_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/583988912"
+  ]
+ },
+ "200966": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "harmonics, pizzicato, fast passagework",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Maria Kliegel (Classical Witchcraft); Viviane Spanoghe, Etcetera (2023)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Dance_of_the_Green_Devil_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/959422671",
+   "https://www.deezer.com/album/479959965"
+  ]
+ },
+ "200967": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "light bowing, upper register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Etxepare/Mosca, AYVA (2010); Spanoghe, Etcetera (2023)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_Pendule,_la_Fileuse_et_le_Galant_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/665436",
+   "https://www.deezer.com/album/479959965"
+  ]
+ },
+ "200968": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "expressive upper register, double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Dmitry Yablonsky, Naxos (Catalan Cello Works); Etxepare/Mosca, AYVA"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Lamento_de_Boabdil_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/580101151",
+   "https://www.deezer.com/album/665436"
+  ]
+ },
+ "200969": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "moderate technique, rhythmic writing",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Iñaki Etxepare/Ludovica Mosca, AYVA (2010)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Partita_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/665436"
+  ]
+ },
+ "200970": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "sustained lines, positions up to fifth",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Marco Scano, ensayo (2013)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pastorale_in_the_Style_of_Couperin_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/579340191"
+  ]
+ },
+ "200971": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "upper positions, light bowing",
+  "confidence": "high",
+  "duoPartner": false,
+  "relatedViolinId": 789,
+  "floor": {
+   "recorded": "Etxepare/Mosca, AYVA (2010); Scano, ensayo (2013)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Serenade_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/665436",
+   "https://www.deezer.com/album/579340191"
+  ]
+ },
+ "200972": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "thumb position, harmonics, flamenco rhythms",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Iñaki Etxepare/Ludovica Mosca, AYVA (2010); Viviane Spanoghe, Etcetera (2023)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/665436",
+   "https://www.deezer.com/album/479959965"
+  ]
+ },
+ "200973": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "thumb position, double stops, variations",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Marco Scano, ensayo (2013); Andre De Groote; Spanoghe, Etcetera"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_nello_stile_antico_spagnuolo_(Cassad%C3%B3,_Gaspar)",
+   "https://www.deezer.com/album/579340191",
+   "https://www.deezer.com/album/479959965"
+  ]
+ },
+ "200974": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 5,
+  "levelBasis": "agile bowing in Scherzando, singing Cantabile",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP: 1886 print, cello and piano reduction",
+   "recorded": "Steven Isserlis, Gardiner, Orchestre Révolutionnaire et Romantique, Hyperion",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Morceaux,_Op.36_(Cui,_César)",
+   "https://music.apple.com/album/1668460769"
+  ]
+ },
+ "200975": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "expressive upper register, light spiccato",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Markus Becker (Rostropovich Encores); Cristina Ariagno (Complete Chamber Music)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Nocturne_et_Scherzo,_CD_39_(Debussy,_Claude)",
+   "https://www.deezer.com/album/496746021",
+   "https://www.deezer.com/album/299431432"
+  ]
+ },
+ "200976": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "Novello, 1899 (violin and piano)",
+   "recorded": "Natalie Clein, Royal Liverpool Philharmonic (Elgar: Cello Concerto); Julian Lloyd Webber, Royal Philharmonic (Cello Moods)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Chanson_de_nuit_and_chanson_de_matin,_Op.15_(Elgar,_Edward)",
+   "https://itunes.apple.com/search?term=Elgar+Chanson+de+matin+cello&media=music&entity=song"
+  ]
+ },
+ "200977": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "thumb position, wide shifts, long movements",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Valentin Radutiu, haenssler (Enescu: Complete Works for Cello & Piano, 2013); David Apter"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.26_No.1_(Enescu,_George)",
+   "https://www.deezer.com/album/583639802",
+   "https://www.deezer.com/album/579043431"
+  ]
+ },
+ "200978": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "thumb position, quarter-tones, wide shifts",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Valentin Radutiu, haenssler (2013)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.26_No.2_(Enescu,_George)",
+   "https://www.deezer.com/album/583639802"
+  ]
+ },
+ "200979": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 9,
+  "levelBasis": "high register, long solos, virtuosic passagework",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Alban Gerhardt, Hyperion (Dohnányi, Enescu & Albert); Bion Tsang"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Symphonie_concertante,_Op.8_(Enescu,_George)",
+   "https://www.deezer.com/album/496746001",
+   "https://www.deezer.com/album/98631042"
+  ]
+ },
+ "200980": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "sustained melody in middle register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jens Peter Maintz and Paul Rivinius, Oehms OC702 (Deezer 681179951)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Ave_Maria,_Op.41_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/681179951"
+  ]
+ },
+ "200981": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 7,
+  "levelBasis": "extended rhapsodic solo with virtuoso episodes",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Alban Gerhardt, DSO Berlin, Hyperion, 2023 (Deezer 496747601)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/496747601",
+   "https://en.wikipedia.org/wiki/Wilhelm_Fitzenhagen"
+  ]
+ },
+ "200982": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 7,
+  "levelBasis": "romantic concerto with thumb position and double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Alban Gerhardt, DSO Berlin, Hyperion, 2023 (Deezer 496747601)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.1,_Op.2_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/496747601"
+  ]
+ },
+ "200983": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 8,
+  "levelBasis": "virtuoso passagework, high thumb position, long finale",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Jens Peter Maintz, Oehms OC702; Alban Gerhardt, Hyperion 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.2,_Op.4_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/681179951",
+   "https://www.deezer.com/album/496747601"
+  ]
+ },
+ "200984": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "cantabile line with shifts into thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hofmeister-listed, 1879",
+   "recorded": "Jens Peter Maintz, Oehms OC702 (Deezer 681179951)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Elegie,_Op.21_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/681179951"
+  ]
+ },
+ "200985": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 7,
+  "levelBasis": "operatic fantasy with virtuoso display",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "Senff, 1883 (IMSLP works list)",
+   "recorded": "Jens Peter Maintz and Paul Rivinius, Oehms OC702 (Deezer 681179951)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/681179951",
+   "https://imslp.org/wiki/List_of_works_by_Wilhelm_Fitzenhagen"
+  ]
+ },
+ "200986": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 5,
+  "levelBasis": "bright dance with thumb position and double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1884 first edition",
+   "recorded": "Jens Peter Maintz, Oehms OC702 (Deezer 681179951)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Gavotte_No.2,_Op.42_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/681179951"
+  ]
+ },
+ "200987": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 5,
+  "levelBasis": "lyrical and agile; high positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Jens Peter Maintz, Oehms OC702 (Deezer 681179951)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Impromptu_No.2,_Op.43_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/681179951"
+  ]
+ },
+ "200988": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 6,
+  "levelBasis": "continuous fast figuration in D major",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Jens Peter Maintz, Arte Nova (Deezer 96375)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Perpetuum_mobile,_Op.24_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/96375"
+  ]
+ },
+ "200989": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantabile in upper register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1872 first edition",
+   "recorded": "Jens Peter Maintz, Arte Nova; Alban Gerhardt (orch.), Hyperion 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Resignation,_Op.8_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/96375",
+   "https://www.deezer.com/album/496747601"
+  ]
+ },
+ "200990": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "cantabile with double stops and thumb position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hofmeister-listed, 1883",
+   "recorded": "Jens Peter Maintz, Oehms OC702 (Deezer 681179951)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Serenade,_Op.35_(Fitzenhagen,_Wilhelm)",
+   "https://www.deezer.com/album/681179951"
+  ]
+ },
+ "200991": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "lyrical pieces with some upper-register passages",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Julian Schwarz, Delos DE3619, 2026 (Deezer 1029633252)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Pieces_for_Cello_and_Piano,_Op.1_(Foote,_Arthur)",
+   "https://www.deezer.com/album/1029633252"
+  ]
+ },
+ "200992": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "cantabile with expressive shifts",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Julian Schwarz, Delos DE3619, 2026 (Deezer 1029633252)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Aubade,_Op.77_(Foote,_Arthur)",
+   "https://www.deezer.com/album/1029633252"
+  ]
+ },
+ "200993": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 7,
+  "levelBasis": "large-scale romantic concerto, thumb position and extended passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Julian Schwarz, Delos DE3619, 2026 (Deezer 1029633252); Gerard Schwarz, Buffalo Philharmonic",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.33_(Foote,_Arthur)",
+   "https://www.deezer.com/album/1029633252"
+  ]
+ },
+ "200994": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 5,
+  "levelBasis": "fast, light passagework and string crossing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Julian Schwarz, Delos DE3619, 2026 (Deezer 1029633252)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/1029633252",
+   "https://en.wikipedia.org/wiki/Arthur_Foote"
+  ]
+ },
+ "200995": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 7,
+  "levelBasis": "full-scale Romantic sonata with demanding piano partnership",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Julian Schwarz, Delos DE3619, 2026 (Deezer 1029633252)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/1029633252",
+   "https://en.wikipedia.org/wiki/Arthur_Foote"
+  ]
+ },
+ "200996": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 6,
+  "levelBasis": "lyrical Aubade, brilliant Scherzo",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1881 (IMSLP)",
+   "recorded": "Mats Lidström and Bengt Forsberg, Hyperion (piano version)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Aubade_et_Scherzo,_Op.61_(Godard,_Benjamin)",
+   "https://www.deezer.com/album/496746541"
+  ]
+ },
+ "200997": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, simple range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "Choudens (IMSLP)",
+   "recorded": "Natasha Otero, Nutshell Records (cello and piano)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Jocelyn,_Op.100_(Godard,_Benjamin)",
+   "https://www.deezer.com/album/642798761"
+  ]
+ },
+ "200998": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "large romantic sonata, virtuoso finale",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1887 (IMSLP)",
+   "recorded": "Mats Lidström and Bengt Forsberg, Hyperion (Boëllmann and Godard: Cello Sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.104_(Godard,_Benjamin)",
+   "https://www.deezer.com/album/496746541"
+  ]
+ },
+ "200999": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantabile, extended length",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hofmeister-listed, 1886",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Adagio,_Op.2_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201000": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "cantabile with upper-register passages",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hofmeister-listed, 1904",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Berceuse,_Op.46_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201001": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "cantabile with expressive upper register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1904 first edition",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Chant_élégiaque,_Op.45_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201002": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "rustic dance with double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/741181181",
+   "https://en.wikipedia.org/wiki/Dani%C3%ABl_van_Goens"
+  ]
+ },
+ "201003": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "cantabile with upper-register passages",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Elegy,_Op.10_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201004": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "light dance, low positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Gavotte_'Irda',_Op.13_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201005": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "sustained cantabile with shifts",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Invocation,_Op.36_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201006": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "flowing barcarolle with shifts",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_Brise,_Op.19_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201007": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "rhythmic dance with double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1900 first edition",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Mazurka_No.3,_Op.31_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201008": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "rhythmic dance with double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Pieces_for_Cello_and_Piano,_Op.1_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201009": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "slow lyrical line",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Pieces_for_Cello_and_Piano,_Op.1_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201010": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "cantabile with expressive shifts",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hamelle, Paris, 1895",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pieces_for_Cello_and_Piano,_Op.12_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201011": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 5,
+  "levelBasis": "fast dance with string crossing",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Saltarello,_Op.35_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201012": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 6,
+  "levelBasis": "fast tarantella with sustained high passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/741181181",
+   "https://en.wikipedia.org/wiki/Dani%C3%ABl_van_Goens"
+  ]
+ },
+ "201013": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 5,
+  "levelBasis": "waltz with double stops and upper positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Valse_de_concert,_Op.23_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201014": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 5,
+  "levelBasis": "waltz with double stops and upper positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1904 first edition",
+   "recorded": "Doris Hochscheid, Dabringhaus und Grimm (MDG), 2025, 'Dutch Cello Sonatas, Vol. 9' (Deezer 741181181)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Valse_pittoresque,_Op.38_(Goens,_Daniel_Van)",
+   "https://www.deezer.com/album/741181181"
+  ]
+ },
+ "201015": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "short lyrical pieces, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "Johann André, collected 1896",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Nocturnes_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201016": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 2,
+  "levelBasis": "short songs in first to third position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1880 first edition",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Romances_sans_paroles,_Op.90_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201017": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 2,
+  "levelBasis": "short songs in low positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201018": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "lyrical and agile passages through the middle registers",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jamal Aliyev, CapriccioNR, 2023 (Deezer 579360851)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/579360851"
+  ]
+ },
+ "201019": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "lyrical line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1884 first edition",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Morceaux_de_Salon,_Op.102_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201020": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "lyrical line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Johann André, Offenbach",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Morceaux_de_Salon,_Op.92_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201021": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 2,
+  "levelBasis": "easy lyrical line",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "Johann André, collected 1896",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Nocturnes_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201022": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "lyrical line, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "Johann André, collected 1896",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Nocturnes_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201023": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "sustained cantabile with some thumb position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Morceaux_caractéristiques,_Op.54_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201024": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "lyrical line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Schott, Mainz",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Notturno_et_saltarello,_Op.59_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201025": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "lyrical line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "1881 first edition",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Salonstücke,_Op.96_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201026": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 4,
+  "levelBasis": "expressive line in upper positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances); Jamal Aliyev, CapriccioNR, 2023 (Deezer 579360851)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/300959627",
+   "https://www.deezer.com/album/579360851"
+  ]
+ },
+ "201027": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "lyrical line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Augener, London, 1895",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Moderne_Suite,_Op.122_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201028": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "lyrical line, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hofmeister-listed, 1879",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Morceaux_de_salon,_Op.35_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201029": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "cantabile with upper-register passages",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Hofmeister-listed",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances); Louise Akili play-along (Deezer 1070377322)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Romance,_Op.17_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201030": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "singing line, simple rhythms",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Johann André, Offenbach",
+   "recorded": "Katherine Decker (cello and piano), MSR Classics, 2022 (Georg Goltermann: Nocturnes and Romances)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Morceaux_de_Salon,_Op.92_(Goltermann,_Georg)",
+   "https://www.deezer.com/album/300959627"
+  ]
+ },
+ "201031": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 4,
+  "levelBasis": "extended cantabile line, positions to fourth",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Editio Musica Budapest (cello part ed. Casals; also ed. Pejtsik)",
+   "recorded": "Dmitry Yablonsky & Laia Martín, Naxos 8.579097 (Catalan Cello Works)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Madrigal_for_Cello_and_Piano_(Granados,_Enrique)",
+   "https://www.prestomusic.com/classical/products/9542458--casablancas-casals-others-catalan-cello-works",
+   "https://www.naxos.com/CatalogueDetail/?id=8.579097"
+  ]
+ },
+ "201032": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "moderate range, lyrical, few extreme demands",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Czech Philharmonic, Ančerl Gold Edition 30 (Supraphon)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/673779341"
+  ]
+ },
+ "201033": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "romantic writing, sustained high passages",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "David Geringas, Hindemith: Complete Cello Concertos (Deezer 578814441)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_E-flat_major,_Op.3_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/578814441"
+  ]
+ },
+ "201034": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 2,
+  "levelBasis": "first to fourth position, simple rhythms",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Niall Brown, Doron (2018); Julius Berger, wergo (2011)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Leichte_St%C3%BCcke_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/56026102",
+   "https://www.deezer.com/album/61542922"
+  ]
+ },
+ "201035": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "virtuosic cello solo, rhythmic drive",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Claudio Abbado, Hindemith: Kammermusik 1-7 (Warner, 2007)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Kammermusik_No.3,_Op.36_No.2_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/324778"
+  ]
+ },
+ "201036": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "modest technique, mostly lower positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Niall Brown, Doron (2018); Julius Berger, wergo (2011)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/56026102",
+   "https://www.deezer.com/album/61542922"
+  ]
+ },
+ "201037": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "sustained lyrical lines, moderate technique",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Torleif Thedéen, BIS; Julius Berger, wergo (2011)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_E_major_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/538624352",
+   "https://www.deezer.com/album/61542922"
+  ]
+ },
+ "201038": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "wide shifts, double stops, long-breathed lines",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Niall Brown, Doron (2018); Wendy Warner, Cedille; János Starker"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Pieces_for_Cello_and_Piano,_Op.8_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/56026102",
+   "https://www.deezer.com/album/579341501"
+  ]
+ },
+ "201039": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "slow sustained lines, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Torleif Thedéen, BIS (Hindemith: Cello Music); Christian Poltéra"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Trauermusik_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/538624352",
+   "https://www.deezer.com/album/531195932"
+  ]
+ },
+ "201040": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "varied bowings, some double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Niall Brown, Doron (2018); Julius Berger, wergo (2011)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/A_Frog_He_Went_A-Courting_(Hindemith,_Paul)",
+   "https://www.deezer.com/album/56026102",
+   "https://www.deezer.com/album/61542922"
+  ]
+ },
+ "201041": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "lyrical, moderate range, rhythmic",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Mstislav Rostropovich (Don Quixote/Honegger); Christian Poltéra, BIS"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_H.72_(Honegger,_Arthur)",
+   "https://www.deezer.com/album/15731934",
+   "https://www.deezer.com/album/538489632"
+  ]
+ },
+ "201042": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "fast passagework, high register",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Christian Poltéra, BIS (2007)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_H.32_(Honegger,_Arthur)",
+   "https://www.deezer.com/album/538489632"
+  ]
+ },
+ "201043": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "fast passagework, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Christian Poltéra, BIS (Honegger: Cello Sonatina, 2007)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonatine_for_Clarinet_and_Piano,_H.42_(Honegger,_Arthur)",
+   "https://www.deezer.com/album/538489632"
+  ]
+ },
+ "201044": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "lyrical lines, high register, tremolo",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Bohuslav Pavlas (Janáček, Martinů, Eben); Christopher van Kampen"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Poh%C3%A1dka_(Jan%C3%A1%C4%8Dek,_Leo%C5%A1)",
+   "https://www.deezer.com/album/7355811",
+   "https://www.deezer.com/album/6472084"
+  ]
+ },
+ "201045": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "fast passagework, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Fazıl Say (4 Cities); Wen-Sinn Yang (Janáček: Chamber Works)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Presto_for_Cello_and_Piano_(Jan%C3%A1%C4%8Dek,_Leo%C5%A1)",
+   "https://www.deezer.com/album/15384843",
+   "https://www.deezer.com/album/587654862"
+  ]
+ },
+ "201046": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 8,
+  "levelBasis": "equal soloist in a long, dense symphonic score",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP first edition",
+   "recorded": "European Fine Arts Trio, Philharmonisches Orchester Krakau, Musiques Suisses; ARS Produktion",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Episodes_Concertantes,_Op.45_(Juon,_Paul)",
+   "https://www.deezer.com/album/189380",
+   "https://www.deezer.com/album/996957631"
+  ]
+ },
+ "201047": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 4,
+  "levelBasis": "lyrical line, moderate positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP first edition",
+   "recorded": "Raphaela Gromes, Sony 2021 ('Imagination'); Tatjana Uhde, Ars 2021 ('Märchenbilder'); Gitti Pirner/Reiner Ginzel, Profil 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Märchen,_Op.8_(Juon,_Paul)",
+   "https://music.apple.com/album/1580399559",
+   "https://music.apple.com/album/1569402373",
+   "https://music.apple.com/album/1675899922"
+  ]
+ },
+ "201048": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "long solo line, high register, dramatic orchestral dialogue",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP: cello and piano reduction",
+   "recorded": "Musiques Suisses (Philharmonisches Orchester Krakau, Tomasz Bugaj); ARS Produktion (Pi-Chin Chien)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Mysterien,_Op.59_(Juon,_Paul)",
+   "https://www.deezer.com/album/189380",
+   "https://www.deezer.com/album/996957631"
+  ]
+ },
+ "201049": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "comparable to Op. 54; not seen in score",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Adrian Oetiker & Pi-Chin Chien, ARS Produktion 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://music.apple.com/album/1804356952"
+  ]
+ },
+ "201050": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "sustained lyricism, wide-ranging piano partnership",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP first edition (c. 1912)",
+   "recorded": "Adrian Oetiker & Pi-Chin Chien, ARS Produktion 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.54_(Juon,_Paul)",
+   "https://music.apple.com/album/1804356952"
+  ]
+ },
+ "201051": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "sustained high lines",
+  "confidence": "high",
+  "duoPartner": false,
+  "relatedViolinId": 1022,
+  "floor": {
+   "recorded": "Miklós Perényi, Hungaroton (Kodály: Complete Works for Cello, 2014); Jenő Jandó"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Adagio_(Kod%C3%A1ly,_Zolt%C3%A1n)",
+   "https://www.deezer.com/album/579320001",
+   "https://www.deezer.com/album/587097202"
+  ]
+ },
+ "201052": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "fast passagework, double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Miklós Perényi, Hungaroton (2014); Maria Kliegel; István Várdai"
+  },
+  "sources": [
+   "https://www.deezer.com/album/579320001",
+   "https://www.deezer.com/album/587097202"
+  ]
+ },
+ "201053": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "thumb position, double stops, rhythmic flair",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Miklós Perényi, Hungaroton (2014); Maria Kliegel"
+  },
+  "sources": [
+   "https://www.deezer.com/album/579320001",
+   "https://www.deezer.com/album/587097202"
+  ]
+ },
+ "201054": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "moderate range, lyrical",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Miklós Perényi, Hungaroton (2014); Jenő Jandó"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonatina_(Kod%C3%A1ly,_Zolt%C3%A1n)",
+   "https://www.deezer.com/album/579320001",
+   "https://www.deezer.com/album/587097202"
+  ]
+ },
+ "201055": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "four-movement sonata, wide range and stamina",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Rouart, Lerolle, 1911",
+   "recorded": "Xavier Phillips, naïve; Mats Lidström; Elena Ballario",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.20_(Magnard,_Alb%C3%A9ric)",
+   "https://www.deezer.com/album/15130187"
+  ]
+ },
+ "201056": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, modest technique",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Christian Benda (Works for Cello and Piano Vol. 1); Petr Nouzovsky"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Ariette,_H.188_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/587681202",
+   "https://www.deezer.com/album/586400342"
+  ]
+ },
+ "201057": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "fast passagework, rhythmic drive",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Bělohlávek, Chandos; Martin Rummel"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Concertino,_H.143_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/618009071",
+   "https://www.deezer.com/album/583640562"
+  ]
+ },
+ "201058": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "high register, rapid passagework, rhythmic drive",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Raphael Wallfisch, Czech PO, Bělohlávek, Chandos"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.1,_H.196_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/618009071"
+  ]
+ },
+ "201059": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "long solo lines, high register, double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Raphael Wallfisch, Czech PO, Bělohlávek, Chandos"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.2,_H.304_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/618009071"
+  ]
+ },
+ "201060": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "lyrical lines, moderate shifts",
+  "confidence": "high",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Petr Nouzovsky, ArcoDiva; Michal Kanka, Praga"
+  },
+  "sources": [
+   "https://www.deezer.com/album/586400342",
+   "https://www.deezer.com/album/364274257"
+  ]
+ },
+ "201061": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "rhythmic variety, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Raphael Wallfisch (3 Cello Sonatas & 7 Arabesques); Petr Nouzovsky, ArcoDiva"
+  },
+  "sources": [
+   "https://imslp.org/wiki/7_Arabesques,_H.201%2F201a_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/192138032",
+   "https://www.deezer.com/album/586400342"
+  ]
+ },
+ "201062": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, modest technique",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Anton Kasmeier, Petr Nouzovsky (ArcoDiva)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pastorales,_H.190_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/579405031",
+   "https://www.deezer.com/album/586400342"
+  ]
+ },
+ "201063": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "high register, rhythmic drive",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Prague Chamber Soloists (Deezer 277451062); Pilsen Philharmonic"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_da_camera,_H.283_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/277451062",
+   "https://www.deezer.com/album/156271222"
+  ]
+ },
+ "201064": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "rhythmic complexity, moderate shifts",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Paul Watkins, Chandos; Peter Evans (Deezer 496748271)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_H.277_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/618068811",
+   "https://www.deezer.com/album/496748271"
+  ]
+ },
+ "201065": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "lyrical, moderate range, rhythmic",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Peter Evans (Deezer 496748271); Bohuslav Pavlas"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.3,_H.340_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/496748271",
+   "https://www.deezer.com/album/7355811"
+  ]
+ },
+ "201066": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 2,
+  "levelBasis": "first to fourth position, simple rhythms",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Petr Nouzovsky, ArcoDiva; Michal Kanka, Praga"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_miniature,_H.192_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/586400342",
+   "https://www.deezer.com/album/364274257"
+  ]
+ },
+ "201067": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "moderate range, varied bowing",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Paul Watkins, Chandos; Michal Kanka, Praga"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Variations_sur_un_th%C3%A8me_Slovaque,_H.378_(Martin%C5%AF,_Bohuslav)",
+   "https://www.deezer.com/album/618068811",
+   "https://www.deezer.com/album/364274257"
+  ]
+ },
+ "201068": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "virtuoso cadenzas, high register, double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP print",
+   "recorded": "Sophie Rolland, BBC Philharmonic, Gilbert Varga, ASV (1993)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Fantaisie_pour_violoncelle_et_orchestre_(Massenet,_Jules)",
+   "https://music.apple.com/album/1760193092"
+  ]
+ },
+ "201069": {
+  "slice": "c18_goltermann-fitzenhagen-goens",
+  "levelGuess": 3,
+  "levelBasis": "song melody in middle register, some thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "H. Petersen, 1887-88",
+   "recorded": "Amit Peled and Eliza Ching, 'Cellobration' (Apple Music, 'arr. G. Goltermann')",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Transcriptionen_für_Violoncello_und_Pianoforte_(Goltermann,_Georg)",
+   "https://imslp.org/wiki/Morceaux_célèbres_(Goltermann,_Georg)"
+  ]
+ },
+ "201070": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "lyrical, long lines, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Mstislav Rostropovich (Saint-Saëns/Miaskovsky); Truls Mørk"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.66_(Myaskovsky,_Nikolay)",
+   "https://www.deezer.com/album/15732292",
+   "https://www.deezer.com/album/803608351"
+  ]
+ },
+ "201071": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "romantic writing, high register, long lines",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Truls Mørk (Rachmaninov/Miaskovsky: Cello Sonatas); Bruno Philippe"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.12_(Myaskovsky,_Nikolay)",
+   "https://www.deezer.com/album/305753",
+   "https://www.deezer.com/album/83700122"
+  ]
+ },
+ "201072": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "lyrical, moderate shifts, sustained",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Mstislav Rostropovich (Chopin, Miaskovsky & Shaporin)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.81_(Myaskovsky,_Nikolay)",
+   "https://www.deezer.com/album/15731920"
+  ]
+ },
+ "201073": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "sustained high lines",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Johannes Moser (Rachmaninoff & Prokofiev: Works for Cello and Piano)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/544797392"
+  ]
+ },
+ "201074": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "high register, double stops, rhythmic",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Steven Isserlis (Shostakovich & Kabalevsky: Cello Sonatas); Guy Fallot"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Ballade,_Op.15_(Prokofiev,_Sergey)",
+   "https://www.deezer.com/album/467096905",
+   "https://www.deezer.com/album/6244602"
+  ]
+ },
+ "201075": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "virtuosic passagework, high register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Mstislav Rostropovich (Deezer 15731890); Lynn Harrell (Deezer 14803287)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/15731890",
+   "https://www.deezer.com/album/14803287"
+  ]
+ },
+ "201076": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "virtuosic passagework, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Steven Isserlis, Paavo Järvi (Prokofiev: Cello Concerto, Op. 58)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.58_(Prokofiev,_Sergey)",
+   "https://www.deezer.com/album/467096445"
+  ]
+ },
+ "201077": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "double stops, high register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Christian Poltéra (Poltéra Plays Prokofiev); Alexander Ivashkin"
+  },
+  "sources": [
+   "https://www.deezer.com/album/590043782",
+   "https://www.deezer.com/album/660474081"
+  ]
+ },
+ "201078": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "sustained lines, positions up to fifth",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Pierre Fournier (Icon, Ravel/arr. Bazelaire); Daniel Müller-Schott; Mischa Maisky"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Vocalise-%C3%A9tude_en_forme_de_habanera,_M.51_(Ravel,_Maurice)",
+   "https://www.deezer.com/album/616055",
+   "https://www.deezer.com/album/381925"
+  ]
+ },
+ "201079": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "thumb position, double stops, cadenza",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Mischa Maisky (Adagio); Han-Na Chang; Czech Philharmonic (Ančerl)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Adagio_con_variazioni_(Respighi,_Ottorino)",
+   "https://www.deezer.com/album/6684846",
+   "https://www.deezer.com/album/330006"
+  ]
+ },
+ "201080": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 4,
+  "levelBasis": "cantabile line with some high passages",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "Belaieff, 1895",
+   "recorded": "Daniel Müller-Schott, Deutsches Symphonie-Orchester; Li-Wei Qin; Dmitrii Khrychev and Olga Solovieva",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Serenade,_Op.37_(Rimsky-Korsakov,_Nikolay)",
+   "https://itunes.apple.com/search?term=Rimsky-Korsakov+Serenade+Op.+37+cello&media=music&entity=song"
+  ]
+ },
+ "201081": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "full-scale Romantic concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gregor Horsch, Netherlands Symphony Orchestra, CPO (2013, 'Cello Concertos (Complete)')",
+   "performed": ""
+  },
+  "sources": [
+   "https://music.apple.com/album/679230806"
+  ]
+ },
+ "201082": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "full-scale Romantic concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gregor Horsch, Netherlands Symphony Orchestra, CPO (2013, 'Cello Concertos (Complete)')",
+   "performed": ""
+  },
+  "sources": [
+   "https://music.apple.com/album/679230806"
+  ]
+ },
+ "201083": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "compact concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gregor Horsch, Netherlands Symphony Orchestra, CPO (2013, 'Cello Concertos (Complete)')",
+   "performed": ""
+  },
+  "sources": [
+   "https://music.apple.com/album/679230806"
+  ]
+ },
+ "201084": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "unaccompanied, double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jean Decroos, Ars Produktion (Vol. 3, 2008)",
+   "performed": ""
+  },
+  "sources": [
+   "https://music.apple.com/album/326938582"
+  ]
+ },
+ "201085": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 5,
+  "levelBasis": "sonata with long finale, moderate technique",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP first edition",
+   "recorded": "Jean Decroos & Danielle Dechenne, Ars Produktion (Vol. 3, 2008)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.3_(Röntgen,_Julius)",
+   "https://music.apple.com/album/326938582"
+  ]
+ },
+ "201086": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 5,
+  "levelBasis": "comparable to Op. 41",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jean Decroos & Danielle Dechenne, Ars Produktion (Vol. 2)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/578851821",
+   "https://www.prestomusic.com/classical/products/8015387--julius-rontgen-cello-sonatas-vol-2-nos-2-7-10"
+  ]
+ },
+ "201087": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 5,
+  "levelBasis": "comparable to Op. 41",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jean Decroos & Danielle Dechenne, Ars Produktion (Vol. 3)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/584462012",
+   "https://music.apple.com/album/326938582"
+  ]
+ },
+ "201088": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "comparable to Op. 41",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jean Decroos & Danielle Dechenne, Ars Produktion (Vol. 3)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/584462012",
+   "https://music.apple.com/album/326938582"
+  ]
+ },
+ "201089": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "long lyrical lines, agitato finale",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP Hofmeister-listed print",
+   "recorded": "Jean Decroos, Ars Produktion (Vol. 2, ARS 38439)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.41_(Röntgen,_Julius)",
+   "https://www.deezer.com/album/578851821"
+  ]
+ },
+ "201090": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "passionate writing, extended high passages",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP Hofmeister-listed print",
+   "recorded": "Jean Decroos & Danielle Dechenne, Ars Produktion (Vol. 1, 2003); Gregor Horsch, 2013",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.5,_Op.56_(Röntgen,_Julius)",
+   "https://music.apple.com/album/326710036"
+  ]
+ },
+ "201091": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "comparable to Op. 41",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jean Decroos & Danielle Dechenne, Ars Produktion (Vol. 2)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/578851821",
+   "https://www.prestomusic.com/classical/products/8015387--julius-rontgen-cello-sonatas-vol-2-nos-2-7-10"
+  ]
+ },
+ "201092": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 4,
+  "levelBasis": "Romantic miniatures, moderate demands",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP Hofmeister-listed print (1903)",
+   "recorded": "Hagen Schwarzrock (cello) with the Hyperion Trio, CPO 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Stücke,_Op.66_(Sinding,_Christian)",
+   "https://music.apple.com/album/1781380586"
+  ]
+ },
+ "201093": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 5,
+  "levelBasis": "broad cantabile and dramatic middle",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP print (1911)",
+   "recorded": "Baard Bosrup, Grong Musikkproduksjon 2011",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Nordische_Ballade,_Op.105_(Sinding,_Christian)",
+   "https://music.apple.com/album/442722729"
+  ]
+ },
+ "201094": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "lyrical Ballata, lively Ballabile",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Alison Moncrieff Kelly, Meridian (2004); Gemma Rosefield & Manze, Hyperion (orchestral version); Steffan Morris 2025",
+   "performed": ""
+  },
+  "sources": [
+   "https://music.apple.com/album/1175473198",
+   "https://music.apple.com/album/1708524724",
+   "https://www.hyperion-records.co.uk/dw.asp?dc=W13833_67859"
+  ]
+ },
+ "201095": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "full-scale Romantic concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gemma Rosefield, BBC Scottish SO, Andrew Manze, Hyperion CDA67859 (2011)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67859",
+   "https://music.apple.com/album/1708524724",
+   "https://en.wikipedia.org/wiki/List_of_compositions_by_Charles_Villiers_Stanford"
+  ]
+ },
+ "201096": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "rhapsodic, folk-style ornaments, high writing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "IMSLP lists manuscript only",
+   "recorded": "Gemma Rosefield, BBC Scottish SO, Andrew Manze, Hyperion CDA67859 (2011)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Irish_Rhapsody_No.3,_Op.137_(Stanford,_Charles_Villiers)",
+   "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67859",
+   "https://music.apple.com/album/1708524724"
+  ]
+ },
+ "201097": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 5,
+  "levelBasis": "student-period concert piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gemma Rosefield, BBC Scottish SO, Andrew Manze, Hyperion CDA67859 (2011)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.hyperion-records.co.uk/dw.asp?dc=W13832_GBAJY1185904",
+   "https://music.apple.com/album/1708524724"
+  ]
+ },
+ "201098": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 6,
+  "levelBasis": "long sonata, extended lyrical writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP first edition",
+   "recorded": "Alison Moncrieff Kelly & Christopher Howell, Meridian (2004)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.9_(Stanford,_Charles_Villiers)",
+   "https://music.apple.com/album/1175473198"
+  ]
+ },
+ "201099": {
+  "slice": "c21_boellmann-cossmann-lindner",
+  "levelGuess": 7,
+  "levelBasis": "extensive, rhapsodic, demanding",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "IMSLP first edition",
+   "recorded": "Alison Moncrieff Kelly & Christopher Howell, Meridian; Leslie De'Ath & Simon Fryer, Centaur (2012)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.39_(Stanford,_Charles_Villiers)",
+   "https://music.apple.com/album/1175473198",
+   "https://music.apple.com/album/556995099"
+  ]
+ },
+ "201100": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "large late-romantic sonata, sustained lines",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Süddeutscher Musikverlag, 1902",
+   "recorded": "CPO (Thuille: Violin Sonatas, Cello Sonata, Piano Trio); Marcy Rosen and Lydia Artymiw",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.22_(Thuille,_Ludwig)",
+   "https://www.deezer.com/album/581280921"
+  ]
+ },
+ "201101": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 8,
+  "levelBasis": "very long, sustained, symphonic solo part",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Oxford University Press, 1937",
+   "recorded": "Alice Neary, Ulster Orchestra/George Vass, Toccata TOCC 0038; Casals, BBC SO/Boult (rec. 1937)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.40_(Tovey,_Donald_Francis)",
+   "https://www.deezer.com/album/583454482",
+   "https://en.wikipedia.org/wiki/Donald_Tovey"
+  ]
+ },
+ "201102": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 6,
+  "levelBasis": "expressive variations with demanding piano partnership",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Schott (IMSLP: first edition 1910)",
+   "recorded": "Alice Neary and Gretel Dowdeswell, Toccata TOCC 0038",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Elegiac_Variations,_Op.25_(Tovey,_Donald_Francis)",
+   "https://www.deezer.com/album/583454482"
+  ]
+ },
+ "201103": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 8,
+  "levelBasis": "large-scale solo work with passacaglia finale",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "Schott, 1913",
+   "recorded": "Alice Neary, Toccata (Chamber Music Vol. 3); Nancy Green, Tovey and Kodaly: Two Sonatas for Solo Cello",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Sonata_for_Solo_Cello,_Op.30_(Tovey,_Donald_Francis)",
+   "https://www.deezer.com/album/587321592"
+  ]
+ },
+ "201104": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 6,
+  "levelBasis": "two equal parts, extended thumb-position writing",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Alice Neary and Kate Gould, Toccata (Chamber Music Vol. 3, TOCC 0497)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/587321592",
+   "https://en.wikipedia.org/wiki/Donald_Tovey"
+  ]
+ },
+ "201105": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 6,
+  "levelBasis": "romantic sonata, long lyrical lines",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Rebecca Rust and David Apter, Marco Polo 8.223637; Alice Neary and Gretel Dowdeswell, Toccata",
+   "performed": ""
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Donald_Tovey",
+   "https://www.deezer.com/album/587321592"
+  ]
+ },
+ "201106": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 6,
+  "levelBasis": "five character pieces, high register and rhythmic demands",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1938 (IMSLP)",
+   "recorded": "Yvan Chiffoleau and Olivier Gardon; Camille Seghers and Alexis Thibaut de Maisières (complete cello and piano works)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Soirs_%C3%A9trangers,_Op.56_(Vierne,_Louis)",
+   "https://itunes.apple.com/search?term=Vierne+Soirs+%C3%A9trangers&media=music&entity=song"
+  ]
+ },
+ "201107": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 7,
+  "levelBasis": "large romantic sonata, wide range and sustained intensity",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "1911 (IMSLP)",
+   "recorded": "Peter Bruns, haenssler CLASSIC (with Widor)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.27_(Vierne,_Louis)",
+   "https://www.deezer.com/album/580783711"
+  ]
+ },
+ "201108": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "fast passagework, double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Bernd Brackman, Intermusic (2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/13992440"
+  ]
+ },
+ "201109": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "high register, double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Antonio Meneses (Villa-Lobos: Cello Concertos Nos. 1 & 2, Fantasia); Orquesta Sinfónica de Galicia"
+  },
+  "sources": [
+   "https://www.deezer.com/album/584015372",
+   "https://www.deezer.com/album/15234287"
+  ]
+ },
+ "201110": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 8,
+  "levelBasis": "thumb position, double stops, cadenza",
+  "confidence": "high",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Antonio Meneses (Deezer 584015372); Andres Diaz (Deezer 584453402)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/584015372",
+   "https://www.deezer.com/album/584453402"
+  ]
+ },
+ "201111": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "rhythmic, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Bernd Brackman, Intermusic (2016); David Apter"
+  },
+  "sources": [
+   "https://www.deezer.com/album/13992440",
+   "https://www.deezer.com/album/579043431"
+  ]
+ },
+ "201112": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "sustained upper lines",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Bernd Brackman, Intermusic (Villa-Lobos: Works for Cello and Piano, 2016)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/%C3%89l%C3%A9gie,_W094_(Villa-Lobos,_Heitor)",
+   "https://www.deezer.com/album/13992440"
+  ]
+ },
+ "201113": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 7,
+  "levelBasis": "fast passagework, high register",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Antonio Meneses (Deezer 584015372); Orquesta Sinfónica de Galicia (Deezer 15234287)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Fantasia_for_Cello_and_Orchestra,_W454_(Villa-Lobos,_Heitor)",
+   "https://www.deezer.com/album/584015372",
+   "https://www.deezer.com/album/15234287"
+  ]
+ },
+ "201114": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 4,
+  "levelBasis": "first to fifth position, light passagework",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Bernd Brackman, Intermusic (2016)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pequena_su%C3%ADte,_W064_(Villa-Lobos,_Heitor)",
+   "https://www.deezer.com/album/13992440"
+  ]
+ },
+ "201115": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "romantic writing, moderate shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Bernd Brackman, Intermusic (2016)"
+  },
+  "sources": [
+   "https://www.deezer.com/album/13992440"
+  ]
+ },
+ "201116": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, upper positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "recorded": "Bernd Brackman, Intermusic (2016); David Apter"
+  },
+  "sources": [
+   "https://www.deezer.com/album/13992440",
+   "https://www.deezer.com/album/579043431"
+  ]
+ },
+ "201117": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "expressionist writing, wide leaps",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Clemens Hagen (Kremerata Musica); Bruno Weinmeister"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Webern,_Anton)",
+   "https://www.deezer.com/album/6486043",
+   "https://www.deezer.com/album/7056461"
+  ]
+ },
+ "201118": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 3,
+  "levelBasis": "lyrical, moderate range",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Mischa Maisky (20th Century Classics); Bruno Weinmeister"
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Pieces_for_Cello_and_Piano_(Webern,_Anton)",
+   "https://www.deezer.com/album/110383812",
+   "https://www.deezer.com/album/7056461"
+  ]
+ },
+ "201119": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 6,
+  "levelBasis": "high register, expressive lines",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Alban Gerhardt, Hyperion (Vieuxtemps: Cello Concertos Nos. 1 & 2 etc.)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/M%C3%A9ditation,_Op.16_(Ysa%C3%BFe,_Eug%C3%A8ne)",
+   "https://www.deezer.com/album/496749171"
+  ]
+ },
+ "201120": {
+  "slice": "c22_hindemith-cassado-martinu",
+  "levelGuess": 5,
+  "levelBasis": "light bowing, double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "recorded": "Alban Gerhardt, Hyperion"
+  },
+  "sources": [
+   "https://imslp.org/wiki/S%C3%A9r%C3%A9nade,_Op.22_(Ysa%C3%BFe,_Eug%C3%A8ne)",
+   "https://www.deezer.com/album/496749171"
+  ]
+ },
+ "201121": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 6,
+  "levelBasis": "early Brahmsian sonata, long lyrical lines",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "First published 2006 (IMSLP)",
+   "recorded": "Othmar Müller, Naxos; Johannes Moser, SWR Classic",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_(Zemlinsky,_Alexander_von)",
+   "https://www.deezer.com/album/587588502",
+   "https://www.deezer.com/album/587217472"
+  ]
+ },
+ "201122": {
+  "slice": "c20_tovey-vierne-elgar",
+  "levelGuess": 4,
+  "levelBasis": "short character pieces, modest range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Othmar Müller, Naxos (Zemlinsky: Trio, Cello Sonata, 3 Pieces)",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/587588502"
+  ]
  }
 }
