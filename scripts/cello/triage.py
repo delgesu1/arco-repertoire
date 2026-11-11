@@ -98,8 +98,13 @@ def apple(name):
 
 def main():
     groups = json.loads((ROOT / "data/cello/curation/groups.json").read_text())["slices"]
-    wanted = [a for a in sys.argv[1:] if not a.startswith("-")]
-    names = [c for k, s in groups.items() if s["kind"] == "tail" and (not wanted or k in wanted) for c in s["composers"]]
+    if "--list" in sys.argv:
+        # any list of names, one per line (the modern track: data/cello/modern/composers.txt)
+        listed = Path(sys.argv[sys.argv.index("--list") + 1])
+        names = [line.strip() for line in listed.read_text().splitlines() if line.strip()]
+    else:
+        wanted = [a for a in sys.argv[1:] if not a.startswith("-")]
+        names = [c for k, s in groups.items() if s["kind"] == "tail" and (not wanted or k in wanted) for c in s["composers"]]
     OUT.mkdir(parents=True, exist_ok=True)
     done = 0
     for i, name in enumerate(names):

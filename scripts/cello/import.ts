@@ -133,9 +133,11 @@ interface Item {
 }
 const items = new Map<string, Item>();
 const authors: Record<string, SoloComposer> = {};
-const dir = join(ROOT, "data/cello/curation/out");
-for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")).sort() : []) {
-  const d = JSON.parse(readFileSync(join(dir, f), "utf8")) as { works: Curated[]; authors?: (SoloComposer & { name: string })[] };
+// the curators' slices, then the modern track's (same format: data/cello/modern/AGENT_BRIEF.md)
+const sliceFiles = ["data/cello/curation/out", "data/cello/modern/out"].flatMap((d) => (existsSync(join(ROOT, d)) ? readdirSync(join(ROOT, d)).filter((x) => x.endsWith(".json")).sort().map((x) => join(ROOT, d, x)) : []));
+for (const path of sliceFiles) {
+  const f = path.split("/").pop()!;
+  const d = JSON.parse(readFileSync(path, "utf8")) as { works: Curated[]; authors?: (SoloComposer & { name: string })[] };
   report.slices++;
   for (const a of d.authors ?? []) if (a.name && !known.has(a.name)) authors[a.name] = { dates: a.dates ?? "", nationality: a.nationality ?? "", gender: a.gender ?? "", era: a.era };
   for (const c of d.works ?? []) {

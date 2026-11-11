@@ -3237,11 +3237,18 @@
   ]
  },
  "200183": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b199",
-  "confidence": "benchmark",
+  "levelGuess": 6,
+  "levelBasis": "benchmark",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Schott, 1876 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Studies_for_Developing_Agility_for_Cello_(Cossmann,_Bernhard)"
+  ]
  },
  "200184": {
   "slice": "benchmarks",
@@ -3983,25 +3990,46 @@
   ]
  },
  "200231": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b187",
-  "confidence": "benchmark",
+  "levelGuess": 1,
+  "levelBasis": "benchmark; first Dotzauer book",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Klingenberg edition: Schirmer c.1917, Peters, Carl Fischer (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/113_Etudes_for_Cello_(Dotzauer,_Friedrich)"
+  ]
  },
  "200232": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b188",
-  "confidence": "benchmark",
+  "levelGuess": 2,
+  "levelBasis": "benchmark; second Dotzauer book",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Klingenberg edition: Schirmer c.1917, Peters, Carl Fischer (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/113_Etudes_for_Cello_(Dotzauer,_Friedrich)"
+  ]
  },
  "200233": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b189",
-  "confidence": "benchmark",
+  "levelGuess": 4,
+  "levelBasis": "benchmark; last Dotzauer book",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Klingenberg edition: Schirmer c.1917, Peters, Carl Fischer (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/113_Etudes_for_Cello_(Dotzauer,_Friedrich)"
+  ]
  },
  "200234": {
   "slice": "c19_dotzauer",
@@ -6154,18 +6182,32 @@
   ]
  },
  "200372": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b193",
-  "confidence": "benchmark",
+  "levelGuess": 5,
+  "levelBasis": "benchmark",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Peters c.1894; Bärenreiter BA6997"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Etudes_for_Cello,_Op.38_(Gr%C3%BCtzmacher,_Friedrich)"
+  ]
  },
  "200373": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b194",
-  "confidence": "benchmark",
+  "levelGuess": 7,
+  "levelBasis": "benchmark",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Peters c.1894; Bärenreiter BA6997"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Etudes_for_Cello,_Op.38_(Gr%C3%BCtzmacher,_Friedrich)"
+  ]
  },
  "200374": {
   "slice": "c04_masse-canavas-vandini",
@@ -7464,11 +7506,18 @@
   ]
  },
  "200456": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b197",
-  "confidence": "benchmark",
+  "levelGuess": 2,
+  "levelBasis": "benchmark",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Peters (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/10_Melodic_Etudes,_Op.57_(Kummer,_Friedrich_August)"
+  ]
  },
  "200457": {
   "slice": "c16_nolck-dubois-squire",
@@ -8476,11 +8525,18 @@
   ]
  },
  "200522": {
-  "slice": "benchmarks",
+  "slice": "tech:german_a",
   "benchmark": "b198",
-  "confidence": "benchmark",
+  "levelGuess": 5,
+  "levelBasis": "benchmark",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Eulenburg c.1880; Schirmer 1902 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/20_Exercises_for_Cello,_Op.11_(Merk,_Joseph)"
+  ]
  },
  "200523": {
   "slice": "benchmarks",
@@ -19582,6 +19638,2566 @@
    "https://www.cello.org/Newsletter/Articles/popperetudes.htm",
    "https://api.deezer.com/album/586603612/tracks",
    "https://api.deezer.com/album/584052482/tracks"
+  ]
+ },
+ "201236": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "galant passagework, moderate positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Bruno Delepelaire, haenssler CLASSIC, 2022 (Deezer album 578697581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_B-flat_major,_WK_52_(Abel,_Carl_Friedrich)",
+   "https://www.deezer.com/album/578697581"
+  ]
+ },
+ "201237": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque virtuoso sonata, high positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Le Cene, Amsterdam, c. 1740 (IMSLP)",
+   "recorded": "Claire Lamquet and Ensemble Hemiolia, Paraty, 2016 (Apple Music album; No. 5)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+   "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201238": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 5,
+  "levelBasis": "baroque virtuoso sonata, high positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Le Cene, Amsterdam, c. 1740 (IMSLP)",
+   "recorded": "Claire Lamquet and Ensemble Hemiolia, Paraty, 2016 (Apple Music album; No. 11)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+   "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201239": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque virtuoso sonata, high positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Le Cene, Amsterdam, c. 1740 (IMSLP)",
+   "recorded": "Claire Lamquet and Ensemble Hemiolia, Paraty, 2016 (Apple Music album; No. 3)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+   "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201240": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque virtuoso sonata, high positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Le Cene, Amsterdam, c. 1740 (IMSLP)",
+   "recorded": "Claire Lamquet and Ensemble Hemiolia, Paraty, 2016 (Apple Music album; No. 4)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+   "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201241": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 5,
+  "levelBasis": "baroque virtuoso sonata, high positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Le Cene, Amsterdam, c. 1740 (IMSLP)",
+   "recorded": "Claire Lamquet and Ensemble Hemiolia, Paraty, 2016 (Apple Music album; No. 6)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+   "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201242": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque virtuoso sonata, high positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Le Cene, Amsterdam, c. 1740 (IMSLP)",
+   "recorded": "Claire Lamquet and Ensemble Hemiolia, Paraty, 2016 (Apple Music album; No. 2)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+   "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201243": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 5,
+  "levelBasis": "baroque virtuoso sonata, high positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Le Cene, Amsterdam, c. 1740 (IMSLP)",
+   "recorded": "Claire Lamquet and Ensemble Hemiolia, Paraty, 2016 (Apple Music album; No. 10)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+   "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201244": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "classical sonata, moderate range",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Hofmeister-listed print (IMSLP)",
+   "recorded": "Francesco Galligioni, Brilliant Classics, 2021 (Deezer album 268292212)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_C_major_(Asioli,_Bonifazio)",
+   "https://www.deezer.com/album/268292212"
+  ]
+ },
+ "201245": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "galant cello sonata, upper positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Elinor Frey, Octavie Dostaler-Lalonde, Mélisande McNabney, 'Jean Baur: Chamber Music' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Baur,_Jean)",
+   "https://itunes.apple.com/search?term=Jean+Baur+Chamber+Music+Elinor+Frey"
+  ]
+ },
+ "201246": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "galant cello sonata, upper positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Elinor Frey, Octavie Dostaler-Lalonde, Mélisande McNabney, 'Jean Baur: Chamber Music' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Baur,_Jean)",
+   "https://itunes.apple.com/search?term=Jean+Baur+Chamber+Music+Elinor+Frey"
+  ]
+ },
+ "201247": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "galant cello sonata, upper positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Elinor Frey, Octavie Dostaler-Lalonde, Mélisande McNabney, 'Jean Baur: Chamber Music' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Baur,_Jean)",
+   "https://itunes.apple.com/search?term=Jean+Baur+Chamber+Music+Elinor+Frey"
+  ]
+ },
+ "201248": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "galant sonata, first to fourth position with some thumb",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'Bischoff: 6 Cello Sonatas, Op. 1' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Bischoff,_Johann_Karl)",
+   "https://itunes.apple.com/search?term=Bischoff+6+Cello+Sonatas+Op.+1+Ronco"
+  ]
+ },
+ "201249": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "galant sonata, first to fourth position with some thumb",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'Bischoff: 6 Cello Sonatas, Op. 1' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Bischoff,_Johann_Karl)",
+   "https://itunes.apple.com/search?term=Bischoff+6+Cello+Sonatas+Op.+1+Ronco"
+  ]
+ },
+ "201250": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "galant sonata, first to fourth position with some thumb",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'Bischoff: 6 Cello Sonatas, Op. 1' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Bischoff,_Johann_Karl)",
+   "https://itunes.apple.com/search?term=Bischoff+6+Cello+Sonatas+Op.+1+Ronco"
+  ]
+ },
+ "201251": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "galant sonata, first to fourth position with some thumb",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'Bischoff: 6 Cello Sonatas, Op. 1' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Bischoff,_Johann_Karl)",
+   "https://itunes.apple.com/search?term=Bischoff+6+Cello+Sonatas+Op.+1+Ronco"
+  ]
+ },
+ "201252": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "galant sonata, first to fourth position with some thumb",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'Bischoff: 6 Cello Sonatas, Op. 1' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Bischoff,_Johann_Karl)",
+   "https://itunes.apple.com/search?term=Bischoff+6+Cello+Sonatas+Op.+1+Ronco"
+  ]
+ },
+ "201253": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "galant sonata, first to fourth position with some thumb",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'Bischoff: 6 Cello Sonatas, Op. 1' (Apple Music)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Bischoff,_Johann_Karl)",
+   "https://itunes.apple.com/search?term=Bischoff+6+Cello+Sonatas+Op.+1+Ronco"
+  ]
+ },
+ "201254": {
+  "slice": "tech:german_a",
+  "levelGuess": 4,
+  "levelBasis": "mechanism studies for two cellos; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Plate 6775 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Etudes_pour_le_d%C3%A9veloppement_du_m%C3%A9canisme_du_Violoncelle,_Op.47_(Bockm%C3%BChl,_Robert_Emile)"
+  ]
+ },
+ "201255": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "light serenade, cello carries melody, first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michael Kevin Jones, Agustín Maruri, 'Call, Dotzauer & Matiegka: Works for Cello & Guitar' (EMEC, 2024)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Serenade_for_Guitar_and_Cello,_Op.84_(Call,_Leonhard_von)",
+   "https://itunes.apple.com/lookup?id=1757998097&entity=song"
+  ]
+ },
+ "201256": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "light serenade, cello carries melody, first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Michael Kevin Jones, Agustín Maruri, 'Call, Dotzauer & Matiegka: Works for Cello & Guitar' (EMEC, 2024)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Serenade_for_Guitar_and_Cello,_Op.99_(Call,_Leonhard_von)",
+   "https://itunes.apple.com/lookup?id=1757998097&entity=song"
+  ]
+ },
+ "201257": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "two-cello sonata, first positions to fourth",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Golden Age of the Cello in Britain' (Urania Records, 2022)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Solos_for_2_Cellos_(Clagget,_Walter)",
+   "https://itunes.apple.com/lookup?id=1612081093&entity=song"
+  ]
+ },
+ "201258": {
+  "slice": "tech:german_a",
+  "levelGuess": 7,
+  "levelBasis": "concert études; level inferred",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Kistner, 1876; IMC"
+  },
+  "sources": [
+   "https://imslp.org/wiki/5_Concert_Etudes_for_Cello,_Op.10_(Cossmann,_Bernhard)",
+   "https://cellos2go.com/products/sheet-music/method-sheet-music/cossmann-concert-studies-op-10/"
+  ]
+ },
+ "201259": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "two cellos imitating hunting horns, high range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Giovanni Sollima, 'Costanzi: Cello Sonatas' (Glossa, 2016)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/583940062",
+   "https://imslp.org/wiki/Cello_Sonata_in_C_minor_(Costanzi,_Giovanni_Battista)",
+   "https://imslp.org/wiki/Sonata_for_2_Cellos_in_Corno_da_Caccia_in_F_major_(Costanzi,_Giovanni_Battista)"
+  ]
+ },
+ "201260": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "Roman baroque sonata, expressive slow movements, fast finale",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Giovanni Sollima, 'Costanzi: Cello Sonatas' (Glossa, 2016)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/583940062",
+   "https://imslp.org/wiki/Cello_Sonata_in_C_minor_(Costanzi,_Giovanni_Battista)"
+  ]
+ },
+ "201261": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "two equal cello parts, upper positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Early Romantic Cello' (Urania Records, 2022) and 'The Cello, Vol. 1'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Duos,_Op.5_(Cupis,_François)",
+   "https://itunes.apple.com/lookup?id=1844790145&entity=song"
+  ]
+ },
+ "201262": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "two equal cello parts, upper positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Early Romantic Cello' (Urania Records, 2022) and 'The Cello, Vol. 1'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Duos,_Op.5_(Cupis,_François)",
+   "https://itunes.apple.com/lookup?id=1844790145&entity=song"
+  ]
+ },
+ "201263": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "two equal cello parts, upper positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Early Romantic Cello' (Urania Records, 2022) and 'The Cello, Vol. 1'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Duos,_Op.5_(Cupis,_François)",
+   "https://itunes.apple.com/lookup?id=1844790145&entity=song"
+  ]
+ },
+ "201264": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "galant sonata with thumb-position passages",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Early Romantic Cello' (Urania Records, 2022) and 'The Cello, Vol. 1'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Cupis,_François)",
+   "https://itunes.apple.com/lookup?id=1629684265&entity=song",
+   "https://itunes.apple.com/lookup?id=1844790145&entity=song"
+  ]
+ },
+ "201265": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "galant sonata with thumb-position passages",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Early Romantic Cello' (Urania Records, 2022) and 'The Cello, Vol. 1'",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Cupis,_François)",
+   "https://itunes.apple.com/lookup?id=1629684265&entity=song",
+   "https://itunes.apple.com/lookup?id=1844790145&entity=song"
+  ]
+ },
+ "201266": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "progressive course with second cello; early parts lie below the floor",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/100_Etudes,_Op.123_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201267": {
+  "slice": "tech:german_a",
+  "levelGuess": 3,
+  "levelBasis": "third book, between benchmark Books 2 and 4",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Klingenberg edition: Schirmer c.1917, Peters, Carl Fischer (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/113_Etudes_for_Cello_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201268": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "intermediate exercises with a second cello; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Exercises_for_2_Cellos,_Op.58_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201269": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "Dotzauer exercise book; level inferred from the Bärenreiter volume 2 source list",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Richault (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Exercises_for_Cello,_Op.148_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201270": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "Dotzauer intermediate exercise book; source of the 113 Studies and Schroeder selection",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel, 1840; Schirmer 1902 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Exercises_for_Cello,_Op.158_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201271": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "Dotzauer intermediate exercise book; source of the 113 Studies and Schroeder selection",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel; Schirmer 1902 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Exercises_for_Cello,_Op.47_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201272": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "Dotzauer intermediate exercise book; source of the 113 Studies and Schroeder selection",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel; Schirmer 1902 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Exercises_for_Cello,_Op.54_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201273": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "Dotzauer intermediate exercise book; source of the 113 Studies and Schroeder selection",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Exercises_for_Cello,_Op.70_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201274": {
+  "slice": "tech:german_a",
+  "levelGuess": 1,
+  "levelBasis": "easier Dotzauer; feeds the early volumes of the selections",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Steingräber, c. 1900 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/18_Exercises_for_Cello,_Op.120_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201275": {
+  "slice": "tech:german_a",
+  "levelGuess": 3,
+  "levelBasis": "moderate-difficulty Dotzauer; Bärenreiter vol. 2 draws on it",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel; Augener (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Capricci_or_Exercises,_Op.35_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201276": {
+  "slice": "tech:german_a",
+  "levelGuess": 3,
+  "levelBasis": "daily studies in all keys; harder pieces feed Bärenreiter vol. 3",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer, 1902; Steingräber (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_%C3%89tudes_journali%C3%A8res,_Op.155_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201277": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "selection from various opus numbers, Augener",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Augener, c.1884 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/40_Etudes_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201278": {
+  "slice": "tech:german_a",
+  "levelGuess": 3,
+  "levelBasis": "Dotzauer exercise book; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Exercises_for_Cello,_Op.116_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201279": {
+  "slice": "tech:german_a",
+  "levelGuess": 4,
+  "levelBasis": "harder Dotzauer; Bärenreiter vol. 3 draws on it",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Richault (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Exercises_for_Cello,_Op.170_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201280": {
+  "slice": "tech:german_a",
+  "levelGuess": 5,
+  "levelBasis": "late 'grand' studies; level inferred (Bärenreiter vol. 3 source)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister; Costallat (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Grandes_Etudes_for_Cello_Solo,_Op.168_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201281": {
+  "slice": "tech:german_a",
+  "levelGuess": 5,
+  "levelBasis": "late Dotzauer; level inferred (Bärenreiter vol. 3 source)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Damköhler, 1850 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/7_Etudes,_Op.175_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201282": {
+  "slice": "tech:german_a",
+  "levelGuess": 1,
+  "levelBasis": "easier etudes; first of three graded volumes",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Bärenreiter BA12101"
+  },
+  "sources": [
+   "https://www.ficksmusic.com/products/dotzauer-etudes-for-cello-barenreiter"
+  ]
+ },
+ "201283": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "moderately difficult etudes; second volume",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Bärenreiter BA12102"
+  },
+  "sources": [
+   "https://www.ficksmusic.com/products/dotzauer-cello-etudes-volume-2-barenreiter"
+  ]
+ },
+ "201284": {
+  "slice": "tech:german_a",
+  "levelGuess": 4,
+  "levelBasis": "thirty more challenging etudes; third volume",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Bärenreiter BA12103, 36 pp."
+  },
+  "sources": [
+   "https://www.ficksmusic.com/products/dotzauer-cello-etudes-volume-3-barenreiter"
+  ]
+ },
+ "201285": {
+  "slice": "tech:german_a",
+  "levelGuess": 2,
+  "levelBasis": "progressive selection from Op. 47, 54, 120, 158, 160",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Peters 2531a, 1891 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Etudes_for_Cello_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201286": {
+  "slice": "tech:german_a",
+  "levelGuess": 3,
+  "levelBasis": "harmonics school; specialist supplement",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Richault; Hofmeister 1955 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Flageolett-Schule,_Op.147_(Dotzauer,_Friedrich)"
+  ]
+ },
+ "201287": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "early-classical sonata, high register",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Octavie Dostaler-Lalonde and others, 'From Mannheim to Berlin: Sonatas for Violoncello Piccolo' (Challenge Classics, 2023)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Sonatas,_Op.5_(Filtz,_Johann_Anton)",
+   "https://itunes.apple.com/lookup?id=1692318157&entity=song"
+  ]
+ },
+ "201288": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "baroque-galant concerto, upper positions",
+  "confidence": "low",
+  "duoPartner": false,
+  "floor": {
+   "published": "London, 1760 (IMSLP)",
+   "recorded": "Richard Tunnicliffe, 'Six Concertos for the Violoncello' (2007; MusicBrainz)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Concertos_(Garth,_John)",
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Concerto%20in%20D%20major,%20op.%201%20no.%201%22&fmt=json"
+  ]
+ },
+ "201289": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "baroque-galant concerto, upper positions",
+  "confidence": "low",
+  "duoPartner": false,
+  "floor": {
+   "published": "London, 1760 (IMSLP)",
+   "recorded": "Richard Tunnicliffe, 'Six Concertos for the Violoncello' (2007; MusicBrainz)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Concertos_(Garth,_John)",
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Concerto%20in%20D%20major,%20op.%201%20no.%201%22&fmt=json"
+  ]
+ },
+ "201290": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "baroque-galant concerto, upper positions",
+  "confidence": "low",
+  "duoPartner": false,
+  "floor": {
+   "published": "London, 1760 (IMSLP)",
+   "recorded": "Richard Tunnicliffe, 'Six Concertos for the Violoncello' (2007; MusicBrainz)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Concertos_(Garth,_John)",
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Concerto%20in%20D%20major,%20op.%201%20no.%201%22&fmt=json"
+  ]
+ },
+ "201291": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "baroque-galant concerto, upper positions",
+  "confidence": "low",
+  "duoPartner": false,
+  "floor": {
+   "published": "London, 1760 (IMSLP)",
+   "recorded": "Richard Tunnicliffe, 'Six Concertos for the Violoncello' (2007; MusicBrainz)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Concertos_(Garth,_John)",
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Concerto%20in%20D%20major,%20op.%201%20no.%201%22&fmt=json"
+  ]
+ },
+ "201292": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "baroque-galant concerto, upper positions",
+  "confidence": "low",
+  "duoPartner": false,
+  "floor": {
+   "published": "London, 1760 (IMSLP)",
+   "recorded": "Richard Tunnicliffe, 'Six Concertos for the Violoncello' (2007; MusicBrainz)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Concertos_(Garth,_John)",
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Concerto%20in%20D%20major,%20op.%201%20no.%201%22&fmt=json"
+  ]
+ },
+ "201293": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "baroque-galant concerto, upper positions",
+  "confidence": "low",
+  "duoPartner": false,
+  "floor": {
+   "published": "London, 1760 (IMSLP)",
+   "recorded": "Richard Tunnicliffe, 'Six Concertos for the Violoncello' (2007; MusicBrainz)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Concertos_(Garth,_John)",
+   "https://musicbrainz.org/ws/2/recording?query=recording:%22Cello%20Concerto%20in%20D%20major,%20op.%201%20no.%201%22&fmt=json"
+  ]
+ },
+ "201294": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "violin-cello duo, cello has bass role and some solos",
+  "confidence": "low",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Duo Giardini, 'Duo for Violin and Cello No. 6 in A major' (Azul Music, single release)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/977911871"
+  ]
+ },
+ "201295": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "violin-cello duo, cello has bass role and some solos",
+  "confidence": "low",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Duo Giardini, 'Duo for Violin and Cello No. 3 in C major' (Azul Music, single release)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/630541191"
+  ]
+ },
+ "201296": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "violin-cello duo, cello has bass role and some solos",
+  "confidence": "low",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Duo Giardini, 'Duo for Violin and Cello No. 1 in D major' (Azul Music, single release)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/601679542"
+  ]
+ },
+ "201297": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "violin-cello duo, cello has bass role and some solos",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Duo Giardini, 'Duo for Violin and Cello No. 2 in F major' (Azul Music, 2024)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/613751372",
+   "https://imslp.org/wiki/Duet_for_Violin_and_Cello_in_F_major_(Giardini,_Felice)"
+  ]
+ },
+ "201298": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "violin-cello duo, cello has bass role and some solos",
+  "confidence": "low",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Duo Giardini, 'Duo for Violin and Cello No. 4 in G major' (Azul Music, single release)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/1007315061"
+  ]
+ },
+ "201299": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "two equal parts, mostly first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Charlie Rasmussen, '6 Duos for 2 Cellos, Op. 18' (Centaur Records, 2020)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+   "https://api.deezer.com/album/579079121"
+  ]
+ },
+ "201300": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "two equal parts, mostly first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Charlie Rasmussen, '6 Duos for 2 Cellos, Op. 18' (Centaur Records, 2020)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+   "https://api.deezer.com/album/579079121"
+  ]
+ },
+ "201301": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "two equal parts, mostly first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Charlie Rasmussen, '6 Duos for 2 Cellos, Op. 18' (Centaur Records, 2020)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+   "https://api.deezer.com/album/579079121"
+  ]
+ },
+ "201302": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "two equal parts, mostly first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Charlie Rasmussen, '6 Duos for 2 Cellos, Op. 18' (Centaur Records, 2020)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+   "https://api.deezer.com/album/579079121"
+  ]
+ },
+ "201303": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "two equal parts, mostly first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Charlie Rasmussen, '6 Duos for 2 Cellos, Op. 18' (Centaur Records, 2020)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+   "https://api.deezer.com/album/579079121"
+  ]
+ },
+ "201304": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "two equal parts, mostly first to fourth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Charlie Rasmussen, '6 Duos for 2 Cellos, Op. 18' (Centaur Records, 2020)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+   "https://api.deezer.com/album/579079121"
+  ]
+ },
+ "201305": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, high positions and passagework",
+  "confidence": "low",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Jan Vogler, Münchner Kammerorchester, 'Concerti Brillanti' (Sony, 2007; MusicBrainz work link)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_D_major_(Graf,_Friedrich_Hartmann)",
+   "https://itunes.apple.com/lookup?id=337518620&entity=song"
+  ]
+ },
+ "201306": {
+  "slice": "tech:german_a",
+  "levelGuess": 4,
+  "levelBasis": "studies; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Bote & Bock (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Studien,_Op.41_(Gross,_Johann_Benjamin)"
+  ]
+ },
+ "201307": {
+  "slice": "tech:german_a",
+  "levelGuess": 5,
+  "levelBasis": "daily technical routine; paired with Op. 38 by Bärenreiter",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schirmer 1891 (ed. Becker); Bärenreiter BA6997"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Daily_Exercises_for_the_Cello,_Op.67_(Gr%C3%BCtzmacher,_Friedrich)",
+   "https://www.ficksmusic.com/products/grutzmacher-technology-of-cello-playing-op-38-daily-exercises-op-67-barenreiter"
+  ]
+ },
+ "201308": {
+  "slice": "tech:german_a",
+  "levelGuess": 6,
+  "levelBasis": "studies from older masters; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel, c.1901 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Elite-Et%C3%BCden_(Gr%C3%BCtzmacher,_Friedrich)"
+  ]
+ },
+ "201309": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "virtuoso duo, thumb position and wide shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Haslinger, Vienna",
+   "recorded": "Jansa Duo, 'Rare Chamber Music, Vol. 3' (Ars Produktion, 2011)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Duo_for_Violin_and_Cello,_Op.10_(Hoffmann,_Heinrich_Anton)",
+   "https://itunes.apple.com/lookup?id=459170111&entity=song"
+  ]
+ },
+ "201310": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "virtuoso duo, thumb position and wide shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Jansa Duo, 'Rare Chamber Music, Vol. 3' (Ars Produktion, 2011); Lorena Ubis and Dimitar Furnadjiev (QTV Classics, 2015)",
+   "performed": ""
+  },
+  "sources": [
+   "https://itunes.apple.com/lookup?id=459170111&entity=song",
+   "https://itunes.apple.com/lookup?id=971249013&entity=song"
+  ]
+ },
+ "201311": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "classical duo, cello is an equal partner",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "John Mills, Bozidar Vukotic, 'Hoffmeister & Beethoven: Duos for Violin & Cello' (Naxos, 2016)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Duet_for_Violin_and_Cello_in_A_major,_Op.6_No.3_(Hoffmeister,_Franz_Anton)",
+   "https://itunes.apple.com/lookup?id=1089325577&entity=song"
+  ]
+ },
+ "201312": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "classical duo, cello is an equal partner",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "John Mills, Bozidar Vukotic, 'Hoffmeister & Beethoven: Duos for Violin & Cello' (Naxos, 2016)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Duet_for_Violin_and_Cello_in_C_major,_Op.6_No.1_(Hoffmeister,_Franz_Anton)",
+   "https://itunes.apple.com/lookup?id=1089325577&entity=song"
+  ]
+ },
+ "201313": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "classical duo, cello is an equal partner",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "John Mills, Bozidar Vukotic, 'Hoffmeister & Beethoven: Duos for Violin & Cello' (Naxos, 2016)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Duet_for_Violin_and_Cello_in_F_major,_Op.6_No.2_(Hoffmeister,_Franz_Anton)",
+   "https://itunes.apple.com/lookup?id=1089325577&entity=song"
+  ]
+ },
+ "201314": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, high positions and passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Tim Hugh, Hofmann: Cello Concertos (Naxos, 1998)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/681313681"
+  ]
+ },
+ "201315": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, high positions and passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Tim Hugh, Hofmann: Cello Concertos (Naxos, 1998)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/681313681"
+  ]
+ },
+ "201316": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, high positions and passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Tim Hugh, Hofmann: Cello Concertos (Naxos, 1998)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/681313681"
+  ]
+ },
+ "201317": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, high positions and passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Tim Hugh, Hofmann: Cello Concertos (Naxos, 1998)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/album/681313681"
+  ]
+ },
+ "201318": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 2,
+  "levelBasis": "easy-moderate two-part duo",
+  "confidence": "low",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Golden Age of the Cello in Britain' (Urania Records, 2022; attribution by opus number)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Duets,_Op.58_(Hook,_James)",
+   "https://itunes.apple.com/lookup?id=1612081093&entity=song"
+  ]
+ },
+ "201319": {
+  "slice": "tech:german_a",
+  "levelGuess": 3,
+  "levelBasis": "24 etudes; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Litolff, 1878 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Etudes_for_Cello_(H%C3%BCnerf%C3%BCrst,_F.W.)"
+  ]
+ },
+ "201320": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 5,
+  "levelBasis": "two-part sonata, high register, bariolage",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Charles Chandler (bass), Amos Yang (cello), 'Bariolage' (own label, 2020)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Sonatas,_Op.3_(Hus-Desforges,_Pierre_Louis)",
+   "https://itunes.apple.com/lookup?id=1508372631&entity=song"
+  ]
+ },
+ "201321": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 3,
+  "levelBasis": "light rondo, cello above the bass",
+  "confidence": "low",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Coenraad Bloemendal, Joel Quarrington, 'Duos for Cello and Bass' (Crystal Records, 2009; track 'Rondo Solo for Bass')",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Rondo_for_Double_Bass_and_Cello_in_G_major_(Keyper,_Franz_Joseph)",
+   "https://itunes.apple.com/lookup?id=317858682&entity=song"
+  ]
+ },
+ "201322": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "classical, variations finale",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "Vermischte Musikalien, 1769 (IMSLP)",
+   "recorded": "Elinor Frey and Lorenzo Ghielmi, 'Berlin Sonatas', 2015 (MusicBrainz)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_C_major_(Kirnberger,_Johann_Philipp)",
+   "https://musicbrainz.org/recording/561d2fe1-3984-465a-a71a-7f7b6134915e"
+  ]
+ },
+ "201323": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque sonata, some high writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Op. 4, 1746 (IMSLP)",
+   "recorded": "Kristin von der Goltz, Raumklang, 2004 (Deezer album 159725112)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.4_(Klein,_Jacob)",
+   "https://www.deezer.com/album/159725112"
+  ]
+ },
+ "201324": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque sonata, some high writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Op. 4, 1746 (IMSLP)",
+   "recorded": "Kristin von der Goltz, Raumklang, 2004 (Deezer album 159725112)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.4_(Klein,_Jacob)",
+   "https://www.deezer.com/album/159725112"
+  ]
+ },
+ "201325": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque sonata, some high writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Op. 4, 1746 (IMSLP)",
+   "recorded": "Kristin von der Goltz, Raumklang, 2004 (Deezer album 159725112)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.4_(Klein,_Jacob)",
+   "https://www.deezer.com/album/159725112"
+  ]
+ },
+ "201326": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque sonata, some high writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Op. 4, 1746 (IMSLP)",
+   "recorded": "Kristin von der Goltz, Raumklang, 2004 (Deezer album 159725112)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.4_(Klein,_Jacob)",
+   "https://www.deezer.com/album/159725112"
+  ]
+ },
+ "201327": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque sonata, some high writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Op. 4, 1746 (IMSLP)",
+   "recorded": "Kristin von der Goltz, Raumklang, 2004 (Deezer album 159725112)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.4_(Klein,_Jacob)",
+   "https://www.deezer.com/album/159725112"
+  ]
+ },
+ "201328": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 4,
+  "levelBasis": "baroque sonata, some high writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "Op. 4, 1746 (IMSLP)",
+   "recorded": "Kristin von der Goltz, Raumklang, 2004 (Deezer album 159725112)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.4_(Klein,_Jacob)",
+   "https://www.deezer.com/album/159725112"
+  ]
+ },
+ "201329": {
+  "slice": "tech:german_a",
+  "levelGuess": 4,
+  "levelBasis": "later Kummer studies; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Peters; Richault (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/8_Studies,_Op.106_(Kummer,_Friedrich_August)"
+  ]
+ },
+ "201330": {
+  "slice": "tech:german_a",
+  "levelGuess": 5,
+  "levelBasis": "retailers list it as advanced",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Augener, n.d. (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/8_Grosse_Et%C3%BCden,_Op.44_(Kummer,_Friedrich_August)",
+   "https://www.ficksmusic.com/products/kummer-eight-grand-studies-op-44-artistic"
+  ]
+ },
+ "201331": {
+  "slice": "t02_classical-barn-linc",
+  "levelGuess": 4,
+  "levelBasis": "galant sonata with thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco, Emanuela Vozza, 'The Cello, Vol. 1' (Urania Records, 2017)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_B-flat_major,_D-B_A.108_(Lanzetti,_Domenico)",
+   "https://itunes.apple.com/lookup?id=1844790145&entity=song"
+  ]
+ },
+ "201332": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical duet, second cello of equal standing",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco and Emanuela Vozza, The Golden Age of the Cello in Britain, Urania Records, 2022 (arranged as cello duet)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Solos_for_Cello_and_Bass_(Lindley,_Robert)",
+   "https://www.deezer.com/album/579400641"
+  ]
+ },
+ "201333": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical duet, second cello of equal standing",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco and Emanuela Vozza, The Golden Age of the Cello in Britain, Urania Records, 2022 (arranged as cello duet)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Solos_for_Cello_and_Bass_(Lindley,_Robert)",
+   "https://www.deezer.com/album/579400641"
+  ]
+ },
+ "201334": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical duet with rondo finale",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco and Emanuela Vozza, The Golden Age of the Cello in Britain, Urania Records, 2022"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Solo,_Op.13_(Lindley,_Robert)",
+   "https://www.deezer.com/album/579400641"
+  ]
+ },
+ "201335": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "early romantic sonata with fortepiano",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Alexander Listratov and Alexei Shevchenko (fortepiano), Russian Classical Music on Period Instruments, Moscow Conservatory Records, 2021"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_G_minor_(Lizogub,_Ilya)",
+   "https://music.apple.com/album/1621266892"
+  ]
+ },
+ "201336": {
+  "slice": "tech:german_a",
+  "levelGuess": 6,
+  "levelBasis": "virtuoso studies; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Carl Fischer, 1925 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Virtuoso_Studies_(Mahr,_Franz_Ernst)"
+  ]
+ },
+ "201337": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "concertante duo, cello shares the lead",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Dylan and Demian Baraldi, Massonneau: 3 Duos Concertante, Op. 9, Brilliant Classics, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Duos_concertants_for_Violin_and_Cello,_Op.9_(Massonneau,_Louis)",
+   "https://www.deezer.com/album/565135232"
+  ]
+ },
+ "201338": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "concertante duo, cello shares the lead",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Dylan and Demian Baraldi, Massonneau: 3 Duos Concertante, Op. 9, Brilliant Classics, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Duos_concertants_for_Violin_and_Cello,_Op.9_(Massonneau,_Louis)",
+   "https://www.deezer.com/album/565135232"
+  ]
+ },
+ "201339": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "concertante duo, cello shares the lead",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Dylan and Demian Baraldi, Massonneau: 3 Duos Concertante, Op. 9, Brilliant Classics, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Duos_concertants_for_Violin_and_Cello,_Op.9_(Massonneau,_Louis)",
+   "https://www.deezer.com/album/565135232"
+  ]
+ },
+ "201340": {
+  "slice": "tech:german_a",
+  "levelGuess": 6,
+  "levelBasis": "later Merk studies; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Haslinger, 1838 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Etudes_for_Cello,_Op.20_(Merk,_Joseph)"
+  ]
+ },
+ "201341": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "violin-led duo, cello mostly supporting",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Plamena Nikitassova and Christophe Coin, Niccolo Mestrino: Violin Concertos and Chamber Music, Ramee"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Violin_Sonata_in_D_major_(Mestrino,_Niccolò)",
+   "https://www.deezer.com/album/1018819251"
+  ]
+ },
+ "201342": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "classical concerto, moderate range",
+  "confidence": "medium",
+  "duoPartner": null,
+  "gap": true,
+  "floor": {
+   "recorded": "Lukas-Consort, Viktor Lukas, Franz Christoph Neubauer: Sinfonie 'La Bataille', Violoncellokonzert B-Dur, Concerto Bayreuth, 1992"
+  },
+  "sources": [
+   "https://music.apple.com/album/943900896"
+  ]
+ },
+ "201343": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical duo, two movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Siegfried Palm and Klaus Storck, Offenbach, Neubauer & Boccherini: Cello Duets, SWR Classic Archive, 2020"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Duets,_Op.10_(Neubauer,_Franz_Christoph)",
+   "https://www.deezer.com/album/580111461"
+  ]
+ },
+ "201344": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201345": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201346": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201347": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 2,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": "No. 8 appears in an ABRSM Grade 5 cello collection 2020-23 (web search snippet; not opened)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201348": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201349": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201350": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201351": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "short baroque movements, low positions",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gioele Gusberti, Urania Records, 2021 (Deezer album 580215581)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Passionei,_Domenico_Silvio)",
+   "https://www.deezer.com/album/580215581"
+  ]
+ },
+ "201352": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 5,
+  "levelBasis": "baroque concerto, fast fugal writing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Michal Stahel and Solamente Naturali, 'Vienna 1728', Pavlik Records, 2017 (Deezer 15826588)",
+   "performed": "Venice, 1712 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_in_D_minor,_Per6_(Perroni,_Giovanni)",
+   "https://www.deezer.com/album/15826588",
+   "https://itunes.apple.com/search?term=Giovanni+Perroni&media=music&entity=song&attribute=composerTerm&limit=50"
+  ]
+ },
+ "201353": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 5,
+  "levelBasis": "concertante cello solo against violin",
+  "confidence": "medium",
+  "duoPartner": null,
+  "gap": true,
+  "floor": {
+   "recorded": "Patrick Cohen-Akenine and cellist, Les Agremens, Guy van Waas, Gretry, Gossec, Pieltain & Gresnick: Concertos et symphonies concertantes, Ricercar, 2005"
+  },
+  "sources": [
+   "https://www.deezer.com/album/236603062"
+  ]
+ },
+ "201354": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata, bass part a second cello",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco and Emanuela Vozza, The Golden Age of the Cello in Britain, Urania Records, 2022"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Sonatas_(Raoul,_Jean_Marie)",
+   "https://www.deezer.com/album/579400641"
+  ]
+ },
+ "201355": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple second-cello bass",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco and Emanuela Vozza, The Golden Age of the Cello in Britain, Urania Records, 2022"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Sonatas_with_Favorite_Airs_(Reinagle,_Joseph)",
+   "https://www.deezer.com/album/579400641"
+  ]
+ },
+ "201356": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple second-cello bass",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco and Emanuela Vozza, The Golden Age of the Cello in Britain, Urania Records, 2022"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Cello_Sonatas_with_Favorite_Airs_(Reinagle,_Joseph)",
+   "https://www.deezer.com/album/579400641"
+  ]
+ },
+ "201357": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "late 18th-century Mannheim sonata, fast passagework",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Marco Testori and Davide Pozzi, Cello Sonatas at the Court of Mannheim, Passacaille, 2016"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas_(Ritter,_Peter)",
+   "https://www.deezer.com/album/12525154"
+  ]
+ },
+ "201358": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "concertante duo, cello shares the lead",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Kousay Mahdi Kadduri and cellist, Romberg A. / Romberg B.: Duos for Violin and Cello, Hungaroton, 2014"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Duos_for_Violin_and_Cello,_Op.2_(Romberg,_Andreas)",
+   "https://www.deezer.com/album/581179321"
+  ]
+ },
+ "201359": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "concertante duo, cello shares the lead",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Kousay Mahdi Kadduri and cellist, Romberg A. / Romberg B.: Duos for Violin and Cello, Hungaroton, 2014"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Duos_for_Violin_and_Cello,_Op.2_(Romberg,_Andreas)",
+   "https://www.deezer.com/album/581179321"
+  ]
+ },
+ "201360": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 4,
+  "levelBasis": "concertante duo, cello shares the lead",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Kousay Mahdi Kadduri and cellist, Romberg A. / Romberg B.: Duos for Violin and Cello, Hungaroton, 2014"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Duos_for_Violin_and_Cello,_Op.2_(Romberg,_Andreas)",
+   "https://www.deezer.com/album/581179321"
+  ]
+ },
+ "201361": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical solo with bass, simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Marco Testori and Davide Pozzi, Cello Sonatas at the Court of Mannheim, Passacaille, 2016"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.4_(Schetky,_Johann_Georg_Christoph)",
+   "https://www.deezer.com/album/12525154"
+  ]
+ },
+ "201362": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "theme and variations, simple guitar-supported",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Michael Kevin Jones and Agustin Maruri, Cello & Guitar Passion!, Discos Emec, 2025"
+  },
+  "sources": [
+   "https://imslp.org/wiki/10_Variations_for_Cello_and_Guitar_(Schiker,_Antoine)",
+   "https://music.apple.com/album/1790779575"
+  ]
+ },
+ "201363": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Op. I, Urania Records, 2025"
+  },
+  "sources": [
+   "https://www.deezer.com/album/756741301"
+  ]
+ },
+ "201364": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Opp. 6 & 7, Urania Records, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.6_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/578983201"
+  ]
+ },
+ "201365": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Balazs Mate and Miklos Spanyi, 6 Cello Sonatas with a Thorough Bass, Hungaroton, 2014; Claudio Ronco, Urania, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.7_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/579017981"
+  ]
+ },
+ "201366": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Op. I, Urania Records, 2025"
+  },
+  "sources": [
+   "https://www.deezer.com/album/756741301"
+  ]
+ },
+ "201367": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Balazs Mate and Miklos Spanyi, 6 Cello Sonatas with a Thorough Bass, Hungaroton, 2014; Claudio Ronco, Urania, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.7_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/579017981"
+  ]
+ },
+ "201368": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Op. I, Urania Records, 2025"
+  },
+  "sources": [
+   "https://www.deezer.com/album/756741301"
+  ]
+ },
+ "201369": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Op. I, Urania Records, 2025"
+  },
+  "sources": [
+   "https://www.deezer.com/album/756741301"
+  ]
+ },
+ "201370": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Opp. 6 & 7, Urania Records, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.6_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/578983201"
+  ]
+ },
+ "201371": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Balazs Mate and Miklos Spanyi, 6 Cello Sonatas with a Thorough Bass, Hungaroton, 2014; Claudio Ronco, Urania, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.7_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/579017981"
+  ]
+ },
+ "201372": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Op. I, Urania Records, 2025"
+  },
+  "sources": [
+   "https://www.deezer.com/album/756741301"
+  ]
+ },
+ "201373": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Opp. 6 & 7, Urania Records, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.6_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/578983201"
+  ]
+ },
+ "201374": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Balazs Mate and Miklos Spanyi, 6 Cello Sonatas with a Thorough Bass, Hungaroton, 2014; Claudio Ronco, Urania, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.7_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/579017981"
+  ]
+ },
+ "201375": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Opp. 6 & 7, Urania Records, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.6_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/578983201"
+  ]
+ },
+ "201376": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Op. I, Urania Records, 2025"
+  },
+  "sources": [
+   "https://www.deezer.com/album/756741301"
+  ]
+ },
+ "201377": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Opp. 6 & 7, Urania Records, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.6_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/578983201"
+  ]
+ },
+ "201378": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Claudio Ronco, Siprutini: Cello Sonatas Opp. 6 & 7, Urania Records, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.6_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/578983201"
+  ]
+ },
+ "201379": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Balazs Mate and Miklos Spanyi, 6 Cello Sonatas with a Thorough Bass, Hungaroton, 2014; Claudio Ronco, Urania, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.7_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/579017981"
+  ]
+ },
+ "201380": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "classical sonata with simple figuration",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Balazs Mate and Miklos Spanyi, 6 Cello Sonatas with a Thorough Bass, Hungaroton, 2014; Claudio Ronco, Urania, 2024"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.7_(Siprutini,_Emanuel)",
+   "https://www.deezer.com/album/579017981"
+  ]
+ },
+ "201381": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201382": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201383": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201384": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201385": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201386": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201387": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201388": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201389": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201390": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201391": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201392": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 3,
+  "levelBasis": "short baroque sonata, three brief movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "recorded": "Ensemble Il Continuo, Somis: Sonatas for Cello & Continuo, Urania Records, 2018"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Cello_Sonatas_(Somis,_Giovanni_Battista)",
+   "https://www.deezer.com/album/578696671"
+  ]
+ },
+ "201393": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque duo, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco and Emanuela Vozza, 'Spourni: 6 Sonatas for 2 Cellos, Op. 4' (Deezer album 587661652)",
+   "performed": "No. 2 in a modern edition by Delune, 1912 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Sonatas_for_2_Cellos,_Op.4_(Spourni,_Wenceslaus_Joseph)",
+   "https://www.deezer.com/album/587661652"
+  ]
+ },
+ "201394": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque duo, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco and Emanuela Vozza, 'Spourni: 6 Sonatas for 2 Cellos, Op. 4' (Deezer album 587661652)",
+   "performed": "No. 2 in a modern edition by Delune, 1912 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Sonatas_for_2_Cellos,_Op.4_(Spourni,_Wenceslaus_Joseph)",
+   "https://www.deezer.com/album/587661652"
+  ]
+ },
+ "201395": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque duo, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco and Emanuela Vozza, 'Spourni: 6 Sonatas for 2 Cellos, Op. 4' (Deezer album 587661652)",
+   "performed": "No. 2 in a modern edition by Delune, 1912 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Sonatas_for_2_Cellos,_Op.4_(Spourni,_Wenceslaus_Joseph)",
+   "https://www.deezer.com/album/587661652"
+  ]
+ },
+ "201396": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque duo, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco and Emanuela Vozza, 'Spourni: 6 Sonatas for 2 Cellos, Op. 4' (Deezer album 587661652)",
+   "performed": "No. 2 in a modern edition by Delune, 1912 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Sonatas_for_2_Cellos,_Op.4_(Spourni,_Wenceslaus_Joseph)",
+   "https://www.deezer.com/album/587661652"
+  ]
+ },
+ "201397": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque duo, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco and Emanuela Vozza, 'Spourni: 6 Sonatas for 2 Cellos, Op. 4' (Deezer album 587661652)",
+   "performed": "No. 2 in a modern edition by Delune, 1912 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Sonatas_for_2_Cellos,_Op.4_(Spourni,_Wenceslaus_Joseph)",
+   "https://www.deezer.com/album/587661652"
+  ]
+ },
+ "201398": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque duo, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Claudio Ronco and Emanuela Vozza, 'Spourni: 6 Sonatas for 2 Cellos, Op. 4' (Deezer album 587661652)",
+   "performed": "No. 2 in a modern edition by Delune, 1912 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Sonatas_for_2_Cellos,_Op.4_(Spourni,_Wenceslaus_Joseph)",
+   "https://www.deezer.com/album/587661652"
+  ]
+ },
+ "201399": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fifth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ensemble Mirable, Magnatune, 2004 (Deezer album 6258586; all six sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Triemer,_Johann_Zewalt)",
+   "https://www.deezer.com/album/6258586"
+  ]
+ },
+ "201400": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fifth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ensemble Mirable, Magnatune, 2004 (Deezer album 6258586; all six sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Triemer,_Johann_Zewalt)",
+   "https://www.deezer.com/album/6258586"
+  ]
+ },
+ "201401": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fifth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ensemble Mirable, Magnatune, 2004 (Deezer album 6258586; all six sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Triemer,_Johann_Zewalt)",
+   "https://www.deezer.com/album/6258586"
+  ]
+ },
+ "201402": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fifth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ensemble Mirable, Magnatune, 2004 (Deezer album 6258586; all six sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Triemer,_Johann_Zewalt)",
+   "https://www.deezer.com/album/6258586"
+  ]
+ },
+ "201403": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fifth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ensemble Mirable, Magnatune, 2004 (Deezer album 6258586; all six sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Triemer,_Johann_Zewalt)",
+   "https://www.deezer.com/album/6258586"
+  ]
+ },
+ "201404": {
+  "slice": "t01_early-music-bass-barm",
+  "levelGuess": 3,
+  "levelBasis": "baroque sonata, first to fifth position",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Ensemble Mirable, Magnatune, 2004 (Deezer album 6258586; all six sonatas)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1_(Triemer,_Johann_Zewalt)",
+   "https://www.deezer.com/album/6258586"
+  ]
+ },
+ "201405": {
+  "slice": "tech:german_a",
+  "levelGuess": 6,
+  "levelBasis": "early romantic caprices re-issued as études",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Zulehner; Breitkopf 1901 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Caprices,_Op.10_(Uber,_Alexander)"
+  ]
+ },
+ "201406": {
+  "slice": "t03_classical-lind-will",
+  "levelGuess": 5,
+  "levelBasis": "classical concerto, high register and runs",
+  "confidence": "medium",
+  "duoPartner": null,
+  "gap": true,
+  "floor": {
+   "recorded": "Istvan Vardai, Camerata Schweiz, Howard Griffiths, Vanhal: Symphony in C major; Cello Concerto in C major, 2012 (Apple Music); Peter Szabo, Hungaroton, 2014"
+  },
+  "sources": [
+   "https://www.deezer.com/album/581018181",
+   "https://www.deezer.com/album/581245231"
+  ]
+ },
+ "201407": {
+  "slice": "tech:german_a",
+  "levelGuess": 3,
+  "levelBasis": "exercises; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Exercises_pour_le_violoncelle,_Op.23_(Voigt,_Carl_Ludwig)"
   ]
  }
 }
