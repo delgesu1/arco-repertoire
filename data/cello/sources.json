@@ -21128,13 +21128,6 @@
   "slice": "c17_martucci-strauss-grutzmacher",
   "levelGuess": 7,
   "levelBasis": "romantic sonata writing, wide range",
-  "grading": {
-   "votes": {
-    "researcher": 7,
-    "a": 6,
-    "b": 7
-   }
-  },
   "confidence": "medium",
   "duoPartner": true,
   "gap": true,
@@ -63037,13 +63030,6 @@
   "slice": "x23_usa",
   "levelGuess": 8,
   "levelBasis": "concerto-scale part",
-  "grading": {
-   "votes": {
-    "researcher": 8,
-    "a": 8,
-    "b": null
-   }
-  },
   "confidence": "medium",
   "duoPartner": false,
   "gap": true,
@@ -79648,7 +79634,7 @@
     "a": 3,
     "b": 3
    },
-   "graders": 3,
+   "graders": 5,
    "syllabus": {
     "level": 5,
     "boards": 1
@@ -79712,7 +79698,7 @@
     "a": 4,
     "b": 3
    },
-   "graders": 4,
+   "graders": 5,
    "syllabus": {
     "level": 5,
     "boards": 1
@@ -79878,7 +79864,7 @@
     "a": 2,
     "b": 1
    },
-   "graders": 2,
+   "graders": 3,
    "syllabus": {
     "level": 3,
     "boards": 1
@@ -79909,7 +79895,7 @@
     "a": 1,
     "b": 1
    },
-   "graders": 1,
+   "graders": 3,
    "syllabus": {
     "level": 3,
     "boards": 1
@@ -80107,6 +80093,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "MTB Gr 6; slow lyrical movement",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80126,6 +80119,13 @@
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; short dance trio",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -80145,6 +80145,13 @@
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "RIAM Senior Certificate",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 3
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -80163,6 +80170,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "NZMEB Gr 6; Leduc piece in first to fourth position",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -80183,6 +80197,13 @@
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; LCM; ABRSM Gr 3 (2024); easy song arrangement",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80202,6 +80223,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6; ABRSM Gr 7 per retailer; cantabile, shifting",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80215,12 +80243,26 @@
   "sources": [
    "https://www.boosey.com/shop/prod/Andantino-Cello-Piano/644828",
    "https://www.wisemusicclassical.com/work/12082/Andantino--Lennox-Berkeley"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://www.wisemusicclassical.com/work/12082/Andantino--Lennox-Berkeley"
+   ],
+   "note": "Wise Music dates the Andantino (arr. by composer from A Festival Anthem) 1955, 3 min"
+  }
  },
  "203248": {
   "slice": "y01",
   "levelGuess": 4,
   "levelBasis": "MTB Gr 7; short contrasting pieces with guitar",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 4,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80239,6 +80281,13 @@
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "NZMEB Gr 4 (Pizzicato and Interlude)",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80257,6 +80306,13 @@
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; NZMEB; early-position piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80276,6 +80332,13 @@
   "slice": "y01",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7; LCM Gr 7 (Jump); nine short jazz-style dances",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 4,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80295,6 +80358,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 4 (Dance of the Snowmen)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80314,6 +80384,13 @@
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "NZMEB Gr 8; solo piece of harmonics and overtone effects",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 5,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80327,12 +80404,26 @@
   "sources": [
    "https://waiteatamusicpress.co.nz/body-aeolian-harp",
    "https://sounz.org.nz/works/16231"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://waiteatamusicpress.co.nz/body-aeolian-harp"
+   ],
+   "note": "Publisher: 1980, duration 5:00; edition includes cello version; Ivashkin recording on Rattle RAT-D057"
+  }
  },
  "203254": {
   "slice": "y01",
   "levelGuess": 4,
   "levelBasis": "MTB Gr 7 (Romance); lyrical, Romantic",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 4,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80346,12 +80437,27 @@
   "sources": [
    "https://imslp.org/wiki/3_Morceaux,_Op.25_(Bortkiewicz,_Sergei)",
    "https://www.musicweb-international.com/classrev/2022/Sep/Bortkiewicz-chamber-96586.htm"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://imslp.org/wiki/3_Morceaux,_Op.25_(Bortkiewicz,_Sergei)",
+    "https://www.musicweb-international.com/classrev/2022/Sep/Bortkiewicz-chamber-96586.htm"
+   ],
+   "note": "IMSLP: 1922, pub. Rahter 1924, average 5 min, Romance/Gavotte/Valse"
+  }
  },
  "203255": {
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; LCM; simple baroque dance",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80371,6 +80477,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 6 (1st mvt Allegro); two fast movements",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80390,6 +80503,13 @@
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "RIAM Senior Certificate (1st and 3rd mvts)",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 6
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -80408,6 +80528,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6; sustained melody",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80427,6 +80554,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 6; Schott young-cellist anthology",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 1,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80445,6 +80579,13 @@
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "NZMEB Gr 8; long cantabile line with high shifts",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80464,6 +80605,13 @@
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "RIAM Gr 8 (Resolution)",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80482,6 +80630,13 @@
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; MTB; First Repertoire Bk 3 finale",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80501,6 +80656,13 @@
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "RIAM Senior Certificate (1st and 2nd mvts)",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 7
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -80519,6 +80681,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "RIAM Gr 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80537,6 +80706,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 7; NZMEB Gr 7; Schott young-cellist anthology",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80556,6 +80732,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6; LCM; sustained cantabile",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80575,6 +80758,13 @@
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "Edexcel 8; light bowing figuration, concert piece",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 5
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80594,6 +80784,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "Edexcel 5 (Allegro appassionato); four short pieces",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 4,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80607,12 +80804,27 @@
   "sources": [
    "https://imslp.org/wiki/4_Romantic_Pieces,_Op.75_(Dvořák,_Antonín)",
    "https://www.prestoclassical.co.uk/classical/products/8040348--dvorak-the-cello-works"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://imslp.org/wiki/4_Romantic_Pieces,_Op.75_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+    "https://live.prestomusic.com/classical/works/242966--dvo-ak-romantic-pieces-4-for-cello-piano-op-75/browse"
+   ],
+   "note": "IMSLP: 15 min, 1887; Allegro appassionato is only the third piece; cello version recorded by Muller-Schott (Presto)"
+  }
  },
  "203270": {
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "NZMEB Gr 8; Dvořák's own cello arrangement",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 5,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80626,12 +80838,26 @@
   "sources": [
    "https://www.ficksmusic.com/en-au/collections/all/products/dvorak-slavonic-dances-op-46-nos-3-and-8-arr-for-cello-piano-barenreiter",
    "https://www.barenreiter.co.uk/slavonic-dances-op-46-3-46-8-for-violoncello-and-piano.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://www.barenreiter.co.uk/slavonic-dances-op-46-3-46-8-for-violoncello-and-piano.html"
+   ],
+   "note": "Op. 46 was composed 1878; Dvorak himself made the cello arrangement of no. 8 for a cellist friend (date not given)"
+  }
  },
  "203271": {
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 5; LCM Gr 5; early Spanish pieces (Romanza)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80645,12 +80871,27 @@
   "sources": [
    "https://halleonard.com/product/14010899/3-obras-para-violoncello-y-piano?menuid=958",
    "https://trito.es/en/shop/article/2382/three-works-for-cello-and-piano"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://boileau-music.com/en/works/tres-obras-emf1006",
+    "https://trito.es/en/shop/article/2382/three-works-for-cello-and-piano"
+   ],
+   "note": "Melodia 1897; Romanza and Pieza en do mayor c. 1898 (Wikipedia list, Boileau); edition 1994"
+  }
  },
  "203272": {
   "slice": "y01",
   "levelGuess": 4,
   "levelBasis": "RIAM Gr 7",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -80669,6 +80910,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 5; NZMEB Gr 5; song transcription",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -80688,6 +80936,13 @@
   "slice": "y01",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7; NZMEB Gr 7; song transcription",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 2,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80707,6 +80962,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 4,
+    "b": 3
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -80725,6 +80987,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 5; LCM Gr 5; NZMEB Gr 5 (Minuet and Variations)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 4,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80737,12 +81006,26 @@
   },
   "sources": [
    "https://imslp.org/wiki/6_Solos,_Op.2_(Flackton,_William)"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://imslp.org/wiki/6_Solos,_Op.2_(Flackton,_William)"
+   ],
+   "note": "IMSLP: Op. 2 published 1770; cello sonata in F is the third of three; no composition date known"
+  }
  },
  "203277": {
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6; light dance character, tenor clef",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80762,6 +81045,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "Edexcel 4-6 (movements); Faber First Repertoire (Hornpipe)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 3,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80779,12 +81069,26 @@
    "https://boosey.com/shop/prod/Six-Sonatas-Vol-1/924063",
    "https://www.schott-music.com/en/six-sonatas-noc22451.html",
    "https://8notes.com/scores/24881.asp"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://imslp.org/wiki/6_Bassoon_Sonatas_(Galliard,_Johann_Ernst)"
+   ],
+   "note": "IMSLP: published 1733 (Walsh); Nos. 1-3 in A minor, G, F; Moffat cello and piano edition exists"
+  }
  },
  "203279": {
   "slice": "y01",
   "levelGuess": 5,
   "levelBasis": "Edexcel 8; operatic duet line, expressive shifting",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80804,6 +81108,13 @@
   "slice": "y01",
   "levelGuess": 3,
   "levelBasis": "RIAM Gr 6 (2nd mvt)",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -80822,6 +81133,13 @@
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; MTB; folk-dance tune",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80841,6 +81159,13 @@
   "slice": "y01",
   "levelGuess": 1,
   "levelBasis": "RIAM Gr 4 (3rd mvt, It Is Market Day in the Square)",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80860,6 +81185,13 @@
   "slice": "y01",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7; NZMEB Gr 7; slow, rich double stops",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80879,6 +81211,13 @@
   "slice": "y01",
   "levelGuess": 2,
   "levelBasis": "RIAM Gr 5 (1st mvt Moderato)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 5,
+    "b": 5
+   }
+  },
   "confidence": "low",
   "duoPartner": true,
   "refs": [
@@ -80897,6 +81236,13 @@
   "slice": "y02",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6, LCM Gr 6, NZMEB Gr 6; sustained cantabile",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 1,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80914,6 +81260,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4, NZMEB Gr 4, RIAM Gr 4",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80926,12 +81279,26 @@
   "sources": [
    "https://www.sheetmusicplus.com/en/product/time-pieces-for-cello-volume-3-5854811.html",
    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/7126-time-pieces-for-cello-volume-3-9781854729507.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v052",
+   "sources": [
+    "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/7126-time-pieces-for-cello-volume-3-9781854729507.html"
+   ],
+   "note": "Time Pieces Vol. 3 no. 15 (1997 is the anthology date)"
+  }
  },
  "203287": {
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "NZMEB Gr 5, RIAM Gr 5",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -80950,6 +81317,13 @@
   "slice": "y02",
   "levelGuess": 5,
   "levelBasis": "Edexcel 8 (Minuet)",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -80968,6 +81342,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 8; lyrical short piece",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -80985,6 +81366,13 @@
   "slice": "y02",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6 (Presto)",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -81002,6 +81390,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 5; first position throughout",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -81020,6 +81415,13 @@
   "slice": "y02",
   "levelGuess": 6,
   "levelBasis": "Edexcel 8 (Allegro vivace)",
+  "grading": {
+   "votes": {
+    "researcher": 6,
+    "a": 6,
+    "b": null
+   }
+  },
   "confidence": "low",
   "duoPartner": true,
   "refs": [
@@ -81038,6 +81440,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4, LCM Gr 4",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81056,6 +81465,13 @@
   "slice": "y02",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6, LCM Gr 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81074,6 +81490,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "NZMEB Gr 4, RIAM Gr 4; jazzy beginner piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81092,6 +81515,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4, LCM Gr 3",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81109,6 +81539,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; first position student sonatina",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -81127,6 +81564,13 @@
   "slice": "y02",
   "levelGuess": 5,
   "levelBasis": "NZMEB Gr 8",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81144,6 +81588,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7; cantabile Adagio",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81162,6 +81613,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 4-6 (Air)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81180,6 +81638,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "RIAM Gr 3-4; 16 studies, Grades 1-3 per publisher",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81198,6 +81663,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "NZMEB Gr 4; 15 studies, Grades 3-5",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81216,6 +81688,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4, NZMEB Gr 4",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81228,12 +81707,26 @@
   "sources": [
    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/23139-legg-pat-arranger---play-showtime-cello-and-piano-9780571518517.html",
    "https://boosey.com/shop/prod/Play-Showtime-Violoncello-Piano/678834"
-  ]
+  ],
+  "verified": {
+   "chunk": "v053",
+   "sources": [
+    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/23139-legg-pat-arranger---play-showtime-cello-and-piano-9780571518517.html"
+   ],
+   "note": "Merry Widow premiered 1905 (common knowledge; year of source operetta)"
+  }
  },
  "203304": {
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 4 (Allegro); intermediate",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 3,
+    "b": 2
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81252,6 +81745,13 @@
   "slice": "y02",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 4,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81271,6 +81771,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "MTB Gr 4",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81283,12 +81790,27 @@
   "sources": [
    "https://boosey.com/shop/prod/Lutter-Johann-Sonatine-Cello-Piano/2176202",
    "https://www.sheetmusicplus.com/en/product/sonatine-fur-violoncello-und-klavier-1917-1937-19484736.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v053",
+   "sources": [
+    "https://www.sheetmusicplus.com/en/product/sonatine-fur-violoncello-und-klavier-1917-1937-19484736.html",
+    "https://boosey.com/shop/prod/Lutter-Johann-Sonatine-Cello-Piano/2176202"
+   ],
+   "note": "1917/1937 is the date of Philipp Jarnach's cello sonatina in the Dohr list; Lutter was born 1913; composition year unknown"
+  }
  },
  "203307": {
   "slice": "y02",
   "levelGuess": 5,
   "levelBasis": "Edexcel 6 (No. 1); modern studies",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 7
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81307,6 +81829,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "NZMEB Gr 7, RIAM Gr 7",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 4,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81325,6 +81854,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 8 placement; publisher grade 3",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 4,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81343,6 +81879,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7; ABRSM 2016-19",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 2
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -81361,6 +81904,13 @@
   "slice": "y02",
   "levelGuess": 3,
   "levelBasis": "NZMEB Gr 5, Edexcel 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81380,6 +81930,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 8 (No. 4); ABRSM 2010-11",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 5,
+    "b": 5
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81397,6 +81954,13 @@
   "slice": "y02",
   "levelGuess": 5,
   "levelBasis": "Edexcel 8, LCM Gr 8 (Miserere Paraphrase)",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 5,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81415,6 +81979,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4; ESTA grades 5-6 for the whole",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81433,6 +82004,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 5 (Allegro)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81451,6 +82029,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7 (Toccatina)",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81464,12 +82049,26 @@
   "sources": [
    "https://boosey.com/shop/prod/Pitfield-Thomas-Baron-Sonatina-for-Cello-Piano/687506",
    "https://www.fabermusic.com/music/sonatina-for-cello-and-piano/discography"
-  ]
+  ],
+  "verified": {
+   "chunk": "v053",
+   "sources": [
+    "https://api.deezer.com/search?q=Pitfield%20cello%20sonatina"
+   ],
+   "note": "movement titles from Pleyel Ensemble recording"
+  }
  },
  "203317": {
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 6 (Adagio, Allegro)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81487,6 +82086,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7, MTB Gr 7, RIAM Gr 6",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 4,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81505,6 +82111,13 @@
   "slice": "y02",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -81524,6 +82137,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4, LCM Gr 3",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81542,6 +82162,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4, LCM Gr 4",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81560,6 +82187,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81578,6 +82212,13 @@
   "slice": "y02",
   "levelGuess": 1,
   "levelBasis": "Edexcel 4, MTB Gr 3",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81596,6 +82237,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 5",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81614,6 +82262,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7, RIAM Gr 7",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 4,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81632,6 +82287,13 @@
   "slice": "y02",
   "levelGuess": 3,
   "levelBasis": "Edexcel 6, LCM Gr 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81650,6 +82312,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 4, LCM Gr 4",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81667,6 +82336,13 @@
   "slice": "y02",
   "levelGuess": 4,
   "levelBasis": "Edexcel 7 (Springtime Waltz)",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81685,6 +82361,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 5 (Andantino)",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 3,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81704,6 +82387,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 3 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81722,6 +82412,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 4 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81741,6 +82438,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 4 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81760,6 +82464,13 @@
   "slice": "y03",
   "levelGuess": 4,
   "levelBasis": "Edexcel Grade 8 list; sustained cantabile, high register",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81779,6 +82490,13 @@
   "slice": "y03",
   "levelGuess": 2,
   "levelBasis": "Grade 5 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81798,6 +82516,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 3 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81817,6 +82542,13 @@
   "slice": "y03",
   "levelGuess": 2,
   "levelBasis": "Grade 5 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81836,6 +82568,13 @@
   "slice": "y03",
   "levelGuess": 4,
   "levelBasis": "NZMEB Grade 7 (Fantasia No. 1, Largo and Allegro)",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 5,
+    "b": 5
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81855,6 +82594,13 @@
   "slice": "y03",
   "levelGuess": 3,
   "levelBasis": "Grade 6 list piece; Largo and Allegro",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81867,12 +82613,26 @@
   },
   "sources": [
    "https://imslp.org/wiki/Viola_da_gamba_Sonata,_TWV_41:a6_(Telemann,_Georg_Philipp)"
-  ]
+  ],
+  "verified": {
+   "chunk": "v053",
+   "sources": [
+    "https://imslp.org/wiki/Viola_da_gamba_Sonata,_TWV_41:a6_(Telemann,_Georg_Philipp)"
+   ],
+   "note": "IMSLP gives only first publication 1739-40 (Essercizii musici); composition date unknown"
+  }
  },
  "203339": {
   "slice": "y03",
   "levelGuess": 4,
   "levelBasis": "Grade 7 list piece; four short movements incl. Recitativo/Arioso, Vivace",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -81893,6 +82653,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 4 list piece (4th movement)",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81912,6 +82679,13 @@
   "slice": "y03",
   "levelGuess": 5,
   "levelBasis": "Edexcel Grade 8 list",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 4
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -81930,6 +82704,13 @@
   "slice": "y03",
   "levelGuess": 2,
   "levelBasis": "Edexcel list piece; easy salon piece",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81948,6 +82729,13 @@
   "slice": "y03",
   "levelGuess": 2,
   "levelBasis": "Edexcel list piece; easy salon piece",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81966,6 +82754,13 @@
   "slice": "y03",
   "levelGuess": 2,
   "levelBasis": "Edexcel list piece; easy salon piece",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -81984,6 +82779,13 @@
   "slice": "y03",
   "levelGuess": 3,
   "levelBasis": "Grade 6 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82004,6 +82806,13 @@
   "slice": "y03",
   "levelGuess": 4,
   "levelBasis": "Edexcel Grade 7 list (Allegro moderato)",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82016,12 +82825,27 @@
   },
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata_in_G_major_(Vandini,_Antonio)"
-  ]
+  ],
+  "verified": {
+   "chunk": "v054",
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_in_G_major_(Vandini,_Antonio)",
+    "https://www.woodbrass.com/en-gb/cello-schott-vandini-antonio-2-sonatas-cello-and-piano-p93167.html"
+   ],
+   "note": "Schott's current edition credits Stutschewsky, IMSLP Schroeder; in print; no recording found. IAV is IMSLP's numbering, as for IAV 1-6"
+  }
  },
  "203347": {
   "slice": "y03",
   "levelGuess": 3,
   "levelBasis": "Grade 6 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82041,6 +82865,13 @@
   "slice": "y02",
   "levelGuess": 2,
   "levelBasis": "Edexcel 5, LCM Gr 5",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82052,12 +82883,26 @@
   },
   "sources": [
    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/23139-legg-pat-arranger---play-showtime-cello-and-piano-9780571518517.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v054",
+   "sources": [
+    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/23139-legg-pat-arranger---play-showtime-cello-and-piano-9780571518517.html"
+   ],
+   "note": "Faber lists Memory as arr. Legg & Gout; Trinity 2010-12 and Gr 5 list"
+  }
  },
  "203349": {
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 4 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82076,6 +82921,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 4 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82095,6 +82947,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 3 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82114,6 +82973,13 @@
   "slice": "y03",
   "levelGuess": 2,
   "levelBasis": "Grade 5 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 1,
+    "b": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82133,6 +82999,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 4 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82152,6 +83025,13 @@
   "slice": "y03",
   "levelGuess": 1,
   "levelBasis": "Grade 4 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -82165,12 +83045,27 @@
   "sources": [
    "https://nzmeb.org/syllabuses/cello/grade4",
    "https://imslp.org/wiki/6_Vortragsst%C3%BCcke,_Op.9_(Weissenborn,_Julius)"
-  ]
+  ],
+  "verified": {
+   "chunk": "v054",
+   "sources": [
+    "https://imslp.org/wiki/6_Vortragsst%C3%BCcke,_Op.9_(Weissenborn,_Julius)",
+    "https://nzmeb.org/syllabuses/cello/grade4"
+   ],
+   "note": "IMSLP: Op. 9 first published 1888 (Forberg); No. 2 is Humoreske; NZMEB calls it Humoreske No 4 in First Repertoire Bk 3"
+  }
  },
  "203355": {
   "slice": "y03",
   "levelGuess": 4,
   "levelBasis": "NZMEB Grade 7 list (Prelude or Gigue)",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 2,
+    "b": 3
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -82190,6 +83085,13 @@
   "slice": "y03",
   "levelGuess": 3,
   "levelBasis": "NZMEB Grade 6 list",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -82209,6 +83111,13 @@
   "slice": "y03",
   "levelGuess": 2,
   "levelBasis": "Grade 5 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 2,
+    "a": 2,
+    "b": null
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -82228,6 +83137,13 @@
   "slice": "y03",
   "levelGuess": 4,
   "levelBasis": "Edexcel Grade 7 list (No. 4)",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 5,
+    "b": 5
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
