@@ -167,7 +167,384 @@
     "https://api.deezer.com/album/14899143"
    ],
    "note": "As No. 4; recording 10:54"
+  },
+  {
+   "id": 201352,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "by 1712"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto_in_D_minor,_Per6_(Perroni,_Giovanni)",
+    "https://api.deezer.com/album/15826588"
+   ],
+   "note": "IMSLP gives only the 1712 Venice performance, no composition date; Stahel recording 4 movements 11:07"
+  },
+  {
+   "id": 202597,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://it.wikipedia.org/wiki/Goffredo_Petrassi",
+    "https://api.deezer.com/album/586143192"
+   ],
+   "note": "Cello and piano, 1933 per Italian Wikipedia work list; Macri on Naxos 3 movements 16:10"
+  },
+  {
+   "id": 200595,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1888"
+   },
+   "sources": [
+    "https://api.deezer.com/album/496747741",
+    "https://api.deezer.com/album/581191571",
+    "https://en.wikipedia.org/wiki/Hans_Pfitzner"
+   ],
+   "note": "Wikipedia work list dates it 1888 (for Esther Nyffenegger); two movements, recordings 23-25 min"
+  },
+  {
+   "id": 200596,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 16
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto,_Op.42_(Pfitzner,_Hans)",
+    "https://api.deezer.com/album/496747741",
+    "https://api.deezer.com/album/581191571"
+   ],
+   "note": "Gerhardt recording totals 14:21; Geringas about 17-18; 21 too long"
+  },
+  {
+   "id": 200597,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 12,
+    "notes": "Violin and cello soloists with small orchestra; a piano reduction was published"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Duo_for_Violin,_Cello_and_Orchestra,_Op.43_(Pfitzner,_Hans)",
+    "https://api.deezer.com/album/496747741"
+   ],
+   "note": "Hyperion recording 11:52 (IMSLP says 16); IMSLP shows a piano reduction, maker not stated"
+  },
+  {
+   "id": 200598,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.1_(Pfitzner,_Hans)",
+    "https://api.deezer.com/album/584479382"
+   ],
+   "note": "Palm recording 4 movements 27:56; IMSLP 1888, pub. 1892"
+  },
+  {
+   "id": 202117,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gregor_Piatigorsky",
+    "https://api.deezer.com/album/579248331"
+   ],
+   "note": "Warner/Buck cello and piano 14:22. Wikipedia: composed 1946 for cello and orchestra (orch. Berkowitz), later transcribed for piano; scoring order may need a check"
+  },
+  {
+   "id": 200600,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/87082262",
+    "https://api.deezer.com/album/65655202",
+    "https://it.wikipedia.org/wiki/Alfredo_Piatti",
+    "https://en.wikipedia.org/wiki/Alfredo_Piatti"
+   ],
+   "note": "Op. 22 per both Wikipedias and the Meridian/Brilliant discs (IMSLP list also has Op. 21); 10:07 and 9:40"
+  },
+  {
+   "id": 200603,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "c. 1862"
+   },
+   "sources": [
+    "https://www.duttonvocalion.co.uk/proddetail.php?prod=CDLX7371",
+    "https://imslp.org/wiki/Cello_Concertino,_Op.18_(Piatti,_Alfredo_Carlo)"
+   ],
+   "note": "Dutton booklet page dates it ca. 1862; 1863 is the André first edition. Dutton CDLX7371 (Knight) is a world premiere recording; no timings found"
+  },
+  {
+   "id": 200604,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "c. 1873"
+   },
+   "sources": [
+    "https://www.duttonvocalion.co.uk/proddetail.php?prod=CDLX7371",
+    "https://imslp.org/wiki/List_of_works_by_Alfredo_Carlo_Piatti"
+   ],
+   "note": "Dutton booklet page dates it ca. 1873 (Hofmeister edition 1877 per IMSLP list); recorded by Knight; no timings found"
+  },
+  {
+   "id": 200605,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Fantasia_sopra_alcuni_motivi_della_Gemma_di_Vergy_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/87082262",
+    "https://api.deezer.com/album/65655202"
+   ],
+   "note": "IMSLP: composed 1840, cello with orchestra (or piano); recordings 16:33 and 15:43 with piano"
+  },
+  {
+   "id": 200606,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Introduction_and_Variations,_Op.2_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/146612272",
+    "https://api.deezer.com/album/662233"
+   ],
+   "note": "Op. 2 on IMSLP and recordings; 12:14 and 12:55"
+  },
+  {
+   "id": 200609,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Notturno,_Op.20_(Piatti,_Alfredo_Carlo)",
+    "https://it.wikipedia.org/wiki/Alfredo_Piatti",
+    "https://en.wikipedia.org/wiki/Alfredo_Piatti",
+    "https://api.deezer.com/album/65655202",
+    "https://api.deezer.com/album/580817691"
+   ],
+   "note": "Notturno Op. 20 is firmly attested (both Wikipedias, IMSLP, Ricordi/IMC prints, two discs); different work from Rimembranze, which IMSLP also numbers Op. 20 (see 200611)"
+  },
+  {
+   "id": 200610,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/146612272"
+   ],
+   "note": "Meridian Vol. 2, 9:48; no opus in the recording title"
+  },
+  {
+   "id": 200611,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Rimembranze_del_'Trovatore'_di_Verdi,_Op.20_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/146612272",
+    "https://it.wikipedia.org/wiki/Alfredo_Piatti",
+    "https://en.wikipedia.org/wiki/Alfredo_Piatti"
+   ],
+   "note": "Work and 1865 date fine (16:42 on Meridian). Op. 20 appears on IMSLP, en.wikipedia and the Meridian disc, but Notturno is firmly Op. 20 and it.wikipedia lists Rimembranze with no opus; number not settled"
+  },
+  {
+   "id": 200612,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/146612272"
+   ],
+   "note": "Meridian Vol. 2, 12:00"
+  },
+  {
+   "id": 200613,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/S%C3%A9r%C3%A9nade_italienne,_Op.17_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/662233",
+    "https://imslp.org/wiki/List_of_works_by_Alfredo_Carlo_Piatti"
+   ],
+   "note": "Op. 17 per IMSLP list; Bergamelli on Phoenix Classics 5:04"
+  },
+  {
+   "id": 200614,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Siciliana_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/580817691",
+    "https://api.deezer.com/album/662233",
+    "https://imslp.org/wiki/List_of_works_by_Alfredo_Carlo_Piatti"
+   ],
+   "note": "Op. 19 per IMSLP; Hungaroton 4:56, Phoenix 4:27"
+  },
+  {
+   "id": 200615,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1894"
+   },
+   "sources": [
+    "https://imslp.org/wiki/4_Cello_Sonatas,_Opp.28-31_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/303102707",
+    "https://imslp.org/wiki/List_of_works_by_Alfredo_Carlo_Piatti"
+   ],
+   "note": "1894 is the Schott first edition (IMSLP list: first performed 1885); no composition date found. Brilliant recording 22:43, minutes left blank"
+  },
+  {
+   "id": 200619,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/303102707",
+    "https://imslp.org/wiki/List_of_works_by_Alfredo_Carlo_Piatti"
+   ],
+   "note": "Op. 32, A minor; recording 16:33. Year 1895 from IMSLP work list (not stated whether composition or publication)"
+  },
+  {
+   "id": 200620,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/303102707",
+    "https://imslp.org/wiki/List_of_works_by_Alfredo_Carlo_Piatti"
+   ],
+   "note": "Op. 33, E minor; recording 14:32. Year 1896 from IMSLP work list (not stated whether composition or publication)"
+  },
+  {
+   "id": 200621,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/87082262"
+   ],
+   "note": "Meridian Vol. 1, 14:42; no opus"
+  },
+  {
+   "id": 200625,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Tarantella,_Op.23_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/662233",
+    "https://imslp.org/wiki/List_of_works_by_Alfredo_Carlo_Piatti"
+   ],
+   "note": "Op. 23 per IMSLP; Bergamelli 4:28"
+  },
+  {
+   "id": 201189,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201190,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201191,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201192,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201193,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201194,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201195,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201196,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief). Piatti's piano accompaniment for No. 7 is noted on IMSLP."
+  },
+  {
+   "id": 201197,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201198,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Caprices_for_Solo_Cello,_Op.25_(Piatti,_Alfredo_Carlo)",
+    "https://api.deezer.com/album/10217438",
+    "https://api.deezer.com/album/437551727"
+   ],
+   "note": "Key and tempo match Meneses (Avie) and Chretien (Continuo) track titles. IMSLP: composed 1865, Simrock 1874 or earlier; year left as 'by 1874' (publication, per technical brief)."
+  },
+  {
+   "id": 201199,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Violoncello-Schule_(Piatti,_Alfredo_Carlo)"
+   ],
+   "note": "A whole method not divided by level, as the technical brief wants (parts above the floor only); IMSLP says first edition may be 1882 rather than Grove's 1878. In print as Schott ED 970 (IMSLP) but no teaching-use evidence found"
   }
  ],
- "note": ""
+ "note": "Piatti Op. 20 is given to both Notturno (firm) and Rimembranze del Trovatore (doubt). Niobe capriccio is Op. 21 on Meneses and IMSLP list, Op. 22 elsewhere (kept). Pfitzner Op. 42 and Op. 43 durations corrected from the Hyperion recording."
 }

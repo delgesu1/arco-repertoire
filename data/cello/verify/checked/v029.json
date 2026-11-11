@@ -1,0 +1,538 @@
+{
+ "chunk": "v029",
+ "results": [
+  {
+   "id": 201082,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=R%C3%B6ntgen+Cello+Concerto+Horsch"
+   ],
+   "note": "Deezer: CPO 'Cello Concertos (Complete)', Horsch; five movements, about 19 min; key and date not found"
+  },
+  {
+   "id": 201083,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=R%C3%B6ntgen+Cello+Concerto+Horsch"
+   ],
+   "note": "Three movements, about 15 min on Horsch/CPO; key and date not found"
+  },
+  {
+   "id": 201084,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/584462012"
+   ],
+   "note": "Ars Produktion Vol. 3: three movements, 16:15"
+  },
+  {
+   "id": 201086,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/578851821"
+   ],
+   "note": "Ars Vol. 2: three movements, about 13:30"
+  },
+  {
+   "id": 201087,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/584462012"
+   ],
+   "note": "Ars Vol. 3: three movements, about 13 min"
+  },
+  {
+   "id": 201088,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/584462012"
+   ],
+   "note": "Ars Vol. 3: four movements incl. Burleske, 20:33"
+  },
+  {
+   "id": 201091,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/578851821"
+   ],
+   "note": "Ars Vol. 2: three movements, about 16 min; composition years of all Roentgen sonatas not found"
+  },
+  {
+   "id": 201774,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1899"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Adagio_(Ropartz,_Guy)",
+    "https://api.deezer.com/search?q=Ropartz+Adagio+cello"
+   ],
+   "note": "IMSLP gives only first publication 1899 (no composition date); cello and orchestra, composer's own piano version; Wagschal 6:59"
+  },
+  {
+   "id": 201775,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_No.1_(Ropartz,_Guy)",
+    "https://api.deezer.com/search?q=Ropartz+Cello+Sonata+No.+1+in+G+Minor"
+   ],
+   "note": "Demarquette 27:32, Trotereau 26:36 support 28 min; IMSLP's 20-25 is an estimate"
+  },
+  {
+   "id": 201776,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1918–19"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_No.2_(Ropartz,_Guy)",
+    "https://api.deezer.com/search?q=Ropartz+Cello+Sonata+No.+2"
+   ],
+   "note": "IMSLP composition 1918-19, pub. 1919; Pidoux and Giguelay recordings about 23-24 min"
+  },
+  {
+   "id": 202316,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ned_Rorem",
+    "https://api.deezer.com/search?q=Rorem+After+Reading+Shakespeare"
+   ],
+   "note": "Wikipedia list: 1980, for cello; Robinson, Naxos 2006: nine pieces, about 22 min (not filled: one recording)"
+  },
+  {
+   "id": 202317,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cello_Concerto_(Rorem)"
+   ],
+   "note": "Wikipedia: eight movements, about 22 min, completed summer 2002; premiere 2003, Geringas"
+  },
+  {
+   "id": 202318,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Seven short dances, Prelude to The Return"
+   },
+   "sources": [
+    "https://api.deezer.com/search?q=Rorem+Dances+cello+piano"
+   ],
+   "note": "Track list: Prelude, Valse rappelee, Adagio, Pas de deux, Mirror Toccata, Scherzo, The Return (about 14.5 min); old note had the wrong end"
+  },
+  {
+   "id": 202319,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 33
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Double_Concerto_(Rorem)",
+    "https://api.deezer.com/search?q=Rorem+After+Reading+Shakespeare+cello"
+   ],
+   "note": "Composer says about 35 min; Laredo/Robinson Naxos recording 32:22"
+  },
+  {
+   "id": 202529,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hilding_Rosenberg",
+    "https://api.deezer.com/search?q=Rosenberg+Cello+Concerto+No.+2"
+   ],
+   "note": "Wikipedia: 1953; Karlsson (The Swedish Cello) three movements, 28 min (not filled: one recording)"
+  },
+  {
+   "id": 201777,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 8
+   },
+   "sources": [
+    "https://imslp.org/wiki/Meditation_(Roslavets,_Nikolay)",
+    "https://api.deezer.com/search?q=Roslavets+Meditation+cello"
+   ],
+   "note": "IMSLP: Andante, 1921; Ivashkin 7:56, Tarasova 7:17"
+  },
+  {
+   "id": 201778,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 9
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_No.1_(Roslavets,_Nikolay)",
+    "https://api.deezer.com/search?q=Roslavets+Meditation+cello"
+   ],
+   "note": "IMSLP: one movement, 8-14 min, 1921; Ivashkin 9:36, Tarasova 9:05"
+  },
+  {
+   "id": 202604,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Written Oct-Dec 1972; piano reduction published by Schott"
+   },
+   "sources": [
+    "https://www.ninorota.com/concerto-no-2-per-violoncello-e-orchestra/",
+    "https://api.deezer.com/search?q=Rota+Cello+Concerto+No.+1+Yablonsky"
+   ],
+   "note": "Dates confirmed; Boico/Yablonsky 25:47; 'late-Romantic idiom' dropped as opinion"
+  },
+  {
+   "id": 202605,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Written summer 1973; premiered in Bari, 15 May 1987, after Rota's death"
+   },
+   "sources": [
+    "https://www.ninorota.com/concerto-no-2-per-violoncello-e-orchestra/",
+    "https://api.deezer.com/search?q=Rota+Cello+Concerto+No.+1+Yablonsky"
+   ],
+   "note": "Boico 24:12; Moretti reduction claim not confirmed so removed"
+  },
+  {
+   "id": 202320,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1992"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cello_Concerto_(Rouse)",
+    "https://itunes.apple.com/search?term=Rouse+Concerto+for+Cello+Yo-Yo+Ma"
+   ],
+   "note": "Completed 27 Oct 1992, premiere Jan 1994; Ma/Zinman/Philadelphia on Sony Classical (1996 CD with Danielpour and Kirchner), 29:22 in two movements"
+  },
+  {
+   "id": 201779,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concertino,_Op.57_(Roussel,_Albert)",
+    "https://api.deezer.com/search?q=Roussel+Concertino+cello+Op.+57"
+   ],
+   "note": "IMSLP: Op. 57, L. 72, C major, 1936, Durand 1937; recordings 12-13 min"
+  },
+  {
+   "id": 202321,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 32
+   },
+   "sources": [
+    "https://www.thestrad.com/rozsa-cello-concerto-op32-sinfonia-concertante-op29/4644.article",
+    "https://api.deezer.com/search?q=R%C3%B3zsa+Cello+Concerto+Op.+32+Wallfisch"
+   ],
+   "note": "Wallfisch (Chandos) runs 32:19; commissioned by Starker 1967, premiered about 1969"
+  },
+  {
+   "id": 202322,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.thestrad.com/rozsa-cello-concerto-op32-sinfonia-concertante-op29/4644.article",
+    "https://api.deezer.com/search?q=R%C3%B3zsa+Sinfonia+Concertante+Op.+29"
+   ],
+   "note": "Written 1958 (Wikipedia list's 1966 differs); Graffin/Wallfisch and Krijgh recordings 32 min; Heifetz/Piatigorsky 1963 disc is only the Tema con variazioni"
+  },
+  {
+   "id": 202323,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mikl%C3%B3s_R%C3%B3zsa",
+    "https://api.deezer.com/search?q=Toccata+capricciosa+Op.+36+solo+cello+Rozsa"
+   ],
+   "note": "1977; Eppinger 6:52, Deri 7:03"
+  },
+  {
+   "id": 201780,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.10_(Różycki,_Ludomir)",
+    "https://api.deezer.com/album/893668552"
+   ],
+   "note": "IMSLP: A minor, 1906, pub. by 1912; Krzeszowiec 16:17"
+  },
+  {
+   "id": 202192,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edmund_Rubbra",
+    "https://api.deezer.com/search?q=Rubbra+Soliloquy+Op.+57"
+   ],
+   "note": "Scoring per Wikipedia; de Saram 15:06"
+  },
+  {
+   "id": 202193,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Finale: theme, six variations and a fugue; dedicated to William Pleeth"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edmund_Rubbra",
+    "https://api.deezer.com/search?q=Rubbra+Cello+Sonata+Op.+60"
+   ],
+   "note": "Movement titles show 'Thema - Six Variations & Fugue'; 24:18 total"
+  },
+  {
+   "id": 200756,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto_No.2,_Op.96_(Rubinstein,_Anton)",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Anton_Rubinstein"
+   ],
+   "note": "1874 per works list, pub. 1875; dedicatee Davydov per IMSLP; recordings 29 min"
+  },
+  {
+   "id": 200757,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1852"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_No.1,_Op.18_(Rubinstein,_Anton)",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Anton_Rubinstein"
+   ],
+   "note": "Works list gives 1852; 1855 is the Breitkopf publication. Servais dedication confirmed on IMSLP"
+  },
+  {
+   "id": 200758,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_No.2,_Op.39_(Rubinstein,_Anton)",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Anton_Rubinstein"
+   ],
+   "note": "1857 per works list; four movements, 42 min on Hyperion recording (entry says 40: fine)"
+  },
+  {
+   "id": 202195,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1859",
+    "notes": "Maisky's DG disc credits the arr. to Rubinstein (No. 1a); Grutzmacher edition on IMSLP"
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Soirées_à_Saint-Petersbourg,_Op.44_(Rubinstein,_Anton)",
+    "https://api.deezer.com/track/66629885"
+   ],
+   "note": "IMSLP: Op. 44 first published 1859, no composition date. Maisky track 2:20 vs entry 4 min; kept"
+  },
+  {
+   "id": 202530,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Ruders+Bravourstudien",
+    "https://eclassical.com/labels/ondine/per-norgard-poul-ruders-works-for-solo-cello.html"
+   ],
+   "note": "Ten movements ending L'homme arme; Smith 18:42 (minutes not filled: one recording); year not found"
+  },
+  {
+   "id": 202531,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1993",
+    "minutes": 22,
+    "notes": "Composed 1993 for Heinrich Schiff and the Northern Sinfonia"
+   },
+   "sources": [
+    "https://www.wisemusicclassical.com/work/21561/Anima--Poul-Ruders",
+    "https://api.deezer.com/search?q=Ruders+Anima+cello+concerto"
+   ],
+   "note": "Publisher's programme note gives 1993 and 21 min; Fukacova recording 23:12"
+  },
+  {
+   "id": 201507,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Technical_Studies_for_Cello_(Rüdinger,_Fritz_Albert_Christian)"
+   ],
+   "note": "Only an IMSLP scan found (Wilhelm Hansen, Copenhagen, 1891, plate 10800); no print edition or teaching use found, so the floor is unshown. IMSLP's 1892 is not the publication year; 1891 if kept"
+  },
+  {
+   "id": 202448,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Four movements; recorded by Arto Noras with the Royal Philharmonic Orchestra (2016)",
+    "minutes": 28
+   },
+   "sources": [
+    "https://www.musicweb-international.com/classrev/2017/Aug/Ryu_orchestral_RPOSP056.htm"
+   ],
+   "note": "MusicWeb: composed 2010, 28:29, RPO label RPOSP056; 'written for Noras' not confirmed so dropped"
+  },
+  {
+   "id": 202449,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Ryu+Cello+Sonata+No.+2+Noras"
+   ],
+   "note": "Noras three movements, 18:09 (not filled: one recording); year not found"
+  },
+  {
+   "id": 202450,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Ryu+Cello+Sonata+No.+3+Noras"
+   ],
+   "note": "Noras four movements, 33:52 (not filled: one recording); year not found"
+  },
+  {
+   "id": 202532,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/96206"
+   ],
+   "note": "Salonen/Karttunen Sony Classical, Amers about 19:47"
+  },
+  {
+   "id": 202533,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/583681732"
+   ],
+   "note": "Five movements, 27:26 on Ondine"
+  },
+  {
+   "id": 202534,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Saariaho+Petals"
+   ],
+   "note": "Recordings 8:46-10:42"
+  },
+  {
+   "id": 202535,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 19,
+    "notes": "Cello with electronics (tape); Karttunen's Ondine recording runs about 19 min"
+   },
+   "sources": [
+    "https://api.deezer.com/search?q=Saariaho+Pr%C3%A8s+Karttunen"
+   ],
+   "note": "Karttunen/Ondine 1997: three tracks, 19:29; 'four parts' not confirmed"
+  },
+  {
+   "id": 202536,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Saariaho+Spins+and+Spells"
+   ],
+   "note": "Recordings 5:41-6:58"
+  },
+  {
+   "id": 202537,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1930–31",
+    "notes": "Written 1930-31; first performed and recorded by Truls Mork (BIS-972, 2000)"
+   },
+   "sources": [
+    "https://eclassical.textalk.se/shop/art91/BIS-972_booklet_x.pdf-bcbac4.pdf",
+    "https://nb.no/sheet-music/product/cello-concerto-op-7-less1931greater"
+   ],
+   "note": "BIS booklet 1930-31; sources conflict on a revision (1950s vs 1997-98), so not stated; Mork 26:09"
+  },
+  {
+   "id": 200764,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/%C3%89tienne_Marcel_(Saint-Sa%C3%ABns,_Camille)",
+    "https://api.deezer.com/album/268854272"
+   ],
+   "note": "Opera 1879; Tortelier recording 'Arr. Delsart for cello and piano'"
+  },
+  {
+   "id": 200766,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Romance,_Op.51_(Saint-Saëns,_Camille)"
+   ],
+   "note": "IMSLP: D major, composed May 1877, Durand July 1877"
+  },
+  {
+   "id": 200768,
+   "verdict": "fixed",
+   "fixes": {
+    "title": "Romance in E major, Op. 67",
+    "alternatives": {
+     "orchestra": [
+      "piano"
+     ]
+    }
+   },
+   "sources": [
+    "https://imslp.org/wiki/Romance,_Op.67_(Saint-Saëns,_Camille)",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Camille_Saint-Sa%C3%ABns"
+   ],
+   "note": "IMSLP page itself says 1866 (Op. 67), pub. 1885; its 'imslp 1862' is Op. 16's date, so 1866 stays. Wikipedia list gives E major, also with piano; Isserlis 6:59"
+  },
+  {
+   "id": 200771,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Piano original: Prelude, Serenade, Scherzo, Romance, Finale; 1919 orch. has Gavotte, Tarantelle"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Suite_for_Cello_and_Piano,_Op.16_(Saint-Saëns,_Camille)",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Camille_Saint-Sa%C3%ABns"
+   ],
+   "note": "Original and orchestral versions differ in movements 3 and 5; year 1862 and scoring fine"
+  },
+  {
+   "id": 202196,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Saint-Sa%C3%ABns+Samson+Dalila+cello+Papin",
+    "https://imslp.org/wiki/Samson_et_Dalila,_Op.47_(Saint-Sa%C3%ABns,_Camille)"
+   ],
+   "note": "Tortelier and Capucon tracks credit Papin; Thomas, Moreau also record it"
+  },
+  {
+   "id": 202538,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chamber_Music_III_(Sallinen)"
+   ],
+   "note": "Wikipedia: 1985-86, cello and string orchestra, dedicatee Noras; six recordings"
+  },
+  {
+   "id": 202539,
+   "verdict": "fixed",
+   "fixes": {
+    "title": "Chamber Music VIII, Op. 94 (\"The Trees, All Their Green\")",
+    "minutes": 20
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aulis_Sallinen",
+    "https://api.deezer.com/search?q=Sallinen+Chamber+Music+VIII"
+   ],
+   "note": "Title is 'The Trees, All Their Green' (no 'Dissolved'); Wikipedia dates it 2008; Noras (Ondine) recording 19:46"
+  }
+ ],
+ "note": "Roentgen sonata/concerto years and keys not found. Rubinstein sonata dates differ from IMSLP publication years. Several fills left blank where only one recording gave a duration."
+}
