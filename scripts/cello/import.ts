@@ -166,6 +166,7 @@ for (const path of sliceFiles) {
 }
 // the technical track's groups (data/cello/technical/AGENT_BRIEF.md): the same flow, with the fields it names differently
 const techDir = join(ROOT, "data/cello/technical/out");
+const trim: Record<string, string[]> = readIf("data/cello/technical/trim.json", {});
 interface Tech extends Omit<Curated, "popularity" | "settings"> {
   well_known?: boolean;
   edition?: string;
@@ -177,6 +178,11 @@ for (const f of existsSync(techDir) ? readdirSync(techDir).filter((x) => x.endsW
   for (const a of d.authors ?? []) if (a.name && !known.has(a.name) && a.era) authors[a.name] = { dates: a.dates ?? "", nationality: a.nationality ?? "", gender: a.gender ?? "", era: a.era };
   for (const t of d.works ?? []) {
     report.curated++;
+    // an author cut down to the books in real studio use (data/cello/technical/trim.json)
+    if (trim[t.composer] && !trim[t.composer].includes(t.title)) {
+      report.dropped.push({ title: `${t.composer}: ${t.title}`, why: "trimmed (technical/trim.json)" });
+      continue;
+    }
     const b = (t.benchmark_key ? byBenchmark.get(t.benchmark_key) : undefined) ?? benchmarkByName.get(keyOf(t.composer, t.title));
     // a single study's title ("Étude No. 9 in E-flat major") is only unique with its set
     const k = b ? `benchmark:${b.key}` : keyOf(t.composer, `${t.title} ${t.set ?? ""}`);
