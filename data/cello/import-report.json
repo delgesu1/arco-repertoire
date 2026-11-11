@@ -1,6 +1,6 @@
 {
- "slices": 47,
- "curated": 2037,
+ "slices": 50,
+ "curated": 2121,
  "duplicatesAcrossSlices": [
   "Boccherini, Luigi: Concerto in B-flat major, G. 482 (arr. Grützmacher) (c06_boccherini-beethoven-graziani, c06_boccherini-beethoven-graziani)",
   "Cassadó, Gaspar: Toccata in the Style of Frescobaldi (c04_masse-canavas-vandini, c22_hindemith-cassado-martinu)",
@@ -276,6 +276,10 @@
   {
    "title": "Harvey, Cassia: Warming Up for Cello, Book 2",
    "why": "trimmed (technical/trim.json)"
+  },
+  {
+   "title": "Hovhaness, Alan: Fantasy for Double Bass and Piano, Op. 277",
+   "why": "no cello in the scoring"
   }
  ],
  "repaired": [
@@ -458,6 +462,7 @@
   "Hekking, André: Exercices quotidiens pour la force et l'agilité des doigts: settings [] → [\"solo\"]",
   "Hindemith, Paul: Kammermusik No. 3, Op. 36 No. 2: settings [\"orchestra\"] → [\"other\"]",
   "Hünerfürst, F.W.: 24 Études: settings [] → [\"solo\"]",
+  "Ibert, Jacques: Concerto for Cello and Wind Instruments: settings [\"orchestra\"] → [\"other\"]",
   "Jensen, Hans Jørgen: Fun in Thumb Position: settings [] → [\"solo\"]",
   "Jeral, Wilhelm: Skalen und Dreiklang-Studien: settings [] → [\"solo\"]",
   "Juon, Paul: Episodes concertantes, Op. 45: settings [\"other\",\"orchestra\"] → [\"piano\",\"orchestra\",\"other\"]",
@@ -590,6 +595,8 @@
   "Pericoli, Pasquale: Sonata in F minor, No. 4: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Pericoli, Pasquale: Sonata in G minor, No. 5: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Perroni, Giovanni: Concerto in D minor: settings [\"orchestra\"] → [\"orchestra\",\"continuo\"]",
+  "Piatigorsky, Gregor: Variations on a Theme of Paganini: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
+  "Piatigorsky, Gregor: Variations on a Theme of Paganini: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Piatti, Alfredo: Air Baskyrs, Op. 8: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Piatti, Alfredo: Air Baskyrs, Op. 8: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Piatti, Alfredo: Caprice No. 10 in B minor: settings [] → [\"solo\"]",
@@ -706,6 +713,7 @@
   "Szuk, Leopold: 10 Etüden, Op. 11: settings [] → [\"solo\"]",
   "Szuk, Leopold: 6 Caprices, Op. 8: settings [] → [\"solo\"]",
   "Telemann, Georg Philipp: Sonata in D major, TWV 41:D6: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Tishchenko, Boris: Concerto No. 1, Op. 23: settings [\"orchestra\"] → [\"other\"]",
   "Tricklir, Jean Balthasar: Sonata in B-flat major, Op. 1 No. 3: settings [\"continuo\",\"piano\"] → [\"piano\"]",
   "Tricklir, Jean Balthasar: Sonata in C major, Op. 1 No. 1: settings [\"continuo\",\"piano\"] → [\"piano\"]",
   "Tricklir, Jean Balthasar: Sonata in D major, Op. 1 No. 4: settings [\"continuo\",\"piano\"] → [\"piano\"]",
@@ -740,7 +748,10 @@
   "Yampolsky, Mark: Violoncello Technique: settings [] → [\"solo\"]"
  ],
  "composersWithoutMetadata": [
+  "Bacri, Nicolas",
   "Bellini, Vincenzo",
-  "Dukas, Paul"
+  "Dukas, Paul",
+  "Greif, Olivier",
+  "Jarrell, Michael"
  ]
 }
