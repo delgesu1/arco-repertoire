@@ -19,6 +19,19 @@ Composers already on the site are there for their violin or chamber music: **man
 - `authors`: an entry for every composer of your `works` whose input says `inCatalogue: false`, with dates ("1946–" for the living), nationality, gender and era (`20th-century` for a career mainly before about 1975, else `contemporary`).
 - `composers_checked`: **every** composer of your slice, with `coverage`: `complete`, `partial` or `none found`.
 
+## Rules added after the pilot (2026-11-10)
+- **When the publisher's page cannot be reached.** For an established composer (one whose works are in an established publisher's catalogue), a commercial recording or a documented professional premiere of the work is enough: keep it at `confidence: "medium"` and put what you know of the publisher in `floor.published`. "high" needs a score source you opened.
+- **Cello with a mixed ensemble**, where the cello is the soloist (Gubaidulina's *Detto II*): `{"cello": 1, "ensemble": 1}`, type `concerto` or `concertpiece`, the ensemble named in `notes`. Works with accordion, bayan, percussion or voice as an equal partner stay out.
+- **A composer under two spellings**: use the spelling your input gives for the composer the site already has, and mark the other name `coverage: "duplicate of <name>"`.
+- **A piece from a set**: follow what the section already does for that set (`existing`), and otherwise the curation brief's rule. Where sources dispute a number, leave it out of the title and say so in `notes`.
+
+- **Where to spend the calls.** Pick the six to ten composers of your slice who matter most for the cello and give them a complete, checked list; give each of the others one quick look (their work list, or one search for "cello"). A composer for whom you found no work list at all is `coverage: "partial"` with "no work list found" in `note`, not "none found".
+- A named arranger other than the composer makes the entry an arrangement (`arranger`, "(arr. for cello)"); admit it only on the curation brief's arrangement rule.
+
+- **Recording lookups that work**: Deezer's *track* search (`https://api.deezer.com/search?q=<composer+title+cello>`) and Apple's song search by composer (`https://itunes.apple.com/search?term=<Given+Surname>&media=music&entity=song&attribute=composerTerm&limit=50`); Deezer's album search matches album titles only. The big publishers' pages (Boosey, Faber, Wise, Schott) load by script and often cannot be read: see the first rule above.
+- `skipped` here holds only works you looked into and left out (with the reason); there are no candidate pages to account for.
+- A composer in your list who died before 1950, or a composer of your region with cello works who is missing from every list (Moeran, Foulds): add their cello works yourself when the section's `existing` lists and the other output files do not have them, and say so in `note`.
+
 ## Working rules
 - **Tool-call budget: about 100 calls.** Batch: one script can fetch several work lists and print only the lines that mention the cello. Plan per composer; at about 80 calls finalise.
 - **Save early and often**, with a Python builder script in your scratch folder; the output file is always valid JSON. If it already exists when you start, load it and continue with the composers it does not cover.
