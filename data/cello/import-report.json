@@ -1,6 +1,6 @@
 {
- "slices": 77,
- "curated": 3144,
+ "slices": 78,
+ "curated": 3195,
  "duplicatesAcrossSlices": [
   "Boccherini, Luigi: Concerto in B-flat major, G. 482 (arr. Grützmacher) (c06_boccherini-beethoven-graziani, c06_boccherini-beethoven-graziani)",
   "Cassadó, Gaspar: Toccata in the Style of Frescobaldi (c04_masse-canavas-vandini, c22_hindemith-cassado-martinu)",
@@ -728,6 +728,8 @@
   "Ptaszyńska, Marta: Double Concerto for Piano, Cello and Orchestra: settings [\"orchestra\",\"other\"] → [\"piano\",\"orchestra\"]",
   "Reger, Max: Aria, from Suite Op. 103a (version for cello): settings [\"piano\",\"other\"] → [\"piano\"]",
   "Rhoda, Janice Tucker: Complete Technique for Cello: settings [] → [\"solo\"]",
+  "Romberg, Bernhard: Concertino in D minor, Op. 51: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
+  "Romberg, Bernhard: Concertino in D minor, Op. 51: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Romberg, Bernhard: Divertimento on Austrian Folk Songs, Op. 46: settings [\"orchestra\",\"other\"] → [\"orchestra\"]",
   "Romberg, Bernhard: Sonata in B-flat major, Op. 43 No. 1: settings [\"piano\",\"duo\"] → [\"piano\"]",
   "Romberg, Bernhard: Sonata in B-flat major, Op. 5 No. 3: settings [\"piano\",\"other\"] → [\"piano\"]",
@@ -745,6 +747,10 @@
   "Sapozhnikov, R.: Gamma, arpeggio, intervaly (Scales, Arpeggios, Intervals): a system of exercises: settings [] → [\"solo\"]",
   "Sapozhnikov, R.: Pedagogical Repertoire for Cello: Studies for Grade V (Vol. 3, Part 2): settings [] → [\"solo\"]",
   "Sapozhnikov, R.: Selected Studies for Cello, Grades I–IV of the Music School: settings [] → [\"solo\"]",
+  "Scarlatti, Alessandro: Sonata No. 1 in D minor: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Scarlatti, Alessandro: Sonata No. 1 in D minor: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
+  "Scarlatti, Alessandro: Sonata No. 2 in C minor: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Scarlatti, Alessandro: Sonata No. 2 in C minor: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Schiffer, Adolf: Theoretical and Practical Cello School, Vol. 2 (Advanced): settings [] → [\"solo\"]",
   "Schlemüller, Hugo: Der Daumenaufsatz, Op. 28: settings [] → [\"solo\"]",
   "Schröder, Carl: 10 Special Exercises, Op. 23: settings [] → [\"solo\"]",
@@ -850,17 +856,17 @@
  ],
  "composersWithoutMetadata": [],
  "graded": 2374,
- "ungraded": 500,
+ "ungraded": 551,
  "verify": {
   "counts": {
-   "confirmed": 634,
-   "fixed": 328,
-   "doubt": 103,
+   "confirmed": 645,
+   "fixed": 334,
+   "doubt": 108,
    "reject": 12
   },
   "fields": {
-   "notes": 115,
-   "minutes": 107,
+   "notes": 121,
+   "minutes": 108,
    "year": 160,
    "aka": 14,
    "title": 16,
@@ -874,5 +880,5 @@
   },
   "unreadable": []
  },
- "placed": 665
+ "placed": 689
 }

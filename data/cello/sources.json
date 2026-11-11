@@ -33739,7 +33739,15 @@
   },
   "sources": [
    "https://www.stretta-music.se/mantel-etueden-ueben-3-nr-496583.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v021",
+   "sources": [
+    "https://www.musikalienhandel.de/noten/violoncello/etueden-ueben-1--ED+20701.htm",
+    "https://www.schott-music.com/en/practising-etudes-noc262300.html"
+   ],
+   "note": "Schott ED 20701 (ISMN 9790001169516), companion to Cello üben. Publication year 2011 not confirmed on any page seen; left unchanged. Old note was vague"
+  }
  },
  "201485": {
   "slice": "tech:german_b",
@@ -33759,7 +33767,15 @@
   },
   "sources": [
    "https://www.stretta-music.se/mantel-etueden-ueben-2-nr-496582.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v021",
+   "sources": [
+    "https://www.stretta-music.se/mantel-etueden-ueben-2-nr-496582.html",
+    "https://www.schott-music.com/en/practising-etudes-noc262300.html"
+   ],
+   "note": "Schott ED 20702 confirmed. Year 2011 not confirmed; left unchanged"
+  }
  },
  "201486": {
   "slice": "tech:german_b",
@@ -33779,7 +33795,15 @@
   },
   "sources": [
    "https://www.stretta-music.se/mantel-etueden-ueben-3-nr-496583.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v021",
+   "sources": [
+    "https://www.sheetmusicplus.com/en/product/practicing-etudes-basics-of-cello-technique-in-selected-etudes-volume-3-19776914.html",
+    "https://www.stretta-music.se/mantel-etueden-ueben-3-nr-496583.html"
+   ],
+   "note": "Schott ED 20703 confirmed (retailer description from a search summary). Year 2011 not confirmed; left unchanged"
+  }
  },
  "201487": {
   "slice": "tech:italian_russian_east",
@@ -33879,7 +33903,14 @@
   },
   "sources": [
    "https://www.dominismusic.com/product/25-etudes/"
-  ]
+  ],
+  "verified": {
+   "chunk": "v021",
+   "sources": [
+    "https://www.dominismusic.com/product/25-etudes/"
+   ],
+   "note": "In print at Dominis (series 'Technical Studies for Violoncello'). Old note said contents not seen, which is not a fact about the work. Possible overlap with the 30 Etudes (DM 117-1) not checkable"
+  }
  },
  "201492": {
   "slice": "tech:italian_russian_east",
@@ -33899,7 +33930,14 @@
   },
   "sources": [
    "https://www.dominismusic.com/product/30-etudes/"
-  ]
+  ],
+  "verified": {
+   "chunk": "v021",
+   "sources": [
+    "https://www.dominismusic.com/product/30-etudes/"
+   ],
+   "note": "In print at Dominis (series 'Technical Studies for Violoncello'); DM 117-1 may be an enlarged edition of the 25 Etudes (DM 117): possible duplicate, not verifiable from the pages"
+  }
  },
  "201493": {
   "slice": "tech:italian_russian_east",
@@ -51973,7 +52011,14 @@
   "sources": [
    "https://api.deezer.com/search?q=Maxwell%20Davies%20cello",
    "https://en.wikipedia.org/wiki/List_of_compositions_for_cello_and_piano"
-  ]
+  ],
+  "verified": {
+   "chunk": "v021",
+   "sources": [
+    "https://api.deezer.com/album/584115212"
+   ],
+   "note": "Naxos track list has six movements (not five), 0:41+2:44+1:59+8:27+1:36+4:02 = 19 min. Year 2007 not confirmed from any page opened (Wikipedia lists do not carry it); left unchanged"
+  }
  },
  "202266": {
   "slice": "x05_britain-2",
@@ -70605,6 +70650,948 @@
   },
   "sources": [
    "https://www.forsyths.co.uk/sheet-music/by-instrument-family/strings/cello-sheet-music/138839-clarke-rebecca-shorter-pieces-for-cello-and-piano-9780193866553.html",
+   "https://www.chimesmusic.com/latest/trinity-cello-exam-grade-7/"
+  ]
+ },
+ "203150": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "ABRSM Grade 8 piece; rhythmic drive, double stops",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1119"
+  ],
+  "floor": {
+   "published": "Kunzelmann, Piazzolla for Cello (GM596A)",
+   "recorded": "",
+   "performed": "ABRSM Grade 8 syllabus (2024+); RCM Level 9"
+  },
+  "sources": [
+   "https://www.chimesmusic.com/latest/abrsm-cello-grade-8-2024/",
+   "https://www.chimesmusic.com/sheet-music/orchestral-strings/cello/cello-repertoire/piazzolla-for-cello/"
+  ]
+ },
+ "203151": {
+  "slice": "u09",
+  "levelGuess": 4,
+  "levelBasis": "RCM Level 8 (Serenade); lyrical, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "graded:r1121"
+  ],
+  "floor": {
+   "published": "Tonos (TO.21050)",
+   "recorded": "Interensemble Padova, Piazzolla: Chamber Music Vol. 2; Allison Brewster Franzetti, The Unknown Piazzolla",
+   "performed": "RCM Level 8 syllabus (Serenade)"
+  },
+  "sources": [
+   "https://api.deezer.com/search/track?q=Piazzolla%20Tres%20Piezas%20Breves%20cello",
+   "https://www.simplyforstrings.com.au/products/piazzolla-tres-piezas-breve-for-cello-and-piano-tonos"
+  ]
+ },
+ "203152": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "modern virtuoso concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:862"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Thomas Sanderling, Chandos (Tobias Picker: Keys to the City, And Suddenly It's Evening & Cello Concerto), 2003",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/627712661",
+   "https://api.deezer.com/search/track?q=Picker%20Cello%20Concerto%20Sanderling"
+  ]
+ },
+ "203153": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "contemporary extended techniques",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:2111"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Eric-Maria Couturier, Alpha Classics (Pintscher: Bereshit), 2016",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/236626252"
+  ]
+ },
+ "203154": {
+  "slice": "u09",
+  "levelGuess": 2,
+  "levelBasis": "RCM Level 5; Trinity Grade 6",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1124"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "RCM Level 5; Trinity Grade 6 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Estrellita_(Ponce%2C_Manuel)",
+   "https://www.hebu-music.com/en/article/manuel-ponce/international-music-company/estrellita--for-violoncello-and-piano.682544"
+  ]
+ },
+ "203155": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "RCM Level 8; Popper salon piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1132"
+  ],
+  "floor": {
+   "published": "Published 1894 (IMSLP: Zwei Stücke im alten Style)",
+   "recorded": "",
+   "performed": "RCM Level 8 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/2_Pieces,_Op.67_(Popper,_David)"
+  ]
+ },
+ "203156": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "Trinity Grade 8; fast passagework",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1136"
+  ],
+  "floor": {
+   "published": "Offenbach: André, 1884 (IMSLP)",
+   "recorded": "",
+   "performed": "Trinity Grade 8 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Mazurka_No.6,_Op.51_(Popper,_David)"
+  ]
+ },
+ "203157": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "Trinity Grade 8; Popper salon piece",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1140"
+  ],
+  "floor": {
+   "published": "IMSLP lists the set for cello and piano",
+   "recorded": "",
+   "performed": "Trinity Grade 8 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Pieces,_Op.65_(Popper,_David)"
+  ]
+ },
+ "203158": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "Trinity Grade 8; cantabile with shifts",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1141"
+  ],
+  "floor": {
+   "published": "IMSLP lists the score",
+   "recorded": "",
+   "performed": "Trinity Grade 8 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Nocturne,_Op.22_(Popper,_David)"
+  ]
+ },
+ "203159": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "RCM Level 9; UIL Grade 2",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1150"
+  ],
+  "floor": {
+   "published": "Leipzig: Senff, 1889 (IMSLP)",
+   "recorded": "",
+   "performed": "RCM Level 9; UIL Grade 2 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Stücke,_Op.62_(Popper,_David)"
+  ]
+ },
+ "203160": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "modern concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:892"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Magdalena Bojanowicz, DUX (Przybylski: Musica in forma di rosa, live), 2016",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/584534192"
+  ]
+ },
+ "203161": {
+  "slice": "u09",
+  "levelGuess": 1,
+  "levelBasis": "RCM Level 5; Trinity Grade 5; jazz rhythms in low positions",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1175"
+  ],
+  "floor": {
+   "published": "Schott, Short Stories (ED 7533)",
+   "recorded": "",
+   "performed": "RCM Level 5; Trinity Grade 5 syllabus"
+  },
+  "sources": [
+   "https://www.schott-music.com/en/short-stories-noc37998.html",
+   "https://boosey.com/shop/prod/Puetz-Eduard-Short-Stories-cello-piano/2167319"
+  ]
+ },
+ "203162": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "modern concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:895"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Rotterdam Philharmonic Orchestra, Challenge Classics (Robin de Raaff: Entangled Tales), 2017",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/15240459"
+  ]
+ },
+ "203163": {
+  "slice": "u09",
+  "levelGuess": 8,
+  "levelBasis": "extended techniques and spectral demands",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "wikipedia:2160"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Catherine Marie Tunnell, Ian Pace, Mode Records (Radulescu: The Complete Cello Works), 2019",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/585001722",
+   "https://api.deezer.com/search/track?q=Radulescu%20L%27exil%20interieur"
+  ]
+ },
+ "203164": {
+  "slice": "u09",
+  "levelGuess": 1,
+  "levelBasis": "RCM Level 4; UIL Grade 3",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1186"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "RCM Level 4; UIL Grade 3 syllabus"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Suite_in_E_minor%2C_RCT_2_(Rameau%2C_Jean-Philippe)",
+   "https://www.stretta-music.dk/rameau-la-villageoise-from-pices-de-clavecin-nr-1554444.html"
+  ]
+ },
+ "203165": {
+  "slice": "u09",
+  "levelGuess": 1,
+  "levelBasis": "ABRSM Grade 4; Trinity Grade 4",
+  "confidence": "high",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1188"
+  ],
+  "floor": {
+   "published": "Stainer & Bell, Play Baroque! (arr. East)",
+   "recorded": "",
+   "performed": "ABRSM Grade 4 (2020-23 and 2024+); Trinity Grade 4 syllabus"
+  },
+  "sources": [
+   "https://boosey.com/shop/syllabus/ABRSM-Cello-from-2024-Grade-4/12406/443/4",
+   "https://www.chimesmusic.com/latest/abrsm-cello-grade-4-2024/"
+  ]
+ },
+ "203166": {
+  "slice": "u09",
+  "levelGuess": 4,
+  "levelBasis": "short lyrical piece, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:2166"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Tanja Tetzlaff, Ondine (Rautavaara: Works for Cello & Piano), 2018",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/587663132"
+  ]
+ },
+ "203167": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "late-romantic style concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:912"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Alexander Kniazev, Raykhelson: Orchestral Music Vol. 3",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/search/track?q=Raykhelson%20Cello%20Concerto",
+   "https://en.wikipedia.org/wiki/List_of_compositions_for_cello_and_orchestra"
+  ]
+ },
+ "203168": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "baroque concerto, moderate virtuosity",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:914"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Musica Florea, Supraphon (Reichenauer: Music from 18th Century Prague), 2011",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/71846572"
+  ]
+ },
+ "203169": {
+  "slice": "u09",
+  "levelGuess": 8,
+  "levelBasis": "large neo-romantic concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:917"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Sebastian Foron, Czech Philharmonic, Zdeněk Mácal, Toccata Classics (Karel Reiner: Music for Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://toccataclassics.com/product/reiner-music-for-cello/",
+   "https://musicweb-international.com/classrev/2014/May14/Reiner_cello_TOCC0083p.htm"
+  ]
+ },
+ "203170": {
+  "slice": "u09",
+  "levelGuess": 8,
+  "levelBasis": "contemporary virtuoso writing",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "wikipedia:2181"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Alexis Descharmes, Sébastien Vichard, Mode Records (Reynolds: The Complete Cello Works), 2015",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/584984562",
+   "https://rogerreynolds.com/works/program_notes/crimson.html"
+  ]
+ },
+ "203171": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "RCM Level 10 piece; large-scale sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "graded:r1217"
+  ],
+  "floor": {
+   "published": "Theodore Presser (114-40720)",
+   "recorded": "",
+   "performed": "RCM Level 10 syllabus"
+  },
+  "sources": [
+   "https://www.sheetmusicplus.com/en/product/sonata-aria-1786976.html",
+   "https://ficksmusic.com/products/rochberg-sonata-aria-presser"
+  ]
+ },
+ "203172": {
+  "slice": "u09",
+  "levelGuess": 3,
+  "levelBasis": "RCM Level 9 (two movements); easy concertino",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1222"
+  ],
+  "floor": {
+   "published": "Vienna: Haslinger, 1830; Int. Music Co. IMC 1875",
+   "recorded": "",
+   "performed": "RCM Level 9 syllabus (two movements)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concertino_in_D_minor,_Op.51_(Romberg,_Bernhard)"
+  ]
+ },
+ "203173": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "modern concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:951"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Iagoba Fanlo, Naxos (Alfonso Romero Asenjo: Works for Strings), 2019",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/579139471"
+  ]
+ },
+ "203174": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "contemporary solo techniques",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:2819"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Michele Marco Rossi, Kairos (Lucia Ronchetti: Action Music Pieces), 2018",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/378149647"
+  ]
+ },
+ "203175": {
+  "slice": "u09",
+  "levelGuess": 6,
+  "levelBasis": "two substantial movements",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "wikipedia:2214"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Péter Szabó, Rózsa: Duo / Goldmark: Cello Sonata; Ensemble for These Times, The Hungarians",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/search/track?q=Rozsa%20Duo%20Op.%208%20cello"
+  ]
+ },
+ "203176": {
+  "slice": "u09",
+  "levelGuess": 6,
+  "levelBasis": "unaccompanied improvisatory writing",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:2823"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "The Dante Quartet's cellist, Dutton Epoch (Rubbra: String Quartets), 2017",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/376618217"
+  ]
+ },
+ "203177": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "late-romantic sonata",
+  "confidence": "low",
+  "duoPartner": true,
+  "refs": [
+   "wikipedia:2220"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Terra Nova Collective (Ryelandt: Romantic Music in fin-de-siècle Bruges)",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/search/track?q=Ryelandt%20Cello%20Sonata",
+   "https://en.wikipedia.org/wiki/List_of_compositions_for_cello_and_piano"
+  ]
+ },
+ "203178": {
+  "slice": "u09",
+  "levelGuess": 6,
+  "levelBasis": "late-romantic sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "wikipedia:2221"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Daan De Vos, Toccata Classics (Ryelandt: Chamber Music for Piano & Strings Vol. 1), 2016",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/587360282"
+  ]
+ },
+ "203179": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "competition set piece for solo cello",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "competitions:9"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "Queen Elisabeth Competition 2026, cello first round (all candidates)"
+  },
+  "sources": [
+   "https://queenelisabethcompetition.be/en/competitions-details-the-competition-rounds-seances/events/first-round-cello-2026/"
+  ]
+ },
+ "203180": {
+  "slice": "u09",
+  "levelGuess": 4,
+  "levelBasis": "UIL Grade 2 piece; contemporary solo",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1251"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Saara Hakkila, Naxos (Sallinen: Complete Works for Violin, Cello, Double Bass and Piano)",
+   "performed": "UIL Grade 2 syllabus"
+  },
+  "sources": [
+   "https://www.deezer.com/album/580364991"
+  ]
+ },
+ "203181": {
+  "slice": "u09",
+  "levelGuess": 8,
+  "levelBasis": "large modern concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:995"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Marina Martins, Naxos (Santoro: Symphony No. 8 & Cello Concerto), 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/587772302"
+  ]
+ },
+ "203182": {
+  "slice": "u09",
+  "levelGuess": 8,
+  "levelBasis": "modern virtuoso concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:1005"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Camille Thomas, Brussels Philharmonic, Stéphane Denève, Deutsche Grammophon (Voice of Hope), 2020",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/152282982",
+   "https://fazilsay.com/say/never-give-up"
+  ]
+ },
+ "203183": {
+  "slice": "u09",
+  "levelGuess": 3,
+  "levelBasis": "RCM Level 6 (first two movements)",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "graded:r1256"
+  ],
+  "floor": {
+   "published": "G. Schirmer, Three Sonatas (Library of Classics Vol. 1851, ed. Analee Bacon)",
+   "recorded": "",
+   "performed": "RCM Level 6 syllabus"
+  },
+  "sources": [
+   "https://www.halleonard.com/product/50262260/three-sonatasthree-sonatas",
+   "https://prestoclassical.co.uk/classical/works/105180--scarlatti-a-cello-sonata-no-1-in-d-minor/browse"
+  ]
+ },
+ "203184": {
+  "slice": "u09",
+  "levelGuess": 3,
+  "levelBasis": "ABRSM Grade 6 (Allegretto)",
+  "confidence": "low",
+  "duoPartner": true,
+  "refs": [
+   "graded:r1257"
+  ],
+  "floor": {
+   "published": "G. Schirmer, Three Sonatas (ed. Analee Bacon)",
+   "recorded": "",
+   "performed": "ABRSM Grade 6 syllabus"
+  },
+  "sources": [
+   "https://www.halleonard.com/product/50262260/three-sonatasthree-sonatas",
+   "https://www.dsmusic.com/blogs/music-exam-syllabuses/abrsm-cello-grade-6-from-2016"
+  ]
+ },
+ "203185": {
+  "slice": "u09",
+  "levelGuess": 6,
+  "levelBasis": "contemporary solo techniques",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:2844"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Marco Simonacci, Brilliant Classics (Scelsi: Music for Cello Solo), 2017",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/48870452"
+  ]
+ },
+ "203186": {
+  "slice": "u09",
+  "levelGuess": 1,
+  "levelBasis": "RCM Level 5; UIL Grade 2",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1258"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "",
+   "performed": "RCM Level 5; UIL Grade 2 syllabus"
+  },
+  "sources": [
+   "https://boosey.com/shop/prod/Lost-Melodies-Violoncello-Piano/674202"
+  ]
+ },
+ "203187": {
+  "slice": "u09",
+  "levelGuess": 1,
+  "levelBasis": "ABRSM Grade 3 (Allegretto)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1259"
+  ],
+  "floor": {
+   "published": "Schott, 6 Easy Duets Op. 7 (ed. Mohrs)",
+   "recorded": "",
+   "performed": "ABRSM Grade 3 syllabus (2024+)"
+  },
+  "sources": [
+   "https://boosey.com/shop/syllabus/ABRSM-Cello-from-2024-Grade-3/12406/443/3",
+   "https://www.boosey.com/shop/prod/Schetky-Johann-Georg-Christoph-6-Easy-Duets-op-7-2-cellos/2161350"
+  ]
+ },
+ "203188": {
+  "slice": "u09",
+  "levelGuess": 8,
+  "levelBasis": "modern concerto",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:1008"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Ákos Takács (Schiffman: Violin Concerto / Double Concerto for ... / Cello Concerto), Naxos",
+   "performed": ""
+  },
+  "sources": [
+   "https://api.deezer.com/search/track?q=Schiffman%20Cello%20Concerto",
+   "https://en.wikipedia.org/wiki/List_of_compositions_for_cello_and_orchestra"
+  ]
+ },
+ "203189": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "late-romantic style concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:1011"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Nikolai Schneider, Naxos (Schmidt-Kowalski: Symphony No. 3 / Cello Concerto), 2003",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/583576072"
+  ]
+ },
+ "203190": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "RCM ARCT piece; virtuoso contemporary",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1261"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Shauna Rolston, Centrediscs (Icicles of Fire), 2013",
+   "performed": "RCM ARCT syllabus"
+  },
+  "sources": [
+   "https://www.deezer.com/album/584917232"
+  ]
+ },
+ "203191": {
+  "slice": "u09",
+  "levelGuess": 8,
+  "levelBasis": "modern virtuoso concerto",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:1013"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Claes Gunnarsson, BIS (Albert Schnelzer: Tales from Suburbia), 2018",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/538442362"
+  ]
+ },
+ "203192": {
+  "slice": "u09",
+  "levelGuess": 6,
+  "levelBasis": "slow solo piece with sustained double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:2858"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Alban Gerhardt, Hyperion (Shostakovich & Schnittke: Cello Sonatas etc.), 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/496747211"
+  ]
+ },
+ "203193": {
+  "slice": "u09",
+  "levelGuess": 1,
+  "levelBasis": "RCM Level 4-5 etudes",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1265",
+   "graded:r1266",
+   "graded:r1267"
+  ],
+  "floor": {
+   "published": "Leipzig: Peters, c. 1880",
+   "recorded": "",
+   "performed": "RCM Levels 4-5 (Nos. 12, 16, 18)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Die_ersten_Violoncello-%C3%9Cbungen,_Op.31_(Schr%C3%B6der,_Carl)",
+   "https://imslp.org/wiki/List_of_works_by_Carl_Schr%C3%B6der"
+  ]
+ },
+ "203194": {
+  "slice": "u09",
+  "levelGuess": 4,
+  "levelBasis": "RCM Level 9 etude (No. 3)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1268"
+  ],
+  "floor": {
+   "published": "André, 1879",
+   "recorded": "",
+   "performed": "RCM Level 9 (No. 3)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/List_of_works_by_Carl_Schr%C3%B6der"
+  ]
+ },
+ "203195": {
+  "slice": "u09",
+  "levelGuess": 2,
+  "levelBasis": "RCM Levels 4 and 7 etudes",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1269",
+   "graded:r1271"
+  ],
+  "floor": {
+   "published": "Rieter-Biedermann, 1878",
+   "recorded": "",
+   "performed": "RCM Levels 4 and 7 (Nos. 5, 9)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/List_of_works_by_Carl_Schr%C3%B6der"
+  ]
+ },
+ "203196": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "RCM Level 10 etude (No. 10)",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1264"
+  ],
+  "floor": {
+   "published": "Forberg, 1880",
+   "recorded": "",
+   "performed": "RCM Level 10 (No. 10)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/List_of_works_by_Carl_Schr%C3%B6der"
+  ]
+ },
+ "203197": {
+  "slice": "u09",
+  "levelGuess": 5,
+  "levelBasis": "Janigro Competition second round; Piatigorsky recorded it in 1949",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "competitions:185"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Gregor Piatigorsky, Ralph Berkowitz, 1949",
+   "performed": "Antonio Janigro Cello Competition 2024, second round"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Introduction,_Variations_and_Finale,_D.968a_(Schubert,_Franz)",
+   "https://classite.com/composition/Franz-Schubert_Gregor-Piatigorsky_Introduction-4-Variati-c198547"
+  ]
+ },
+ "203198": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "large romantic-modern sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "refs": [
+   "wikipedia:2270"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Štěpán Koutník, Supraphon (Schulhoff: Cello Sonata, Flute Sonata, Hot-Sonate), 1995",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/71637162"
+  ]
+ },
+ "203199": {
+  "slice": "u09",
+  "levelGuess": 7,
+  "levelBasis": "modern solo, extended techniques",
+  "confidence": "medium",
+  "duoPartner": false,
+  "refs": [
+   "wikipedia:2861"
+  ],
+  "floor": {
+   "published": "",
+   "recorded": "Colin Carr, GM Recordings (Unaccompanied Cello), 1992",
+   "performed": ""
+  },
+  "sources": [
+   "https://www.deezer.com/album/8699065"
+  ]
+ },
+ "203200": {
+  "slice": "u09",
+  "levelGuess": 4,
+  "levelBasis": "Trinity Grade 7",
+  "confidence": "low",
+  "duoPartner": false,
+  "refs": [
+   "graded:r1288"
+  ],
+  "floor": {
+   "published": "Billaudot, Collection Panorama Violoncelle Vol. 2 (GB4151)",
+   "recorded": "",
+   "performed": "Trinity Grade 7 syllabus (2020-23)"
+  },
+  "sources": [
+   "https://boosey.com/shop/syllabus/Trinity-College-London-Cello-2020-2023-Grade-7/12407/372/7",
    "https://www.chimesmusic.com/latest/trinity-cello-exam-grade-7/"
   ]
  }
