@@ -56,6 +56,13 @@ folders live in the session scratchpad, not the repository.
 - **Known loose ends for verification:** two catalogue-number conflicts (`check.ts`); Bloch pair possibly duplicated (ids 200052 and 200949); the c21 slice lost an earlier, fuller run (Massenet *Élégie* and *Méditation*, four Röntgen sonatas, Trowell Op. 4 pieces: the coverage audit should catch them); the mid slice's "second look" list (Berwald, E. Franck Op. 42, Jongen) and t07's (Cowell, Weill, Rawsthorne, Tomasi, Harty …).
 - Hidden `/cello` has not been opened in a browser yet with real data: do a production build and look before calling phase 2 seen (the main checkout's `.claude/launch.json` has no server for this worktree; use `npx next build` then `npx next start -p <port>` through a launch config, or the refactor agent's method).
 
+## Update, 2026-11-10 about 21:30 EST (window 2 at 61%, resets 01:20 EST; weekly 48%; wake-up cron set for 01:33)
+- **Catalogue:** 1,930 works at the last import. **Technical track complete** (eight groups; `technical/trim.json` cuts Cassia Harvey to twenty books).
+- **Modern:** done x04, x07, x11, x15, x19, x20. Running: x05, x06, x09, x12, x16, x21, x22. **Left for the next window:** x01, x02, x03, x08, x10, x13, x14, x17, x18, x23.
+- **Transcriptions:** done a01 (12 kept), a02 (20 kept). Running: a03, a04, a05.
+- With ten agents running the window will reach about 86%: **launch nothing more in window 2** beyond one or two replacements; on each notification just `import.ts` and commit in batches.
+- **Small things the checker reports** (fix in one cleanup pass once research is in, not one by one): ABRSM and Trinity scale books need a composer the checker accepts (see how the violin catalogue names exam-board books); Bellini and any other composer without metadata go into `data/cello/composers-extra.json`; Ševčík Op. 2 entries need a shared `set`; Castelnuovo-Tedesco's *I nottambuli* is in twice under two titles.
+
 ## Findings worth keeping
 - The site's scale sits lower than a naive reading: violin Bach A minor = 3, Mozart No. 3 = 6, Bruch and Mendelssohn = 7,
   Beethoven = 8, Brahms and Tchaikovsky = 9. First cello proposals ran about one level high for the big sonatas and
