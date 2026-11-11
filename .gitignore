@@ -77,3 +77,6 @@ __pycache__/
 /data/cello/PAUSE
 # chamber recordings: the judges' inputs, built from the git-ignored YouTube cache (npx tsx scripts/chamber/recordings.ts export)
 /data/chamber/recordings/to-judge/
+
+# cello technical track: per-group agent inputs (npx tsx scripts/cello/technical_slices.ts)
+/data/cello/technical/input/
