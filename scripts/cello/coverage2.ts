@@ -99,7 +99,16 @@ const items: Item[] = [];
 }
 
 function match(it: Item): { id: number; how: string } | null {
-  const cands = bySurname.get(surname(it.composer)) ?? [];
+  // syllabuses spell names their own way ("Rachmaninov", "Rakhmaninov", "Tsintdadze"): when the surname is unknown,
+  // take the catalogue's surnames within two letters of it (long names only, so that Bach and Back stay apart)
+  const sn = surname(it.composer);
+  const dist = (a: string, b: string) => {
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array<number>(b.length).fill(0)]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[a.length][b.length];
+  };
+  const cands = bySurname.get(sn) ?? (sn.length >= 7 ? [...bySurname].filter(([k]) => Math.abs(k.length - sn.length) <= 2 && k[0] === sn[0] && dist(k, sn) <= 2).flatMap(([, v]) => v) : []);
   if (!cands.length) return null;
   const c = catNo(it.title);
   const t = tonality(it.title);
