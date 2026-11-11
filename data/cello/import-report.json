@@ -1,6 +1,6 @@
 {
- "slices": 71,
- "curated": 2828,
+ "slices": 77,
+ "curated": 3144,
  "duplicatesAcrossSlices": [
   "Boccherini, Luigi: Concerto in B-flat major, G. 482 (arr. Grützmacher) (c06_boccherini-beethoven-graziani, c06_boccherini-beethoven-graziani)",
   "Cassadó, Gaspar: Toccata in the Style of Frescobaldi (c04_masse-canavas-vandini, c22_hindemith-cassado-martinu)",
@@ -13,18 +13,22 @@
   "Elgar, Edward: Salut d'amour, Op. 12 (arr. for cello) (c20_tovey-vierne-elgar, a02_bridg-grana)",
   "Saint-Saëns, Camille: Romance in F major, Op. 36 (arr. for cello) (c14_saint-saens-davydov-klengel, a04_merca-saint)",
   "Tchaikovsky, Pyotr Ilyich: Nocturne in D minor, Op. 19 No. 4 (arr. for cello and orchestra) (c17_martucci-strauss-grutzmacher, a05_sales-zwaag)",
+  "Lutosławski, Witold: Grave (Metamorphoses) (x07_central-east-1, u07)",
+  "Tan Dun: Crouching Tiger Concerto (x03_asia-other, u10)",
+  "Chen, Yi: Romance of Hsiao and Ch'in (u02, u11)",
   "Servais, Adrien-François: Six Caprices, Op.11 (c15_servais-offenbach-piatti, tech:franco_belgian)",
   "Duport, Jean-Louis: Étude No. 7 in G minor (c11_pleyel-hummel-bach, tech:sets)",
   "Duport, Jean-Louis: Étude No. 8 in D major (c11_pleyel-hummel-bach, tech:sets)",
   "Piatti, Alfredo: Caprice No. 1 in G minor (c15_servais-offenbach-piatti, tech:sets)",
   "Piatti, Alfredo: Caprice No. 12 in E minor (c15_servais-offenbach-piatti, tech:sets)",
+  "Brahms, Johannes: \"Hungarian Dances, WoO 1 (arr. for cello)\" merged into \"21 Hungarian Dances, WoO 1 (arr. for cello)\"",
   "Casella, Alfredo: \"Notturno e Tarantella, Op. 54 (arr. for cello)\" merged into \"Notturno e Tarantella, Op. 54\"",
   "Castelnuovo-Tedesco, Mario: \"I Nottambuli, Op. 47 (Variazioni fantastiche)\" merged into \"I nottambuli, Op. 47\"",
   "Fauré, Gabriel: \"Berceuse, Op. 16 (arr. for cello)\" merged into \"Berceuse in D major, Op. 16\"",
   "Godard, Benjamin: \"Berceuse, from Jocelyn, Op. 100 (arr. for cello)\" merged into \"Berceuse from Jocelyn, Op. 100\"",
   "Tchaikovsky, Pyotr Ilyich: \"Andante cantabile, from String Quartet No. 1, Op. 11 (arr. for cello and orchestra)\" merged into \"Andante cantabile, from String Quartet No. 1, Op. 11 (version for cello)\""
  ],
- "benchmarksFromSlices": 175,
+ "benchmarksFromSlices": 176,
  "benchmarksAdded": [
   "b008 Britten, Benjamin: Suite No. 1 for Solo Cello, Op. 72",
   "b009 Britten, Benjamin: Suite No. 3 for Solo Cello, Op. 87",
@@ -61,7 +65,6 @@
   "b105 Walton, William: Concerto",
   "b106 Britten, Benjamin: Symphony for Cello and Orchestra, Op. 68",
   "b107 Dutilleux, Henri: Tout un monde lointain…",
-  "b108 Lutosławski, Witold: Concerto",
   "b109 Kabalevsky, Dmitri: Concerto No. 1 in G minor, Op. 49",
   "b110 Khachaturian, Aram: Concerto in E minor",
   "b120 Respighi, Ottorino: Adagio con variazioni, P. 133",
@@ -101,6 +104,7 @@
   "529 Ravel, Maurice: Sonata for Violin and Cello in A minor, M. 73",
   "2676 Saint-Saëns, Camille: La muse et le poète, Op. 132 (violin & cello)",
   "541 Schulhoff, Erwin: Duo for violin and cello",
+  "108366 Tan Dun: Elegy: Snow in June",
   "2820 Vieuxtemps, Henri: Duo brillant in A major, Op. 39 (violin & cello)",
   "4968 Villa-Lobos, Heitor: Chôros bis (Deux Chôros)",
   "585 Vivaldi, Antonio: Concerto for 2 Violins and Cello in D minor, Op. 3 No. 11, RV 565",
@@ -294,8 +298,20 @@
    "why": "no cello in the scoring"
   },
   {
+   "title": "Lutosławski, Witold: Sacher Variation",
+   "why": "excluded: the same work as \"Sacher Variation for Solo Cello\" (the modern track's entry is kept)"
+  },
+  {
    "title": "Ševčík, Otakar: School of Bowing Technique, Op. 2, Parts 1–6 (Feuillard edition)",
    "why": "excluded: the same work as the three Bärenreiter volumes; low-confidence edition record"
+  },
+  {
+   "title": "Tan Dun: The Map: Concerto for Cello, Video and Orchestra",
+   "why": "excluded: the same work as \"The Map\" (the modern track's entry is kept)"
+  },
+  {
+   "title": "Traditional: Stars, No Moon (Peruvian) (arr. for cello)",
+   "why": "excluded: a teaching-album arrangement of a folk tune with no composer; below the floor"
   }
  ],
  "repaired": [
@@ -437,6 +453,7 @@
   "Feuillard, Louis R.: La technique du violoncelle, Vol. 6: settings [] → [\"solo\"]",
   "Feuillard, Louis R.: La technique du violoncelle, Vol. 7: settings [] → [\"solo\"]",
   "Feuillard, Louis R.: La technique du violoncelle, Vol. 8: settings [] → [\"solo\"]",
+  "Fiorenza, Nicola: Concerto No. 1 in F major: settings [\"orchestra\"] → [\"orchestra\",\"continuo\"]",
   "Fitzenhagen, Wilhelm: Ave Maria, Op. 41: settings [\"piano\",\"other\"] → [\"piano\"]",
   "Fitzenhagen, Wilhelm: Resignation, Op. 8: settings [\"piano\",\"other\"] → [\"piano\"]",
   "Fitzenhagen, Wilhelm: Technical Studies, Op. 28: settings [] → [\"solo\"]",
@@ -451,6 +468,7 @@
   "Fujikura, Dai: Concerto: alternative for \"ensemble\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Galamian, Ivan: Scale System, Volume 1: settings [] → [\"solo\"]",
   "Galamian, Ivan: Scale System, Volume 2: settings [] → [\"solo\"]",
+  "Galliard, Johann Ernst: Six Sonatas, Vol. 2 (Nos. 4–6): settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Gaubert, Philippe: Lamento: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Geminiani, Francesco: Sonata in A major, Op. 5 No. 1, H. 103: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Geminiani, Francesco: Sonata in A minor, Op. 5 No. 6, H. 108: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
@@ -584,6 +602,7 @@
   "Lutosławski, Witold: Grave: Metamorphoses: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Lutosławski, Witold: Grave: Metamorphoses: alternative for \"string-orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Magg, Fritz: Cello Exercises: A Comprehensive Survey of Essential Cello Technique: settings [] → [\"solo\"]",
+  "Magin, Miłosz: Concerto for Cello, String Orchestra and Timpani: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
   "Mahr, Franz Ernst: 6 Virtuoso Studies: settings [] → [\"solo\"]",
   "Mantel, Gerhard: Etüden üben, Vol. 1: settings [] → [\"solo\"]",
   "Mantel, Gerhard: Etüden üben, Vol. 2: settings [] → [\"solo\"]",
@@ -598,6 +617,7 @@
   "Marderovsky, L.: Selected Studies for the Senior Classes: settings [] → [\"solo\"]",
   "Martin, Frank: Ballade: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Martin, Frank: Ballade: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
+  "Martinů, Bohuslav: Concertino for Piano Trio and String Orchestra, H. 232: settings [\"orchestra\",\"other\"] → [\"piano\",\"orchestra\",\"other\"]",
   "Martinů, Bohuslav: Concertino in C minor, H. 143: settings [\"orchestra\"] → [\"other\"]",
   "Massenet, Jules: Méditation, from Thaïs (arr. for cello): settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Massenet, Jules: Méditation, from Thaïs (arr. for cello): alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
@@ -607,7 +627,11 @@
   "Matz, Rudolf: 30 Etudes: settings [] → [\"solo\"]",
   "Matz, Rudolf: 54 Short Etudes, \"For Young Hands\": settings [] → [\"solo\"]",
   "Matz, Rudolf: Double Thirds in Thumb Position: settings [] → [\"solo\"]",
+  "Merci, Louis: Sonata in A minor, Op. 3 No. 6: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Merci, Louis: Sonata in A minor, Op. 3 No. 6: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Merk, Joseph: 6 Études, Op. 20: settings [] → [\"solo\"]",
+  "Merkel, Gustav Adolf: Andacht, Op. 114: settings [\"other\",\"piano\"] → [\"other\"]",
+  "Merkel, Gustav Adolf: Andacht, Op. 114: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Meyer, Krzysztof: Concerto da camera, Op. 64: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
   "Milhaud, Darius: Élégie, Op. 251: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Milhaud, Darius: Élégie, Op. 251: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
@@ -625,6 +649,7 @@
   "Nölck, August: 24 Concert Etudes, Op. 3: settings [] → [\"piano\"]",
   "Nölck, August: 24 Études préparatoires, Op. 16: settings [] → [\"solo\"]",
   "Nölck, August: 30 Etüden in progressiver Reihenfolge, Op. 69: settings [] → [\"solo\"]",
+  "Nyman, Michael: Double Concerto for Saxophone and Cello: settings [\"orchestra\",\"other\"] → [\"orchestra\"]",
   "Offenbach, Jacques: 12 Études, Op.78: settings [] → [\"solo\"]",
   "Offenbach, Jacques: Deux âmes au ciel, Op. 25: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Offenbach, Jacques: Introduction et valse mélancolique, Op. 14: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
@@ -633,6 +658,10 @@
   "Offenbach, Jacques: Introduction, Prière et Boléro, Op. 22: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Offenbach, Jacques: Les larmes de Jacqueline, Op. 76 No. 2: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Offenbach, Jacques: Rêverie au bord de la mer: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
+  "Paxton, Stephen: Sonata in G major, Op. 3 No. 1: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Paxton, Stephen: Sonata in G major, Op. 3 No. 1: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
+  "Paxton, Stephen: Sonata in G major, Op. 3 No. 5: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Paxton, Stephen: Sonata in G major, Op. 3 No. 5: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Pericoli, Pasquale: Sonata in A major, No. 6: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Pericoli, Pasquale: Sonata in B-flat major, No. 1: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Pericoli, Pasquale: Sonata in C major, No. 2: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
@@ -640,6 +669,8 @@
   "Pericoli, Pasquale: Sonata in F minor, No. 4: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Pericoli, Pasquale: Sonata in G minor, No. 5: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Perroni, Giovanni: Concerto in D minor: settings [\"orchestra\"] → [\"orchestra\",\"continuo\"]",
+  "Perti, Giacomo Antonio: Sonata in A minor (from 9 Sonate facili): settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Perti, Giacomo Antonio: Sonata in A minor (from 9 Sonate facili): alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Piatigorsky, Gregor: Variations on a Theme of Paganini: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Piatigorsky, Gregor: Variations on a Theme of Paganini: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Piatti, Alfredo: Air Baskyrs, Op. 8: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
@@ -743,6 +774,7 @@
   "Ševčík, Otakar: School of Bowing Technique, Op. 2, Vol. 1 (Sections I–II): settings [] → [\"solo\"]",
   "Ševčík, Otakar: School of Bowing Technique, Op. 2, Vol. 2 (Sections III–IV): settings [] → [\"solo\"]",
   "Ševčík, Otakar: School of Bowing Technique, Op. 2, Vol. 3 (Sections V–VI): settings [] → [\"solo\"]",
+  "Shchedrin, Rodion: Parabola Concertante for Cello, Strings and Timpani: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
   "Sibelius, Jean: Cantique, Op. 77 No. 1: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Sibelius, Jean: Cantique, Op. 77 No. 1: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Sibelius, Jean: Devotion, Op. 77 No. 2: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
@@ -755,6 +787,7 @@
   "Spourni, Wenceslaus Joseph: Sonata for Two Cellos in G major, Op. 4 No. 4: alternative for \"continuo\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Stojowski, Zygmunt: Concertstück in D major, Op. 31: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Stojowski, Zygmunt: Concertstück in D major, Op. 31: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
+  "Strang, Gerald: Concerto for Cello with Woodwinds and Piano: settings [\"other\"] → [\"piano\",\"other\"]",
   "Stransky, Josef: 6 Etüden, Op. 23: settings [] → [\"piano\"]",
   "Stransky, Josef: 6 Studien, Op. 30: settings [] → [\"piano\"]",
   "Stransky, Josef: Praktische Beiträge, Op. 32: settings [] → [\"solo\"]",
@@ -768,6 +801,8 @@
   "Swert, Jules de: Le mécanisme du violoncelle, Op.28, Suite 3 (Études brillantes): settings [] → [\"duo\"]",
   "Szuk, Leopold: 10 Etüden, Op. 11: settings [] → [\"solo\"]",
   "Szuk, Leopold: 6 Caprices, Op. 8: settings [] → [\"solo\"]",
+  "Tan Dun: Symphony 1997 (Heaven Earth Mankind): settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
+  "Tan Dun: The Map: Concerto for Cello, Video and Orchestra: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
   "Telemann, Georg Philipp: Sonata in D major, TWV 41:D6: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
   "Theodorakis, Mikis: Rhapsody: settings [\"orchestra\",\"piano\",\"other\"] → [\"piano\",\"orchestra\"]",
   "Tishchenko, Boris: Concerto No. 1, Op. 23: settings [\"orchestra\"] → [\"other\"]",
@@ -787,7 +822,11 @@
   "Vasks, Pēteris: Concerto No. 2 (\"Klātbūtne\"): settings [\"string-orchestra\"] → [\"orchestra\"]",
   "Vivaldi, Antonio: Concerto for Two Cellos in G minor, RV 531: settings [\"orchestra\"] → [\"orchestra\",\"duo\"]",
   "Vivaldi, Antonio: Concerto for Violin and 2 Cellos in C major, RV 561: settings [\"other\",\"orchestra\"] → [\"orchestra\",\"duo\",\"other\"]",
+  "Vivaldi, Antonio: Concerto in D major, Op. 3 No. 9, RV 230 (arr. for cello): settings [\"piano\",\"orchestra\"] → [\"piano\"]",
+  "Vivaldi, Antonio: Concerto in D major, Op. 3 No. 9, RV 230 (arr. for cello): alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Voigt, Carl Ludwig: Exercices, Op. 23: settings [] → [\"solo\"]",
+  "Voříšek, Jan Václav: Grand Rondeau concertant, Op. 25: settings [\"orchestra\",\"other\"] → [\"piano\",\"orchestra\",\"other\"]",
+  "Webber, Andrew Lloyd: Variations: settings [\"orchestra\",\"other\"] → [\"orchestra\"]",
   "Werner, Josef: 10 Etüden, Op. 16: settings [] → [\"solo\"]",
   "Werner, Josef: 12 Übungen, Op. 14: settings [] → [\"solo\"]",
   "Werner, Josef: 200 Scalen-Studien, Op. 53, Vol. 1: settings [] → [\"solo\"]",
@@ -809,27 +848,25 @@
   "Yampolsky, Mark: Violoncello Technique: settings [] → [\"solo\"]",
   "Zwilich, Ellen Taaffe: Double Concerto for Violin and Cello: settings [\"orchestra\"] → [\"orchestra\",\"other\"]"
  ],
- "composersWithoutMetadata": [
-  "Kabalevsky, Dmitry"
- ],
+ "composersWithoutMetadata": [],
  "graded": 2374,
- "ungraded": 192,
+ "ungraded": 500,
  "verify": {
   "counts": {
-   "confirmed": 559,
-   "fixed": 308,
-   "doubt": 71,
+   "confirmed": 634,
+   "fixed": 328,
+   "doubt": 103,
    "reject": 12
   },
   "fields": {
-   "notes": 107,
-   "minutes": 97,
-   "year": 154,
+   "notes": 115,
+   "minutes": 107,
+   "year": 160,
    "aka": 14,
    "title": 16,
    "arranger": 16,
-   "instruments": 13,
-   "alternatives": 13,
+   "instruments": 14,
+   "alternatives": 14,
    "type": 7,
    "imslpPage": 1,
    "set": 6,
@@ -837,5 +874,5 @@
   },
   "unreadable": []
  },
- "placed": 531
+ "placed": 665
 }

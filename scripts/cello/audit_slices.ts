@@ -20,7 +20,17 @@ const read = <T>(p: string): T => JSON.parse(readFileSync(join(ROOT, p), "utf8")
 const SIZE = 60;
 const DIR = "data/cello/audit";
 
-const fold = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const fold = (s: string) =>
+  s
+    .replace(/[łŁ]/g, "l")
+    .replace(/[øØ]/g, "o")
+    .replace(/[đĐ]/g, "d")
+    .replace(/ß/g, "ss")
+    .replace(/[æÆ]/g, "ae")
+    .replace(/[œŒ]/g, "oe")
+    .normalize("NFKD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase();
 const surname = (c: string) =>
   fold(c.split(",")[0].split("/")[0])
     .replace(/^(van der|van den|von der|van|von|de la|del|della|de|di|da|le|la)\s+/, "")

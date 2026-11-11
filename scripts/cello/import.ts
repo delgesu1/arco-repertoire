@@ -129,6 +129,7 @@ interface Graded {
   character: string[];
 }
 const graded = readIf<Record<number, Graded>>("data/cello/grading/levels.json", {});
+const aliases = readIf<Record<string, string>>("data/cello/composer-aliases.json", {});
 
 // ---------- gather ----------
 const byBenchmark = new Map(benchmarks.map((b) => [b.key, b]));
@@ -252,7 +253,8 @@ const sources: Record<string, unknown> = {};
 let next = Math.max(200000, ...Object.values(registry)) + 1;
 const str = (v: unknown) => (v == null ? "" : String(v));
 for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer ?? x.c.composer).localeCompare(y.b?.composer ?? y.c.composer) || (x.b?.title ?? x.c.title).localeCompare(y.b?.title ?? y.c.title))) {
-  const composer = b?.composer ?? c.composer;
+  const rawComposer = b?.composer ?? c.composer;
+  const composer = aliases[rawComposer] ?? rawComposer; // one spelling per composer (data/cello/composer-aliases.json)
   let title = b?.title ?? c.title;
   const instruments = b?.instruments ?? c.instruments ?? {};
   let type = (b?.type ?? c.type) as TypeKey;
@@ -303,7 +305,8 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     continue;
   }
   const regKey = `${composer}|${title}`;
-  const id = registry[regKey] ?? (registry[regKey] = next++);
+  // a work first registered under another spelling of its composer keeps that id
+  const id = registry[regKey] ?? (registry[regKey] = registry[`${rawComposer}|${title}`] ?? next++);
   // the graded level (scripts/cello/grading.ts): the median of the researcher and two blind graders, with the syllabus
   // level as evidence; until a work is graded it keeps the researcher's estimate
   const g = b ? undefined : graded[id];
@@ -469,6 +472,12 @@ works.sort((a, b) => a.id - b.id);
         else if (k === "notes") rec[k] = String(v).slice(0, 120);
         else if (k === "year") rec[k] = String(v ?? "");
         else rec[k] = v;
+      }
+      if (w.optional) {
+        // an ad lib. part cannot also be a main part
+        const opt = Object.fromEntries(Object.entries(w.optional).filter(([k]) => !(k in w.instruments)));
+        if (Object.keys(opt).length) w.optional = opt as SoloWork["optional"];
+        else delete w.optional;
       }
       if (r.fixes && ("instruments" in r.fixes || "alternatives" in r.fixes)) w.settings = settingsFor(w.instruments, w.alternatives ?? {}, w.settings);
       (sources[w.id] as Record<string, unknown>).verified = { chunk, sources: r.sources ?? [], note: r.note ?? "" };
