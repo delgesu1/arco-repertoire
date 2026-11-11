@@ -160,9 +160,52 @@ if (cmd === "prep") {
     names.push(name);
   }
   console.log(`${todo.length} works in ${names.length} chunk(s): ${names.join(", ")}`);
+} else if (cmd === "disputes") {
+  // Works on which the three opinions span two levels or more go to an arbiter who may look things up (Opus, with the
+  // web): data/cello/grading/DISPUTE_BRIEF.md. Chunks of 40, a composer's works together; a work is never cut twice.
+  const a = gradesOf(["p", "a"]);
+  const b = gradesOf(["b"]);
+  const dir = join(ROOT, DIR, "disputes/to-settle");
+  mkdirSync(dir, { recursive: true });
+  mkdirSync(join(ROOT, DIR, "disputes/settled"), { recursive: true });
+  const cut = new Set<number>();
+  const files = readdirSync(dir).filter((x) => /^d\d+\.json$/.test(x));
+  for (const f of files) for (const it of JSON.parse(readFileSync(join(dir, f), "utf8")).items as { key: string }[]) cut.add(Number(it.key));
+  const todo = works
+    .filter((w) => {
+      const votes = [sources[w.id]?.levelGuess, a.get(w.id)?.level, b.get(w.id)?.level].filter((x): x is number => typeof x === "number");
+      return !w.benchmark && !cut.has(w.id) && votes.length >= 2 && Math.max(...votes) - Math.min(...votes) >= 2;
+    })
+    .sort((x, y) => x.composer.localeCompare(y.composer) || x.title.localeCompare(y.title));
+  let n = files.length;
+  const names: string[] = [];
+  for (let i = 0; i < todo.length; i += 40) {
+    const name = `d${String(++n).padStart(2, "0")}`;
+    const items = todo.slice(i, i + 40).map((w) => ({
+      ...item(w),
+      opinions: [sources[w.id]?.levelGuess, a.get(w.id)?.level, b.get(w.id)?.level].filter((x) => typeof x === "number"),
+      researcherBasis: (sources[w.id] as { levelBasis?: string }).levelBasis ?? "",
+      imslpPage: w.imslpPage ?? null,
+      sources: ((sources[w.id] as { sources?: string[] }).sources ?? []).slice(0, 4),
+    }));
+    writeFileSync(join(dir, `${name}.json`), JSON.stringify({ chunk: name, items }, null, 1) + "\n");
+    names.push(name);
+  }
+  console.log(`${todo.length} disputed works in ${names.length} chunk(s): ${names.join(", ")}`);
 } else if (cmd === "apply") {
   const a = gradesOf(["p", "a"]);
   const b = gradesOf(["b"]);
+  const arbiter = new Map<number, { level: number; reason?: string }>();
+  {
+    const dir = join(ROOT, DIR, "disputes/settled");
+    for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")).sort() : [])
+      try {
+        for (const g of (JSON.parse(readFileSync(join(dir, f), "utf8")).grades ?? []) as { key: string; level: number; reason?: string }[])
+          if (typeof g.level === "number" && g.level >= 1 && g.level <= 10) arbiter.set(Number(g.key), g);
+      } catch {
+        console.log(`  ${f} is not readable yet (an agent may be writing it)`);
+      }
+  }
   const syl = syllabusLevels();
   const median = (xs: number[]) => [...xs].sort((x, y) => x - y)[Math.floor((xs.length - 1) / 2)];
   const out: Record<string, unknown> = {};
@@ -184,7 +227,8 @@ if (cmd === "prep") {
     const gb = b.get(w.id);
     const votes = [typeof r === "number" ? r : undefined, ga.level, gb?.level].filter((x): x is number => typeof x === "number");
     // without grader B yet where A and the researcher differ, the level stays the lower middle of the two until B arrives
-    const graders = median(votes);
+    const settled = arbiter.get(w.id);
+    const graders = settled ? settled.level : median(votes);
     // The syllabus level is evidence too (the pilot: graders pull lesser-known works toward the middle of the scale, and
     // do not tell one sonata of a set from a harder one, which the exam boards do). Within one level of it the graders
     // stand; two levels apart they meet in the middle; further apart, two boards or more pull the level to within one
@@ -208,6 +252,7 @@ if (cmd === "prep") {
       level,
       votes: { researcher: r ?? null, a: ga.level, b: gb?.level ?? null },
       ...(s ? { graders, syllabus: s } : {}),
+      ...(settled ? { arbiter: settled.level, arbiterReason: settled.reason ?? "" } : {}),
       ...(flag ? { flag } : {}),
       spread: sp,
       pending: !gb && typeof r === "number" && ga.level !== r,
@@ -229,11 +274,12 @@ if (cmd === "prep") {
   const n = Object.keys(out).length;
   console.log(`${n} works graded by A (${agreed} agree with the researcher), ${b.size} by B; ${Object.values(out).filter((x) => (x as { pending: boolean }).pending).length} wait for grader B`);
   console.log(`spread of the opinions: ${JSON.stringify(spread)}`);
+  console.log(`${arbiter.size} disputes settled by the arbiter`);
   if (withS) console.log(`the graders' median against the syllabus level: ${withS} works, exact ${Math.round((100 * exact) / withS)}%, within one ${Math.round((100 * near) / withS)}%`);
   for (const [name, g] of Object.entries(gate))
     if (g.n) console.log(`gate, ${name} works: the graders alone are within one level of the syllabus level for ${g.near} of ${g.n} (${Math.round((100 * g.near) / g.n)}%)`);
   if (withS) console.log(`the syllabus level moved ${moved} levels by one or more; ${flagged} single-board conflicts are flagged for verification`);
 } else {
-  console.error("usage: grading.ts prep pilot|a|b | apply");
+  console.error("usage: grading.ts prep pilot|a|b | disputes | apply");
   process.exit(1);
 }

@@ -113,6 +113,7 @@ const report = {
   composersWithoutMetadata: [] as string[],
   graded: 0,
   ungraded: 0,
+  verify: { counts: {} as Record<string, number>, fields: {} as Record<string, number>, unreadable: [] as string[] },
   placed: 0,
 };
 interface Graded {
@@ -223,6 +224,26 @@ for (const b of benchmarks)
     items.set(`benchmark:${b.key}`, { c: { composer: b.composer, title: b.title, type: b.type, settings: b.settings, instruments: b.instruments }, slice: "benchmarks", b });
   } else report.benchmarksFromSlices++;
 
+/**
+ * The settings are what the scoring says, plus a curator's setting that a published alternative backs (a concert piece
+ * with orchestra that is also published with piano).
+ */
+function settingsFor(instruments: Record<string, number | undefined>, alternatives: Record<string, string[] | undefined>, given: SettingKey[]): SettingKey[] {
+  const alt = new Set(Object.values(alternatives).flatMap((v) => v ?? []));
+  const others = Object.keys(instruments).filter((k) => k !== "cello");
+  const derived: SettingKey[] = [];
+  if (!others.length && instruments.cello === 1) derived.push("solo");
+  if ((instruments.cello ?? 0) > 1) derived.push("duo");
+  if ("piano" in instruments) derived.push("piano");
+  if ("orchestra" in instruments || "string-orchestra" in instruments) derived.push("orchestra");
+  if ("continuo" in instruments || "harpsichord" in instruments) derived.push("continuo");
+  if (others.some((k) => !["piano", "orchestra", "string-orchestra", "continuo", "harpsichord"].includes(k))) derived.push("other");
+  const backed = given.filter(
+    (s) => (s === "piano" && alt.has("piano")) || (s === "orchestra" && (alt.has("orchestra") || alt.has("string-orchestra"))) || (s === "continuo" && (alt.has("continuo") || alt.has("harpsichord"))),
+  );
+  return SETTINGS.filter((s) => derived.includes(s) || backed.includes(s));
+}
+
 // ---------- build ----------
 const works: SoloWork[] = [];
 const crossListed: Record<string, CrossListed> = {};
@@ -255,22 +276,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     continue;
   }
   {
-    // the settings are what the scoring says, plus a curator's setting that a published alternative backs
-    // (a concert piece with orchestra that is also published with piano)
-    const alternatives = (b ? b.alternatives : c.alternatives) ?? {};
-    const alt = new Set(Object.values(alternatives).flat());
-    const others = Object.keys(instruments).filter((k) => k !== "cello");
-    const derived: SettingKey[] = [];
-    if (!others.length && instruments.cello === 1) derived.push("solo");
-    if (instruments.cello > 1) derived.push("duo");
-    if ("piano" in instruments) derived.push("piano");
-    if ("orchestra" in instruments || "string-orchestra" in instruments) derived.push("orchestra");
-    if ("continuo" in instruments || "harpsichord" in instruments) derived.push("continuo");
-    if (others.some((k) => !["piano", "orchestra", "string-orchestra", "continuo", "harpsichord"].includes(k))) derived.push("other");
-    const backed = settings.filter(
-      (s) => (s === "piano" && alt.has("piano")) || (s === "orchestra" && (alt.has("orchestra") || alt.has("string-orchestra"))) || (s === "continuo" && (alt.has("continuo") || alt.has("harpsichord"))),
-    );
-    const fixed = SETTINGS.filter((s) => derived.includes(s) || backed.includes(s));
+    const fixed = settingsFor(instruments, (b ? b.alternatives : c.alternatives) ?? {}, settings);
     if (JSON.stringify([...settings].sort()) !== JSON.stringify([...fixed].sort())) report.repaired.push(`${label}: settings ${JSON.stringify(settings)} → ${JSON.stringify(fixed)}`);
     settings = fixed;
   }
@@ -398,6 +404,71 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
 }
 works.sort((a, b) => a.id - b.id);
 
+// ---------- the fact-check (data/cello/verify/checked/*.json, written by agents after data/cello/verify/BRIEF.md) ----------
+// "fixed": the corrected fields replace the researcher's (facts only: never the level or the tags); a changed scoring
+// recomputes the settings. "reject": the work leaves the catalogue and is listed in verify/rejected.json with its reason
+// (its id stays reserved). "doubt": listed in verify/doubts.json for the owner, the entry unchanged; a later verdict for
+// the same work (files in name order, the owner's zz-owner.json last) closes it.
+{
+  const dir = join(ROOT, "data/cello/verify/checked");
+  const FIELDS = new Set(["composer", "title", "arranger", "aka", "type", "instruments", "alternatives", "optional", "year", "minutes", "set", "notes", "imslpPage"]);
+  type Result = { id: number; verdict: string; reason?: string; fixes?: Record<string, unknown>; sources?: string[]; note?: string };
+  const byId = new Map(works.map((w) => [w.id, w]));
+  const rejected: Record<number, unknown> = {};
+  const doubts = new Map<number, unknown>();
+  const counts: Record<string, number> = {};
+  const fields: Record<string, number> = {};
+  for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")).sort() : []) {
+    const chunk = f.replace(/\.json$/, "");
+    let results: Result[] = [];
+    try {
+      results = (JSON.parse(readFileSync(join(dir, f), "utf8")) as { results?: Result[] }).results ?? [];
+    } catch {
+      report.verify.unreadable.push(f); // an agent may be half-way through writing it
+      continue;
+    }
+    for (const r of results) {
+      const w = byId.get(r.id);
+      if (!w) {
+        doubts.delete(r.id);
+        continue;
+      }
+      if (w.benchmark) continue;
+      counts[r.verdict] = (counts[r.verdict] ?? 0) + 1;
+      if (r.verdict === "doubt") doubts.set(r.id, { id: r.id, composer: w.composer, title: w.title, note: r.note ?? "", sources: r.sources ?? [], chunk });
+      else doubts.delete(r.id);
+      if (r.verdict === "reject") {
+        rejected[r.id] = { ...w, rejectReason: r.reason ?? "", rejectNote: r.note ?? "", rejectSources: r.sources ?? [], chunk };
+        byId.delete(r.id);
+        continue;
+      }
+      if (r.verdict !== "fixed") continue;
+      const rec = w as unknown as Record<string, unknown>;
+      for (const [k, v] of Object.entries(r.fixes ?? {})) {
+        if (!FIELDS.has(k)) continue;
+        if (k === "type" && !TYPES.includes(v as TypeKey)) continue;
+        if (k === "instruments" && (typeof v !== "object" || !v || !("cello" in v) || Object.keys(v).some((x) => !PARTS.has(x)))) continue;
+        if ((k === "alternatives" || k === "optional") && v && typeof v === "object" && Object.keys(v).some((x) => !PARTS.has(x))) continue;
+        fields[k] = (fields[k] ?? 0) + 1;
+        const empty = v === null || v === "" || (typeof v === "object" && Object.keys(v as object).length === 0);
+        if (empty && ["aka", "alternatives", "optional", "arranger", "imslpPage"].includes(k)) delete rec[k];
+        else if (k === "notes") rec[k] = String(v).slice(0, 120);
+        else if (k === "year") rec[k] = String(v ?? "");
+        else rec[k] = v;
+      }
+      if (r.fixes && ("instruments" in r.fixes || "alternatives" in r.fixes)) w.settings = settingsFor(w.instruments, w.alternatives ?? {}, w.settings);
+      (sources[w.id] as Record<string, unknown>).verified = { chunk, sources: r.sources ?? [], note: r.note ?? "" };
+    }
+  }
+  for (let i = works.length - 1; i >= 0; i--) if (!byId.has(works[i].id)) works.splice(i, 1);
+  report.verify.counts = counts;
+  report.verify.fields = fields;
+  if (existsSync(dir)) {
+    write("data/cello/verify/rejected.json", Object.values(rejected));
+    write("data/cello/verify/doubts.json", [...doubts.values()]);
+  }
+}
+
 // ---------- exam placements, from the reference list through the coverage audit's matches ----------
 {
   const placed = placedWorks(works);
@@ -431,4 +502,5 @@ console.log(`${report.slices} slices, ${report.curated} curated entries → ${wo
 console.log(`benchmarks: ${report.benchmarksFromSlices} met in the slices, ${report.benchmarksAdded.length} added directly; ${report.duplicatesAcrossSlices.length} duplicates across slices; ${report.dropped.length} dropped; ${report.repaired.length} settings repaired`);
 console.log(`composers new to the site: ${Object.keys(composers).length} described, ${report.composersWithoutMetadata.length} without metadata`);
 console.log(`levels: ${JSON.stringify(byLevel)}`);
+if (Object.keys(report.verify.counts).length) console.log(`fact-check: ${JSON.stringify(report.verify.counts)}; fields fixed: ${JSON.stringify(report.verify.fields)}${report.verify.unreadable.length ? `; unreadable: ${report.verify.unreadable.join(", ")}` : ""}`);
 console.log(`graded: ${report.graded}, still on the researcher's estimate: ${report.ungraded}; with an exam placement: ${report.placed}`);
