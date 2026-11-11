@@ -134,7 +134,7 @@ interface Item {
 const items = new Map<string, Item>();
 const authors: Record<string, SoloComposer> = {};
 // the curators' slices, then the modern track's (same format: data/cello/modern/AGENT_BRIEF.md)
-const sliceFiles = ["data/cello/curation/out", "data/cello/modern/out"].flatMap((d) => (existsSync(join(ROOT, d)) ? readdirSync(join(ROOT, d)).filter((x) => x.endsWith(".json")).sort().map((x) => join(ROOT, d, x)) : []));
+const sliceFiles = ["data/cello/curation/out", "data/cello/modern/out", "data/cello/transcriptions/out"].flatMap((d) => (existsSync(join(ROOT, d)) ? readdirSync(join(ROOT, d)).filter((x) => x.endsWith(".json")).sort().map((x) => join(ROOT, d, x)) : []));
 for (const path of sliceFiles) {
   const f = path.split("/").pop()!;
   const d = JSON.parse(readFileSync(path, "utf8")) as { works: Curated[]; authors?: (SoloComposer & { name: string })[] };
