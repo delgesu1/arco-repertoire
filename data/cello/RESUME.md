@@ -65,7 +65,7 @@ folders live in the session scratchpad, not the repository.
 
 ## Update, 2026-11-10 21:30 EST (window 2 at 79%, resets 01:20 EST; weekly 51%; wake-up cron set for 01:33)
 - **Catalogue: 2,418 works.** Transcription track complete (a01–a05; 157 arrangements in the catalogue). Technical complete. IMSLP curation complete.
-- **Modern:** done x01–x09, x11, x12, x15, x16, x19–x22. **Running (last launches of window 2):** x10, x13, x14. **Left for window 3:** x17_south-1, x18_south-2, x23_usa-5. Second-look list for a later pass: the Canadian composers in x02 (the Canadian Music Centre could not be reached), and the "partial" composers each slice names in its `composers_checked`.
+- **Modern:** done x01–x09, x11, x12, x15, x16, x19–x22. **Running (last launches of window 2):** x10, x13, x14. **Left for window 3:** only `x23_usa` (input `data/cello/modern/input/x23_usa.json`; the regrouping renamed it from x23_usa-5; x17 and x18 are done). Second-look list for a later pass: the Canadian composers in x02 (the Canadian Music Centre could not be reached), and the "partial" composers each slice names in its `composers_checked`.
 - **Window 3 plan, in order:** (1) the three modern slices; (2) cleanup pass on what `check.ts` reports and the 5 composers without metadata (`import-report.json`); (3) production build and a look at hidden `/cello`; (4) coverage audit against `reference/` with the blind hit rate recorded first; (5) exam placements; (6) grading pilot and full grading; then verification, cross-listing, recordings, details, advisor.
 
 ## Findings worth keeping
