@@ -274,8 +274,9 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
   const alternatives: Record<string, string[]> = {};
   for (const [k, v] of Object.entries((b ? b.alternatives : c.alternatives) ?? {})) {
     const part = k in instruments ? k : k === "orchestra" && "string-orchestra" in instruments ? "string-orchestra" : k === "string-orchestra" && "orchestra" in instruments ? "orchestra" : null;
-    if (part && Array.isArray(v) && v.length) alternatives[part] = v;
-    else report.repaired.push(`${label}: alternative for "${k}" dropped (no such part)`);
+    const vals = Array.isArray(v) ? v.filter((x) => PARTS.has(x)) : [];
+    if (part && vals.length) alternatives[part] = vals;
+    else report.repaired.push(`${label}: alternative for "${k}" dropped (no such part, or an instrument the vocabulary lacks)`);
   }
   const optional = Object.fromEntries(Object.entries(c.optional ?? {}).filter(([k]) => !(k in instruments)));
   const w: SoloWork = {
