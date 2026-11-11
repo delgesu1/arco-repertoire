@@ -5166,18 +5166,33 @@
   ]
  },
  "200306": {
-  "slice": "benchmarks",
+  "slice": "tech:franco_belgian",
   "benchmark": "b200",
-  "confidence": "benchmark",
+  "levelGuess": 4,
+  "levelBasis": "benchmark; the standard French daily warm-up and left-hand book",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Schott, 1919 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Daily_Exercises_for_Cello_(Feuillard,_Louis_R.)",
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
  },
  "200307": {
-  "slice": "benchmarks",
+  "slice": "tech:franco_belgian",
   "benchmark": "b192",
-  "confidence": "benchmark",
+  "levelGuess": 7,
+  "levelBasis": "benchmark; the standard French caprice set",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Hofmeister, Leipzig, 1835 or earlier (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Caprices,_Op.7_(Franchomme,_Auguste)"
+  ]
  },
  "200308": {
   "slice": "c12_ries-mendelssohn-reinecke",
@@ -7176,11 +7191,19 @@
   ]
  },
  "200434": {
-  "slice": "benchmarks",
+  "slice": "tech:german_b",
   "benchmark": "b202",
-  "confidence": "benchmark",
+  "levelGuess": 5,
+  "levelBasis": "scale system; benchmark placement (advanced student)",
+  "confidence": "high",
   "duoPartner": null,
-  "sources": []
+  "floor": {
+   "published": "Breitkopf & Härtel EB 1939, 44 pp. (publisher page)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technical_Cello_Studies_(Klengel,_Julius)",
+   "https://breitkopf.us/products/klengel-technical-studies-for-cello-volume-1-breitkopf"
+  ]
  },
  "200435": {
   "slice": "c14_saint-saens-davydov-klengel",
@@ -22198,6 +22221,2031 @@
   },
   "sources": [
    "https://imslp.org/wiki/Exercises_pour_le_violoncelle,_Op.23_(Voigt,_Carl_Ludwig)"
+  ]
+ },
+ "201408": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 6,
+  "levelBasis": "advanced technical treatise with exercises",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Mathot, Paris, 1922 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Traité_théorique_et_pratique_du_violoncelle_(Alexanian,_Diran)"
+  ]
+ },
+ "201409": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 7,
+  "levelBasis": "late-romantic sonata with dense piano partnership",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "CPO, 2026 (String Quartets 1 and 2, Cello Sonata)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.24_(Ansorge,_Conrad)",
+   "https://api.deezer.com/album/1058964792"
+  ]
+ },
+ "201410": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "cantabile line in low positions",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Infinitum Duo (Sergio De Castris, Giuseppe Giulio Di Lorenzo), EMA Vinci, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Melodia_for_Cello_(Baci,_Adolfo)",
+   "https://itunes.apple.com/lookup?id=1643724191&entity=song"
+  ]
+ },
+ "201411": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "technique book, no syllabus evidence",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Eschig, 1935 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technique_Rationnelle_du_Violoncelle_(Barbier,_Jean)"
+  ]
+ },
+ "201412": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 4,
+  "levelBasis": "short preludes, no syllabus evidence",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1858 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/25_Préludes,_Op.10_(Battanchon,_Félix)"
+  ]
+ },
+ "201413": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 1,
+  "levelBasis": "three progressive volumes; level by volume order only",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1906, ed. Schmidt (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/50_Études_méthodiques,_Op.7_(Battanchon,_Félix)"
+  ]
+ },
+ "201414": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 2,
+  "levelBasis": "three progressive volumes; level by volume order only",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1906, ed. Schmidt (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/50_Études_méthodiques,_Op.7_(Battanchon,_Félix)"
+  ]
+ },
+ "201415": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 3,
+  "levelBasis": "three progressive volumes; level by volume order only",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, 1906, ed. Schmidt (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/50_Études_méthodiques,_Op.7_(Battanchon,_Félix)"
+  ]
+ },
+ "201416": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 3,
+  "levelBasis": "studies, no syllabus evidence",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, Germer-Ausgabe No. 528 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Études,_Op.4_(Battanchon,_Félix)"
+  ]
+ },
+ "201417": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "scale and arpeggio volume of the Leduc technique set",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Leduc, 1928 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_Technique_du_Violoncelle_(Bazelaire,_Paul)"
+  ]
+ },
+ "201418": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "daily exercise volume of the Leduc technique set",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Leduc AL 16733"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_Technique_du_Violoncelle_(Bazelaire,_Paul)",
+   "https://hebu-music.com/en/article/paul-bazelaire/alphonse-leduc-editions-musicales/la-technique-du-violoncelle-vol2-.329313"
+  ]
+ },
+ "201419": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "daily finger, bow and scale work, upper intermediate",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "International Music Company 3067; Edition Schott 963"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Finger_and_Bow_Exercises_for_Cello_(Becker,_Hugo)"
+  ]
+ },
+ "201420": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "lyrical romance, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Josef Šimandl, Supraphon, 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Romance_(Bendl,_Karel)",
+   "https://api.deezer.com/album/650640051"
+  ]
+ },
+ "201421": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 6,
+  "levelBasis": "late-romantic sonata with variations movement",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Paul Meyer et al., CPO, 2026",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.28_(Berger,_Wilhelm)",
+   "https://api.deezer.com/album/988701411"
+  ]
+ },
+ "201422": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "concertante solo part in a showy orchestral work",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Friedemann Eichhorn, Alexander Hülshoff, Jena Philharmonic, Naxos, 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Grande_Symphonie_Militaire_(Bohrer,_Antoine)",
+   "https://itunes.apple.com/lookup?id=1728090399&entity=song"
+  ]
+ },
+ "201423": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "early-romantic virtuoso concerto",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Alexander Hülshoff, Jena Philharmonic, Nicolás Pasquet, Naxos, 2024",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_No.1,_Op.1_(Bohrer,_Max)",
+   "https://itunes.apple.com/lookup?id=1728090399&entity=song"
+  ]
+ },
+ "201424": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "slow sustained piece",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Luca Fiorentini, Acte Préalable, 2023 (world premiere recording)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Elévation,_Op.48_(Boisdeffre,_René_de)",
+   "https://api.deezer.com/album/433878347"
+  ]
+ },
+ "201425": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "short pieces from prelude to adagietto",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Luca Fiorentini, Acte Préalable, 2023 (world premiere recording)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Pieces,_Op.15_(Boisdeffre,_René_de)",
+   "https://api.deezer.com/album/433878347"
+  ]
+ },
+ "201426": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "four-movement late-romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Luca Fiorentini, Acte Préalable, 2023 (world premiere recording)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.63_(Boisdeffre,_René_de)",
+   "https://api.deezer.com/album/433878347"
+  ]
+ },
+ "201427": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "character pieces, first to fourth position",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Luca Fiorentini, Acte Préalable, 2023 (world premiere recording)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Pièces_pittoresques,_Op.93_(Boisdeffre,_René_de)",
+   "https://api.deezer.com/album/433878347"
+  ]
+ },
+ "201428": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 7,
+  "levelBasis": "unaccompanied variations with double stops and harmonics",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Wen-Sinn Yang, Avie Records, 2010",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Variations_on_a_Theme_of_Paganini,_Op.4_(Bottermund,_Hans)",
+   "https://api.deezer.com/album/1265668"
+  ]
+ },
+ "201429": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "medium-difficult studies, two books",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "P.J. Tonger, Cologne, 1879 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Mittelschwere_Et%C3%BCden_und_%C3%9Cbungsst%C3%BCcke_f%C3%BCr_Violoncello,_Op.21_(B%C3%BCchler,_Ferdinand)"
+  ]
+ },
+ "201430": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "medium-difficult studies, two books",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "P.J. Tonger, Cologne, 1879 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Mittelschwere_Et%C3%BCden_und_%C3%9Cbungsst%C3%BCcke_f%C3%BCr_Violoncello,_Op.21_(B%C3%BCchler,_Ferdinand)"
+  ]
+ },
+ "201431": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "duo studies",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "J. Rieter-Biedermann (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Studien_f%C3%BCr_Violoncell,_Op.9_(B%C3%BCchler,_Ferdinand)"
+  ]
+ },
+ "201432": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "for advanced pupils (title page)",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "J. Rieter-Biedermann, Leipzig, 1881 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Studies_for_2_Cellos,_Op.22_(B%C3%BCchler,_Ferdinand)"
+  ]
+ },
+ "201433": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "rhythm exercise pieces with second cello",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "J. Rieter-Biedermann (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Rhythmische_%C3%9Cbungsst%C3%BCcke,_Op.18_(B%C3%BCchler,_Ferdinand)"
+  ]
+ },
+ "201434": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 7,
+  "levelBasis": "Concert études of a Russian cellist-pedagogue; virtuoso left hand",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "P. Jurgenson / Schott (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/4_Concert_Etudes_(Bukinik,_Mikhail)"
+  ]
+ },
+ "201435": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "showy duo with high bass writing",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Odile Bourin, Bernard Cazauran, VDE-GAL, 1996",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Fantaisie,_Op.11_(Bukinik,_Mikhail)",
+   "https://itunes.apple.com/lookup?id=618596399&entity=song"
+  ]
+ },
+ "201436": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 5,
+  "levelBasis": "Specialist shifting exercises in the Russian tradition",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Russian State Library scan (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/New_Shifting_Studies,_Op.13_(Bukinik,_Mikhail)"
+  ]
+ },
+ "201437": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 6,
+  "levelBasis": "Advanced arpeggio exercises; level inferred from title",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Russian State Library scan (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Virtuoso_Arpeggio_Studies_(Bukinik,_Mikhail)"
+  ]
+ },
+ "201438": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "technical studies",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Universal Edition (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technische_Studien,_Op.4_(B%C3%BCrger,_Sigmund)"
+  ]
+ },
+ "201439": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "lyrical pieces, moderate range",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "MusicBrainz work with linked recording; artist not confirmed",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Nocturnes_for_Cello_and_Guitar_(Burgmüller,_Friedrich)",
+   "https://musicbrainz.org/work/90f752f4-3b49-4a2c-968a-a64179cbd9f8"
+  ]
+ },
+ "201440": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 5,
+  "levelBasis": "Two-cello concert studies; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Litolff, ed. Schröder (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Grosse_Etuden,_Op.33_(Casella,_C%C3%A9sar_A._de)"
+  ]
+ },
+ "201441": {
+  "slice": "t08_contemporary-aray-murp",
+  "levelGuess": 7,
+  "levelBasis": "Romantic virtuoso concerto, wide range, thumb position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "1994 university dissertation edition; IMSLP cello part and piano arrangement",
+   "recorded": "Vladimir Sagaydo, San Luis Potosi Symphony Orchestra, Sterling Records, 2017 (Deezer album 892998712)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto_(Castro,_Ricardo)",
+   "https://api.deezer.com/album/892998712"
+  ]
+ },
+ "201442": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 7,
+  "levelBasis": "Unaccompanied baroque caprices used as studies; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "ed. Joseba Berrocal (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/14_Capricci_for_Cello_(Dall%27Abaco,_Joseph)"
+  ]
+ },
+ "201443": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "six studies in six keys; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Richault, 1844 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Études,_Op.2_(Dancla,_Arnaud)"
+  ]
+ },
+ "201444": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "Standard Russian school études; on Soviet music-school syllabi",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Peters, 1888, plate 2461 (IMSLP); Moscow, 1959 (syllabus)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Etudes_(Davydov,_Karl)",
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201445": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "Russian conservatory school; Kozolupov-Ginzburg edition used in Soviet curricula",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Peters, 1888; ed. Kozolupov and Ginzburg, Muzgiz (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Violoncell-Schule_(Davydov,_Karl)"
+  ]
+ },
+ "201446": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 6,
+  "levelBasis": "early-romantic sonata, sustained cantabile and shifts",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Linda di Carlo (Piano Trios, Cello Sonata), Brilliant Classics, 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.46_(Farrenc,_Louise)",
+   "https://api.deezer.com/album/492427715"
+  ]
+ },
+ "201447": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 1,
+  "levelBasis": "Krblich level III-IV of 10; follows the Méthode du jeune violoncelliste",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Delrieu (IMSLP, 1929)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Etudes_du_jeune_violoncelliste_(Feuillard,_Louis_R.)",
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
+ },
+ "201448": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 1,
+  "levelBasis": "IMSLP labels this volume \"Not so easy\"; level by that order",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Delrieu, Nice, 1938 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_technique_du_violoncelle_(Feuillard,_Louis_R.)"
+  ]
+ },
+ "201449": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 2,
+  "levelBasis": "IMSLP labels this volume \"Not so easy\"; level by that order",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Delrieu, Nice, 1938 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_technique_du_violoncelle_(Feuillard,_Louis_R.)"
+  ]
+ },
+ "201450": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 3,
+  "levelBasis": "IMSLP labels this volume \"Rather difficult\"; level by that order",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Delrieu, Nice, 1938 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_technique_du_violoncelle_(Feuillard,_Louis_R.)"
+  ]
+ },
+ "201451": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 3,
+  "levelBasis": "IMSLP labels this volume \"Rather difficult\"; level by that order",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Delrieu, Nice, 1938 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_technique_du_violoncelle_(Feuillard,_Louis_R.)"
+  ]
+ },
+ "201452": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 4,
+  "levelBasis": "IMSLP labels this volume \"Difficult\"; level by that order",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Delrieu, Nice, 1938 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_technique_du_violoncelle_(Feuillard,_Louis_R.)"
+  ]
+ },
+ "201453": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "IMSLP labels this volume \"Difficult\"; level by that order",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Delrieu, Nice, 1938 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/La_technique_du_violoncelle_(Feuillard,_Louis_R.)"
+  ]
+ },
+ "201454": {
+  "slice": "tech:german_b",
+  "levelGuess": 5,
+  "levelBasis": "technical exercises, advanced",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, 1906"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technical_Studies_for_the_Cello,_Op.28_(Fitzenhagen,_Wilhelm)"
+  ]
+ },
+ "201455": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 5,
+  "levelBasis": "Italian conservatory études; level inferred, no syllabus seen",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, 1923"
+  },
+  "sources": [
+   "https://imslp.org/wiki/20_Studii_(Forino,_Luigi)"
+  ]
+ },
+ "201456": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 6,
+  "levelBasis": "Krblich study list places it just below Op.7; Peters/Klengel edition widely used",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Peters, c. 1915 (IMSLP); Schott (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Etudes_for_Cello,_Op.35_(Franchomme,_Auguste)",
+   "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+  ]
+ },
+ "201457": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 6,
+  "levelBasis": "caprices in C, B minor, D, E-flat, G, E minor; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Richault (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Caprices,_Op.37_(Franco-Mendès,_Jacques)"
+  ]
+ },
+ "201458": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 4,
+  "levelBasis": "scales and triads book, no syllabus evidence",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott, 1925 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Tonleiter_und_Dreiklänge_(Frank,_Maurits)"
+  ]
+ },
+ "201459": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 4,
+  "levelBasis": "lyrical Russian romantic pieces",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Alexander Ivashkin, Ingrid Wahlberg (No. 2), Ode Records, 1993; Cassia Harvey, Tim Ribchester (self-released, 2016)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/3_Nocturnes_for_Cello_and_Piano,_Op.10_(Genishta,_Iosif)",
+   "https://itunes.apple.com/lookup?id=1774887785&entity=song",
+   "https://itunes.apple.com/lookup?id=1100723077&entity=song"
+  ]
+ },
+ "201460": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "romantic concerto with high passagework",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Klaus-Dieter Brandt, L'Arpa Festante, Riccardo Masahide Minasi, Ars Produktion, 2014",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.38_(Gross,_Johann_Benjamin)",
+   "https://itunes.apple.com/lookup?id=891764174&entity=song"
+  ]
+ },
+ "201461": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "character pieces with shifts and double stops",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Tomasz Strahl, Robert Morawski, Chopin University Press, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Rhapsodies,_Op.12_(Gross,_Johann_Benjamin)",
+   "https://itunes.apple.com/lookup?id=1658823026&entity=song"
+  ]
+ },
+ "201462": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "four-movement romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Tomasz Strahl, Robert Morawski, Chopin University Press, 2022",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata,_Op.7_(Gross,_Johann_Benjamin)",
+   "https://itunes.apple.com/lookup?id=1658823026&entity=song"
+  ]
+ },
+ "201463": {
+  "slice": "tech:german_b",
+  "levelGuess": 5,
+  "levelBasis": "special études, advanced",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Johann André, 1907 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Special-Et%C3%BCden,_Op.4_(Heberlein,_Hermann)"
+  ]
+ },
+ "201464": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "exercises without thumb position",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Em. Wetzler (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/18_%C3%9Cbungen,_Op.8_(Hegenbart,_Franz)"
+  ]
+ },
+ "201465": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "daily finger-strength exercises; no syllabus evidence",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hérelle, Paris, 1927 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Exercices_quotidiens_pour_la_force_et_l'agilité_des_doigts_(Hekking,_André)"
+  ]
+ },
+ "201466": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "scales and arpeggios without thumb position",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Universal Edition, 1908 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Skalen_und_Dreiklang-studien_(Jeral,_Wilhelm)"
+  ]
+ },
+ "201467": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "Upper school list",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Moscow, 1951 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201468": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 2,
+  "levelBasis": "Third-year list of a Soviet music school",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Moscow, 1968 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201469": {
+  "slice": "tech:german_b",
+  "levelGuess": 5,
+  "levelBasis": "daily left-hand work of advanced students",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel EB 3110"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Daily_Studies_(Klengel,_Julius)",
+   "https://www.ficksmusic.com/en-ca/collections/all/products/klengel-daily-exercises-volume-1-exercises-for-the-left-hand-breitkopf"
+  ]
+ },
+ "201470": {
+  "slice": "tech:german_b",
+  "levelGuess": 5,
+  "levelBasis": "daily bowing work of advanced students",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel EB 3111"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Daily_Studies_(Klengel,_Julius)",
+   "https://juilliardstore.com/products/klengel-tagliche-ubungen-vol2-eb3111"
+  ]
+ },
+ "201471": {
+  "slice": "tech:german_b",
+  "levelGuess": 5,
+  "levelBasis": "thumb-position drill, advanced students",
+  "confidence": "high",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel EB 3112, 40 pp. (publisher page)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Daily_Studies_(Klengel,_Julius)",
+   "https://breitkopf.us/products/klengel-daily-exercises-volume-3-exercises-in-thumb-positions-breitkopf"
+  ]
+ },
+ "201472": {
+  "slice": "tech:german_b",
+  "levelGuess": 5,
+  "levelBasis": "second book of the scale system, after Vol. 1",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "International Music Company, ed. Leonard Rose; Breitkopf & Härtel (EB 2041 per IMSLP note)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technical_Cello_Studies_(Klengel,_Julius)",
+   "https://sharmusic.com/products/klengel-technical-studies-volume-2-rose"
+  ]
+ },
+ "201473": {
+  "slice": "tech:german_b",
+  "levelGuess": 6,
+  "levelBasis": "later book of the scale system",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel (EB 2151 per IMSLP note)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technical_Cello_Studies_(Klengel,_Julius)"
+  ]
+ },
+ "201474": {
+  "slice": "tech:german_b",
+  "levelGuess": 6,
+  "levelBasis": "last book of the scale system",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel (EB 2217 per IMSLP note)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technical_Cello_Studies_(Klengel,_Julius)"
+  ]
+ },
+ "201475": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "introduction to thumb position, intermediate to advanced (retailer)",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott ED 22567"
+  },
+  "sources": [
+   "https://www.thomann.ro/schott_daumenlage_violoncello.htm"
+  ]
+ },
+ "201476": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 4,
+  "levelBasis": "Conservatory-preparatory list of the Moscow school",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Moscow, 1968 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201477": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "short dance pieces, first to fourth position",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Heinrich Schiff, Christian Zacharias (Lachner: Kammermusik)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Deutsche_Tanzweisen_(Lachner,_Vinzenz)",
+   "https://music.apple.com/search?term=Lachner+Kammermusik"
+  ]
+ },
+ "201478": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "character pieces, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Jost Michaels, Irene Güdel (Lachner: Kammermusik)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Pièces_caractéristiques,_Op.16_(Lachner,_Vinzenz)",
+   "https://music.apple.com/search?term=Lachner+Kammermusik"
+  ]
+ },
+ "201479": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "18th-century scale and exercise book; historical interest",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "J. J. Hummel (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Principes_ou_l%27Application_de_Violoncelle_(Lanzetti,_Salvatore)"
+  ]
+ },
+ "201480": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "studies book, intermediate",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Joseph Williams (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/42_Studies,_Op.23_(Lebell,_Ludwig)"
+  ]
+ },
+ "201481": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 3,
+  "levelBasis": "90 studies in 3 parts; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Lemoine, 1907 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Étude_Complète_du_Violoncelle,_Op.17_(Liégeois,_Cornélis)"
+  ]
+ },
+ "201482": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 4,
+  "levelBasis": "warming-up exercises and scales; no syllabus evidence",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Lemoine (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/L'Art_de_se_délier_les_doigts_(Liégeois,_Cornélis)"
+  ]
+ },
+ "201483": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "bowing technique after Casorti; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Leuckart (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Violoncell-Bogentechnik_(Lier,_Jacques_van)"
+  ]
+ },
+ "201484": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "selected studies chosen for technique, medium difficulty (retailer)",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott, 2011"
+  },
+  "sources": [
+   "https://www.stretta-music.se/mantel-etueden-ueben-3-nr-496583.html"
+  ]
+ },
+ "201485": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "selected studies chosen for technique, medium difficulty (retailer)",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott ED 20702, 2011, 100 pp."
+  },
+  "sources": [
+   "https://www.stretta-music.se/mantel-etueden-ueben-2-nr-496582.html"
+  ]
+ },
+ "201486": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "selected studies chosen for technique, medium difficulty (retailer)",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott ED 20703, 2011, 88 pp."
+  },
+  "sources": [
+   "https://www.stretta-music.se/mantel-etueden-ueben-3-nr-496583.html"
+  ]
+ },
+ "201487": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "Fourth-fifth year lists of Soviet music schools",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Moscow, 1954 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201488": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 4,
+  "levelBasis": "Senior music-school classes",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Moscow, 1966 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201489": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "Title; level inferred",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Dominis Music, Ottawa (DM 133)"
+  },
+  "sources": [
+   "https://www.dominismusic.com/product/12-etudes-introduction-to-thumb-position/"
+  ]
+ },
+ "201490": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "Title; level inferred",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Dominis Music, Ottawa (DM 112)"
+  },
+  "sources": [
+   "https://www.dominismusic.com/product/24-short-etudes-relating-neck-positions-to-thumb-position/"
+  ]
+ },
+ "201491": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 5,
+  "levelBasis": "Level inferred",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Dominis Music, Ottawa (DM 117)"
+  },
+  "sources": [
+   "https://www.dominismusic.com/product/25-etudes/"
+  ]
+ },
+ "201492": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 6,
+  "levelBasis": "Level inferred",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Dominis Music, Ottawa (DM 117-1)"
+  },
+  "sources": [
+   "https://www.dominismusic.com/product/30-etudes/"
+  ]
+ },
+ "201493": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 2,
+  "levelBasis": "Title and catalogue only; level inferred",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Dominis Music, Ottawa (DM 118)"
+  },
+  "sources": [
+   "https://www.dominismusic.com/product/for-young-hands-54-short-etudes/"
+  ]
+ },
+ "201494": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 6,
+  "levelBasis": "Level inferred",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Dominis Music, Ottawa (DM 113)"
+  },
+  "sources": [
+   "https://www.dominismusic.com/product/double-thirds-in-thumb-position/"
+  ]
+ },
+ "201495": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "four-movement romantic duo",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Gabriele Lucherini, Challenge Classics, 2026",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Duet_in_F_major_(Mayer,_Emilie)",
+   "https://api.deezer.com/album/963631911"
+  ]
+ },
+ "201496": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 4,
+  "levelBasis": "Level inferred from title; no edition seen",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Exercises_for_Cello,_Op.2_(Moja,_Leonardo)"
+  ]
+ },
+ "201497": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 7,
+  "levelBasis": "studies/caprices by a virtuoso; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott, 1904 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Etudes_for_Cello_(Munck,_Ernest_de)"
+  ]
+ },
+ "201498": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 4,
+  "levelBasis": "early 19th-century studies; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Breitkopf & Härtel (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/14_Études_et_un_thème_varié_(Muntz-Berger,_Joseph)"
+  ]
+ },
+ "201499": {
+  "slice": "tech:german_b",
+  "levelGuess": 6,
+  "levelBasis": "concert caprices with piano; classification uncertain",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, 1896"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Concert-Capricen,_Op.6_(N%C3%B6lck,_August)"
+  ]
+ },
+ "201500": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "two parts of studies, upper intermediate",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page (publisher not stated)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/14_Et%C3%BCden,_Op.32_(N%C3%B6lck,_August)"
+  ]
+ },
+ "201501": {
+  "slice": "tech:german_b",
+  "levelGuess": 6,
+  "levelBasis": "concert études, pre-diploma",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, c. 1889"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Concert_Etudes_for_Cello_and_Piano,_Op.3_(N%C3%B6lck,_August)"
+  ]
+ },
+ "201502": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "preparatory to the concert études, Op. 3",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page"
+  },
+  "sources": [
+   "https://imslp.org/wiki/24_Etudes_pr%C3%A9paratoires,_Op.16_(N%C3%B6lck,_August)"
+  ]
+ },
+ "201503": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "progressive studies, intermediate",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, c. 1885"
+  },
+  "sources": [
+   "https://imslp.org/wiki/30_Et%C3%BCden_in_progressiver_Reihenfolge,_Op.69_(N%C3%B6lck,_August)"
+  ]
+ },
+ "201504": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 5,
+  "levelBasis": "studies by a cellist-composer; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Janet et Cotelle (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Etudes,_Op.78_(Offenbach,_Jacques)"
+  ]
+ },
+ "201505": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "romantic concerto, long Adagio opening",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Klaus-Dieter Brandt, L'Arpa Festante, Riccardo Masahide Minasi, Ars Produktion, 2014",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Concerto,_Op.16_(Rietz,_Julius)",
+   "https://itunes.apple.com/lookup?id=891764174&entity=song"
+  ]
+ },
+ "201506": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "three-section fantasy with virtuoso finale",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Klaus-Dieter Brandt, L'Arpa Festante, Riccardo Masahide Minasi, Ars Produktion, 2014",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Fantaisie,_Op.2_(Rietz,_Julius)",
+   "https://itunes.apple.com/lookup?id=891764174&entity=song"
+  ]
+ },
+ "201507": {
+  "slice": "tech:german_b",
+  "levelGuess": 5,
+  "levelBasis": "complete technical school: thirds, sixths, octaves, tenths, harmonics",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, 1892 (2nd version 1898)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technical_Studies_for_Cello_(R%C3%BCdinger,_Fritz_Albert_Christian)"
+  ]
+ },
+ "201508": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 3,
+  "levelBasis": "Soviet music-school scale book (third-year list)",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Muzgiz, Moscow, 1963 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201509": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 2,
+  "levelBasis": "Fifth-year study volume of the Soviet music school",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Muzgiz, Moscow, 1961 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201510": {
+  "slice": "tech:italian_russian_east",
+  "levelGuess": 1,
+  "levelBasis": "Soviet music-school years 1–4 study book",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Muzgiz, Moscow, 1957 (syllabus)"
+  },
+  "sources": [
+   "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+  ]
+ },
+ "201511": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "advanced volume of a two-volume Hungarian-German school",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, 1910"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Theoretical_and_Practical_Cello_School_(Schiffer,_Adolf)"
+  ]
+ },
+ "201512": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "thumb-position school",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Der_Daumenaufsatz_(Schlem%C3%BCller,_Hugo)"
+  ]
+ },
+ "201513": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "special exercises, intermediate",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "August Cranz, 1877 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/10_Special_Exercises_for_Cello,_Op.23_(Schr%C3%B6der,_Carl)"
+  ]
+ },
+ "201514": {
+  "slice": "tech:german_b",
+  "levelGuess": 1,
+  "levelBasis": "middle volume of a three-volume method",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Litolff (ed. Gustav Saenger); Carl Fischer (IMSLP categories)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Practischer_Lehrgang_des_Violoncellspiels_(Schr%C3%B6der,_Carl)"
+  ]
+ },
+ "201515": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "last volume of a three-volume method",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Litolff (ed. Gustav Saenger); Carl Fischer (IMSLP categories)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Practischer_Lehrgang_des_Violoncellspiels_(Schr%C3%B6der,_Carl)"
+  ]
+ },
+ "201516": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "specialist trill and staccato school",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page; Hofmeister Monatsbericht 1878"
+  },
+  "sources": [
+   "https://imslp.org/wiki/School_of_Trills_and_Staccatos,_Op.39_(Schr%C3%B6der,_Carl)"
+  ]
+ },
+ "201517": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "technical studies, upper intermediate",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schuberth & Co. (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technical_Studies,_Op.35_(Schr%C3%B6der,_Carl)"
+  ]
+ },
+ "201518": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 4,
+  "levelBasis": "two lyrical cello parts over piano",
+  "confidence": "high",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Wunderkammer, MBM Mielke Bergfeld, 2026",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Grand_Nocturne_élégiaque,_Op.6_(Schuberth,_Carl)",
+   "https://itunes.apple.com/lookup?id=1877739489&entity=song"
+  ]
+ },
+ "201519": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "four-movement romantic sonata",
+  "confidence": "medium",
+  "duoPartner": true,
+  "gap": true,
+  "floor": {
+   "published": "",
+   "recorded": "Wunderkammer, MBM Mielke Bergfeld, 2026",
+   "performed": ""
+  },
+  "sources": [
+   "https://itunes.apple.com/lookup?id=1877739489&entity=song"
+  ]
+ },
+ "201520": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "large romantic sonata",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Wunderkammer, MBM Mielke Bergfeld, 2026 (Cello Sonatas of the Romantic Period)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Grande_Sonate,_Op.43_(Schuberth,_Carl)",
+   "https://itunes.apple.com/lookup?id=1877739489&entity=song"
+  ]
+ },
+ "201521": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 6,
+  "levelBasis": "character studies with piano; level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Lemoine, 1844 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Études_caractéristiques,_Op.40_(Seligmann,_Prosper)"
+  ]
+ },
+ "201522": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 8,
+  "levelBasis": "virtuoso studies by the author of the Op.11 caprices",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP scan (Coutan archive)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Etudes_de_Virtuosité_(Servais,_Adrien-François)"
+  ]
+ },
+ "201523": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "six studies",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Et%C3%BCden,_Op.23_(Stransky,_Josef)"
+  ]
+ },
+ "201524": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "six studies with piano",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Studien,_Op.30_(Stransky,_Josef)"
+  ]
+ },
+ "201525": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "scales in all keys without thumb position",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Praktische_Beitr%C3%A4ge,_Op.32_(Stransky,_Josef)"
+  ]
+ },
+ "201526": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 6,
+  "levelBasis": "exercises and preludes by a concert virtuoso; no syllabus evidence",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Schott, 1875 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Exercices_et_Préludes,_Op.34_(Swert,_Jules_de)"
+  ]
+ },
+ "201527": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 6,
+  "levelBasis": "advanced mechanism studies; only one part scanned, level inferred",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Otto Junne, Leipzig, n.d. (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Gradus_ad_Parnassum,_Op.50_(Swert,_Jules_de)"
+  ]
+ },
+ "201528": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 2,
+  "levelBasis": "level inferred from the suite's own label (elementary studies); no syllabus found",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1872 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Le_mécanisme_du_violoncelle,_Op.28_(Swert,_Jules_de)"
+  ]
+ },
+ "201529": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 4,
+  "levelBasis": "level inferred from the suite's own label (progressive studies); no syllabus found",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1872 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Le_mécanisme_du_violoncelle,_Op.28_(Swert,_Jules_de)"
+  ]
+ },
+ "201530": {
+  "slice": "tech:franco_belgian",
+  "levelGuess": 6,
+  "levelBasis": "level inferred from the suite's own label (brilliant studies); no syllabus found",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Simrock, 1872 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Le_mécanisme_du_violoncelle,_Op.28_(Swert,_Jules_de)"
+  ]
+ },
+ "201531": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "intermediate studies",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister Monatsbericht 1895 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/10_Et%C3%BCden,_Op.11_(Szuk,_Leopold)"
+  ]
+ },
+ "201532": {
+  "slice": "tech:german_b",
+  "levelGuess": 6,
+  "levelBasis": "solo caprices, concert level",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page, 1900"
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Caprices_for_Cello_Solo,_Op.8_(Szuk,_Leopold)"
+  ]
+ },
+ "201533": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "intermediate studies",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, Leipzig, 1876 (solo), c. 1889 (2nd cello)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/10_Et%C3%BCden,_Op.16_(Werner,_Josef)"
+  ]
+ },
+ "201534": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "medium-difficult exercises",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page (publisher not stated)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/12_Uebungen,_Op.14_(Werner,_Josef)"
+  ]
+ },
+ "201535": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "scale studies in two volumes",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, Leipzig, 1903 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/200_Scalen-Studien,_Op.53_(Werner,_Josef)"
+  ]
+ },
+ "201536": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "scale studies in two volumes",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, Leipzig, 1903 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/200_Scalen-Studien,_Op.53_(Werner,_Josef)"
+  ]
+ },
+ "201537": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "bowing exercises, supplement VII to Werner's method",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "C.F. Schmidt, 1894 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Die_Kunst_der_Bogenf%C3%BChrung,_Op.43_(Werner,_Josef)"
+  ]
+ },
+ "201538": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "melodic tone and delivery studies",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "IMSLP page (publisher not stated)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Melodische_Ton-_und_Vortragsstudien,_Op.13_(Werner,_Josef)"
+  ]
+ },
+ "201539": {
+  "slice": "tech:german_b",
+  "levelGuess": 1,
+  "levelBasis": "second volume of a progressive school, after first position",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Tonger, Cologne, 1882 (IMSLP); Carl Rühle"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Praktische_Violoncell-Schule,_Op.12_(Werner,_Josef)"
+  ]
+ },
+ "201540": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "last volume of a progressive school; thumb position",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Tonger, Cologne, 1882 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Praktische_Violoncell-Schule,_Op.12_(Werner,_Josef)"
+  ]
+ },
+ "201541": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "studies without thumb position, intermediate",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Studien,_Op.15_(Werner,_Josef)"
+  ]
+ },
+ "201542": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "studies with thumb position",
+  "confidence": "low",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Studien,_Op.18_(Werner,_Josef)"
+  ]
+ },
+ "201543": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "technical studies in two volumes, intermediate to upper",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Augener, London, 1900 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technische_Studien,_Op.50_(Werner,_Josef)"
+  ]
+ },
+ "201544": {
+  "slice": "tech:german_b",
+  "levelGuess": 4,
+  "levelBasis": "technical studies in two volumes, intermediate to upper",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Augener, London, 1900 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Technische_Studien,_Op.50_(Werner,_Josef)"
+  ]
+ },
+ "201545": {
+  "slice": "tech:german_b",
+  "levelGuess": 2,
+  "levelBasis": "daily technical studies, intermediate",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, Leipzig, 1889 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Universal-Studien_zum_t%C3%A4glichen_Gebrauche,_Op.17_(Werner,_Josef)"
+  ]
+ },
+ "201546": {
+  "slice": "tech:german_b",
+  "levelGuess": 3,
+  "levelBasis": "daily technical studies, intermediate",
+  "confidence": "medium",
+  "duoPartner": null,
+  "floor": {
+   "published": "Hofmeister, Leipzig, 1889 (IMSLP)"
+  },
+  "sources": [
+   "https://imslp.org/wiki/Universal-Studien_zum_t%C3%A4glichen_Gebrauche,_Op.17_(Werner,_Josef)"
+  ]
+ },
+ "201547": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 5,
+  "levelBasis": "fortepiano-era duo, quick passagework and shifts",
+  "confidence": "high",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Arne Kircher (cello), Spektral, 2025",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Duet_for_Cello_and_Piano,_Op.31_(Woelfl,_Joseph)",
+   "https://api.deezer.com/album/735700541"
+  ]
+ },
+ "201548": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "classical-style duo, first positions to modest shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Giacomo Coletti, Urania Records, 2021 (6 Duets for Violin & Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+   "https://api.deezer.com/album/586019612"
+  ]
+ },
+ "201549": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "classical-style duo, first positions to modest shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Giacomo Coletti, Urania Records, 2021 (6 Duets for Violin & Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+   "https://api.deezer.com/album/586019612"
+  ]
+ },
+ "201550": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "classical-style duo, first positions to modest shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Giacomo Coletti, Urania Records, 2021 (6 Duets for Violin & Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+   "https://api.deezer.com/album/586019612"
+  ]
+ },
+ "201551": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "classical-style duo, first positions to modest shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Giacomo Coletti, Urania Records, 2021 (6 Duets for Violin & Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+   "https://api.deezer.com/album/586019612"
+  ]
+ },
+ "201552": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "classical-style duo, first positions to modest shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Giacomo Coletti, Urania Records, 2021 (6 Duets for Violin & Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+   "https://api.deezer.com/album/586019612"
+  ]
+ },
+ "201553": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 3,
+  "levelBasis": "classical-style duo, first positions to modest shifts",
+  "confidence": "medium",
+  "duoPartner": true,
+  "floor": {
+   "published": "",
+   "recorded": "Giacomo Coletti, Urania Records, 2021 (6 Duets for Violin & Cello)",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+   "https://api.deezer.com/album/586019612"
+  ]
+ },
+ "201554": {
+  "slice": "t04_classical-winn-cucc",
+  "levelGuess": 4,
+  "levelBasis": "baroque-style passagework, moderate range",
+  "confidence": "medium",
+  "duoPartner": false,
+  "floor": {
+   "published": "",
+   "recorded": "Octavie Dostaler-Lalonde, Artem Belogurov, Víctor García García: From Mannheim to Berlin, Challenge Classics, 2023",
+   "performed": ""
+  },
+  "sources": [
+   "https://imslp.org/wiki/Cello_Sonata_in_G_major_(Zyka,_Joseph_Benedikt)",
+   "https://itunes.apple.com/lookup?id=1692318157&entity=song"
   ]
  }
 }
