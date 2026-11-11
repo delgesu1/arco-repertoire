@@ -110,7 +110,21 @@ const report = {
   dropped: [] as { title: string; why: string }[],
   repaired: [] as string[],
   composersWithoutMetadata: [] as string[],
+  graded: 0,
+  ungraded: 0,
 };
+interface Graded {
+  level: number;
+  votes: { researcher: number | null; a: number; b: number | null };
+  graders?: number;
+  syllabus?: { level: number; boards: number };
+  flag?: string;
+  pending?: boolean;
+  mode: "major" | "minor" | null;
+  pace: "slow" | "moderate" | "lively";
+  character: string[];
+}
+const graded = readIf<Record<number, Graded>>("data/cello/grading/levels.json", {});
 
 // ---------- gather ----------
 const byBenchmark = new Map(benchmarks.map((b) => [b.key, b]));
@@ -219,7 +233,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
   const instruments = b?.instruments ?? c.instruments ?? {};
   let type = (b?.type ?? c.type) as TypeKey;
   let settings = (b?.settings ?? c.settings ?? []) as SettingKey[];
-  const level = b?.level ?? c.level_guess;
+  let level = b?.level ?? c.level_guess;
   const label = `${composer}: ${title}`;
   if (!composer || !title) {
     report.dropped.push({ title: label, why: "no composer or title" });
@@ -281,6 +295,13 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
   }
   const regKey = `${composer}|${title}`;
   const id = registry[regKey] ?? (registry[regKey] = next++);
+  // the graded level (scripts/cello/grading.ts): the median of the researcher and two blind graders, with the syllabus
+  // level as evidence; until a work is graded it keeps the researcher's estimate
+  const g = b ? undefined : graded[id];
+  if (g) {
+    level = g.level;
+    report.graded++;
+  } else if (!b) report.ungraded++;
   // an alternative must replace a part the scoring has: "orchestra" stands for the string orchestra where that is the
   // part, and an alternative for a part that is not there is dropped; an ad lib. part cannot also be a main part
   const alternatives: Record<string, string[]> = {};
@@ -308,9 +329,9 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     set: (b ? b.set : c.set) ?? null,
     notes: str(b ? b.notes : c.notes).slice(0, 120),
     popularity: c.popularity === "well-known" ? "well-known" : b && !c.popularity ? null : "lesser-known",
-    ...(b?.mode !== undefined ? { mode: b.mode } : {}),
-    ...(b?.pace ? { pace: b.pace } : {}),
-    ...(b?.character?.length ? { character: b.character } : {}),
+    ...(b?.mode !== undefined ? { mode: b.mode } : g ? { mode: g.mode } : {}),
+    ...(b?.pace ? { pace: b.pace } : g?.pace ? { pace: g.pace } : {}),
+    ...(b?.character?.length ? { character: b.character } : g?.character?.length ? { character: g.character } : {}),
     ...(c.imslpPage ? { imslpPage: c.imslpPage } : {}),
     ...(b
       ? {
@@ -328,6 +349,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     ...(b ? { benchmark: b.key } : {}),
     levelGuess: c.level_guess,
     levelBasis: c.level_basis,
+    ...(g ? { grading: { votes: g.votes, ...(g.syllabus ? { graders: g.graders, syllabus: g.syllabus } : {}), ...(g.flag ? { flag: g.flag } : {}), ...(g.pending ? { pending: true } : {}) } } : {}),
     confidence: c.confidence ?? (b ? "benchmark" : undefined),
     duoPartner: c.duo_partner ?? null,
     ...(c.gap ? { gap: true } : {}),

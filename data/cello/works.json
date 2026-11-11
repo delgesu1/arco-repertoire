@@ -133,12 +133,18 @@
     "piano"
    ]
   },
-  "level": 5,
+  "level": 6,
   "year": "1745",
   "minutes": 23,
   "set": null,
   "notes": "Written for viola da gamba; standard on cello (Henle edition)",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ]
  },
  {
   "id": 200006,
@@ -161,12 +167,18 @@
     "piano"
    ]
   },
-  "level": 6,
+  "level": 5,
   "year": "1745",
   "minutes": 24,
   "set": null,
   "notes": "Written for viola da gamba; Klengel also arranged it for cello",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "playful"
+  ],
   "imslpPage": "Viola da Gamba Sonata in D major, H.559 (Bach, Carl Philipp Emanuel)"
  },
  {
@@ -190,12 +202,19 @@
     "piano"
    ]
   },
-  "level": 5,
+  "level": 6,
   "year": "1745",
   "minutes": 18,
   "set": null,
   "notes": "Written for viola da gamba; standard on cello (Henle edition)",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "dark",
+   "lyrical",
+   "dramatic"
+  ],
   "imslpPage": "Viola da Gamba Sonata in G minor, H.510 (Bach, Carl Philipp Emanuel)"
  },
  {
@@ -297,6 +316,12 @@
   "set": null,
   "notes": "Written for viola da gamba and obbligato harpsichord",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Sonata for Viola da Gamba in D major, BWV 1028 (Bach, Johann Sebastian)"
  },
  {
@@ -323,6 +348,12 @@
   "set": null,
   "notes": "Written for viola da gamba and obbligato harpsichord; standard on cello",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Sonata for Viola da Gamba in G major, BWV 1027 (Bach, Johann Sebastian)"
  },
  {
@@ -349,6 +380,12 @@
   "set": null,
   "notes": "Written for viola da gamba and obbligato harpsichord",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "lyrical"
+  ],
   "imslpPage": "Sonata for Viola da Gamba in G minor, BWV 1029 (Bach, Johann Sebastian)"
  },
  {
@@ -1194,12 +1231,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 6,
+  "level": 5,
   "year": "1796",
   "minutes": null,
   "set": null,
   "notes": "On Papageno's aria from Mozart's The Magic Flute",
   "popularity": "well-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "playful",
+   "lyrical"
+  ],
   "imslpPage": "12 Variations on 'Ein Mädchen oder Weibchen', Op.66 (Beethoven, Ludwig van)"
  },
  {
@@ -1332,12 +1375,18 @@
     "piano"
    ]
   },
-  "level": 3,
+  "level": 5,
   "year": "1748",
   "minutes": 12,
   "set": "Sonate da Camera a Violoncello Solo col Basso Continuo, Op. 1",
   "notes": "Long credited to Sammartini; fourth movement often omitted",
   "popularity": "well-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Cello Sonata in G major, Op.1 No.3 (Berteau, Martin)"
  },
  {
@@ -1967,12 +2016,18 @@
    "cello": 1,
    "continuo": 1
   },
-  "level": 7,
+  "level": 6,
   "year": "1768",
   "minutes": 10,
   "set": null,
   "notes": "Long central Largo assai",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Cello Sonata in C major, G.6 (Boccherini, Luigi)"
  },
  {
@@ -3928,6 +3983,13 @@
   "set": "Études, Op. 25",
   "notes": "Arranged by Alexander Glazunov",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "dramatic",
+   "lyrical"
+  ],
   "imslpPage": "Études, Op.25 (Chopin, Frédéric)"
  },
  {
@@ -3949,6 +4011,12 @@
   "set": "Études, Op. 10",
   "notes": "Arranged by Alexander Glazunov",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "dark",
+   "lyrical"
+  ],
   "imslpPage": "Études, Op.10 (Chopin, Frédéric)"
  },
  {
@@ -4271,12 +4339,18 @@
    "cello": 1,
    "continuo": 1
   },
-  "level": 3,
+  "level": 2,
   "year": "",
   "minutes": 7,
   "set": "12 Sonate da camera, I-Vc Torr.Ms.B.9",
   "notes": "From the Venice manuscript; three movements, slow-fast-fast",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "12 Cello Sonatas, I-Vc Torr.Ms.B.9 (Cirri, Giovanni Battista)"
  },
  {
@@ -5433,7 +5507,13 @@
   "minutes": 6,
   "set": null,
   "notes": "Lyrical single movement for cello and piano",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ]
  },
  {
   "id": 200227,
@@ -5447,12 +5527,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 6,
+  "level": 7,
   "year": "1916",
   "minutes": 14,
   "set": null,
   "notes": "One-movement sonata in three sections",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic"
+  ],
   "imslpPage": "Cello Sonata, RT VIII/7 (Delius, Frederick)"
  },
  {
@@ -5482,6 +5568,13 @@
   "set": null,
   "notes": "Three linked sections; dedicated to Hugo Becker",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic",
+   "heroic"
+  ],
   "imslpPage": "Konzertstück, Op.12 (Dohnányi, Ernő)"
  },
  {
@@ -6672,6 +6765,12 @@
   "set": null,
   "notes": "Published for violin or cello",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Berceuse, Op.16 (Fauré, Gabriel)"
  },
  {
@@ -6750,6 +6849,11 @@
   "set": null,
   "notes": "One-minute sight-reading piece for the Paris Conservatoire",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical"
+  ],
   "imslpPage": "Morceau de Concours for 2 Cellos (Fauré, Gabriel)"
  },
  {
@@ -6793,12 +6897,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 4,
+  "level": 3,
   "year": "1887",
   "minutes": 5,
   "set": null,
   "notes": "Büsser's arrangement for cello and piano",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Pavane, Op.50 (Fauré, Gabriel)"
  },
  {
@@ -6824,6 +6934,12 @@
   "set": null,
   "notes": "Published for cello with organ or piano",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Romance, Op.69 (Fauré, Gabriel)"
  },
  {
@@ -7916,6 +8032,12 @@
   "set": null,
   "notes": "Cello and continuo, c. 1689; Landshoff's piano realisation (Schott, 1930)",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Cello Sonata No.1 (Gabrielli, Domenico)"
  },
  {
@@ -7942,6 +8064,12 @@
   "set": null,
   "notes": "Cello and continuo, c. 1689; Landshoff's piano realisation (Schott, 1930)",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Cello Sonata No.2 (Gabrielli, Domenico)"
  },
  {
@@ -8022,6 +8150,12 @@
   "set": "Six Sonatas, Op. 5",
   "notes": "Geminiani's own cello version of his violin sonatas; fast passagework",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "playful"
+  ],
   "imslpPage": "Cello Sonata in C major, H.105 (Geminiani, Francesco)"
  },
  {
@@ -8339,6 +8473,12 @@
   "set": "2 Pieces, Op. 20",
   "notes": "First of the two Pieces, Op. 20; written for cello and orchestra",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "2 Pieces for Cello and Orchestra, Op.20 (Glazunov, Aleksandr)"
  },
  {
@@ -8825,6 +8965,12 @@
   "set": null,
   "notes": "Early movement from an unfinished sonata",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dark"
+  ],
   "imslpPage": "Intermezzo, EG 115 (Grieg, Edvard)"
  },
  {
@@ -10199,6 +10345,12 @@
   "set": null,
   "notes": "Student concertino",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "playful"
+  ],
   "imslpPage": "Concertino No.3 in A minor, Op.46 (Klengel, Julius)"
  },
  {
@@ -11861,12 +12013,18 @@
    "cello": 1,
    "continuo": 1
   },
-  "level": 2,
+  "level": 3,
   "year": "c. 1732",
   "minutes": 7,
   "set": "Six Sonatas, Op. 1",
   "notes": "Adagio, Allegro, Largo, Allegro; often played with piano",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Cello Sonata in A minor, Op.1 No.3 (Marcello, Benedetto)"
  },
  {
@@ -11887,6 +12045,12 @@
   "set": "Six Sonatas, Op. 1",
   "notes": "Adagio, Allegro, Largo, Allegro; opens with a broad Adagio",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "6 Cello Sonatas, Op.1 (Marcello, Benedetto)"
  },
  {
@@ -13507,12 +13671,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 4,
+  "level": 5,
   "year": "1853",
   "minutes": 6,
   "set": "Harmonies des bois, Op. 76",
   "notes": "Élégie, second of the Harmonies des bois; also heard with orchestra",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Les larmes de Jacqueline, Op.76 No.2 (Offenbach, Jacques)"
  },
  {
@@ -14779,12 +14949,18 @@
    "cello": 1,
    "continuo": 1
   },
-  "level": 3,
+  "level": 4,
   "year": "c. 1725",
   "minutes": 10,
   "set": "Twelve Sonatas for Cello and Continuo",
   "notes": "Four movements; opens with a long Adagio",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dark"
+  ],
   "imslpPage": "12 Cello Sonatas (Platti, Giovanni Benedetto)"
  },
  {
@@ -15653,6 +15829,12 @@
   "set": "Scenes from a Masked Ball, Op. 3",
   "notes": "Fast piece from the Masked Ball scenes",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "lively",
+  "character": [
+   "playful",
+   "virtuosic"
+  ],
   "imslpPage": "Scenes from a Masked Ball, Op.3 (Popper, David)"
  },
  {
@@ -15676,6 +15858,13 @@
   "set": null,
   "notes": "Concert polonaise with brilliant octaves and thumb-position runs",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "dance",
+   "heroic"
+  ],
   "imslpPage": "Concert Polonaise, Op.14 (Popper, David)"
  },
  {
@@ -16273,6 +16462,12 @@
   "set": "Two Pieces, Op. 2",
   "notes": "Oriental-flavoured dance; Heifetz made a violin arrangement",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dance",
+   "folk"
+  ],
   "imslpPage": "2 Pieces, Op.2 (Rachmaninoff, Sergei)"
  },
  {
@@ -16553,6 +16748,12 @@
   "set": null,
   "notes": "Originally for violin and piano; arranged by Klengel",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Romanze, WoO II/10 (Reger, Max)"
  },
  {
@@ -17257,12 +17458,19 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 3,
+  "level": 5,
   "year": "1825",
   "minutes": 9,
   "set": null,
   "notes": "Original title: Pièce pour les amateurs sur des airs suédois",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "folk",
+   "playful",
+   "virtuosic"
+  ],
   "imslpPage": "Divertimento on Swedish Themes, Op.42 (Romberg, Bernhard)"
  },
  {
@@ -17943,6 +18151,12 @@
   "set": null,
   "notes": "For cello and organ; dedicated to André Hekking",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Prière, Op.158 (Saint-Saëns, Camille)"
  },
  {
@@ -18060,12 +18274,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 8,
+  "level": 7,
   "year": "1905",
   "minutes": 32,
   "set": null,
   "notes": "Four movements with a variation scherzo; dedicated to Jules Griset",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "virtuosic"
+  ],
   "imslpPage": "Cello Sonata No.2, Op.123 (Saint-Saëns, Camille)"
  },
  {
@@ -19203,6 +19423,12 @@
   "set": "Four Pieces, Op. 78",
   "notes": "Published for violin or cello and piano",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "4 Pieces for Violin and Piano, Op.78 (Sibelius, Jean)"
  },
  {
@@ -19296,7 +19522,13 @@
   "minutes": 3,
   "set": null,
   "notes": "Short song-like piece",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "tender"
+  ]
  },
  {
   "id": 200821,
@@ -19392,6 +19624,13 @@
   "set": null,
   "notes": "Gavotte in D major; dedicated to F. W. Cotton",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "lively",
+  "character": [
+   "dance",
+   "playful",
+   "humorous"
+  ],
   "imslpPage": "Gavotte Humoristique, Op.6 (Squire, William Henry)"
  },
  {
@@ -19415,6 +19654,12 @@
   "set": "Album de morceaux caractéristiques, Op. 20",
   "notes": "From the Album de morceaux caractéristiques, Op. 20 (Book 1)",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Album de morceaux caractéristiques, Op.20 (Squire, William Henry)"
  },
  {
@@ -19434,7 +19679,13 @@
   "minutes": 2,
   "set": "6 Morceaux mélodiques",
   "notes": "No. 6 of the 6 Morceaux mélodiques",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "lively",
+  "character": [
+   "playful",
+   "virtuosic"
+  ]
  },
  {
   "id": 200827,
@@ -19517,12 +19768,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 2,
+  "level": 3,
   "year": "",
   "minutes": 3,
   "set": "4 Morceaux de salon, Op. 19",
   "notes": "From the Four Morceaux de salon, Op. 19",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dance",
+   "folk"
+  ]
  },
  {
   "id": 200831,
@@ -19590,7 +19847,13 @@
   "minutes": 3,
   "set": "4 Petits morceaux, Op. 5",
   "notes": "First of the Four Petits morceaux, Op. 5",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ]
  },
  {
   "id": 200834,
@@ -19607,12 +19870,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 3,
+  "level": 4,
   "year": "",
   "minutes": 4,
   "set": null,
   "notes": "Waltz-style ballroom scene",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "dance",
+   "playful"
+  ]
  },
  {
   "id": 200835,
@@ -19635,6 +19904,12 @@
   "set": null,
   "notes": "Serenade in A major",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Serenade, Op.15 (Squire, William Henry)"
  },
  {
@@ -20223,6 +20498,12 @@
   "set": null,
   "notes": "From Der getreue Music-Meister; on the ABRSM Grade 8 cello list 2010-15",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "dance",
+   "lyrical"
+  ],
   "imslpPage": "Cello Sonata, TWV 41:D6 (Telemann, Georg Philipp)"
  },
  {
@@ -20868,6 +21149,12 @@
   "set": null,
   "notes": "One of 27 cello concertos; often played and recorded",
   "popularity": "well-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "lyrical"
+  ],
   "imslpPage": "Cello Concerto in A minor, RV 422 (Vivaldi, Antonio)"
  },
  {
@@ -21333,6 +21620,13 @@
   "set": null,
   "notes": "One of 27 cello concertos",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance",
+   "playful"
+  ],
   "imslpPage": "Cello Concerto in G major, RV 413 (Vivaldi, Antonio)"
  },
  {
@@ -21431,6 +21725,12 @@
   "set": null,
   "notes": "One of 27 cello concertos",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "lyrical"
+  ],
   "imslpPage": "Cello Concerto in G minor, RV 417 (Vivaldi, Antonio)"
  },
  {
@@ -21471,6 +21771,12 @@
   "set": null,
   "notes": "Four movements; manuscripts in Naples and Wiesentheid",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dark"
+  ],
   "imslpPage": "Cello Sonata in A minor, RV 44 (Vivaldi, Antonio)"
  },
  {
@@ -21587,6 +21893,12 @@
   "set": null,
   "notes": "Four movements; manuscript in Naples, published by Amadeus 1975",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Cello Sonata in E-flat major, RV 39 (Vivaldi, Antonio)"
  },
  {
@@ -21629,12 +21941,18 @@
    "cello": 1,
    "continuo": 1
   },
-  "level": 4,
+  "level": 5,
   "year": "1720–30",
   "minutes": 15,
   "set": null,
   "notes": "Four movements; manuscript in Wiesentheid, published by Amadeus 1975",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dark"
+  ],
   "imslpPage": "Cello Sonata in G minor, RV 42 (Vivaldi, Antonio)"
  },
  {
@@ -22338,12 +22656,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 5,
+  "level": 4,
   "year": "1894",
   "minutes": null,
   "set": null,
   "notes": "Dedicated to Piatti; Nos. 5-6 (Frage, Antwort) recorded",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Liebesleben, Op.7 (Becker, Hugo)"
  },
  {
@@ -22387,6 +22711,12 @@
   "set": null,
   "notes": "Slow lament in an improvisatory style",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dark"
+  ],
   "imslpPage": "Méditation hébraïque, B.55 (Bloch, Ernest)"
  },
  {
@@ -22540,6 +22870,12 @@
   "set": null,
   "notes": "Dedicated to Joseph Salmon; theme and variations with orchestra",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "lyrical"
+  ],
   "imslpPage": "Variations symphoniques, Op.23 (Boëllmann, Léon)"
  },
  {
@@ -22638,6 +22974,12 @@
   "set": "Four Short Pieces, H. 104",
   "notes": "No. 1 of Four Short Pieces; also for violin",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "4 Short Pieces for Violin and Piano, H.104 (Bridge, Frank)"
  },
  {
@@ -22657,12 +22999,18 @@
     "violin"
    ]
   },
-  "level": 3,
+  "level": 4,
   "year": "1911",
   "minutes": 4,
   "set": null,
   "notes": "Slow melody; also for violin",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Mélodie, H.99 (Bridge, Frank)"
  },
  {
@@ -22807,12 +23155,18 @@
     "violin"
    ]
   },
-  "level": 6,
+  "level": 7,
   "year": "1926",
   "minutes": 4,
   "set": null,
   "notes": "Harmonics and pizzicato display; also for violin",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "playful"
+  ],
   "imslpPage": "Dance of the Green Devil (Cassadó, Gaspar)"
  },
  {
@@ -22926,6 +23280,13 @@
   "set": null,
   "notes": "Short Spanish-flavoured piece; also for violin",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "folk",
+   "dance"
+  ],
   "imslpPage": "Serenade (Cassadó, Gaspar)"
  },
  {
@@ -23051,6 +23412,12 @@
   "set": "Chanson de nuit and Chanson de matin, Op. 15",
   "notes": "Originally for violin and piano; IMSLP lists a cello and piano version credited to the composer",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Chanson de nuit and chanson de matin, Op.15 (Elgar, Edward)"
  },
  {
@@ -23955,12 +24322,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 2,
+  "level": 3,
   "year": "1880",
   "minutes": 7,
   "set": null,
   "notes": "Three brief songs in G, C and D minor, played as a group",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "3 Romances sans paroles, Op.90 (Goltermann, Georg)"
  },
  {
@@ -24125,6 +24498,12 @@
   "set": "Notturno et saltarello, Op. 59",
   "notes": "In B minor; the Saltarello is the pair",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dark"
+  ],
   "imslpPage": "Notturno et saltarello, Op.59 (Goltermann, Georg)"
  },
  {
@@ -24273,6 +24652,12 @@
   "set": null,
   "notes": "Dedicated to Pablo Casals; a lyrical A-minor piece in the Catalan cello repertoire",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Madrigal for Cello and Piano (Granados, Enrique)"
  },
  {
@@ -24349,6 +24734,12 @@
   "set": null,
   "notes": "Three easy pieces; a teaching set for students",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "playful",
+   "lyrical"
+  ],
   "imslpPage": "3 Leichte Stücke (Hindemith, Paul)"
  },
  {
@@ -24439,6 +24830,12 @@
   "set": null,
   "notes": "Capriccio, Phantasiestück, Scherzo; early, post-romantic",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "lyrical"
+  ],
   "imslpPage": "3 Pieces for Cello and Piano, Op.8 (Hindemith, Paul)"
  },
  {
@@ -24484,12 +24881,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 5,
+  "level": 6,
   "year": "1941",
   "minutes": 6,
   "set": null,
   "notes": "Theme and 13 variations on an old English nursery song",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "playful",
+   "humorous"
+  ],
   "imslpPage": "A Frog He Went A-Courting (Hindemith, Paul)"
  },
  {
@@ -24595,12 +24998,19 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 4,
+  "level": 5,
   "year": "1910",
   "minutes": 3,
   "set": null,
   "notes": "Fast movement, once part of Pohádka",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "folk",
+   "dramatic"
+  ],
   "imslpPage": "Presto for Cello and Piano (Janáček, Leoš)"
  },
  {
@@ -24807,6 +25217,12 @@
   "set": null,
   "notes": "Single-movement early work",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "folk",
+   "lyrical"
+  ],
   "imslpPage": "Cello Sonatina (Kodály, Zoltán)"
  },
  {
@@ -25154,6 +25570,12 @@
   "set": null,
   "notes": "Song arranged by Goltermann for cello and piano",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Transcriptionen für Violoncello und Pianoforte (Goltermann, Georg)"
  },
  {
@@ -25213,12 +25635,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 6,
+  "level": 7,
   "year": "1948",
   "minutes": 22,
   "set": null,
   "notes": "Three movements; premiered with Richter at the piano",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic"
+  ],
   "imslpPage": "Cello Sonata No.2, Op.81 (Myaskovsky, Nikolay)"
  },
  {
@@ -25258,6 +25686,12 @@
   "set": null,
   "notes": "Early romantic work; revised later",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic"
+  ],
   "imslpPage": "Ballade, Op.15 (Prokofiev, Sergey)"
  },
  {
@@ -26802,6 +27236,11 @@
   "set": "40 Melodic and Progressive Studies, Op. 31",
   "notes": "Broad, sustained bowing",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical"
+  ],
   "imslpPage": "40 Études mélodiques et progressives, Op.31 (Lee, Sebastian)"
  },
  {
@@ -29219,12 +29658,17 @@
   "instruments": {
    "cello": 1
   },
-  "level": 1,
+  "level": 2,
   "year": "c. 1830",
   "minutes": null,
   "set": null,
   "notes": "Progressive first-to-upper-position study",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical"
+  ],
   "imslpPage": "18 Exercises for Cello, Op.120 (Dotzauer, Friedrich)"
  },
  {
@@ -30659,6 +31103,12 @@
   "set": "Twelve Sonatas, Op. 1",
   "notes": "Early Italian cello sonata with continuo, in four short movements",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "12 Cello Sonatas, Op.1 (Passionei, Domenico Silvio)"
  },
  {
@@ -32817,12 +33267,17 @@
   "instruments": {
    "cello": 2
   },
-  "level": 6,
+  "level": 5,
   "year": "1853 or earlier",
   "minutes": null,
   "set": null,
   "notes": "Bowing and left-hand agility, thumb position, melodic phrasing",
   "popularity": "well-known",
+  "mode": null,
+  "pace": "lively",
+  "character": [
+   "virtuosic"
+  ],
   "imslpPage": "12 Etudes for Cello, Op.35 (Franchomme, Auguste)"
  },
  {
@@ -33444,12 +33899,17 @@
   "instruments": {
    "cello": 1
   },
-  "level": 3,
+  "level": 4,
   "year": "",
   "minutes": null,
   "set": null,
   "notes": "Introduction to thumb position",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical"
+  ]
  },
  {
   "id": 201490,
@@ -33521,7 +33981,12 @@
   "minutes": null,
   "set": null,
   "notes": "Short études for small hands",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical"
+  ]
  },
  {
   "id": 201494,
@@ -35224,6 +35689,12 @@
   "set": null,
   "notes": "Four movements; her best-known chamber work",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic"
+  ],
   "imslpPage": "Cello Sonata (Bosmans, Henriëtte)"
  },
  {
@@ -35386,12 +35857,19 @@
     "orchestra"
    ]
   },
-  "level": 4,
+  "level": 5,
   "year": "1897",
   "minutes": 7,
   "set": null,
   "notes": "Late-romantic lyrical piece, also for viola or violin; later orchestrated",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender",
+   "dramatic"
+  ],
   "imslpPage": "Pièce, Op.39 (Chausson, Ernest)"
  },
  {
@@ -36859,6 +37337,12 @@
   "set": "Op. 19",
   "notes": "Written for Beatrice Harrison",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dark"
+  ],
   "imslpPage": "Invocation, Op.19 No.2 (Holst, Gustav)"
  },
  {
@@ -37019,12 +37503,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 6,
+  "level": 7,
   "year": "1923",
   "minutes": null,
   "set": null,
   "notes": "English sonata, one of the standard British cello sonatas",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "lyrical"
+  ],
   "imslpPage": "Cello Sonata (Ireland, John)"
  },
  {
@@ -37790,7 +38280,13 @@
   "minutes": null,
   "set": null,
   "notes": "Style and rhythm in modern idioms; double stops, pizzicato",
-  "popularity": "well-known"
+  "popularity": "well-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "playful",
+   "folk"
+  ]
  },
  {
   "id": 201745,
@@ -37830,12 +38326,19 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 4,
+  "level": 5,
   "year": "1943",
   "minutes": 5,
   "set": null,
   "notes": "Short piece for Peers Coetmore",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dark",
+   "folk"
+  ],
   "imslpPage": "Prelude for Cello & Piano (Moeran, Ernest John)"
  },
  {
@@ -37869,12 +38372,17 @@
   "instruments": {
    "cello": 1
   },
-  "level": 2,
+  "level": 3,
   "year": "",
   "minutes": null,
   "set": null,
   "notes": "Double stops: thirds, sixths, octaves",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical"
+  ]
  },
  {
   "id": 201749,
@@ -38192,12 +38700,19 @@
     "piano"
    ]
   },
-  "level": 3,
+  "level": 2,
   "year": "",
   "minutes": 13,
   "set": "Six Solos, Op. 1",
   "notes": "Galant English solo sonata with a rondo finale",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance",
+   "playful"
+  ],
   "imslpPage": "6 Cello Sonatas, Op.1 (Paxton, Stephen)"
  },
  {
@@ -38271,6 +38786,12 @@
   "set": null,
   "notes": "Traditionally attributed to Pergolesi; popular baroque piece",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dance"
+  ],
   "imslpPage": "Sinfonia for Cello and Continuo (Pergolesi, Giovanni Battista)"
  },
  {
@@ -38927,7 +39448,12 @@
   "minutes": null,
   "set": "New School of Cello Studies",
   "notes": "Progressive studies",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical"
+  ]
  },
  {
   "id": 201798,
@@ -40211,7 +40737,14 @@
   "minutes": 21,
   "set": null,
   "notes": "Five movements ending in a Ciaccona; written for Rostropovich",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dark",
+   "dramatic",
+   "dance"
+  ]
  },
  {
   "id": 201861,
@@ -40365,7 +40898,14 @@
   "minutes": 5,
   "set": null,
   "notes": "Short virtuoso study in changing character; Carter's first solo cello piece",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "dramatic",
+   "playful"
+  ]
  },
  {
   "id": 201869,
@@ -41180,7 +41720,13 @@
   "minutes": 4,
   "set": null,
   "notes": "Recorded by Dai Miyata and Julien Gernay",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ]
  },
  {
   "id": 201912,
@@ -41336,12 +41882,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 6,
+  "level": 7,
   "year": "1981",
   "minutes": 7,
   "set": null,
   "notes": "In memory of Stefan Jarociński; also for cello and string orchestra (1982)",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "dark",
+   "dramatic"
+  ]
  },
  {
   "id": 201920,
@@ -42146,7 +42698,14 @@
   "minutes": 5,
   "set": null,
   "notes": "Written for Rostropovich; variations on a ground",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "dark",
+   "lyrical"
+  ]
  },
  {
   "id": 201962,
@@ -42290,6 +42849,12 @@
   "set": null,
   "notes": "\"Air on the G string\"; also arr. Cullen for cello and orchestra",
   "popularity": "well-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Orchestral Suite No.3 in D major, BWV 1068 (Bach, Johann Sebastian)"
  },
  {
@@ -42421,12 +42986,18 @@
    "cello": 1,
    "orchestra": 1
   },
-  "level": 4,
+  "level": 3,
   "year": "1881",
   "minutes": 8,
   "set": null,
   "notes": "Third movement of the quartet; cello and strings or piano; many cellists play it",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ]
  },
  {
   "id": 201975,
@@ -42925,6 +43496,12 @@
   "set": null,
   "notes": "Piano piece; Fournier's transcription recorded by Kanka; also arr. Ronchini",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Rêverie, CD 76 (Debussy, Claude)"
  },
  {
@@ -43202,7 +43779,14 @@
   "minutes": 6,
   "set": null,
   "notes": "Recorded by Piatigorsky; later also for cello and small orchestra (1999)",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "lively",
+  "character": [
+   "playful",
+   "virtuosic",
+   "folk"
+  ]
  },
  {
   "id": 202015,
@@ -43241,7 +43825,13 @@
   "minutes": 3,
   "set": null,
   "notes": "Vocal piece; Hough's arrangement for Isserlis",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ]
  },
  {
   "id": 202017,
@@ -43430,12 +44020,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 3,
+  "level": 2,
   "year": "1762",
   "minutes": 4,
   "set": null,
   "notes": "Flute melody of Act 2; Kreisler's violin transcription adapted by cellists",
   "popularity": "well-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Orfeo ed Euridice, Wq.30 (Gluck, Christoph Willibald)"
  },
  {
@@ -44075,12 +44671,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 4,
+  "level": 5,
   "year": "1914",
   "minutes": 7,
   "set": null,
   "notes": "Three short pieces, the second and third also arranged from organ works; recorded often",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ]
  },
  {
   "id": 202060,
@@ -45799,6 +46401,13 @@
   "set": null,
   "notes": "Song from the Peer Gynt music; Goltermann's arrangement as credited on the DG track list",
   "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical",
+   "folk"
+  ],
   "imslpPage": "Peer Gynt, Op.23 (Grieg, Edvard)"
  },
  {
@@ -45869,6 +46478,12 @@
   "set": null,
   "notes": "Arranger not named; Xerxes' aria. Also arr. Popper, Roth, Borch (IMSLP)",
   "popularity": "well-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Serse, HWV 40 (Handel, George Frideric)"
  },
  {
@@ -45936,6 +46551,12 @@
   "set": null,
   "notes": "Violin and piano original; arranger not named. Also a Buechner edition (IMSLP)",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Berceuse (Järnefelt, Armas)"
  },
  {
@@ -46193,6 +46814,12 @@
   "set": null,
   "notes": "Melody from Les Erinnyes (1873), later the song Élégie; cello and piano. Also recorded by Edgar Moreau",
   "popularity": "well-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Élégie (Massenet, Jules)"
  },
  {
@@ -46211,12 +46838,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 3,
+  "level": 4,
   "year": "1894",
   "minutes": 5,
   "set": null,
   "notes": "Violin solo of the opera's entr'acte; Delsart's cello-and-piano version. Often with orchestra",
   "popularity": "well-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "Thaïs (Massenet, Jules)"
  },
  {
@@ -46390,6 +47023,12 @@
   "set": null,
   "notes": "Arranger not named; slow opening, fast csárdás; heard with piano or orchestra",
   "popularity": "well-known",
+  "mode": "minor",
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "folk"
+  ],
   "imslpPage": "Csárdás (Monti, Vittorio)"
  },
  {
@@ -46599,6 +47238,12 @@
   "set": null,
   "notes": "Arranger not named; song now attributed to Ciampi; Burmester's edition (Lienau, 1906) for violin or cello",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Tre giorni son che Nina (Pergolesi, Giovanni Battista)"
  },
  {
@@ -46766,7 +47411,13 @@
   "minutes": 15,
   "set": null,
   "notes": "Three movements; recorded by Julian Lloyd Webber and Paul Watkins",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "dark"
+  ]
  },
  {
   "id": 202189,
@@ -46896,6 +47547,12 @@
   "set": "2 Mélodies, Op. 3",
   "notes": "Popper's transcription, published as Perles Musicales No. 3",
   "popularity": "well-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "2 Mélodies, Op.3 (Rubinstein, Anton)"
  },
  {
@@ -47990,7 +48647,13 @@
   "minutes": 8,
   "set": null,
   "notes": "Also a version with orchestra (1953)",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dark"
+  ]
  },
  {
   "id": 202250,
@@ -48049,7 +48712,13 @@
   "minutes": 21,
   "set": null,
   "notes": "Grande Sonate pour pianoforte et violoncelle; fortepiano on the recording",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic"
+  ]
  },
  {
   "id": 202253,
@@ -48126,12 +48795,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 3,
+  "level": 2,
   "year": "2000",
   "minutes": null,
   "set": null,
   "notes": "Six short pieces for young players; No. 6 \"Sabre Dance\" on the ABRSM Grade 5 list",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "playful",
+   "folk"
+  ]
  },
  {
   "id": 202257,
@@ -48145,12 +48820,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 6,
+  "level": 7,
   "year": "1998",
   "minutes": null,
   "set": null,
   "notes": "Paired with Sonata No. 2 as a cycle; Scottish folk and chant references",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "folk"
+  ]
  },
  {
   "id": 202258,
@@ -48971,7 +49652,13 @@
   "minutes": 6,
   "set": null,
   "notes": "Seven short character pieces (Prelude, Rainy Night, Shanty, Black Iron...)",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "playful",
+   "dark"
+  ]
  },
  {
   "id": 202298,
@@ -49090,7 +49777,13 @@
   "minutes": 16,
   "set": null,
   "notes": "Four movements: Fuguing Tune, Song Form, Calvary Ostinato, Perpetual Motion",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "folk",
+   "dramatic"
+  ]
  },
  {
   "id": 202304,
@@ -49130,7 +49823,13 @@
   "minutes": 4,
   "set": null,
   "notes": "Two movements: Psalm 93 and Cantillation",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "folk"
+  ]
  },
  {
   "id": 202306,
@@ -49326,7 +50025,13 @@
   "minutes": 13,
   "set": null,
   "notes": "Single-movement work for cello and piano",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "dark"
+  ]
  },
  {
   "id": 202316,
@@ -49509,6 +50214,13 @@
   "set": "Spanish Dances, Op. 23",
   "notes": "Arranger not named; one recording found (Beckmann, Jaro)",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "folk",
+   "dance"
+  ],
   "imslpPage": "Spanish Dances, Op.23 (Sarasate, Pablo de)"
  },
  {
@@ -49595,6 +50307,12 @@
   "set": null,
   "notes": "Ellens dritter Gesang; also arr. Bertrand/Amoyel, Moreau's own version",
   "popularity": "well-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Ave Maria, D.839 (Schubert, Franz)"
  },
  {
@@ -49792,6 +50510,12 @@
   "set": "Schwanengesang, D. 957",
   "notes": "From Schwanengesang; arranger not named (Popper edition on IMSLP; also Bertrand/Amoyel)",
   "popularity": "well-known",
+  "mode": "minor",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "Schwanengesang, D.957 (Schubert, Franz)"
  },
  {
@@ -49815,12 +50539,18 @@
     "piano"
    ]
   },
-  "level": 9,
+  "level": 7,
   "year": "1961",
   "minutes": 22,
   "set": null,
   "notes": "Fantasy for cello and orchestra; piano reduction published; Leonard Rose recorded it",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic"
+  ]
  },
  {
   "id": 202339,
@@ -49843,6 +50573,12 @@
   "set": null,
   "notes": "Oboe original; arranger not named",
   "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
   "imslpPage": "3 Romanzen, Op.94 (Schumann, Robert)"
  },
  {
@@ -49864,6 +50600,12 @@
   "set": "12 Klavierstücke für kleine und große Kinder, Op. 85",
   "notes": "Also played by Müller-Schott, Soltani, Bruns",
   "popularity": "lesser-known",
+  "mode": "major",
+  "pace": "slow",
+  "character": [
+   "tender",
+   "lyrical"
+  ],
   "imslpPage": "12 Klavierstücke für kleine und große Kinder, Op.85 (Schumann, Robert)"
  },
  {
@@ -50020,7 +50762,13 @@
   "minutes": 10,
   "set": null,
   "notes": "Seven folk-based pieces for Yo-Yo Ma, from Seasons to Tibetan Dance",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "folk",
+   "virtuosic"
+  ]
  },
  {
   "id": 202349,
@@ -50198,6 +50946,12 @@
   "set": "Six Pieces, Op. 51",
   "notes": "Arranger not named; also with orchestra (Geringas)",
   "popularity": "well-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dance",
+   "lyrical"
+  ],
   "imslpPage": "6 Pieces, Op.51 (Tchaikovsky, Pyotr)"
  },
  {
@@ -50299,12 +51053,19 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 6,
+  "level": 5,
   "year": "1956",
   "minutes": 20,
   "set": null,
   "notes": "Four movements, revised 1972; refers to Baroque models",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "folk",
+   "lyrical"
+  ]
  },
  {
   "id": 202363,
@@ -50380,7 +51141,13 @@
   "minutes": null,
   "set": null,
   "notes": "Recorded by Denis Brott on a 2005 album of Brott's music",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "dramatic"
+  ]
  },
  {
   "id": 202367,
@@ -51095,7 +51862,12 @@
   "minutes": 7,
   "set": null,
   "notes": "Recorded by Yegor Dyachkov",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic"
+  ]
  },
  {
   "id": 202403,
@@ -53006,12 +53778,18 @@
    "cello": 1,
    "piano": 1
   },
-  "level": 4,
+  "level": 6,
   "year": "1945",
   "minutes": 5,
   "set": null,
   "notes": "Short lyrical piece; recorded with orchestra and with piano",
-  "popularity": "lesser-known"
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ]
  },
  {
   "id": 202501,
