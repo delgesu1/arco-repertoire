@@ -27,6 +27,11 @@ const leads = [...jsonl<Lead>("data/cello/census/arrangements.jsonl"), ...jsonl<
   .sort((a, b) => a.composer.localeCompare(b.composer) || a.title.localeCompare(b.title));
 const works: SoloWork[] = JSON.parse(readFileSync(join(ROOT, "data/cello/works.json"), "utf8"));
 const existing = works.filter((w) => w.arranger || /\(arr\./.test(w.title));
+const known = new Set<string>([
+  ...(JSON.parse(readFileSync(join(ROOT, "data/build/catalogue.json"), "utf8")).pieces as { composer: string }[]).map((p) => p.composer),
+  ...Object.keys(JSON.parse(readFileSync(join(ROOT, "data/chamber/composers.json"), "utf8"))),
+  ...Object.keys(JSON.parse(readFileSync(join(ROOT, "data/cello/composers.json"), "utf8"))),
+]);
 
 const n = Number(process.argv[2]) || 5;
 const target = leads.length / n;
@@ -53,6 +58,7 @@ slices.forEach((s, i) => {
       {
         slice: name,
         arrangers: ARRANGERS,
+        composers: [...composers].map((name) => ({ name, inCatalogue: known.has(name) })),
         leads: s.map((l) => ({ composer: l.composer, title: l.title, arrGroups: l.arrGroups, arrs: (l.arrs ?? []).map((a) => ({ heading: a.heading, arrangers: a.arrangers })), recorded: l.signals.includes("recorded") })),
         existing: existing.filter((w) => composers.has(w.composer)).map((w) => ({ id: w.id, composer: w.composer, title: w.title, arranger: w.arranger })),
       },

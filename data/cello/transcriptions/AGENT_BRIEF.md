@@ -24,6 +24,13 @@ A scan on IMSLP of a 19th-century arrangement by an unknown hand, with no record
 - `skipped`: do **not** write a line per lead. Give one summary line per reason with a count (`{"reason": "arrangement not established", "works": 212}`), and name individually only the leads you looked into and rejected despite some evidence.
 - `composers_checked`: your composers that have at least one kept work, with a note on what you checked for the gap additions.
 
+## Rules added after the pilot (2026-11-10)
+- **A professional recording with no arranger named** (Brahms's violin sonatas Op. 100 and Op. 108 on the cello, the Bach Chaconne, the Largo from BWV 1056) still passes rule 1: keep it, with the cellist as `arranger` when the booklet or track list says the transcription is theirs, otherwise `arranger: null` and "arranger not named" in `notes`. `confidence: "medium"`.
+- **"In print"** means a publisher's or a sheet-music dealer's page for that edition that you opened (International Music Company, Henle, Schott, Peters, Bärenreiter, Leduc, Stainer & Bell …). If none can be reached, the entry has to stand on a recording.
+- **Crossover albums** (popular songs and film themes arranged for a cellist's album) are out. A classical piece on such an album counts like any other recording.
+- **An original cello work that IMSLP files among arrangements** is not yours: the curators have it. Count it in the summary line "out of scope: written for the cello".
+- `authors`: your input's `composers` says who the site already has (`inCatalogue`); give an `authors` entry (dates, nationality, gender, era) for every composer of your kept works who is not.
+
 ## Method
 1. Sort the leads first: most originals are orchestral or vocal works with one obscure cello arrangement. Use what you know of the cello repertoire to pick the leads worth checking, then confirm each with a recording search (Deezer: `https://api.deezer.com/search?q=<composer+title+cello>&limit=15` through `python3 scripts/chamber/fetch_throttled.py`) or an edition page. Do the lookups in batches from one script.
 2. Then the gap check: for each composer of your slice whose music cellists transcribe a great deal (Bach, Schubert, Schumann, Chopin, Brahms, Tchaikovsky, Fauré, Debussy, Ravel, Rachmaninoff, Shostakovich, Prokofiev, Falla, Granados, Albéniz, Piazzolla, Gershwin, Kreisler …), look for the standard transcriptions IMSLP lacks (in-print editions by the cellists above; the recital-encore repertoire).
