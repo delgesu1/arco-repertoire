@@ -1,5 +1,36 @@
 [
  {
+  "id": 200435,
+  "composer": "Klengel, Julius",
+  "title": "Variations on a Theme of Paganini for Solo Cello",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 7,
+  "year": "",
+  "minutes": 6,
+  "set": null,
+  "notes": "Unaccompanied variations on Paganini's 24th Caprice",
+  "popularity": "lesser-known",
+  "mode": "minor",
+  "pace": "lively",
+  "character": [
+   "virtuosic",
+   "dramatic"
+  ],
+  "rejectReason": "duplicate of 201428",
+  "rejectNote": "The Paganini variations on the Yang disc are Hans Bottermund's (dedicated to Klengel); no Klengel work of that name found",
+  "rejectSources": [
+   "https://www.musicweb-international.com/classrev/2010/Oct10/virtuoso_cello_2160.htm",
+   "https://imslp.org/wiki/Variations_on_a_Theme_of_Paganini,_Op.4_(Bottermund,_Hans)"
+  ],
+  "chunk": "v017"
+ },
+ {
   "id": 201838,
   "composer": "Bax, Arnold",
   "title": "Concerto",
@@ -226,6 +257,70 @@
   "chunk": "v006"
  },
  {
+  "id": 202002,
+  "composer": "Elgar, Edward",
+  "title": "Chanson de matin, Op. 15 No. 2 (arr. for cello)",
+  "arranger": "Edward Elgar",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "1899",
+  "minutes": 3,
+  "set": "Chanson de nuit and Chanson de matin, Op. 15",
+  "notes": "Violin-and-piano original; cello and piano version credited to the composer on IMSLP",
+  "popularity": "well-known",
+  "mode": "major",
+  "pace": "moderate",
+  "character": [
+   "lyrical"
+  ],
+  "imslpPage": "Chanson de nuit and chanson de matin, Op.15 (Elgar, Edward)",
+  "rejectReason": "duplicate of 200976",
+  "rejectNote": "Same piece. Elgar as arranger not established: IMSLP's composer cello/piano version is Chanson de nuit",
+  "rejectSources": [
+   "https://imslp.org/wiki/Chanson_de_nuit_and_chanson_de_matin,_Op.15_(Elgar,_Edward)"
+  ],
+  "chunk": "v010"
+ },
+ {
+  "id": 202096,
+  "composer": "Jacobi, Frederick",
+  "title": "Concerto for Cello and Orchestra",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "1932",
+  "minutes": null,
+  "set": null,
+  "notes": "Written in Switzerland; revised 1950",
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "lyrical",
+   "folk"
+  ],
+  "imslpPage": "Cello Concerto (Jacobi, Frederick)",
+  "rejectReason": "duplicate of 201709",
+  "rejectNote": "Same IMSLP page and work as 201709",
+  "rejectSources": [
+   "https://musicweb-international.com/classrev/2004/Nov04/Jacobi.htm"
+  ],
+  "chunk": "v016"
+ },
+ {
   "id": 202181,
   "composer": "Prokofiev, Sergei",
   "title": "Adagio, from Cinderella, Op. 97 (arr. for cello)",
@@ -251,5 +346,36 @@
    "https://api.deezer.com/album/395908057"
   ],
   "chunk": "v027"
+ },
+ {
+  "id": 202370,
+  "composer": "Elías, Alfonso de",
+  "title": "Sonata",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "First movement marked Allegro selvaggio",
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "lively",
+  "character": [
+   "dramatic"
+  ],
+  "rejectReason": "not found",
+  "rejectNote": "Sphinx Latin-American cello catalogue lists no sonata by Alfonso de Elias; 'Allegro selvaggio' is the first movement of Ponce's cello sonata, which Prieto plays",
+  "rejectSources": [
+   "https://sphinxmusic.org/composer-alfonso-de-elias",
+   "https://recursos.march.es/culturales/documentos/conciertos/cc305.pdf"
+  ],
+  "chunk": "v010"
  }
 ]

@@ -243,6 +243,349 @@
     "https://api.deezer.com/search?q=Ghedini%20Musica%20concertante%20violoncello%20orchestra"
    ],
    "note": "Wikipedia: 1962; only recording found is a RAI archive release (Orchestra Sinfonica di Milano della RAI, 13:02); floor thin"
+  },
+  {
+   "id": 201620,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1899"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.23_(Giarda,_Luigi_Stefano)",
+    "https://itunes.apple.com/lookup?id=6806555027&entity=song"
+   ],
+   "note": "1899 is the Rahter publication year; composition date unknown. Barrientos Advis album (2026, own copyright) movements sum about 30 min"
+  },
+  {
+   "id": 201296,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 10,
+    "notes": "Three movements: Andante, Adagio, Minuetto"
+   },
+   "sources": [
+    "https://blog.highresaudio.com/album/view/43vxcz/duo-giardini-felice-giardini-galante"
+   ],
+   "note": "Duo No. 1 on Duo Giardini 'Galante' (Azul Music, 2024; 31:47 for Nos. 1-3), 3:52+3:24+3:00"
+  },
+  {
+   "id": 201297,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 12,
+    "notes": "Three movements: Andante, Adagio, Allegro assai; IMSLP source is a manuscript"
+   },
+   "sources": [
+    "https://blog.highresaudio.com/album/view/43vxcz/duo-giardini-felice-giardini-galante",
+    "https://imslp.org/wiki/Duet_for_Violin_and_Cello_in_F_major_(Giardini,_Felice)"
+   ],
+   "note": "Duo No. 2 on 'Galante': 5:46+3:42+2:23"
+  },
+  {
+   "id": 201295,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 10,
+    "notes": "Three movements: Adagio, Allegro assai, Presto"
+   },
+   "sources": [
+    "https://blog.highresaudio.com/album/view/43vxcz/duo-giardini-felice-giardini-galante"
+   ],
+   "note": "Duo No. 3 on 'Galante': 4:06+2:56+2:38"
+  },
+  {
+   "id": 201298,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/1007315061"
+   ],
+   "note": "Only the finale (single, 2026) of Duo No. 4 found; no full recording; notes text is a research remark"
+  },
+  {
+   "id": 201294,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/977911871"
+   ],
+   "note": "Only the finale (single, 2026) of Duo No. 6 found; no full recording; notes text is a research remark"
+  },
+  {
+   "id": 202371,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587328232",
+    "https://en.wikipedia.org/wiki/Alberto_Ginastera"
+   ],
+   "note": "Naxos (Kosower) timings sum 34:17"
+  },
+  {
+   "id": 202372,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587328232",
+    "https://en.wikipedia.org/wiki/Alberto_Ginastera"
+   ],
+   "note": "Naxos timings sum 34:28"
+  },
+  {
+   "id": 202373,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587684692",
+    "https://api.deezer.com/album/683596"
+   ],
+   "note": "Kosower 6:28+3:16; Demenga ECM 1995"
+  },
+  {
+   "id": 202374,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587684692"
+   ],
+   "note": "Kosower timings sum 22:13"
+  },
+  {
+   "id": 201300,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 12,
+    "year": "pub. c. 1780"
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+    "https://api.deezer.com/album/579079121"
+   ],
+   "note": "Keys/numbers match Centaur (Rasmussen 2020) tracklist; IMSLP Bailleux print c.1780; minutes from recording"
+  },
+  {
+   "id": 201303,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 9,
+    "year": "pub. c. 1780"
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+    "https://api.deezer.com/album/579079121"
+   ],
+   "note": "Keys/numbers match Centaur (Rasmussen 2020) tracklist; IMSLP Bailleux print c.1780; minutes from recording"
+  },
+  {
+   "id": 201301,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 9,
+    "year": "pub. c. 1780"
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+    "https://api.deezer.com/album/579079121"
+   ],
+   "note": "Keys/numbers match Centaur (Rasmussen 2020) tracklist; IMSLP Bailleux print c.1780; minutes from recording"
+  },
+  {
+   "id": 201304,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 7,
+    "year": "pub. c. 1780"
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+    "https://api.deezer.com/album/579079121"
+   ],
+   "note": "Keys/numbers match Centaur (Rasmussen 2020) tracklist; IMSLP Bailleux print c.1780; minutes from recording"
+  },
+  {
+   "id": 201302,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 8,
+    "year": "pub. c. 1780"
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+    "https://api.deezer.com/album/579079121"
+   ],
+   "note": "Keys/numbers match Centaur (Rasmussen 2020) tracklist; IMSLP Bailleux print c.1780; minutes from recording"
+  },
+  {
+   "id": 201299,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 4,
+    "year": "pub. c. 1780"
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Duos,_Op.18_(Giordani,_Tommaso)",
+    "https://api.deezer.com/album/579079121"
+   ],
+   "note": "Keys/numbers match Centaur (Rasmussen 2020) tracklist; IMSLP Bailleux print c.1780; minutes from recording"
+  },
+  {
+   "id": 200345,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.5_(Glass,_Louis)",
+    "https://api.deezer.com/album/584973202"
+   ],
+   "note": "IMSLP 1888, 15-20 min; CPO timings 18:32"
+  },
+  {
+   "id": 202023,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Philip_Glass",
+    "https://api.deezer.com/search?q=Philip%20Glass%20Cello%20Concerto%20No.%201%20Camille%20Thomas"
+   ],
+   "note": "Wikipedia: 2001; Thomas timings 10:14+12:12+6:07 = 28:33"
+  },
+  {
+   "id": 202024,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "2002, rev. 2012",
+    "minutes": 39
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Philip_Glass",
+    "https://api.deezer.com/search?q=Glass%20Cello%20Concerto%20No.%202%20Naqoyqatsi%20Haimovitz"
+   ],
+   "note": "Wikipedia lists 2002/2012; Haimovitz recording tracks sum 39:30 (one recording)"
+  },
+  {
+   "id": 202025,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Philip_Glass",
+    "https://api.deezer.com/search?q=Glass%20Songs%20and%20Poems%20Stankovic"
+   ],
+   "note": "Wikipedia lists 'Songs and Poems No. 1 for Solo Cello' (2005-07) and a No. 2 (2010); title could carry 'No. 1'; Stankovic track 'Song V'"
+  },
+  {
+   "id": 200349,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 7
+   },
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces_for_Cello_and_Orchestra,_Op.20_(Glazunov,_Aleksandr)",
+    "https://api.deezer.com/search?q=Glazunov%20Melodie%20Op.%2020%20cello"
+   ],
+   "note": "IMSLP 10 min is for both pieces; Mélodie alone runs 6:33 (Lloyd Webber), 7:12 (Gardiner/Chang set), 8:16 (Chang); year 1888 and orchestra/piano confirmed"
+  },
+  {
+   "id": 200352,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Ballade in B-flat major; dedicated to Joseph Press"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Ballade,_Op.4_(Glière,_Reinhold)",
+    "https://api.deezer.com/album/579302561"
+   ],
+   "note": "IMSLP: 1902, B-flat, dedic. Press; Rummel Naxos 5:00. 'Early romantic' is not accurate for 1902"
+  },
+  {
+   "id": 200353,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/43401551",
+    "https://api.deezer.com/album/814574"
+   ],
+   "note": "Two recordings: Sudzilovsky 46:33, Neikrug 38:30; 1946 composition not independently re-checked"
+  },
+  {
+   "id": 202026,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Edgar%20Moreau%20Gluck%20Dance%20of%20the%20Blessed%20Spirits",
+    "https://api.deezer.com/album/7495712"
+   ],
+   "note": "Warner 2014 track credited 'Transcr. Kreisler & Moreau for Cello and Piano', 3:15; arranger could also name Moreau"
+  },
+  {
+   "id": 200997,
+   "verdict": "fixed",
+   "fixes": {
+    "title": "Berceuse from Jocelyn, Op. 100 (arr. for cello)",
+    "notes": "From the opera Jocelyn (Act II); arranger not named"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Jocelyn,_Op.100_(Godard,_Benjamin)",
+    "https://api.deezer.com/search?q=Godard%20Berceuse%20Jocelyn%20cello"
+   ],
+   "note": "Original is a tenor aria; Choudens edition for voice, violin or cello, piano (Sandré). Cello recordings: Alban Gerhardt (Casals Encores), Natasha Otero (Nutshell). Not Godard's own cello version"
+  },
+  {
+   "id": 200999,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1886"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Adagio,_Op.2_(Goens,_Daniel_Van)",
+    "https://api.deezer.com/album/741181181"
+   ],
+   "note": "1886 is Haslinger publication year; cello with orchestra or piano; MDG Hochscheid 8:00"
+  },
+  {
+   "id": 201000,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1904",
+    "notes": "Cello and piano; Schott, Mainz"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Berceuse,_Op.46_(Goens,_Daniel_Van)",
+    "https://api.deezer.com/album/741181181"
+   ],
+   "note": "1904 is Schott publication year (Goens d. 1904); MDG 4:50"
+  },
+  {
+   "id": 201002,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Op. 25, also titled Souvenir de Locronan"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dani%C3%ABl_van_Goens",
+    "https://api.deezer.com/album/741181181"
+   ],
+   "note": "Wikipedia: opus 25 Danse villageoise (Souvenir de Locronan); MDG 3:58; year unknown"
+  },
+  {
+   "id": 201004,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Gavotte_'Irda',_Op.13_(Goens,_Daniel_Van)",
+    "https://api.deezer.com/album/741181181"
+   ],
+   "note": "IMSLP: piano with ad lib. violin or cello part (Durand); recorded by Hochscheid 2:29; year unknown"
+  },
+  {
+   "id": 201005,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1900"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Invocation,_Op.36_(Goens,_Daniel_Van)",
+    "https://api.deezer.com/album/741181181"
+   ],
+   "note": "IMSLP: Hamelle, Paris 1900; cello or violin with strings or piano; MDG 3:32"
   }
  ],
  "note": "Sources: Deezer album/track pages, IMSLP, Wikipedia, publisher listings."

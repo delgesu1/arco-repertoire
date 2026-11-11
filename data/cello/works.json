@@ -9316,19 +9316,19 @@
   "title": "3 Nocturnes, Op. 14",
   "type": "suite",
   "settings": [
-   "piano",
-   "duo"
+   "piano"
   ],
   "instruments": {
-   "cello": 2
+   "cello": 1,
+   "piano": 1
   },
   "alternatives": {
-   "cello": [
-    "piano"
+   "piano": [
+    "cello"
    ]
   },
   "level": 5,
-  "year": "1837",
+  "year": "pub. 1837",
   "minutes": null,
   "set": null,
   "notes": "Three nocturnes for two cellos; piano version also printed",
@@ -9347,19 +9347,19 @@
   "title": "3 Nocturnes, Op. 15",
   "type": "suite",
   "settings": [
-   "piano",
-   "duo"
+   "piano"
   ],
   "instruments": {
-   "cello": 2
+   "cello": 1,
+   "piano": 1
   },
   "alternatives": {
-   "cello": [
-    "piano"
+   "piano": [
+    "cello"
    ]
   },
   "level": 5,
-  "year": "",
+  "year": "pub. 1838",
   "minutes": null,
   "set": null,
   "notes": "Three nocturnes for two cellos; piano version also printed",
@@ -9385,7 +9385,7 @@
    "piano": 1
   },
   "level": 6,
-  "year": "1841",
+  "year": "pub. c. 1841",
   "minutes": 15,
   "set": null,
   "notes": "Variations on themes of Donizetti, Beethoven and Bellini",
@@ -9417,7 +9417,7 @@
    ]
   },
   "level": 6,
-  "year": "1842",
+  "year": "pub. 1842",
   "minutes": null,
   "set": null,
   "notes": "Variations on an Auvergne air; also with string accompaniment",
@@ -10527,7 +10527,7 @@
   },
   "level": 4,
   "year": "1888",
-  "minutes": 4,
+  "minutes": 7,
   "set": "2 Pieces, Op. 20",
   "notes": "First of the two Pieces, Op. 20; written for cello and orchestra",
   "popularity": "lesser-known",
@@ -10636,7 +10636,7 @@
   "year": "1902",
   "minutes": 5,
   "set": null,
-  "notes": "Early romantic ballade in B-flat",
+  "notes": "Ballade in B-flat major; dedicated to Joseph Press",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -12015,7 +12015,7 @@
    "continuo": 1
   },
   "level": 4,
-  "year": "1697",
+  "year": "pub. 1697",
   "minutes": 5,
   "set": "Concerti per camera, Op. 3",
   "notes": "Cello and continuo; Op. 3 Nos. 9 and 10 are the cello pieces",
@@ -12041,7 +12041,7 @@
    "string-orchestra": 1
   },
   "level": 4,
-  "year": "1701",
+  "year": "pub. 1701",
   "minutes": 4,
   "set": "Concerti per camera a 3. e 4. strumenti, Op. 4",
   "notes": "Concerto da camera for cello obbligato, strings and continuo",
@@ -12067,7 +12067,7 @@
    "string-orchestra": 1
   },
   "level": 4,
-  "year": "1701",
+  "year": "pub. 1701",
   "minutes": 5,
   "set": "Concerti per camera a 3. e 4. strumenti, Op. 4",
   "notes": "Concerto da camera for cello obbligato, strings and continuo",
@@ -12661,7 +12661,7 @@
    ]
   },
   "level": 6,
-  "year": "1876",
+  "year": "pub. 1876",
   "minutes": 30,
   "set": null,
   "notes": "Published for viola, with alternative cello and violin parts",
@@ -12714,7 +12714,7 @@
    "cello": 1
   },
   "level": 7,
-  "year": "",
+  "year": "pub. 1905",
   "minutes": 16,
   "set": null,
   "notes": "Unaccompanied; variations on a Schumann theme",
@@ -12833,7 +12833,7 @@
    "orchestra": 1
   },
   "level": 6,
-  "year": "1908",
+  "year": "pub. 1908",
   "minutes": 19,
   "set": null,
   "notes": "Double concerto for two cellos",
@@ -12893,7 +12893,7 @@
    ]
   },
   "level": 6,
-  "year": "1895",
+  "year": "pub. 1895",
   "minutes": 22,
   "set": null,
   "notes": "Includes an Intermezzo and a cadenza movement",
@@ -12924,7 +12924,7 @@
    ]
   },
   "level": 7,
-  "year": "1901",
+  "year": "pub. 1901",
   "minutes": 29,
   "set": null,
   "notes": "Dedicated to Berthold Kellermann",
@@ -12953,7 +12953,7 @@
    "piano": 1
   },
   "level": 5,
-  "year": "1885",
+  "year": "pub. 1885",
   "minutes": 13,
   "set": null,
   "notes": "One movement; cello and piano",
@@ -12985,8 +12985,8 @@
    "piano": 1
   },
   "level": 6,
-  "year": "1884",
-  "minutes": null,
+  "year": "pub. 1884",
+  "minutes": 5,
   "set": null,
   "notes": "Concert scherzo for cello and piano",
   "popularity": "lesser-known",
@@ -13010,7 +13010,7 @@
    "cello": 2
   },
   "level": 4,
-  "year": "1888",
+  "year": "pub. 1888",
   "minutes": null,
   "set": null,
   "notes": "Six movements for two cellos",
@@ -13049,30 +13049,6 @@
   "imslpPage": "Technical Cello Studies (Klengel, Julius)",
   "benchmark": "proposed",
   "basis": "Median of the proposal (5) and two blind graders (4, 5)"
- },
- {
-  "id": 200435,
-  "composer": "Klengel, Julius",
-  "title": "Variations on a Theme of Paganini for Solo Cello",
-  "type": "solo",
-  "settings": [
-   "solo"
-  ],
-  "instruments": {
-   "cello": 1
-  },
-  "level": 7,
-  "year": "",
-  "minutes": 6,
-  "set": null,
-  "notes": "Unaccompanied variations on Paganini's 24th Caprice",
-  "popularity": "lesser-known",
-  "mode": "minor",
-  "pace": "lively",
-  "character": [
-   "virtuosic",
-   "dramatic"
-  ]
  },
  {
   "id": 200437,
@@ -13402,8 +13378,8 @@
    "cello": 1
   },
   "level": 5,
-  "year": "1841",
-  "minutes": 14,
+  "year": "pub. 1841",
+  "minutes": 7,
   "set": "2 Concert Duos, Op. 67",
   "notes": "Fantaisie brillante sur un motif de Bellini",
   "popularity": "lesser-known",
@@ -13431,8 +13407,8 @@
    "cello": 1
   },
   "level": 5,
-  "year": "1841",
-  "minutes": 12,
+  "year": "pub. 1841",
+  "minutes": 7,
   "set": "2 Concert Duos, Op. 67",
   "notes": "Introduction et variations sur un thème suisse",
   "popularity": "lesser-known",
@@ -13532,7 +13508,7 @@
    "cello": 2
   },
   "level": 3,
-  "year": "1870",
+  "year": "pub. 1870",
   "minutes": 9,
   "set": "6 Duets, Op. 156",
   "notes": "Late duet; three movements",
@@ -13582,7 +13558,7 @@
    "cello": 1
   },
   "level": 4,
-  "year": "c. 1835",
+  "year": "pub. 1835",
   "minutes": 13,
   "set": "2 Duos concertans",
   "notes": "Opera fantasy duo on themes from Guillaume Tell",
@@ -13608,7 +13584,7 @@
    "cello": 1
   },
   "level": 4,
-  "year": "c. 1835",
+  "year": "pub. 1835",
   "minutes": 10,
   "set": "2 Duos concertans",
   "notes": "Opera fantasy duo on themes from Zampa",
@@ -29061,7 +29037,7 @@
   "year": "1889–90",
   "minutes": 3,
   "set": "Chanson de nuit and Chanson de matin, Op. 15",
-  "notes": "Originally for violin and piano; IMSLP lists a cello and piano version credited to the composer",
+  "notes": "Originally for violin and piano; cello versions are arrangements, heard with piano or orchestra",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "slow",
@@ -29133,7 +29109,7 @@
  {
   "id": 200979,
   "composer": "Enescu, George",
-  "title": "Symphonie concertante in B-flat minor, Op. 8",
+  "title": "Symphonie concertante in B minor, Op. 8",
   "type": "concerto",
   "settings": [
    "piano",
@@ -29311,7 +29287,7 @@
    ]
   },
   "level": 4,
-  "year": "1879",
+  "year": "pub. 1879",
   "minutes": 5,
   "set": null,
   "notes": "In G minor; cello with orchestra or piano",
@@ -29650,7 +29626,7 @@
  {
   "id": 200997,
   "composer": "Godard, Benjamin",
-  "title": "Berceuse from Jocelyn, Op. 100",
+  "title": "Berceuse from Jocelyn, Op. 100 (arr. for cello)",
   "aka": [
    "Berceuse de Jocelyn"
   ],
@@ -29666,7 +29642,7 @@
   "year": "",
   "minutes": 5,
   "set": null,
-  "notes": "From the opera Jocelyn; cello and piano version credited to Godard on IMSLP",
+  "notes": "From the opera Jocelyn (Act II); arranger not named",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "slow",
@@ -29724,7 +29700,7 @@
    ]
   },
   "level": 4,
-  "year": "1886",
+  "year": "pub. 1886",
   "minutes": 8,
   "set": null,
   "notes": "Cello with orchestra or piano",
@@ -29749,10 +29725,10 @@
    "piano": 1
   },
   "level": 4,
-  "year": "1904",
+  "year": "pub. 1904",
   "minutes": 5,
   "set": null,
-  "notes": "",
+  "notes": "Cello and piano; Schott, Mainz",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "slow",
@@ -29811,7 +29787,7 @@
   "year": "",
   "minutes": 4,
   "set": null,
-  "notes": "Souvenir de Locronan",
+  "notes": "Op. 25, also titled Souvenir de Locronan",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -29904,7 +29880,7 @@
    ]
   },
   "level": 4,
-  "year": "",
+  "year": "pub. 1900",
   "minutes": 4,
   "set": null,
   "notes": "In B-flat major; strings or piano accompaniment; cello or violin",
@@ -29935,7 +29911,7 @@
   "year": "",
   "minutes": 6,
   "set": null,
-  "notes": "Barcarolle; IMSLP lists an orchestral original",
+  "notes": "Barcarolle in E-flat major; Hamelle also issued an orchestral version",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -29990,7 +29966,7 @@
    "piano": 1
   },
   "level": 4,
-  "year": "1885",
+  "year": "pub. 1885",
   "minutes": 4,
   "set": "2 Pieces, Op. 1",
   "notes": "No. 2 of Deux pièces, Op. 1",
@@ -30040,7 +30016,7 @@
    "piano": 1
   },
   "level": 4,
-  "year": "1895",
+  "year": "pub. 1895",
   "minutes": 4,
   "set": "Pieces for Cello and Piano, Op. 12",
   "notes": "No. 1 of the Op. 12 pieces (Hamelle, 1895)",
@@ -30081,7 +30057,7 @@
  {
   "id": 201012,
   "composer": "Goens, Daniel van",
-  "title": "Tarentelle No. 2 in D major, Op. 44",
+  "title": "Tarentelle No. 2, Op. 44",
   "type": "showpiece",
   "settings": [
    "piano"
@@ -30094,7 +30070,7 @@
   "year": "",
   "minutes": 4,
   "set": null,
-  "notes": "",
+  "notes": "Schott edition 2020 (ed. Ellis, Mohrs); also recorded by Hochscheid (MDG, 2025)",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "lively",
@@ -30603,7 +30579,7 @@
   },
   "level": 4,
   "year": "1915",
-  "minutes": null,
+  "minutes": 6,
   "set": null,
   "notes": "Dedicated to Pablo Casals; a lyrical A-minor piece in the Catalan cello repertoire",
   "popularity": "lesser-known",
@@ -30988,10 +30964,10 @@
    "piano": 1
   },
   "level": 5,
-  "year": "",
+  "year": "1921–22",
   "minutes": 6,
   "set": null,
-  "notes": "Honegger's own cello version of the Sonatine for clarinet",
+  "notes": "Published alternative to the clarinet Sonatine (1921–22), Salabert; recorded by Poltéra on BIS",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -31150,7 +31126,7 @@
    ]
   },
   "level": 7,
-  "year": "1928",
+  "year": "1914",
   "minutes": 21,
   "set": null,
   "notes": "Tone poem for cello and orchestra after Knut Hamsun's novel Mysteries",
@@ -31175,10 +31151,10 @@
    "piano": 1
   },
   "level": 6,
-  "year": "",
+  "year": "c. 1895",
   "minutes": 17,
   "set": null,
-  "notes": "Three movements (Langsam; Adagio; Allegro); recorded with Op. 54; opus and year unconfirmed",
+  "notes": "Three movements (Langsam; Adagio; Allegro); early sonata, not the Op. 54",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -37262,7 +37238,7 @@
   },
   "level": 4,
   "year": "",
-  "minutes": 20,
+  "minutes": 12,
   "set": "Three Sonatas, Op. 5",
   "notes": "Recorded on violoncello piccolo; IMSLP gives cello or violin",
   "popularity": "lesser-known",
@@ -37491,9 +37467,9 @@
   },
   "level": 4,
   "year": "",
-  "minutes": null,
+  "minutes": 10,
   "set": null,
-  "notes": "Equal-voice duo; one movement checked on the release",
+  "notes": "Three movements: Adagio, Allegro assai, Presto",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -37515,9 +37491,9 @@
   },
   "level": 4,
   "year": "",
-  "minutes": null,
+  "minutes": 10,
   "set": null,
-  "notes": "Equal-voice duo; one movement checked on the release",
+  "notes": "Three movements: Andante, Adagio, Minuetto",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -37539,9 +37515,9 @@
   },
   "level": 3,
   "year": "",
-  "minutes": null,
+  "minutes": 12,
   "set": null,
-  "notes": "Equal-voice duo; IMSLP source is a manuscript",
+  "notes": "Three movements: Andante, Adagio, Allegro assai; IMSLP source is a manuscript",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -37587,8 +37563,8 @@
    "cello": 2
   },
   "level": 2,
-  "year": "",
-  "minutes": null,
+  "year": "pub. c. 1780",
+  "minutes": 4,
   "set": "Six Duos, Op. 18",
   "notes": "Two-movement duo",
   "popularity": "lesser-known",
@@ -37611,8 +37587,8 @@
    "cello": 2
   },
   "level": 2,
-  "year": "",
-  "minutes": null,
+  "year": "pub. c. 1780",
+  "minutes": 12,
   "set": "Six Duos, Op. 18",
   "notes": "Two-movement duo",
   "popularity": "lesser-known",
@@ -37635,8 +37611,8 @@
    "cello": 2
   },
   "level": 2,
-  "year": "",
-  "minutes": null,
+  "year": "pub. c. 1780",
+  "minutes": 9,
   "set": "Six Duos, Op. 18",
   "notes": "Two-movement duo",
   "popularity": "lesser-known",
@@ -37659,8 +37635,8 @@
    "cello": 2
   },
   "level": 2,
-  "year": "",
-  "minutes": null,
+  "year": "pub. c. 1780",
+  "minutes": 8,
   "set": "Six Duos, Op. 18",
   "notes": "Two-movement duo",
   "popularity": "lesser-known",
@@ -37684,8 +37660,8 @@
    "cello": 2
   },
   "level": 2,
-  "year": "",
-  "minutes": null,
+  "year": "pub. c. 1780",
+  "minutes": 9,
   "set": "Six Duos, Op. 18",
   "notes": "Two-movement duo",
   "popularity": "lesser-known",
@@ -37708,8 +37684,8 @@
    "cello": 2
   },
   "level": 2,
-  "year": "",
-  "minutes": null,
+  "year": "pub. c. 1780",
+  "minutes": 7,
   "set": "Six Duos, Op. 18",
   "notes": "Two-movement duo",
   "popularity": "lesser-known",
@@ -37802,7 +37778,7 @@
   "year": "c. 1901",
   "minutes": null,
   "set": null,
-  "notes": "Studies by older masters",
+  "notes": "Twelve studies in the manner of older masters (Duport, Bréval, Boccherini)",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -38150,7 +38126,7 @@
    "continuo": 1
   },
   "level": 3,
-  "year": "1769",
+  "year": "pub. 1769",
   "minutes": null,
   "set": null,
   "notes": "Three movements ending in a cantabile with variations; keyboard alternative",
@@ -38251,8 +38227,8 @@
    "continuo": 1
   },
   "level": 4,
-  "year": "1746",
-  "minutes": 10,
+  "year": "pub. 1746",
+  "minutes": 12,
   "set": "Six Sonatas, Op. 4",
   "notes": "From Klein's six sonatas for cello and continuo, published in 1746",
   "popularity": "lesser-known",
@@ -38301,8 +38277,8 @@
    "continuo": 1
   },
   "level": 3,
-  "year": "1746",
-  "minutes": 9,
+  "year": "pub. 1746",
+  "minutes": 11,
   "set": "Six Sonatas, Op. 4",
   "notes": "From Klein's six sonatas for cello and continuo, published in 1746",
   "popularity": "lesser-known",
@@ -38350,11 +38326,14 @@
   "year": "",
   "minutes": null,
   "set": null,
-  "notes": "Larger concert-style studies",
+  "notes": "Eight studies; second cello ad lib.",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
-  "imslpPage": "8 Grosse Etüden, Op.44 (Kummer, Friedrich August)"
+  "imslpPage": "8 Grosse Etüden, Op.44 (Kummer, Friedrich August)",
+  "optional": {
+   "cello": 1
+  }
  },
  {
   "id": 201331,
@@ -41798,7 +41777,7 @@
   "year": "",
   "minutes": null,
   "set": "Technical Studies",
-  "notes": "Scales and arpeggios for advancing players; intonation, bow distribution",
+  "notes": "Technische Studien durch alle Tonarten; Breitkopf EB 2041, also ed. Leonard Rose (IMC)",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -44575,7 +44554,7 @@
   },
   "alternatives": {
    "cello": [
-    "viola da gamba",
+    "viola-da-gamba",
     "bassoon"
    ]
   },
@@ -45043,7 +45022,7 @@
    "piano": 1
   },
   "level": 6,
-  "year": "1887",
+  "year": "1887–90",
   "minutes": 15,
   "set": null,
   "notes": "Early sonata by the Burgundian modal composer",
@@ -45099,7 +45078,7 @@
   },
   "level": 7,
   "year": "1932",
-  "minutes": 20,
+  "minutes": 15,
   "set": null,
   "notes": "Capriccio, Intermezzo, Rondo",
   "popularity": "lesser-known",
@@ -45129,7 +45108,7 @@
    ]
   },
   "level": 8,
-  "year": "1951",
+  "year": "1951–55",
   "minutes": 37,
   "set": null,
   "notes": "Three movements, last major work",
@@ -45200,7 +45179,7 @@
    "piano": 1
   },
   "level": 4,
-  "year": "c. 1864",
+  "year": "pub. c. 1864",
   "minutes": 9,
   "set": null,
   "notes": "Salon ballade; on the Flotow and Offenbach cello disc",
@@ -45225,7 +45204,7 @@
    "piano": 1
   },
   "level": 3,
-  "year": "c. 1864",
+  "year": "pub. c. 1864",
   "minutes": 5,
   "set": null,
   "notes": "Slow salon piece; on the Flotow and Offenbach cello disc",
@@ -45445,7 +45424,7 @@
    "piano": 1
   },
   "level": 6,
-  "year": "1899",
+  "year": "pub. 1899",
   "minutes": 30,
   "set": null,
   "notes": "Four-movement sonata, first published in Hamburg; dedicated to Teresa Maglione-Oneto",
@@ -45519,18 +45498,18 @@
   ],
   "instruments": {
    "cello": 1,
-   "orchestra": 1
+   "piano": 1
   },
   "alternatives": {
-   "orchestra": [
-    "piano"
+   "piano": [
+    "orchestra"
    ]
   },
   "level": 4,
-  "year": "1901",
+  "year": "1901, rev. 1929",
   "minutes": 5,
   "set": null,
-  "notes": "Also cello, violin, piano and harmonium",
+  "notes": "Dedicated to Herman Sandby; also with violin, harmonium and piano, or small orchestra",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -45558,7 +45537,7 @@
    ]
   },
   "level": 5,
-  "year": "",
+  "year": "1929",
   "minutes": null,
   "set": null,
   "notes": "Suite for cello and orchestra, also with piano",
@@ -46186,7 +46165,7 @@
    "piano": 1
   },
   "level": 4,
-  "year": "1923",
+  "year": "pub. 1923",
   "minutes": null,
   "set": null,
   "notes": "Two-part concert piece",
@@ -46243,7 +46222,7 @@
    "cello": 1
   },
   "level": 7,
-  "year": "1929",
+  "year": "1920",
   "minutes": 19,
   "set": null,
   "notes": "Three movements",
@@ -46268,7 +46247,7 @@
    "cello": 1
   },
   "level": 6,
-  "year": "1920",
+  "year": "1929–30",
   "minutes": 9,
   "set": null,
   "notes": "Four short movements",
@@ -46465,7 +46444,7 @@
   },
   "level": 5,
   "year": "1884",
-  "minutes": 6,
+  "minutes": 7,
   "set": null,
   "notes": "Single-movement lyrical piece; also for viola",
   "popularity": "lesser-known",
@@ -46515,7 +46494,7 @@
   },
   "level": 7,
   "year": "1923",
-  "minutes": null,
+  "minutes": 21,
   "set": null,
   "notes": "English sonata, one of the standard British cello sonatas",
   "popularity": "lesser-known",
@@ -46550,7 +46529,7 @@
    ]
   },
   "level": 6,
-  "year": "1933",
+  "year": "1932, rev. 1950",
   "minutes": 17,
   "set": null,
   "notes": "Three movements, Jewish melodic colouring",
@@ -46576,7 +46555,7 @@
    "orchestra": 1
   },
   "level": 6,
-  "year": "",
+  "year": "1882",
   "minutes": 16,
   "set": null,
   "notes": "Dedicated to Jules Delsart; first recorded by Xavier Phillips",
@@ -46601,7 +46580,7 @@
    "piano": 1
   },
   "level": 4,
-  "year": "1902",
+  "year": "pub. 1902",
   "minutes": 14,
   "set": null,
   "notes": "Lied romantique, Sérénade, Bagatelle",
@@ -46679,7 +46658,7 @@
    ]
   },
   "level": 7,
-  "year": "1900",
+  "year": "1900, rev. 1910",
   "minutes": 34,
   "set": null,
   "notes": "Belgian late-romantic concerto in three movements",
@@ -46705,7 +46684,7 @@
   },
   "level": 5,
   "year": "1928",
-  "minutes": 6,
+  "minutes": 4,
   "set": null,
   "notes": "Spanish-flavoured encore piece",
   "popularity": "lesser-known",
@@ -46791,8 +46770,8 @@
    "piano": 1
   },
   "level": 7,
-  "year": "1913",
-  "minutes": null,
+  "year": "pub. 1913",
+  "minutes": 44,
   "set": null,
   "notes": "Large-scale Belgian sonata ending with a recitative and finale",
   "popularity": "lesser-known",
@@ -46997,7 +46976,7 @@
    "cello": 1
   },
   "level": 6,
-  "year": "1920",
+  "year": "pub. 1920",
   "minutes": 6,
   "set": null,
   "notes": "Fast unaccompanied toccata",
@@ -47050,7 +47029,7 @@
    "piano": 1
   },
   "level": 4,
-  "year": "1887",
+  "year": "pub. 1887",
   "minutes": 22,
   "set": null,
   "notes": "Set of eight short character pieces, recorded complete",
@@ -47075,7 +47054,7 @@
    "orchestra": 1
   },
   "level": 7,
-  "year": "1892",
+  "year": "pub. 1892",
   "minutes": 18,
   "set": null,
   "notes": "First played in Leipzig 1894 by Julius Klengel",
@@ -47161,7 +47140,7 @@
    ]
   },
   "level": 5,
-  "year": "1939",
+  "year": "1954",
   "minutes": 16,
   "set": null,
   "notes": "Dumka, Romanze, Elegie; also for viola",
@@ -47275,7 +47254,7 @@
   "year": "",
   "minutes": 25,
   "set": null,
-  "notes": "Recorded with Labor's clarinet trio",
+  "notes": "Piano part for left hand, written for Paul Wittgenstein; recorded with Labor's clarinet trio",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
@@ -51269,7 +51248,7 @@
   "year": "1973",
   "minutes": 18,
   "set": null,
-  "notes": "Premiered in Moscow 1975 by Anatole Kreamer",
+  "notes": "Premiered in Moscow in 1975 by Anatole Liebermann",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -51291,9 +51270,9 @@
   },
   "level": 8,
   "year": "2008",
-  "minutes": 18,
+  "minutes": 17,
   "set": null,
-  "notes": "Built on For Slava; premiered by Anatole Kreamer",
+  "notes": "Built on For Slava; premiered 2011 by Anatole Liebermann",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "slow",
@@ -51314,7 +51293,7 @@
   },
   "level": 7,
   "year": "2007",
-  "minutes": 6,
+  "minutes": 5,
   "set": null,
   "notes": "Written on the day of Rostropovich's funeral",
   "popularity": "lesser-known",
@@ -51327,7 +51306,7 @@
  {
   "id": 201897,
   "composer": "Frances-Hoad, Cheryl",
-  "title": "Concerto (\"Earth, Sea & Air\")",
+  "title": "Concerto (\"Earth, Sea, Air\")",
   "type": "concerto",
   "settings": [
    "orchestra"
@@ -51337,8 +51316,8 @@
    "orchestra": 1
   },
   "level": 8,
-  "year": "",
-  "minutes": null,
+  "year": "2023",
+  "minutes": 20,
   "set": null,
   "notes": "Three movements: Earth, Sea, Air",
   "popularity": "lesser-known",
@@ -51388,7 +51367,7 @@
   "year": "1927",
   "minutes": 22,
   "set": null,
-  "notes": "Three movements incl. Menuetto tragico; recorded with the piano trios",
+  "notes": "Three movements, the second a Menuetto tragico",
   "popularity": "lesser-known",
   "mode": "minor",
   "pace": "moderate",
@@ -51517,7 +51496,7 @@
   },
   "level": 7,
   "year": "1964",
-  "minutes": 20,
+  "minutes": 27,
   "set": null,
   "notes": "Written for young players; Shafran, Isserlis and Lidstrom recorded it",
   "popularity": "lesser-known",
@@ -51547,7 +51526,7 @@
   },
   "level": 6,
   "year": "1962",
-  "minutes": 17,
+  "minutes": 22,
   "set": null,
   "notes": "Three movements; recorded by Rostropovich, Isserlis, Mustonen",
   "popularity": "lesser-known",
@@ -51627,7 +51606,7 @@
   },
   "level": 6,
   "year": "1999",
-  "minutes": 4,
+  "minutes": 3,
   "set": null,
   "notes": "Recorded by Dai Miyata and Julien Gernay",
   "popularity": "lesser-known",
@@ -51677,7 +51656,7 @@
   },
   "level": 7,
   "year": "2002",
-  "minutes": 20,
+  "minutes": 24,
   "set": null,
   "notes": "For cello and string orchestra; recorded by Christine Rauh",
   "popularity": "lesser-known",
@@ -51701,7 +51680,7 @@
   },
   "level": 5,
   "year": "1999",
-  "minutes": 4,
+  "minutes": 5,
   "set": null,
   "notes": "Recorded by Dai Miyata and Julien Gernay",
   "popularity": "lesser-known",
@@ -51730,7 +51709,7 @@
   },
   "level": 5,
   "year": "1999",
-  "minutes": 4,
+  "minutes": 3,
   "set": null,
   "notes": "Recorded by Dai Miyata and Julien Gernay",
   "popularity": "lesser-known",
@@ -51808,7 +51787,7 @@
   },
   "level": 8,
   "year": "1963",
-  "minutes": 28,
+  "minutes": 24,
   "set": null,
   "notes": "Written for Rostropovich; Armenian-folk colour, cadenzas, virtuoso writing",
   "popularity": "lesser-known",
@@ -51822,9 +51801,6 @@
   "id": 201916,
   "composer": "Khachaturian, Aram",
   "title": "Sonata-Fantasia for Solo Cello",
-  "aka": [
-   "Sonata-Monologue"
-  ],
   "type": "solo",
   "settings": [
    "solo"
@@ -51857,7 +51833,7 @@
   },
   "level": 6,
   "year": "",
-  "minutes": 15,
+  "minutes": 20,
   "set": null,
   "notes": "Slow meditative solo; Rostropovich recorded it",
   "popularity": "lesser-known",
@@ -54043,32 +54019,6 @@
   ]
  },
  {
-  "id": 202002,
-  "composer": "Elgar, Edward",
-  "title": "Chanson de matin, Op. 15 No. 2 (arr. for cello)",
-  "arranger": "Edward Elgar",
-  "type": "short",
-  "settings": [
-   "piano"
-  ],
-  "instruments": {
-   "cello": 1,
-   "piano": 1
-  },
-  "level": 3,
-  "year": "1899",
-  "minutes": 3,
-  "set": "Chanson de nuit and Chanson de matin, Op. 15",
-  "notes": "Violin-and-piano original; cello and piano version credited to the composer on IMSLP",
-  "popularity": "well-known",
-  "mode": "major",
-  "pace": "moderate",
-  "character": [
-   "lyrical"
-  ],
-  "imslpPage": "Chanson de nuit and chanson de matin, Op.15 (Elgar, Edward)"
- },
- {
   "id": 202003,
   "composer": "Fairouz, Mohammed",
   "title": "Concerto (\"Desert Sorrows\")",
@@ -54386,7 +54336,7 @@
   },
   "level": 2,
   "year": "1872",
-  "minutes": 3,
+  "minutes": 4,
   "set": null,
   "notes": "Vocal piece; Hough's arrangement for Isserlis",
   "popularity": "lesser-known",
@@ -54423,7 +54373,12 @@
   "pace": "moderate",
   "character": [
    "lyrical"
-  ]
+  ],
+  "alternatives": {
+   "string-orchestra": [
+    "piano"
+   ]
+  }
  },
  {
   "id": 202018,
@@ -54586,8 +54541,8 @@
    "orchestra": 1
   },
   "level": 7,
-  "year": "2002",
-  "minutes": null,
+  "year": "2002, rev. 2012",
+  "minutes": 39,
   "set": null,
   "notes": "Built from the Naqoyqatsi film score; revised 2012",
   "popularity": "lesser-known",
@@ -54730,8 +54685,7 @@
  {
   "id": 202031,
   "composer": "Gounod, Charles",
-  "title": "Ave Maria, CG 89 (arr. for cello)",
-  "arranger": "Charles Gounod",
+  "title": "Ave Maria, CG 89 (version for cello)",
   "aka": [
    "Méditation sur le premier prélude de Bach"
   ],
@@ -54747,7 +54701,7 @@
   "year": "1853",
   "minutes": 3,
   "set": null,
-  "notes": "Gounod's melody over Bach's C major Prelude; the composer supplied a violin or cello line",
+  "notes": "Gounod's melody over Bach's C major Prelude; first printed for cello (or violin), piano and organ",
   "popularity": "well-known",
   "mode": "major",
   "pace": "slow",
@@ -54937,7 +54891,7 @@
   },
   "level": 7,
   "year": "1976, rev. 1981",
-  "minutes": 6,
+  "minutes": 9,
   "set": null,
   "notes": "Written for Paul Sacher; revised 1981",
   "popularity": "lesser-known",
@@ -55013,7 +54967,7 @@
   "year": "1949",
   "minutes": 10,
   "set": null,
-  "notes": "Seven short movements; early solo work, often recorded in 20th-century solo anthologies",
+  "notes": "Early solo work (1949), premiered 1950; includes a Tango; Schott ED 4330",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -55798,7 +55752,7 @@
   },
   "level": 7,
   "year": "2005",
-  "minutes": null,
+  "minutes": 10,
   "set": null,
   "notes": "Solo cello",
   "popularity": "lesser-known",
@@ -55822,7 +55776,7 @@
   },
   "level": 8,
   "year": "2014",
-  "minutes": null,
+  "minutes": 20,
   "set": null,
   "notes": "First of two cello concertos; No. 2 'Les Chants de l'aube' is from 2023",
   "popularity": "lesser-known",
@@ -55874,16 +55828,21 @@
    "orchestra": 1
   },
   "level": 7,
-  "year": "",
-  "minutes": null,
+  "year": "2002",
+  "minutes": 21,
   "set": null,
-  "notes": "Premiered by Gary Hoffman",
+  "notes": "Ballad for cello and orchestra; written for Gary Hoffman, who gave the 2002 premiere",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "slow",
   "character": [
    "dark"
-  ]
+  ],
+  "alternatives": {
+   "orchestra": [
+    "piano"
+   ]
+  }
  },
  {
   "id": 202076,
@@ -55905,9 +55864,9 @@
   },
   "level": 7,
   "year": "1934–35",
-  "minutes": null,
+  "minutes": 18,
   "set": null,
-  "notes": "Composer's piano version 1962 (Schott)",
+  "notes": "Piano reduction with solo part published by Schott",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "lively",
@@ -55968,9 +55927,6 @@
   "id": 202079,
   "composer": "Greif, Olivier",
   "title": "Sonata for Two Cellos \"The Battle of Agincourt\", Op. 308",
-  "aka": [
-   "Sonate de guerre"
-  ],
   "type": "duet",
   "settings": [
    "duo"
@@ -56007,7 +55963,7 @@
   "year": "1979–92",
   "minutes": null,
   "set": null,
-  "notes": "Three movements; dedicated to the composer's mother; most recorded Greif cello work",
+  "notes": "Four movements; dedicated to the composer's mother, Frédéric Lodéon and Christoph Henkel",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -56231,7 +56187,7 @@
   },
   "level": 6,
   "year": "1936",
-  "minutes": null,
+  "minutes": 31,
   "set": null,
   "notes": "Dated 1936-37; first published as Op. 27; Starker premiere recording",
   "popularity": "lesser-known",
@@ -56393,32 +56349,6 @@
   ]
  },
  {
-  "id": 202096,
-  "composer": "Jacobi, Frederick",
-  "title": "Concerto for Cello and Orchestra",
-  "type": "concerto",
-  "settings": [
-   "orchestra"
-  ],
-  "instruments": {
-   "cello": 1,
-   "orchestra": 1
-  },
-  "level": 7,
-  "year": "1932",
-  "minutes": null,
-  "set": null,
-  "notes": "Written in Switzerland; revised 1950",
-  "popularity": "lesser-known",
-  "mode": null,
-  "pace": "moderate",
-  "character": [
-   "lyrical",
-   "folk"
-  ],
-  "imslpPage": "Cello Concerto (Jacobi, Frederick)"
- },
- {
   "id": 202097,
   "composer": "Jarrell, Michael",
   "title": "Assonance V",
@@ -56484,9 +56414,9 @@
   },
   "level": 8,
   "year": "1994",
-  "minutes": null,
+  "minutes": 40,
   "set": null,
-  "notes": "Written for Truls Mork; also exists with English horn solo",
+  "notes": "Cello version of a work first written for English horn (1994); recorded by Truls Mørk",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -57421,7 +57351,7 @@
   "year": "1867",
   "minutes": 1,
   "set": "Lyric Pieces, Op. 12",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "slow",
@@ -57429,13 +57359,14 @@
    "lyrical",
    "tender"
   ],
-  "imslpPage": "Lyric Pieces, Op.12 (Grieg, Edvard)"
+  "imslpPage": "Lyric Pieces, Op.12 (Grieg, Edvard)",
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202136,
   "composer": "Grieg, Edvard",
   "title": "Berceuse in G major, Op. 38 No. 1 (arr. for cello)",
-  "arranger": "Emmanuelle Bertrand",
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel",
   "aka": [
    "Wiegenlied"
   ],
@@ -57451,7 +57382,7 @@
   "year": "1883",
   "minutes": 3,
   "set": "Lyric Pieces, Op. 38",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2024)",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "slow",
@@ -57479,13 +57410,14 @@
   "year": "1895",
   "minutes": 3,
   "set": "Lyric Pieces, Op. 62",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "slow",
   "character": [
    "lyrical"
-  ]
+  ],
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202138,
@@ -57506,13 +57438,14 @@
   "year": "1901",
   "minutes": 2,
   "set": "Lyric Pieces, Op. 71",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "minor",
   "pace": "slow",
   "character": [
    "lyrical"
-  ]
+  ],
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202139,
@@ -57533,7 +57466,7 @@
   "year": "1893",
   "minutes": 7,
   "set": "Lyric Pieces, Op. 57",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "minor",
   "pace": "slow",
@@ -57541,7 +57474,8 @@
    "lyrical",
    "dramatic"
   ],
-  "imslpPage": "Lyric Pieces, Op.57 (Grieg, Edvard)"
+  "imslpPage": "Lyric Pieces, Op.57 (Grieg, Edvard)",
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202140,
@@ -57562,14 +57496,15 @@
   "year": "1886",
   "minutes": 3,
   "set": "Lyric Pieces, Op. 43",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "slow",
   "character": [
    "tender"
   ],
-  "imslpPage": "Lyric Pieces, Op.43 (Grieg, Edvard)"
+  "imslpPage": "Lyric Pieces, Op.43 (Grieg, Edvard)",
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202141,
@@ -57590,13 +57525,14 @@
   "year": "1898–99",
   "minutes": 3,
   "set": "Lyric Pieces, Op. 68",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "slow",
   "character": [
    "tender"
-  ]
+  ],
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202142,
@@ -57617,13 +57553,14 @@
   "year": "1891",
   "minutes": 3,
   "set": "Lyric Pieces, Op. 54",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "moderate",
   "character": [
    "dance"
-  ]
+  ],
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202143,
@@ -57644,14 +57581,15 @@
   "year": "1893",
   "minutes": 5,
   "set": "Lyric Pieces, Op. 57",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "minor",
   "pace": "moderate",
   "character": [
    "lyrical"
   ],
-  "imslpPage": "Lyric Pieces, Op.57 (Grieg, Edvard)"
+  "imslpPage": "Lyric Pieces, Op.57 (Grieg, Edvard)",
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202144,
@@ -57672,7 +57610,7 @@
   "year": "1893",
   "minutes": 4,
   "set": "Lyric Pieces, Op. 57",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "minor",
   "pace": "moderate",
@@ -57680,7 +57618,8 @@
    "lyrical",
    "folk"
   ],
-  "imslpPage": "Lyric Pieces, Op.57 (Grieg, Edvard)"
+  "imslpPage": "Lyric Pieces, Op.57 (Grieg, Edvard)",
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202145,
@@ -57737,14 +57676,15 @@
   "year": "1891",
   "minutes": 3,
   "set": "Lyric Pieces, Op. 54",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "minor",
   "pace": "lively",
   "character": [
    "playful",
    "dramatic"
-  ]
+  ],
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202147,
@@ -57766,14 +57706,15 @@
   "year": "1886",
   "minutes": 2,
   "set": "Lyric Pieces, Op. 43",
-  "notes": "Lyric Piece for piano; cello and piano version as recorded by Bertrand (arranger credit as on the track list)",
+  "notes": "Piano Lyric Piece; cello version arr. Bertrand and Amoyel (harmonia mundi, 2008)",
   "popularity": "lesser-known",
   "mode": "major",
   "pace": "lively",
   "character": [
    "playful"
   ],
-  "imslpPage": "Lyric Pieces, Op.43 (Grieg, Edvard)"
+  "imslpPage": "Lyric Pieces, Op.43 (Grieg, Edvard)",
+  "arranger": "Emmanuelle Bertrand and Pascal Amoyel"
  },
  {
   "id": 202148,
@@ -57922,7 +57863,7 @@
    "piano": 1
   },
   "level": 4,
-  "year": "1910",
+  "year": "pub. 1910",
   "minutes": 4,
   "set": null,
   "notes": "Kreisler's pseudo-Boccherini; IMSLP gives the composer's violin-or-cello edition",
@@ -57951,7 +57892,7 @@
    "piano": 1
   },
   "level": 3,
-  "year": "1910",
+  "year": "pub. 1910",
   "minutes": 4,
   "set": null,
   "notes": "Kreisler's pseudo-Couperin pieces; IMSLP gives the composer's violin-or-cello edition",
@@ -58049,7 +57990,7 @@
    ]
   },
   "level": 3,
-  "year": "",
+  "year": "1910",
   "minutes": 4,
   "set": "2 Pieces for Violin and Piano, Op. 22",
   "notes": "Violin and piano original; Kuula's own cello and orchestra version (IMSLP). Rautio plays it with piano",
@@ -59975,7 +59916,7 @@
   },
   "level": 7,
   "year": "1977",
-  "minutes": null,
+  "minutes": 15,
   "set": null,
   "notes": "",
   "popularity": "lesser-known",
@@ -60001,8 +59942,8 @@
    "piano": 1
   },
   "level": 6,
-  "year": "",
-  "minutes": null,
+  "year": "2013",
+  "minutes": 20,
   "set": null,
   "notes": "Suggested by Steven Isserlis; piano part for left hand alone",
   "popularity": "lesser-known",
@@ -60080,9 +60021,9 @@
   },
   "level": 5,
   "year": "1955",
-  "minutes": null,
+  "minutes": 12,
   "set": null,
-  "notes": "Dedicated to Florence Hooton",
+  "notes": "Recorded by Florence Hooton (Lyrita, 1958)",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "lively",
@@ -60102,7 +60043,7 @@
    "cello": 1
   },
   "level": 5,
-  "year": "",
+  "year": "pub. 1984",
   "minutes": null,
   "set": null,
   "notes": "Commissioned by Ross Pople; published 1984",
@@ -60150,7 +60091,7 @@
    "piano": 1
   },
   "level": 7,
-  "year": "1924",
+  "year": "pub. 1924",
   "minutes": 26,
   "set": null,
   "notes": "Three movements; published 1924",
@@ -60228,7 +60169,7 @@
   "year": "1982",
   "minutes": null,
   "set": null,
-  "notes": "Late concerto; praised as the best of his cello works with orchestra",
+  "notes": "Late concerto for cello and orchestra (1982)",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -63835,30 +63776,6 @@
   ]
  },
  {
-  "id": 202370,
-  "composer": "Elías, Alfonso de",
-  "title": "Sonata",
-  "type": "sonata",
-  "settings": [
-   "piano"
-  ],
-  "instruments": {
-   "cello": 1,
-   "piano": 1
-  },
-  "level": 6,
-  "year": "",
-  "minutes": null,
-  "set": null,
-  "notes": "First movement marked Allegro selvaggio",
-  "popularity": "lesser-known",
-  "mode": null,
-  "pace": "lively",
-  "character": [
-   "dramatic"
-  ]
- },
- {
   "id": 202371,
   "composer": "Ginastera, Alberto",
   "title": "Concerto No. 1, Op. 36",
@@ -63977,7 +63894,7 @@
   },
   "level": 8,
   "year": "1961",
-  "minutes": 22,
+  "minutes": 16,
   "set": null,
   "notes": "For Aldo Parisot, premiered Carnegie Hall 1962; three movements",
   "popularity": "lesser-known",
@@ -65387,7 +65304,7 @@
    "orchestra": 1
   },
   "level": 9,
-  "year": "2016-17",
+  "year": "2016–17",
   "minutes": 25,
   "set": null,
   "notes": "Grew from the solo piece osm; ensemble version 2016; ICE commission",
@@ -65434,7 +65351,7 @@
    "cello": 1
   },
   "level": 7,
-  "year": "2001",
+  "year": "2001, rev. 2006",
   "minutes": 5,
   "set": null,
   "notes": "Revised 2006",
@@ -65508,7 +65425,7 @@
   "year": "2025",
   "minutes": 15,
   "set": null,
-  "notes": "Commissioned by Ayako Hasegawa; Yu Kosuge recorded a piece of this title",
+  "notes": "For cello and piano; commissioned by Ayako Hasegawa",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -65528,7 +65445,7 @@
    "cello": 1
   },
   "level": 6,
-  "year": "2019",
+  "year": "2019–20",
   "minutes": 5,
   "set": null,
   "notes": "Commissioned by Hitomi Niikura",
@@ -65628,7 +65545,7 @@
   },
   "level": 8,
   "year": "2009",
-  "minutes": 16,
+  "minutes": 19,
   "set": null,
   "notes": "WDR commission; premiere Rohan de Saram, WDR Symphony Orchestra, Cologne, 30 April 2009",
   "popularity": "lesser-known",
@@ -66619,7 +66536,7 @@
   "year": "1976",
   "minutes": 23,
   "set": null,
-  "notes": "Revised 1987; live 1981 recording by Bengtsson with Bergen PO",
+  "notes": "Live 1981 recording by Bengtsson with Bergen PO under Fedoseyev",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -66643,7 +66560,7 @@
   "year": "1962",
   "minutes": 23,
   "set": null,
-  "notes": "Premiered by Navarra with Jolivet's own recording; three movements: Méditatif, Hiératique, Cursif",
+  "notes": "Premiered 1962 by Navarra; three movements: Méditatif, Hiératique, Cursif",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "moderate",
@@ -66815,7 +66732,7 @@
   "year": "1979",
   "minutes": 23,
   "set": null,
-  "notes": "Written for Rostropovich, who recorded it; three movements",
+  "notes": "Concerto-cantata for soprano, cello and orchestra; written for Rostropovich and Vishnevskaya",
   "popularity": "lesser-known",
   "mode": null,
   "pace": "slow",
@@ -72194,6 +72111,2974 @@
   "minutes": 9,
   "set": "Silk Road",
   "notes": "Part of the cycle Silk Road; unaccompanied",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202702,
+  "composer": "Boissier, Corentin",
+  "title": "Sonata for Cello and Piano, Op. 21",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "2017",
+  "minutes": 24,
+  "set": null,
+  "notes": "Neo-romantic three-movement sonata; Lento grave - Allegro, Scherzo, Recitativo - Allegro",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202703,
+  "composer": "Bolcom, William",
+  "title": "Décalage",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "1961–62",
+  "minutes": 8,
+  "set": null,
+  "notes": "One-movement work, influenced by Boulez",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202704,
+  "composer": "Bolognini, Ennio",
+  "title": "Serenata del Gaucho",
+  "type": "showpiece",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": 4,
+  "set": null,
+  "notes": "Argentine gaucho pizzicato piece; Wikipedia lists it as solo, composer recorded it with piano",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202705,
+  "composer": "Boni, Pietro Giuseppe Gaetano",
+  "title": "Sonata, Op. 1 No. 5",
+  "type": "sonata",
+  "settings": [
+   "piano",
+   "continuo"
+  ],
+  "instruments": {
+   "cello": 1,
+   "continuo": 1
+  },
+  "alternatives": {
+   "continuo": [
+    "piano"
+   ]
+  },
+  "level": 3,
+  "year": "1717",
+  "minutes": null,
+  "set": null,
+  "notes": "Syllabus lists it in F; Klassika gives B-flat for Op. 1 No. 5: key left out",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 6 (mvt)",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202706,
+  "composer": "Bordogni, Marco",
+  "title": "24 Easy Vocalises in Progressive Order",
+  "type": "etude",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Vocalise studies in cantabile style; cello edition not identified",
+  "popularity": "lesser-known",
+  "exams": "RCM 7 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202707,
+  "composer": "Bordogni, Marco",
+  "title": "Melodious Etudes for Cello (arr. Doris Gazda)",
+  "arranger": "Doris Gazda",
+  "aka": [
+   "Vocalises"
+  ],
+  "type": "etude",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Selected vocalises transcribed for cello; piano accompaniment optional in some; legato and phrasing",
+  "popularity": "lesser-known",
+  "exams": "RCM 4 (mvt) · RCM 5 (mvt) · RCM 6 (mvt) · RCM 7 (mvt) · RCM 8 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202708,
+  "composer": "Borodin, Alexander",
+  "title": "Sonata in B minor",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "1860",
+  "minutes": 19,
+  "set": null,
+  "notes": "Left unfinished; completed by Mikhail Goldstein in 1982",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202709,
+  "composer": "Bosanquet, Caroline",
+  "title": "Élégie in memoriam Joan Dickson",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Dedicated to the cellist Joan Dickson; closing phrases all in harmonics",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 8",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202710,
+  "composer": "Bosmans, Henriëtte",
+  "title": "Concerto No. 1",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "1922",
+  "minutes": null,
+  "set": null,
+  "notes": "Dutch composer's cello music, revived by Wallfisch recordings",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202711,
+  "composer": "Bosmans, Henriëtte",
+  "title": "Concerto No. 2",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "1924",
+  "minutes": null,
+  "set": null,
+  "notes": "Dutch composer's cello music, revived by Wallfisch recordings",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202712,
+  "composer": "Bosmans, Henriëtte",
+  "title": "Poème",
+  "type": "concertpiece",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "1923",
+  "minutes": 15,
+  "set": null,
+  "notes": "Dutch composer's cello music, revived by Wallfisch recordings",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202713,
+  "composer": "Boulanger, Lili",
+  "title": "D'un soir triste",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "1917–18",
+  "minutes": null,
+  "set": null,
+  "notes": "Also exists for piano trio and orchestra; cello version played from the start",
+  "popularity": "lesser-known",
+  "imslpPage": "D'un soir triste (Boulanger, Lili)"
+ },
+ {
+  "id": 202714,
+  "composer": "Bréval, Jean-Baptiste",
+  "title": "Concertino No. 1 in F major (arr. Feuillard)",
+  "arranger": "Louis-R. Feuillard",
+  "type": "concertpiece",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "1932",
+  "minutes": null,
+  "set": null,
+  "notes": "Feuillard's concertino from Bréval Sonata Op. 28 No. 6; Delrieu 1932",
+  "popularity": "lesser-known",
+  "exams": "RCM 7 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202715,
+  "composer": "Bréval, Jean-Baptiste",
+  "title": "Concertino No. 4 in C major (arr. Feuillard)",
+  "arranger": "Louis-R. Feuillard",
+  "type": "concertpiece",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Student concertino, Delrieu edition",
+  "popularity": "lesser-known",
+  "exams": "RCM 4 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202716,
+  "composer": "Bréval, Jean-Baptiste",
+  "title": "Concertino No. 5 in D major (arr. Feuillard)",
+  "arranger": "Louis-R. Feuillard",
+  "type": "concertpiece",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Student concertino, Delrieu edition",
+  "popularity": "lesser-known",
+  "exams": "RCM 5 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202717,
+  "composer": "Brossé, Dirk",
+  "title": "Concerto for Isabelle",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "2015",
+  "minutes": null,
+  "set": null,
+  "notes": "Seven movements on archetypes of love, after Leo Bormans' World Book of Love",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202718,
+  "composer": "Brossé, Dirk",
+  "title": "Elegy for Cello and Strings",
+  "type": "concertpiece",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "string-orchestra": 1
+  },
+  "level": 5,
+  "year": "1993",
+  "minutes": 9,
+  "set": null,
+  "notes": "Premiered 1993 (I Fiamminghi)",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202719,
+  "composer": "Broström, Tobias",
+  "title": "Cello Concerto",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "",
+  "minutes": 21,
+  "set": null,
+  "notes": "Recorded 2013 with Mats Rondin",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202720,
+  "composer": "Bunting, Christopher",
+  "title": "Dance Caprice",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Lively teaching piece",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 6",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202721,
+  "composer": "Burge, John",
+  "title": "String Theory",
+  "aka": [
+   "String Theory"
+  ],
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "2011",
+  "minutes": null,
+  "set": null,
+  "notes": "Also for violin and viola; cello version published by CMC",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202722,
+  "composer": "Burgon, Geoffrey",
+  "title": "Cello Concerto (\"Il fuggitivo\")",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "2007",
+  "minutes": 22,
+  "set": null,
+  "notes": "Written for Alexander Kok; first recording on Chandos",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202723,
+  "composer": "Busch, William",
+  "title": "Cello Concerto",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "1940–41",
+  "minutes": 23,
+  "set": null,
+  "notes": "Written for Florence Hooton; opens with a solo cello soliloquy",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202724,
+  "composer": "Busoni, Ferruccio",
+  "title": "Kultaselle: Ten Short Variations on a Finnish Folksong, BV 237",
+  "aka": [
+   "Kultaselle"
+  ],
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "1889",
+  "minutes": 9,
+  "set": null,
+  "notes": "Variations on a Finnish folk song; published Leipzig 1891",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202725,
+  "composer": "Cage, John",
+  "title": "Solo for Cello",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 8,
+  "year": "1957–58",
+  "minutes": null,
+  "set": null,
+  "notes": "Cello part of the Concert for Piano and Orchestra, playable alone",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202726,
+  "composer": "Cage, John",
+  "title": "Variations I (version for cello)",
+  "arranger": "Friedrich Gauwerky",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 7,
+  "year": "1958",
+  "minutes": 2,
+  "set": null,
+  "notes": "Version for solo cello by Friedrich Gauwerky",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202727,
+  "composer": "Caix d'Hervelois, Louis de",
+  "title": "Sonata in A minor (arr. Salmon)",
+  "arranger": "Joseph Salmon",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "1905",
+  "minutes": null,
+  "set": null,
+  "notes": "Moffat's compilation from two suites, Pièces de viole Livre 2; four movements",
+  "popularity": "lesser-known",
+  "imslpPage": "Cello Sonata in A minor (Caix d'Hervelois, Louis de)",
+  "exams": "UIL Gr 1 (mvt)",
+  "examBoards": [
+   "UIL"
+  ]
+ },
+ {
+  "id": 202728,
+  "composer": "Caix d'Hervelois, Louis de",
+  "title": "Suite No. 1 in A major (arr. for cello)",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Baroque viol suite adapted for cello; La Milanese set separately at RCM 7",
+  "popularity": "lesser-known",
+  "exams": "RCM 7 · RCM 9 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202729,
+  "composer": "Caix d'Hervelois, Louis de",
+  "title": "Suite No. 2 (arr. for cello)",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Key not settled: Boosey lists D minor, Trinity D major",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 3 (mvt)",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202730,
+  "composer": "Caldara, Antonio",
+  "title": "Sonata in D major",
+  "type": "sonata",
+  "settings": [
+   "piano",
+   "continuo"
+  ],
+  "instruments": {
+   "cello": 1,
+   "continuo": 1
+  },
+  "alternatives": {
+   "continuo": [
+    "piano"
+   ]
+  },
+  "level": 2,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Baroque sonata for cello and continuo; sonata number not confirmed",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 5 (mvt) · RCM 6 (mvt)",
+  "examBoards": [
+   "ABRSM",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202731,
+  "composer": "Caporale, Andrea",
+  "title": "Sonata in D minor",
+  "type": "sonata",
+  "settings": [
+   "piano",
+   "continuo"
+  ],
+  "instruments": {
+   "cello": 1,
+   "continuo": 1
+  },
+  "alternatives": {
+   "continuo": [
+    "piano"
+   ]
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Four movements: Largo, Allegro, Adagio, Allegro deciso",
+  "popularity": "lesser-known",
+  "imslpPage": "Cello Sonata in D minor (Caporale, Andrea)",
+  "exams": "ABRSM LRSM",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202732,
+  "composer": "Carlson, David",
+  "title": "Cello Concerto No. 1",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 8,
+  "year": "",
+  "minutes": 20,
+  "set": null,
+  "notes": "Recorded by Emil Miland",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202733,
+  "composer": "Carlson, David",
+  "title": "Sonata for Cello and Piano",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "",
+  "minutes": 20,
+  "set": null,
+  "notes": "Commissioned with Chamber Music America funds",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202734,
+  "composer": "Carrabré, T. Patrick",
+  "title": "Dark Moon",
+  "type": "short",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Instrumentation (solo or with piano) not confirmed",
+  "popularity": "lesser-known",
+  "exams": "RCM 9",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202735,
+  "composer": "Carse, Adam",
+  "title": "Afloat (from The Fiddler's Nursery)",
+  "arranger": "Wendy Max",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": "The Fiddler's Nursery",
+  "notes": "No. 13 of the Fiddler's Nursery set",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 3 · Trinity Gr 3",
+  "examBoards": [
+   "ABRSM",
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202736,
+  "composer": "Casals, Pablo",
+  "title": "El Cant dels Ocells (Song of the Birds) (arr. for cello)",
+  "arranger": "Pablo Casals",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": 4,
+  "set": null,
+  "notes": "Catalan folk song, Casals's own arrangement and encore",
+  "popularity": "lesser-known",
+  "exams": "UIL Gr 2",
+  "examBoards": [
+   "UIL"
+  ]
+ },
+ {
+  "id": 202737,
+  "composer": "Casella, Alfredo",
+  "title": "Triple Concerto, Op. 56",
+  "type": "concerto",
+  "settings": [
+   "piano",
+   "orchestra",
+   "other"
+  ],
+  "instruments": {
+   "violin": 1,
+   "cello": 1,
+   "piano": 1,
+   "orchestra": 1
+  },
+  "level": 8,
+  "year": "1933",
+  "minutes": 27,
+  "set": null,
+  "notes": "For piano trio and orchestra; cello shares the solo role",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202738,
+  "composer": "Casken, John",
+  "title": "Cello Concerto",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 8,
+  "year": "1991",
+  "minutes": null,
+  "set": null,
+  "notes": "Written for Heinrich Schiff, premiered Schleswig-Holstein Festival 1991",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202739,
+  "composer": "Casken, John",
+  "title": "Stolen Airs",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "2015",
+  "minutes": 15,
+  "set": null,
+  "notes": "Premiered Durham, 24 Nov 2015",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202740,
+  "composer": "Castelnuovo-Tedesco, Mario",
+  "title": "Meditation (\"Kol Nidre\")",
+  "aka": [
+   "Kol Nidre"
+  ],
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "1941",
+  "minutes": 4,
+  "set": null,
+  "notes": "Unpublished; written on the eve of Yom Kippur 1941",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202741,
+  "composer": "Cervelló, Jordi",
+  "title": "Homenatge",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": 5,
+  "set": null,
+  "notes": "Unaccompanied piece; Boileau edition",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 8",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202742,
+  "composer": "Cervetto, Giacobbe",
+  "title": "Sonata in A minor, Op. 2 No. 5",
+  "type": "sonata",
+  "settings": [
+   "piano",
+   "continuo"
+  ],
+  "instruments": {
+   "cello": 1,
+   "continuo": 1
+  },
+  "alternatives": {
+   "continuo": [
+    "piano"
+   ]
+  },
+  "level": 4,
+  "year": "",
+  "minutes": null,
+  "set": "Twelve Solos, Op. 2",
+  "notes": "",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 7 (mvt)",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202743,
+  "composer": "Cervetto, Giacobbe",
+  "title": "Sonata in D major, Op. 2 No. 10",
+  "type": "sonata",
+  "settings": [
+   "piano",
+   "continuo"
+  ],
+  "instruments": {
+   "cello": 1,
+   "continuo": 1
+  },
+  "alternatives": {
+   "continuo": [
+    "piano"
+   ]
+  },
+  "level": 5,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 8 (mvt)",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202744,
+  "composer": "Chan, Ka Nin",
+  "title": "Soulmate",
+  "type": "short",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "string-orchestra": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": 6,
+  "set": null,
+  "notes": "Cello version of a movement from Poetry on Ice for strings; piano version not confirmed",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202745,
+  "composer": "Chaynes, Charles",
+  "title": "Improvisation à deux",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": 3,
+  "set": null,
+  "notes": "About 2:40",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 8",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202746,
+  "composer": "Chen, Yi",
+  "title": "Romance of Hsiao and Ch'in",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": 4,
+  "set": null,
+  "notes": "Evokes the hsiao flute and ch'in zither; composer's own version",
+  "popularity": "lesser-known",
+  "exams": "Trinity ATCL",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202747,
+  "composer": "Chinzer, Giuseppe",
+  "title": "Sonata in G minor, Op. 1 No. 6",
+  "type": "sonata",
+  "settings": [
+   "continuo"
+  ],
+  "instruments": {
+   "cello": 1,
+   "continuo": 1
+  },
+  "level": 2,
+  "year": "1745",
+  "minutes": null,
+  "set": "Six Sonatas, Op. 1",
+  "notes": "Faber edition (ed. Sheppard) with realised keyboard part; Paris print of 1745",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 5 (mvt)",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202748,
+  "composer": "Chopin, Frédéric",
+  "title": "Nocturne in E-flat major, Op. 9 No. 2 (arr. for cello)",
+  "arranger": "David Popper",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Popper's transcription, International Music Co. no. 823; recorded by Starker",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202749,
+  "composer": "Clarke, A. Lozanne",
+  "title": "Avelette, from Four Love Songs (arr. for cello)",
+  "arranger": "Sue Otty",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": "Four Love Songs",
+  "notes": "Song for voice and piano, arranged for cello by Sue Otty (SJ Music)",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 4 · Trinity Gr 4",
+  "examBoards": [
+   "ABRSM",
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202750,
+  "composer": "Clarke, Rebecca",
+  "title": "Passacaglia on an Old English Tune (arr. for cello)",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Viola original, published for cello and piano (Hildegard, Schirmer, OUP); arranger not named",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 8",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202751,
+  "composer": "Cohen, Mary",
+  "title": "Technique Takes Off! (14 Intermediate Studies)",
+  "type": "etude",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Fourteen original studies bridging early studies and Dotzauer/Popper; Faber Music",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 4 (mvt) · Trinity Gr 5 (mvt) · RCM 5 (mvt) · RCM 6 (mvt) · RCM 7 (mvt)",
+  "examBoards": [
+   "Trinity",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202752,
+  "composer": "Cole, Jonathan",
+  "title": "Elegy",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "2003",
+  "minutes": 4,
+  "set": null,
+  "notes": "Commissioned by ABRSM; published in Spectrum for Cello (2004)",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 5",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202753,
+  "composer": "Colledge, Katherine and Hugh",
+  "title": "Cossacks (from Shooting Stars)",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": "Shooting Stars",
+  "notes": "Easy String Music album piece set by two or more boards",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 3 · Trinity Gr 3",
+  "examBoards": [
+   "ABRSM",
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202754,
+  "composer": "Colledge, Katherine and Hugh",
+  "title": "Miles Away (from Shooting Stars)",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": "Shooting Stars",
+  "notes": "Easy String Music album piece set by two or more boards",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 3 · Trinity Gr 3",
+  "examBoards": [
+   "ABRSM",
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202755,
+  "composer": "Colledge, Katherine and Hugh",
+  "title": "Stiffkey Blues (from Shooting Stars)",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": "Shooting Stars",
+  "notes": "Easy String Music album piece set by two or more boards",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 3 · Trinity Gr 3 · RCM 4",
+  "examBoards": [
+   "ABRSM",
+   "Trinity",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202756,
+  "composer": "Constantinides, Dinos",
+  "title": "Concerto \"China IV-Shenzhen\"",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "1992",
+  "minutes": null,
+  "set": null,
+  "notes": "Cello concerto in three movements; recorded by Ning Tien",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202757,
+  "composer": "Cooney, Cheryl",
+  "title": "Faces of Change",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Cello and piano work in the Canadian Music Centre catalogue",
+  "popularity": "lesser-known",
+  "exams": "RCM 10",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202758,
+  "composer": "Copland, Aaron",
+  "title": "Vieux poème (Old Poem) (arr. for cello)",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "1920",
+  "minutes": 3,
+  "set": null,
+  "notes": "Song of 1920 in the Boosey & Hawkes collection Copland for Cello; arranger not named",
+  "popularity": "lesser-known",
+  "exams": "RCM 5",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202759,
+  "composer": "Corelli, Arcangelo",
+  "title": "Adagio, from Sonata in G minor, Op. 5 No. 5 (arr. for cello)",
+  "arranger": "Pat Legg and Alan Gout",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "1700",
+  "minutes": null,
+  "set": null,
+  "notes": "Movement of the violin sonata Op. 5 No. 5; arranger as named by RCM",
+  "popularity": "lesser-known",
+  "exams": "RCM 6",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202760,
+  "composer": "Corelli, Arcangelo",
+  "title": "Sonata in D minor, Op. 5 No. 7 (arr. for cello)",
+  "aka": [
+   "Sonata in D minor, Op. 5 No. 8"
+  ],
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "1700",
+  "minutes": null,
+  "set": "12 Violin Sonatas, Op. 5",
+  "notes": "Syllabus lists it as Op. 5 No. 8; the D minor violin sonata is No. 7. Recorded by Starker",
+  "popularity": "lesser-known",
+  "exams": "RCM 8 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202761,
+  "composer": "Coulthard, Jean",
+  "title": "Dopo Botticelli",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "1985",
+  "minutes": null,
+  "set": null,
+  "notes": "Suite for cello and piano",
+  "popularity": "lesser-known",
+  "exams": "RCM 10 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202762,
+  "composer": "Coulthard, Jean",
+  "title": "Earth Music",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "1986",
+  "minutes": null,
+  "set": null,
+  "notes": "Pieces include Earth's Clear Waters, Earth's Sorrow, Earth's Stormy Weather",
+  "popularity": "lesser-known",
+  "exams": "RCM 4 (mvt) · RCM 6 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202763,
+  "composer": "Coulthard, Jean",
+  "title": "When Music Sounds",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "1970",
+  "minutes": null,
+  "set": null,
+  "notes": "Slow, introspective piece; title track of the Naxos disc of Canadian cello music",
+  "popularity": "lesser-known",
+  "exams": "RCM 7",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202764,
+  "composer": "Cowell, Henry",
+  "title": "Sonata in C minor",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "1915",
+  "minutes": 25,
+  "set": null,
+  "notes": "About 25 minutes",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202765,
+  "composer": "Cras, Jean",
+  "title": "Largo in F-sharp minor",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "1903",
+  "minutes": null,
+  "set": null,
+  "notes": "Unpublished until the 1934 premiere; Symétrie edition 2014",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202766,
+  "composer": "d'Albert, Eugen",
+  "title": "Concerto in C major, Op. 20",
+  "type": "concerto",
+  "settings": [
+   "piano",
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "alternatives": {
+   "orchestra": [
+    "piano"
+   ]
+  },
+  "level": 7,
+  "year": "1899",
+  "minutes": 22,
+  "set": null,
+  "notes": "Competition final repertoire; recorded for Hyperion",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202767,
+  "composer": "Dare, Marie",
+  "title": "Serenade and Valse",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Two short pieces; Schott Student Edition ed. Nimczik",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 3",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202768,
+  "composer": "Davies, Peter Maxwell",
+  "title": "Strathclyde Concerto No. 2",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 8,
+  "year": "1987",
+  "minutes": 35,
+  "set": null,
+  "notes": "Three movements for cello and chamber orchestra; recorded by Ceccanti",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202769,
+  "composer": "Davis, Carl",
+  "title": "Elegy",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "From Steven Isserlis's Unbeaten Tracks series (Faber)",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 6 · RCM 6",
+  "examBoards": [
+   "ABRSM",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202770,
+  "composer": "Debussy, Claude",
+  "title": "Intermezzo, L. 27",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "1882",
+  "minutes": 5,
+  "set": null,
+  "notes": "Early work of 1882 for cello and piano",
+  "popularity": "lesser-known",
+  "exams": "RCM 10 · UIL Gr 1",
+  "examBoards": [
+   "RCM",
+   "UIL"
+  ]
+ },
+ {
+  "id": 202771,
+  "composer": "Denisov, Edison",
+  "title": "Suite for Cello and Piano",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "1961",
+  "minutes": null,
+  "set": null,
+  "notes": "Short movements; recorded by Zagorinsky",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202772,
+  "composer": "Didorenko, Andrii",
+  "title": "Postcards from Ukraine",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "2022",
+  "minutes": 10,
+  "set": null,
+  "notes": "Six movements on Ukrainian folk material; also for violin",
+  "popularity": "lesser-known",
+  "exams": "UIL Gr 1 (mvt)",
+  "examBoards": [
+   "UIL"
+  ]
+ },
+ {
+  "id": 202773,
+  "composer": "Dietrich, Albert",
+  "title": "Concerto in G minor, Op. 32",
+  "type": "concerto",
+  "settings": [
+   "piano",
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "alternatives": {
+   "orchestra": [
+    "piano"
+   ]
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Edited by Friedrich Grützmacher; recorded by Alban Gerhardt",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202774,
+  "composer": "Dolin, Samuel",
+  "title": "Sonata",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Cello and piano sonata listed in the RCM repertoire",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202775,
+  "composer": "Donizetti, Gaetano",
+  "title": "Double Concerto in D minor (reconstr. Wojciechowski)",
+  "type": "duet",
+  "settings": [
+   "orchestra",
+   "other"
+  ],
+  "instruments": {
+   "cello": 1,
+   "violin": 1,
+   "orchestra": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Concerto for violin and cello, reconstructed by Wojciechowski; recorded for Naxos",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202776,
+  "composer": "Dove, Jonathan",
+  "title": "Prayer-wheel",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": 2,
+  "set": null,
+  "notes": "About two minutes; Peters Edition; sources give 2001 or 2003",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 5",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202777,
+  "composer": "Duke, David",
+  "title": "Aria and Recitative",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Cello and piano, Canadian Music Centre edition",
+  "popularity": "lesser-known",
+  "exams": "RCM 9",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202778,
+  "composer": "Dunkler, Émile",
+  "title": "Caprice hongrois, Op. 18",
+  "type": "showpiece",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "c. 1897",
+  "minutes": null,
+  "set": null,
+  "notes": "Delsart edition on IMSLP; exam versions credited to Bruce/Wells",
+  "popularity": "lesser-known",
+  "imslpPage": "Caprice hongrois, Op.18 (Dunkler, Emile)",
+  "exams": "ABRSM Gr 6 (mvt) · RCM 6",
+  "examBoards": [
+   "ABRSM",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202779,
+  "composer": "Dvořák, Antonín",
+  "title": "Polonaise in A major, B. 94",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "1879",
+  "minutes": 8,
+  "set": null,
+  "notes": "Posthumously published; about 8 minutes",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202780,
+  "composer": "Dyson, George",
+  "title": "Melody and Intermezzo",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Stainer & Bell Two Short Pieces; adapted from 6 Lyrics",
+  "popularity": "lesser-known",
+  "imslpPage": "Melody and Intermezzo (Dyson, George)",
+  "exams": "RCM 5",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202781,
+  "composer": "Eby, David",
+  "title": "Celtic Passage",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 5,
+  "year": "",
+  "minutes": 4,
+  "set": null,
+  "notes": "Fiddle tune and Bach-style writing for solo cello; Latham Music",
+  "popularity": "lesser-known",
+  "exams": "RCM 10",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202782,
+  "composer": "Eckhardt-Gramatté, Sophie-Carmen",
+  "title": "Duo Concertante, E. 146",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "1959",
+  "minutes": null,
+  "set": null,
+  "notes": "Written for the 1959 Saskatchewan Jubilee; premiered by Peggie Sampson",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202783,
+  "composer": "Hubicki, Margaret",
+  "title": "Rigaudon",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "1936",
+  "minutes": null,
+  "set": null,
+  "notes": "Brisk baroque-style dance; published with Lonely Mere (Novello / Hal Leonard)",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 8",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202784,
+  "composer": "Hubicki, Margaret",
+  "title": "Three Summer Sketches",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Set of three; 'The Swing' (No. 1) is ABRSM Grade 3. Hubicki also wrote as Katharine Lovell",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 3",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202785,
+  "composer": "Hummel, Johann Nepomuk",
+  "title": "Potpourri (Fantasy), Op. 95 (version for cello)",
+  "type": "concertpiece",
+  "settings": [
+   "piano",
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "alternatives": {
+   "orchestra": [
+    "piano"
+   ]
+  },
+  "level": 6,
+  "year": "1822",
+  "minutes": null,
+  "set": null,
+  "notes": "Cello version of the viola original (Henle numbers it Op. 95); Henle piano reduction",
+  "popularity": "lesser-known",
+  "exams": "Henle 9",
+  "examBoards": [
+   "Henle"
+  ]
+ },
+ {
+  "id": 202786,
+  "composer": "Huszár, Lajos",
+  "title": "Chamber Concerto for Cello and 17 Strings, Op. 20",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "string-orchestra": 1
+  },
+  "level": 6,
+  "year": "1987",
+  "minutes": null,
+  "set": null,
+  "notes": "Recorded by Katalin Sin with the Szeged Weiner Chamber Orchestra (Weninger)",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202787,
+  "composer": "Jacob, Gordon",
+  "title": "Robots' March",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "ABRSM Grade 5 piece; march with rhythmic and string-crossing demands",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 5",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202788,
+  "composer": "Jamieson, Douglas",
+  "title": "Jig, Adagio and Toccata",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Solo suite; RCM Level 10 asks for two movements",
+  "popularity": "lesser-known",
+  "exams": "RCM 10 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202789,
+  "composer": "Jaques-Dalcroze, Emile",
+  "title": "3 Esquisses",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": 5,
+  "set": null,
+  "notes": "Three short sketches",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202790,
+  "composer": "Jaques-Dalcroze, Emile",
+  "title": "Rythmes délaissés",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": 11,
+  "set": null,
+  "notes": "Four short pieces",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202791,
+  "composer": "Járdányi, Pál",
+  "title": "Sonatina",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "1972",
+  "minutes": null,
+  "set": null,
+  "notes": "Year is first publication (EMB Z 6528)",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 7",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202792,
+  "composer": "Jayasinha, Shanti",
+  "title": "The Chengdu Hibiscus",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 1,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "ABRSM Grade 4 piece in a Chinese-inspired style",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 4",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202793,
+  "composer": "Jenkins, Karl",
+  "title": "Benedictus, from The Armed Man",
+  "type": "short",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 3,
+  "year": "2000",
+  "minutes": 7,
+  "set": null,
+  "notes": "Solo cello melody from the Mass; cello arrangements widely recorded",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202794,
+  "composer": "Jenkinson, Ezra",
+  "title": "Elfentanz (arr. for cello)",
+  "arranger": "Cheney",
+  "type": "showpiece",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Spiccato showpiece, originally for violin (not Popper's Elfentanz); Bosworth cello edition",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 5 · RCM 6",
+  "examBoards": [
+   "Trinity",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202795,
+  "composer": "Joachim, Otto",
+  "title": "Paean",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 6,
+  "year": "1989",
+  "minutes": 11,
+  "set": null,
+  "notes": "Mainly twelve-tone, with a Tamil raga pattern in the row; manuscript score",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202796,
+  "composer": "Joplin, Scott",
+  "title": "The Easy Winners (arr. for cello)",
+  "arranger": "Bruce and Wells (ABRSM); Forrest Kinney (RCM)",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "1901",
+  "minutes": null,
+  "set": null,
+  "notes": "Ragtime two-step; ABRSM edition arr. Bruce and Wells",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 5 · RCM 6",
+  "examBoards": [
+   "ABRSM",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202797,
+  "composer": "Kabalevsky, Dmitry",
+  "title": "Études in Major and Minor, Op. 68",
+  "type": "etude",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 4,
+  "year": "1961",
+  "minutes": null,
+  "set": null,
+  "notes": "Five studies: Song, March, Dance, Improvisation, Scherzo; set by ABRSM, Trinity and RCM",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 6 (mvt) · Trinity Gr 7 (mvt) · RCM 6 (mvt) · RCM 7 (mvt) · RCM 8 (mvt) · RCM 9 (mvt)",
+  "examBoards": [
+   "ABRSM",
+   "Trinity",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202798,
+  "composer": "Kabalevsky, Dmitry",
+  "title": "Rondo in Memory of Prokofiev, Op. 79",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "1965",
+  "minutes": 11,
+  "set": null,
+  "notes": "Tribute to Prokofiev; G. Schirmer ED3358",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202799,
+  "composer": "Kaipainen, Jouni",
+  "title": "Concerto No. 1, Op. 65",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 6,
+  "year": "2003",
+  "minutes": 37,
+  "set": null,
+  "notes": "Three movements with cadenzas",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202800,
+  "composer": "Kalniņš, Imants",
+  "title": "Concerto",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 5,
+  "year": "1963",
+  "minutes": 20,
+  "set": null,
+  "notes": "Cello Concerto, ~20 min",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202801,
+  "composer": "Kapralova, Vitezslava",
+  "title": "Deux ritournelles, Op. 25",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "1940",
+  "minutes": 4,
+  "set": null,
+  "notes": "Two short pieces",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202802,
+  "composer": "Kaufman, Fredrick",
+  "title": "Concerto (\"Kaddish\")",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 6,
+  "year": "1984",
+  "minutes": 14,
+  "set": null,
+  "notes": "Single-movement concerto",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202803,
+  "composer": "Keal, Minna",
+  "title": "Concerto",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 6,
+  "year": "1988–94",
+  "minutes": 26,
+  "set": null,
+  "notes": "Written in her eighties",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202804,
+  "composer": "Kelly, Bryan",
+  "title": "Sonatina",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Allegro, Doloroso, Tarantella; Clifton Edition C437 (formerly Spartan Press SP1114)",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 6 (mvt)",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202805,
+  "composer": "Kelterborn, Rudolf",
+  "title": "Concerto",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 6,
+  "year": "1999",
+  "minutes": 21,
+  "set": null,
+  "notes": "Single-movement concerto; soloist not named on the track list",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202806,
+  "composer": "Kenins, Talivaldis",
+  "title": "Diversions on a Gypsy Song",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Variations on a Gypsy song; ed. Brian McDonagh (Plangere 2017); CMC edition",
+  "popularity": "lesser-known",
+  "exams": "RCM 10",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202807,
+  "composer": "Kenins, Talivaldis",
+  "title": "Two Dialogues",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Two movements; RCM Level 10 asks for the first or the second",
+  "popularity": "lesser-known",
+  "exams": "RCM 10 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202808,
+  "composer": "Kernis, Aaron Jay",
+  "title": "Air (version for cello)",
+  "type": "short",
+  "settings": [
+   "piano",
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "alternatives": {
+   "piano": [
+    "orchestra"
+   ]
+  },
+  "level": 6,
+  "year": "1996",
+  "minutes": 11,
+  "set": null,
+  "notes": "Cello version (Kernis and Carter Brey) of the 1995 violin piece",
+  "popularity": "lesser-known",
+  "exams": "Trinity ATCL · RCM ARCT",
+  "examBoards": [
+   "Trinity",
+   "RCM"
+  ]
+ },
+ {
+  "id": 202809,
+  "composer": "Kernis, Aaron Jay",
+  "title": "Ballad",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "2004",
+  "minutes": 8,
+  "set": null,
+  "notes": "Written for solo cello and seven cellos; cello-piano reduction published",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202810,
+  "composer": "Khrennikov, Tikhon",
+  "title": "Concerto No. 1, Op. 16",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 5,
+  "year": "1964",
+  "minutes": 16,
+  "set": null,
+  "notes": "Prelude, Aria, Sonata",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202811,
+  "composer": "Khrennikov, Tikhon",
+  "title": "Concerto No. 2, Op. 30",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 5,
+  "year": "1985",
+  "minutes": 14,
+  "set": null,
+  "notes": "Two movements: Adagio, Con moto",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202812,
+  "composer": "Kinsella, John",
+  "title": "Concerto No. 1",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 5,
+  "year": "2000",
+  "minutes": null,
+  "set": null,
+  "notes": "Irish composer; recorded by Carlos Prieto",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202813,
+  "composer": "Kirchner, Leon",
+  "title": "Concerto for Violin, Cello, 10 Winds and Percussion",
+  "type": "duet",
+  "settings": [
+   "other"
+  ],
+  "instruments": {
+   "violin": 1,
+   "cello": 1,
+   "ensemble": 1
+  },
+  "level": 8,
+  "year": "1960",
+  "minutes": 18,
+  "set": null,
+  "notes": "Double concerto with ten winds and percussion",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202814,
+  "composer": "Kissin, Evgeny",
+  "title": "Sonata, Op. 2",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 6,
+  "year": "2016",
+  "minutes": 10,
+  "set": null,
+  "notes": "One-movement, ballad-like sonata; first Kissin work Henle issued",
+  "popularity": "lesser-known",
+  "exams": "Henle 8",
+  "examBoards": [
+   "Henle"
+  ]
+ },
+ {
+  "id": 202815,
+  "composer": "Klengel, Julius",
+  "title": "Sonatina in C minor, Op. 48 No. 1",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 2,
+  "year": "",
+  "minutes": null,
+  "set": "Sonatinas, Op. 48",
+  "notes": "Student sonatina; Sarabande is the Trinity Grade 3 movement",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 3 (mvt)",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202816,
+  "composer": "Knehans, Douglas",
+  "title": "Concerto No. 1 (\"Soar\")",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 6,
+  "year": "2004",
+  "minutes": 14,
+  "set": null,
+  "notes": "Single movement",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202817,
+  "composer": "Knipper, Lev",
+  "title": "Concerto-Monologue for Cello, Seven Brass Instruments and Timpani",
+  "type": "concerto",
+  "settings": [
+   "other"
+  ],
+  "instruments": {
+   "cello": 1,
+   "ensemble": 1
+  },
+  "level": 7,
+  "year": "1962",
+  "minutes": 16,
+  "set": null,
+  "notes": "Brass septet and two timpani accompany",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202818,
+  "composer": "Kodály, Zoltán",
+  "title": "Three Chorale Preludes (arr. for cello and piano)",
+  "arranger": "Zoltán Kodály",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": 14,
+  "set": null,
+  "notes": "Kodály's transcriptions of three Bach chorale preludes",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202819,
+  "composer": "Koppel, Herman David",
+  "title": "Concerto, Op. 56",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 6,
+  "year": "1952",
+  "minutes": 27,
+  "set": null,
+  "notes": "Three movements",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202820,
+  "composer": "Korndorf, Nikolai",
+  "title": "Concerto capriccioso for Cello, Strings and Percussion",
+  "type": "concerto",
+  "settings": [
+   "orchestra",
+   "other"
+  ],
+  "instruments": {
+   "cello": 1,
+   "string-orchestra": 1,
+   "ensemble": 1
+  },
+  "level": 7,
+  "year": "",
+  "minutes": 29,
+  "set": null,
+  "notes": "Two movements; first recording live Moscow 2005",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202821,
+  "composer": "Korndorf, Nikolai",
+  "title": "Passacaglia",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 7,
+  "year": "1997",
+  "minutes": 24,
+  "set": null,
+  "notes": "Three sections, slow tempi",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202822,
+  "composer": "Korndorf, Nikolai",
+  "title": "Triptych",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "1998–99",
+  "minutes": 23,
+  "set": null,
+  "notes": "Lament, Response, Glorification",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202823,
+  "composer": "Kotova, Nina",
+  "title": "Concerto",
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 6,
+  "year": "2000",
+  "minutes": 29,
+  "set": null,
+  "notes": "Played by the composer",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202824,
+  "composer": "Krzanowski, Andrzej",
+  "title": "Relief V",
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 6,
+  "year": "",
+  "minutes": 12,
+  "set": null,
+  "notes": "Set at the Lutosławski Competition 2024",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202825,
+  "composer": "Kuchynka, Vojta",
+  "title": "Canzonetta",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "Originally for double bass; Recital Music edition for violin, viola or cello (ed. Heyes)",
+  "popularity": "lesser-known",
+  "exams": "Trinity Gr 6",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202826,
+  "composer": "Kulesha, Gary",
+  "title": "...and dark time flowed by her like a river...",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "alternatives": {
+   "cello": [
+    "violin",
+    "viola"
+   ]
+  },
+  "level": 7,
+  "year": "1993",
+  "minutes": null,
+  "set": null,
+  "notes": "Also for violin or viola and piano; Canadian Music Centre edition",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202827,
+  "composer": "Kulesha, Gary",
+  "title": "Sonata for Cello and Piano",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 7,
+  "year": "1986–87",
+  "minutes": null,
+  "set": null,
+  "notes": "Two contrasting movements are the RCM ARCT requirement",
+  "popularity": "lesser-known",
+  "exams": "RCM ARCT (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202828,
+  "composer": "Kummer, Friedrich August",
+  "title": "Violoncello Method, Op. 60",
+  "aka": [
+   "Violoncell-Schule für den ersten Unterricht"
+  ],
+  "type": "technique",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 1,
+  "year": "1839",
+  "minutes": null,
+  "set": null,
+  "notes": "Method with about 100 practice pieces; RCM sets numbers from Levels 4 to 8",
+  "popularity": "lesser-known",
+  "imslpPage": "Violoncell-Schule für den ersten Unterricht, Op.60 (Kummer, Friedrich August)",
+  "exams": "RCM 4 (mvt) · RCM 5 (mvt) · RCM 6 (mvt) · RCM 7 (mvt) · RCM 8 (mvt)",
+  "examBoards": [
+   "RCM"
+  ]
+ },
+ {
+  "id": 202829,
+  "composer": "Kurtág, György",
+  "title": "Jelek, játékok és üzenetek: selected pieces for solo cello",
+  "aka": [
+   "Signs, Games and Messages",
+   "Schatten",
+   "Az hit"
+  ],
+  "type": "solo",
+  "settings": [
+   "solo"
+  ],
+  "instruments": {
+   "cello": 1
+  },
+  "level": 5,
+  "year": "1987–2008",
+  "minutes": null,
+  "set": null,
+  "notes": "Short pieces from Signs, Games and Messages incl. Schatten and Az hit; not Op. 5b",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202830,
+  "composer": "Labor, Josef",
+  "title": "Sonata in A major, Op. 7",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "1895",
+  "minutes": null,
+  "set": null,
+  "notes": "Late-Romantic sonata, Breitkopf 1896; Universal Edition 1912",
+  "popularity": "lesser-known",
+  "imslpPage": "Cello Sonata, Op.7 (Labor, Josef)"
+ },
+ {
+  "id": 202831,
+  "composer": "Lachner, Ignaz",
+  "title": "Drei Charakterstücke, Op. 83",
+  "type": "suite",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 4,
+  "year": "1877",
+  "minutes": null,
+  "set": null,
+  "notes": "A la hongroise, Notturno, Tarantella; the Tarantella is the Trinity piece (input credited Franz)",
+  "popularity": "lesser-known",
+  "imslpPage": "3 Charakterstücke, Op.83 (Lachner, Ignaz)",
+  "exams": "Trinity Gr 7 (mvt)",
+  "examBoards": [
+   "Trinity"
+  ]
+ },
+ {
+  "id": 202832,
+  "composer": "Laks, Simon",
+  "title": "Sonata",
+  "type": "sonata",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 5,
+  "year": "1932",
+  "minutes": 16,
+  "set": null,
+  "notes": "Three movements",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202833,
+  "composer": "Larsson Gothe, Mats",
+  "title": "Concerto for Cello and Winds",
+  "type": "concerto",
+  "settings": [
+   "other"
+  ],
+  "instruments": {
+   "cello": 1,
+   "ensemble": 1
+  },
+  "level": 6,
+  "year": "1999",
+  "minutes": 27,
+  "set": null,
+  "notes": "Five linked sections",
+  "popularity": "lesser-known"
+ },
+ {
+  "id": 202834,
+  "composer": "Lavildevan",
+  "title": "Sugar with Cinnamon (arr. for cello)",
+  "arranger": "Kathy Blackwell and David Blackwell",
+  "type": "short",
+  "settings": [
+   "piano"
+  ],
+  "instruments": {
+   "cello": 1,
+   "piano": 1
+  },
+  "level": 3,
+  "year": "",
+  "minutes": null,
+  "set": null,
+  "notes": "From Solo Time for Cello, Book 2 (Blackwell, OUP); arranger inferred",
+  "popularity": "lesser-known",
+  "exams": "ABRSM Gr 6",
+  "examBoards": [
+   "ABRSM"
+  ]
+ },
+ {
+  "id": 202835,
+  "composer": "Lazarof, Henri",
+  "title": "Partita di Madrigali, Double Concerto for Violin and Cello",
+  "type": "duet",
+  "settings": [
+   "orchestra",
+   "other"
+  ],
+  "instruments": {
+   "violin": 1,
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 7,
+  "year": "2001",
+  "minutes": 21,
+  "set": null,
+  "notes": "Three movements",
   "popularity": "lesser-known"
  }
 ]

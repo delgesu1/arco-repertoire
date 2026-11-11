@@ -1,6 +1,6 @@
 {
- "slices": 68,
- "curated": 2694,
+ "slices": 71,
+ "curated": 2828,
  "duplicatesAcrossSlices": [
   "Boccherini, Luigi: Concerto in B-flat major, G. 482 (arr. Grützmacher) (c06_boccherini-beethoven-graziani, c06_boccherini-beethoven-graziani)",
   "Cassadó, Gaspar: Toccata in the Style of Frescobaldi (c04_masse-canavas-vandini, c22_hindemith-cassado-martinu)",
@@ -335,6 +335,9 @@
   "Bockmühl, Robert Emile: Études pour le développement du mécanisme, Op. 47: settings [] → [\"duo\"]",
   "Boris Tchaikovsky: Partita: settings [\"orchestra\"] → [\"other\"]",
   "Brahms, Johannes: Double Concerto in A minor, Op. 102: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
+  "Bréval, Jean-Baptiste: Concertino No. 1 in F major (arr. Feuillard): settings [\"piano\",\"orchestra\"] → [\"piano\"]",
+  "Bréval, Jean-Baptiste: Concertino No. 4 in C major (arr. Feuillard): settings [\"piano\",\"orchestra\"] → [\"piano\"]",
+  "Bréval, Jean-Baptiste: Concertino No. 5 in D major (arr. Feuillard): settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Sonata in A major, Op. 12 No. 4: settings [\"piano\",\"continuo\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Sonata in A major, Op. 40 No. 5: settings [\"piano\",\"duo\"] → [\"piano\"]",
   "Bréval, Jean-Baptiste: Sonata in B-flat major, Op. 40 No. 4: settings [\"piano\",\"duo\"] → [\"piano\"]",
@@ -359,9 +362,13 @@
   "Bürger, Sigmund: Technische Studien, Op. 4: settings [] → [\"solo\"]",
   "Cage, John: Etudes Boreales: settings [\"piano\",\"solo\"] → [\"piano\"]",
   "Canavas, Jean-Baptiste: Sonata in D major, Op. 2 No. 4: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Casella, Alfredo: Triple Concerto, Op. 56: settings [\"orchestra\",\"other\"] → [\"piano\",\"orchestra\",\"other\"]",
   "Casella, César A. de: 6 Grosse Etuden, Op. 33: settings [] → [\"duo\"]",
   "Castelnuovo-Tedesco, Mario: I Nottambuli, Op. 47 (Variazioni fantastiche): alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Castelnuovo-Tedesco, Mario: Sonatina, Op. 130: alternative for \"bassoon\" dropped (no such part, or an instrument the vocabulary lacks)",
+  "Chan, Ka Nin: Soulmate: settings [\"orchestra\",\"piano\"] → [\"orchestra\"]",
+  "Chinzer, Giuseppe: Sonata in G minor, Op. 1 No. 6: settings [\"continuo\",\"piano\"] → [\"continuo\"]",
+  "Chinzer, Giuseppe: Sonata in G minor, Op. 1 No. 6: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Clagget, Walter: Sonata No. 4 in D major for Two Cellos: alternative for \"continuo\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Cossmann, Bernhard: 5 Concert Études, Op. 10: settings [] → [\"solo\"]",
   "Cunningham, Wells: The Art of Scales: A New Approach to Mastering Scales on the Cello: settings [] → [\"solo\"]",
@@ -502,6 +509,7 @@
   "Klengel, Julius: Technical Studies, Volume 3: settings [] → [\"solo\"]",
   "Klengel, Julius: Technical Studies, Volume 4: settings [] → [\"solo\"]",
   "Koeppen, Gabriel: Daumenlage: Duette und Übungen zur Einführung in das Daumenspiel: settings [] → [\"duo\"]",
+  "Korndorf, Nikolai: Concerto capriccioso for Cello, Strings and Percussion: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
   "Kozolupov, Semyon: Selected Studies for Cello (Kozolupov, Shirinsky, G. Kozolupova, Ginzburg): settings [] → [\"solo\"]",
   "Kraft, Anton: Sonata No. 1 in C major, Op. 1: settings [\"continuo\",\"duo\"] → [\"continuo\"]",
   "Kraft, Anton: Sonata No. 2 in G major, Op. 1: settings [\"continuo\",\"duo\"] → [\"continuo\"]",
@@ -801,30 +809,33 @@
   "Yampolsky, Mark: Violoncello Technique: settings [] → [\"solo\"]",
   "Zwilich, Ellen Taaffe: Double Concerto for Violin and Cello: settings [\"orchestra\"] → [\"orchestra\",\"other\"]"
  ],
- "composersWithoutMetadata": [],
+ "composersWithoutMetadata": [
+  "Kabalevsky, Dmitry"
+ ],
  "graded": 2374,
- "ungraded": 58,
+ "ungraded": 192,
  "verify": {
   "counts": {
-   "confirmed": 348,
-   "fixed": 172,
-   "doubt": 42,
-   "reject": 8
+   "confirmed": 559,
+   "fixed": 308,
+   "doubt": 71,
+   "reject": 12
   },
   "fields": {
-   "notes": 63,
-   "minutes": 50,
-   "year": 84,
-   "aka": 11,
-   "title": 11,
-   "arranger": 3,
-   "instruments": 10,
-   "alternatives": 8,
+   "notes": 107,
+   "minutes": 97,
+   "year": 154,
+   "aka": 14,
+   "title": 16,
+   "arranger": 16,
+   "instruments": 13,
+   "alternatives": 13,
    "type": 7,
    "imslpPage": 1,
-   "set": 6
+   "set": 6,
+   "optional": 1
   },
   "unreadable": []
  },
- "placed": 455
+ "placed": 531
 }

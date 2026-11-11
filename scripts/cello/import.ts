@@ -451,6 +451,18 @@ works.sort((a, b) => a.id - b.id);
         if (k === "type" && !TYPES.includes(v as TypeKey)) continue;
         if (k === "instruments" && (typeof v !== "object" || !v || !("cello" in v) || Object.keys(v).some((x) => !PARTS.has(x)))) continue;
         if ((k === "alternatives" || k === "optional") && v && typeof v === "object" && Object.keys(v).some((x) => !PARTS.has(x))) continue;
+        if (k === "alternatives" && v && typeof v === "object") {
+          // "viola da gamba" → "viola-da-gamba"; an instrument the vocabulary lacks is dropped
+          const alt = Object.fromEntries(
+            Object.entries(v as Record<string, unknown>)
+              .map(([part, xs]) => [part, (Array.isArray(xs) ? xs : []).map((x) => String(x).trim().toLowerCase().replace(/[ ']+/g, "-").replace("d-amore", "damore")).filter((x) => PARTS.has(x))])
+              .filter(([, xs]) => (xs as string[]).length),
+          );
+          fields[k] = (fields[k] ?? 0) + 1;
+          if (Object.keys(alt).length) rec[k] = alt;
+          else delete rec[k];
+          continue;
+        }
         fields[k] = (fields[k] ?? 0) + 1;
         const empty = v === null || v === "" || (typeof v === "object" && Object.keys(v as object).length === 0);
         if (empty && ["aka", "alternatives", "optional", "arranger", "imslpPage"].includes(k)) delete rec[k];
