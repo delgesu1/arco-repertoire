@@ -97,6 +97,8 @@ if (cmd === "prep") {
   const violin = read<Catalogue>("data/build/catalogue.json");
   const benchmarks = read<{ composer: string; title: string; set: string | null; type: string; level: number }[]>("data/cello/benchmarks/benchmarks.json");
   const seen = new Set<string>();
+  const pilotLevels = readIf<Record<number, { level: number; syllabus?: unknown; flag?: string }>>(`${DIR}/levels.json`, {});
+  const had0 = chunked();
   const violinAnchors = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].flatMap((lv) =>
     violin.pieces
       .filter((p) => p.level === lv && p.popularity === "well-known")
@@ -120,6 +122,11 @@ if (cmd === "prep") {
         celloBenchmarks: benchmarks
           .sort((a, b) => a.level - b.level || a.composer.localeCompare(b.composer))
           .map((b) => `${b.level} | ${b.composer}: ${b.title}${b.set ? ` (${b.set})` : ""} [${typeSingular(b.type as SoloWork["type"]).toLowerCase()}]`),
+        // the pilot's works: lesser-known pieces that exam boards place, at the level the graders and the boards settle on
+        placedWorks: works
+          .filter((w) => pilotLevels[w.id] && pilotLevels[w.id].syllabus && !pilotLevels[w.id].flag && (had0.get(w.id) ?? "").startsWith("p"))
+          .sort((a, b) => pilotLevels[a.id].level - pilotLevels[b.id].level || a.composer.localeCompare(b.composer))
+          .map((w) => `${pilotLevels[w.id].level} | ${w.composer}: ${w.title} [${typeSingular(w.type).toLowerCase()}]`),
       },
       null,
       1,
@@ -172,8 +179,10 @@ if (cmd === "prep") {
   let near = 0;
   let exact = 0;
   let withS = 0;
-  let pilotNear = 0;
-  let pilotN = 0;
+  let moved = 0;
+  let flagged = 0;
+  // "pilot": graded before the placed works were given to graders as anchors; "later": graded after, never shown their syllabus level
+  const gate = { pilot: { n: 0, near: 0 }, later: { n: 0, near: 0 } };
   const pilotKeys = new Set([...chunked()].filter(([, c]) => c.startsWith("p")).map(([k]) => k));
   for (const w of works) {
     if (w.benchmark) continue;
@@ -183,7 +192,22 @@ if (cmd === "prep") {
     const gb = b.get(w.id);
     const votes = [typeof r === "number" ? r : undefined, ga.level, gb?.level].filter((x): x is number => typeof x === "number");
     // without grader B yet where A and the researcher differ, the level stays the lower middle of the two until B arrives
-    const level = median(votes);
+    const graders = median(votes);
+    // The syllabus level is evidence too (the pilot: graders pull lesser-known works toward the middle of the scale, and
+    // do not tell one sonata of a set from a harder one, which the exam boards do). Within one level of it the graders
+    // stand; two levels apart they meet in the middle; further apart, two boards or more pull the level to within one
+    // of theirs, and a single board is taken for a wrong match or an excerpt and flagged for the verification pass.
+    const s = syl.get(w.id);
+    const gap = s ? s.level - graders : 0;
+    let level = graders;
+    let flag: string | undefined;
+    if (s && Math.abs(gap) === 2) level = graders + Math.sign(gap);
+    else if (s && Math.abs(gap) >= 3) {
+      if (s.boards >= 2) level = s.level - Math.sign(gap);
+      else flag = `one board implies level ${s.level}, the graders say ${graders}`;
+    }
+    if (s && level !== graders) moved++;
+    if (flag) flagged++;
     const sp = Math.max(...votes) - Math.min(...votes);
     spread[sp] = (spread[sp] ?? 0) + 1;
     if (ga.level === r) agreed++;
@@ -191,6 +215,8 @@ if (cmd === "prep") {
     out[w.id] = {
       level,
       votes: { researcher: r ?? null, a: ga.level, b: gb?.level ?? null },
+      ...(s ? { graders, syllabus: s } : {}),
+      ...(flag ? { flag } : {}),
       spread: sp,
       pending: !gb && typeof r === "number" && ga.level !== r,
       mode: ga.mode === "unsure" || (gb && gb.mode !== ga.mode) ? null : ga.mode,
@@ -198,23 +224,23 @@ if (cmd === "prep") {
       character: character.filter((c) => (CHARACTER as readonly string[]).includes(c)),
       confidence: ga.confidence,
     };
-    const s = syl.get(w.id);
     if (s) {
       withS++;
-      if (level === s.level) exact++;
-      if (Math.abs(level - s.level) <= 1) near++;
-      if (pilotKeys.has(w.id)) {
-        pilotN++;
-        if (Math.abs(level - s.level) <= 1) pilotNear++;
-      }
+      if (graders === s.level) exact++;
+      if (Math.abs(graders - s.level) <= 1) near++;
+      const set = pilotKeys.has(w.id) ? "pilot" : "later";
+      gate[set].n++;
+      if (Math.abs(graders - s.level) <= 1) gate[set].near++;
     }
   }
   writeFileSync(join(ROOT, DIR, "levels.json"), JSON.stringify(out, null, 1) + "\n");
   const n = Object.keys(out).length;
   console.log(`${n} works graded by A (${agreed} agree with the researcher), ${b.size} by B; ${Object.values(out).filter((x) => (x as { pending: boolean }).pending).length} wait for grader B`);
   console.log(`spread of the opinions: ${JSON.stringify(spread)}`);
-  if (withS) console.log(`against the syllabus level: ${withS} works, exact ${Math.round((100 * exact) / withS)}%, within one ${Math.round((100 * near) / withS)}%`);
-  if (pilotN) console.log(`pilot gate: ${pilotNear} of ${pilotN} within one level of the syllabus level (${Math.round((100 * pilotNear) / pilotN)}%; the gate is 90%)`);
+  if (withS) console.log(`the graders' median against the syllabus level: ${withS} works, exact ${Math.round((100 * exact) / withS)}%, within one ${Math.round((100 * near) / withS)}%`);
+  for (const [name, g] of Object.entries(gate))
+    if (g.n) console.log(`gate, ${name} works: the graders alone are within one level of the syllabus level for ${g.near} of ${g.n} (${Math.round((100 * g.near) / g.n)}%)`);
+  if (withS) console.log(`the syllabus level moved ${moved} levels by one or more; ${flagged} single-board conflicts are flagged for verification`);
 } else {
   console.error("usage: grading.ts prep pilot|a|b | apply");
   process.exit(1);

@@ -1,10 +1,15 @@
 {
  "200005": {
-  "level": 5,
+  "level": 6,
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -21,10 +26,16 @@
   "votes": {
    "researcher": 6,
    "a": 5,
-   "b": null
+   "b": 5
   },
+  "graders": 5,
+  "syllabus": {
+   "level": 8,
+   "boards": 1
+  },
+  "flag": "one board implies level 8, the graders say 5",
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
@@ -34,31 +45,42 @@
   "confidence": "high"
  },
  "200007": {
-  "level": 5,
+  "level": 6,
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 6
   },
-  "spread": 0,
+  "graders": 5,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
    "dark",
-   "lyrical"
+   "lyrical",
+   "dramatic"
   ],
   "confidence": "high"
  },
  "200011": {
-  "level": 5,
+  "level": 6,
   "votes": {
    "researcher": 6,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 7,
+   "boards": 2
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
@@ -72,9 +94,14 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 4
   },
-  "spread": 0,
+  "graders": 5,
+  "syllabus": {
+   "level": 4,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "moderate",
@@ -85,31 +112,41 @@
   "confidence": "high"
  },
  "200013": {
-  "level": 5,
+  "level": 6,
   "votes": {
    "researcher": 6,
    "a": 5,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 6,
+   "boards": 2
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
-   "lyrical",
-   "dramatic"
+   "dramatic",
+   "lyrical"
   ],
   "confidence": "high"
  },
  "200046": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 6,
    "a": 4,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 2
   },
   "spread": 2,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
@@ -119,14 +156,19 @@
   "confidence": "high"
  },
  "200051": {
-  "level": 3,
+  "level": 5,
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 5
   },
-  "spread": 1,
-  "pending": true,
+  "graders": 4,
+  "syllabus": {
+   "level": 6,
+   "boards": 2
+  },
+  "spread": 2,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
@@ -136,14 +178,19 @@
   "confidence": "medium"
  },
  "200076": {
-  "level": 4,
+  "level": 6,
   "votes": {
    "researcher": 7,
    "a": 4,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 3,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
@@ -157,15 +204,21 @@
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "lively",
   "character": [
    "virtuosic",
-   "dramatic"
+   "dramatic",
+   "lyrical"
   ],
   "confidence": "medium"
  },
@@ -174,10 +227,15 @@
   "votes": {
    "researcher": 5,
    "a": 6,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "slow",
   "character": [
@@ -187,14 +245,19 @@
   "confidence": "medium"
  },
  "200176": {
-  "level": 3,
+  "level": 2,
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 1,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
@@ -208,9 +271,14 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 5
   },
-  "spread": 0,
+  "graders": 4,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "slow",
@@ -221,14 +289,19 @@
   "confidence": "low"
  },
  "200227": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 6,
+   "boards": 3
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -242,15 +315,21 @@
   "votes": {
    "researcher": 7,
    "a": 7,
-   "b": null
+   "b": 8
   },
-  "spread": 0,
+  "graders": 7,
+  "syllabus": {
+   "level": 6,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
    "lyrical",
-   "dramatic"
+   "dramatic",
+   "heroic"
   ],
   "confidence": "medium"
  },
@@ -259,7 +338,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -272,14 +356,20 @@
   "confidence": "high"
  },
  "200280": {
-  "level": 2,
+  "level": 3,
   "votes": {
    "researcher": 3,
    "a": 2,
-   "b": null
+   "b": 3
   },
+  "graders": 3,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
+  },
+  "flag": "one board implies level 7, the graders say 3",
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -292,10 +382,15 @@
   "votes": {
    "researcher": 4,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 2
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
@@ -305,19 +400,24 @@
   "confidence": "medium"
  },
  "200283": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 4,
    "a": 3,
-   "b": null
+   "b": 5
   },
-  "spread": 1,
-  "pending": true,
+  "graders": 4,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
+  },
+  "spread": 2,
+  "pending": false,
   "mode": "major",
   "pace": "slow",
   "character": [
-   "tender",
-   "lyrical"
+   "lyrical",
+   "tender"
   ],
   "confidence": "medium"
  },
@@ -326,7 +426,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -343,7 +448,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 2
   },
   "spread": 0,
   "pending": false,
@@ -360,7 +470,12 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -377,7 +492,12 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -394,7 +514,12 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -407,14 +532,19 @@
   "confidence": "medium"
  },
  "200426": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 4,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
@@ -424,14 +554,19 @@
   "confidence": "medium"
  },
  "200500": {
-  "level": 2,
+  "level": 3,
   "votes": {
    "researcher": 2,
    "a": 3,
-   "b": null
+   "b": 2
+  },
+  "graders": 2,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
@@ -445,9 +580,14 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 2
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "moderate",
@@ -458,11 +598,16 @@
   "confidence": "high"
  },
  "200576": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -475,14 +620,19 @@
   "confidence": "high"
  },
  "200634": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
@@ -492,14 +642,19 @@
   "confidence": "medium"
  },
  "200670": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 5,
    "a": 4,
-   "b": null
+   "b": 6
   },
-  "spread": 1,
-  "pending": true,
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "spread": 2,
+  "pending": false,
   "mode": "major",
   "pace": "lively",
   "character": [
@@ -513,7 +668,12 @@
   "votes": {
    "researcher": 7,
    "a": 7,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -521,19 +681,25 @@
   "pace": "lively",
   "character": [
    "virtuosic",
-   "dance"
+   "dance",
+   "heroic"
   ],
   "confidence": "high"
  },
  "200695": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 5,
    "a": 4,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -543,14 +709,19 @@
   "confidence": "medium"
  },
  "200708": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 4,
    "a": 3,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "slow",
   "character": [
@@ -560,19 +731,26 @@
   "confidence": "medium"
  },
  "200739": {
-  "level": 3,
+  "level": 5,
   "votes": {
    "researcher": 3,
    "a": 5,
-   "b": null
+   "b": 5
   },
+  "graders": 5,
+  "syllabus": {
+   "level": 1,
+   "boards": 1
+  },
+  "flag": "one board implies level 1, the graders say 5",
   "spread": 2,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
    "folk",
-   "playful"
+   "playful",
+   "virtuosic"
   ],
   "confidence": "medium"
  },
@@ -581,24 +759,34 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 5
   },
-  "spread": 0,
+  "graders": 4,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
-   "tender",
-   "lyrical"
+   "lyrical",
+   "tender"
   ],
   "confidence": "medium"
  },
  "200770": {
-  "level": 8,
+  "level": 7,
   "votes": {
    "researcher": 8,
    "a": 8,
-   "b": null
+   "b": 8
+  },
+  "graders": 8,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -615,11 +803,16 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 4
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
-  "mode": "major",
+  "mode": null,
   "pace": "slow",
   "character": [
    "lyrical",
@@ -632,7 +825,12 @@
   "votes": {
    "researcher": 2,
    "a": 2,
-   "b": null
+   "b": 2
+  },
+  "graders": 2,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -649,15 +847,21 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
   "mode": "major",
   "pace": "lively",
   "character": [
+   "dance",
    "playful",
-   "dance"
+   "humorous"
   ],
   "confidence": "high"
  },
@@ -666,11 +870,16 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
-  "mode": "major",
+  "mode": null,
   "pace": "slow",
   "character": [
    "lyrical",
@@ -679,14 +888,19 @@
   "confidence": "medium"
  },
  "200826": {
-  "level": 2,
+  "level": 3,
   "votes": {
    "researcher": 3,
    "a": 2,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "lively",
   "character": [
@@ -696,14 +910,19 @@
   "confidence": "medium"
  },
  "200830": {
-  "level": 2,
+  "level": 3,
   "votes": {
    "researcher": 2,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -717,10 +936,15 @@
   "votes": {
    "researcher": 2,
    "a": 3,
-   "b": null
+   "b": 2
+  },
+  "graders": 2,
+  "syllabus": {
+   "level": 1,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "slow",
   "character": [
@@ -730,14 +954,19 @@
   "confidence": "medium"
  },
  "200834": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
@@ -751,7 +980,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -768,15 +1002,20 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 5
   },
-  "spread": 0,
+  "graders": 4,
+  "syllabus": {
+   "level": 5,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
-   "lyrical",
-   "dance"
+   "dance",
+   "lyrical"
   ],
   "confidence": "medium"
  },
@@ -785,15 +1024,20 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
-   "lyrical",
-   "dramatic"
+   "dramatic",
+   "lyrical"
   ],
   "confidence": "high"
  },
@@ -802,7 +1046,12 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -810,24 +1059,30 @@
   "pace": "moderate",
   "character": [
    "lyrical",
-   "dance"
+   "dance",
+   "playful"
   ],
   "confidence": "medium"
  },
  "200906": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 5,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
-   "lyrical",
-   "dramatic"
+   "dramatic",
+   "lyrical"
   ],
   "confidence": "medium"
  },
@@ -836,10 +1091,16 @@
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 3
   },
+  "graders": 3,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "flag": "one board implies level 6, the graders say 3",
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
@@ -853,9 +1114,14 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 3
   },
-  "spread": 0,
+  "graders": 4,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "moderate",
@@ -866,13 +1132,18 @@
   "confidence": "medium"
  },
  "200915": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 3
   },
-  "spread": 0,
+  "graders": 4,
+  "syllabus": {
+   "level": 6,
+   "boards": 3
+  },
+  "spread": 1,
   "pending": false,
   "mode": "minor",
   "pace": "moderate",
@@ -883,11 +1154,16 @@
   "confidence": "medium"
  },
  "200946": {
-  "level": 5,
+  "level": 4,
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -904,7 +1180,12 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -917,14 +1198,19 @@
   "confidence": "high"
  },
  "200955": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 7,
    "a": 6,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 6,
+   "boards": 2
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -938,7 +1224,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 2
   },
   "spread": 0,
   "pending": false,
@@ -951,13 +1242,18 @@
   "confidence": "medium"
  },
  "200960": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 4
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "slow",
@@ -968,14 +1264,19 @@
   "confidence": "medium"
  },
  "200966": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 8,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "lively",
   "character": [
@@ -989,15 +1290,21 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
+   "lyrical",
    "folk",
-   "lyrical"
+   "dance"
   ],
   "confidence": "medium"
  },
@@ -1006,7 +1313,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 4
   },
   "spread": 0,
   "pending": false,
@@ -1019,14 +1331,19 @@
   "confidence": "medium"
  },
  "201016": {
-  "level": 2,
+  "level": 3,
   "votes": {
    "researcher": 2,
    "a": 3,
-   "b": null
+   "b": 2
+  },
+  "graders": 2,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
@@ -1040,10 +1357,15 @@
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "slow",
   "character": [
@@ -1057,10 +1379,15 @@
   "votes": {
    "researcher": 4,
    "a": 5,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "slow",
   "character": [
@@ -1074,15 +1401,20 @@
   "votes": {
    "researcher": 2,
    "a": 2,
-   "b": null
+   "b": 1
   },
-  "spread": 0,
+  "graders": 2,
+  "syllabus": {
+   "level": 2,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
-  "mode": "major",
+  "mode": null,
   "pace": "moderate",
   "character": [
-   "lyrical",
-   "playful"
+   "playful",
+   "lyrical"
   ],
   "confidence": "high"
  },
@@ -1091,9 +1423,14 @@
   "votes": {
    "researcher": 6,
    "a": 6,
-   "b": null
+   "b": 7
   },
-  "spread": 0,
+  "graders": 6,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "moderate",
@@ -1104,13 +1441,18 @@
   "confidence": "medium"
  },
  "201040": {
-  "level": 5,
+  "level": 6,
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 4
   },
-  "spread": 0,
+  "graders": 5,
+  "syllabus": {
+   "level": 7,
+   "boards": 3
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "moderate",
@@ -1121,19 +1463,25 @@
   "confidence": "medium"
  },
  "201045": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 4,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "lively",
   "character": [
    "virtuosic",
-   "folk"
+   "folk",
+   "dramatic"
   ],
   "confidence": "medium"
  },
@@ -1142,9 +1490,14 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 6
   },
-  "spread": 0,
+  "graders": 5,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "moderate",
@@ -1159,9 +1512,14 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 2
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "slow",
@@ -1172,14 +1530,19 @@
   "confidence": "high"
  },
  "201072": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 7,
+   "boards": 2
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
@@ -1189,14 +1552,19 @@
   "confidence": "medium"
  },
  "201074": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 7,
    "a": 6,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
@@ -1210,7 +1578,12 @@
   "votes": {
    "researcher": 1,
    "a": 1,
-   "b": null
+   "b": 1
+  },
+  "graders": 1,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1222,15 +1595,21 @@
   "confidence": "high"
  },
  "201274": {
-  "level": 1,
+  "level": 2,
   "votes": {
    "researcher": 1,
    "a": 3,
-   "b": null
+   "b": 2
   },
+  "graders": 2,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
+  },
+  "flag": "one board implies level 5, the graders say 2",
   "spread": 2,
-  "pending": true,
-  "mode": "major",
+  "pending": false,
+  "mode": null,
   "pace": "moderate",
   "character": [
    "lyrical"
@@ -1242,7 +1621,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1259,11 +1643,16 @@
   "votes": {
    "researcher": 6,
    "a": 5,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
-  "mode": "major",
+  "pending": false,
+  "mode": null,
   "pace": "lively",
   "character": [
    "virtuosic"
@@ -1271,15 +1660,20 @@
   "confidence": "medium"
  },
  "201489": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 4
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
-  "mode": "major",
+  "mode": null,
   "pace": "moderate",
   "character": [
    "lyrical"
@@ -1291,11 +1685,16 @@
   "votes": {
    "researcher": 2,
    "a": 2,
-   "b": null
+   "b": 1
   },
-  "spread": 0,
+  "graders": 2,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
-  "mode": "major",
+  "mode": null,
   "pace": "moderate",
   "character": [
    "lyrical"
@@ -1307,9 +1706,14 @@
   "votes": {
    "researcher": 6,
    "a": 6,
-   "b": null
+   "b": 7
   },
-  "spread": 0,
+  "graders": 6,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": "minor",
   "pace": "moderate",
@@ -1320,19 +1724,25 @@
   "confidence": "medium"
  },
  "201585": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 4,
    "a": 5,
-   "b": null
+   "b": 6
   },
-  "spread": 1,
-  "pending": true,
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "spread": 2,
+  "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
    "lyrical",
-   "tender"
+   "tender",
+   "dramatic"
   ],
   "confidence": "medium"
  },
@@ -1341,9 +1751,14 @@
   "votes": {
    "researcher": 6,
    "a": 6,
-   "b": null
+   "b": 5
   },
-  "spread": 0,
+  "graders": 6,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "slow",
@@ -1354,14 +1769,19 @@
   "confidence": "medium"
  },
  "201708": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "minor",
   "pace": "moderate",
   "character": [
@@ -1375,9 +1795,14 @@
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 3
   },
-  "spread": 0,
+  "graders": 4,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "moderate",
@@ -1388,31 +1813,42 @@
   "confidence": "high"
  },
  "201746": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 4,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
    "lyrical",
-   "dark"
+   "dark",
+   "folk"
   ],
   "confidence": "medium"
  },
  "201748": {
-  "level": 2,
+  "level": 3,
   "votes": {
    "researcher": 2,
    "a": 5,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 3,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -1421,19 +1857,25 @@
   "confidence": "medium"
  },
  "201762": {
-  "level": 3,
+  "level": 2,
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 1,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "moderate",
   "character": [
    "lyrical",
-   "dance"
+   "dance",
+   "playful"
   ],
   "confidence": "medium"
  },
@@ -1442,9 +1884,14 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 4
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "moderate",
@@ -1459,11 +1906,17 @@
   "votes": {
    "researcher": 1,
    "a": 2,
-   "b": null
+   "b": 1
   },
+  "graders": 1,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
+  },
+  "flag": "one board implies level 4, the graders say 1",
   "spread": 1,
-  "pending": true,
-  "mode": "major",
+  "pending": false,
+  "mode": null,
   "pace": "moderate",
   "character": [
    "lyrical"
@@ -1475,7 +1928,12 @@
   "votes": {
    "researcher": 8,
    "a": 8,
-   "b": null
+   "b": 8
+  },
+  "graders": 8,
+  "syllabus": {
+   "level": 8,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1493,7 +1951,12 @@
   "votes": {
    "researcher": 8,
    "a": 8,
-   "b": null
+   "b": 8
+  },
+  "graders": 8,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1501,19 +1964,25 @@
   "pace": "lively",
   "character": [
    "virtuosic",
-   "dramatic"
+   "dramatic",
+   "playful"
   ],
   "confidence": "high"
  },
  "201911": {
-  "level": 4,
+  "level": 5,
   "votes": {
    "researcher": 5,
    "a": 4,
-   "b": null
+   "b": 6
   },
-  "spread": 1,
-  "pending": true,
+  "graders": 5,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
+  },
+  "spread": 2,
+  "pending": false,
   "mode": "minor",
   "pace": "slow",
   "character": [
@@ -1523,14 +1992,19 @@
   "confidence": "medium"
  },
  "201919": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 8
   },
-  "spread": 1,
-  "pending": true,
+  "graders": 7,
+  "syllabus": {
+   "level": 7,
+   "boards": 2
+  },
+  "spread": 2,
+  "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
@@ -1544,15 +2018,21 @@
   "votes": {
    "researcher": 7,
    "a": 7,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
+   "dramatic",
    "dark",
-   "dramatic"
+   "lyrical"
   ],
   "confidence": "medium"
  },
@@ -1561,9 +2041,14 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 2
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "slow",
@@ -1574,11 +2059,16 @@
   "confidence": "high"
  },
  "201974": {
-  "level": 4,
+  "level": 3,
   "votes": {
    "researcher": 4,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1595,7 +2085,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1612,15 +2107,21 @@
   "votes": {
    "researcher": 6,
    "a": 6,
-   "b": null
+   "b": 7
   },
-  "spread": 0,
+  "graders": 6,
+  "syllabus": {
+   "level": 7,
+   "boards": 2
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "lively",
   "character": [
+   "playful",
    "virtuosic",
-   "playful"
+   "folk"
   ],
   "confidence": "medium"
  },
@@ -1629,10 +2130,15 @@
   "votes": {
    "researcher": 2,
    "a": 3,
-   "b": null
+   "b": 2
+  },
+  "graders": 2,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "slow",
   "character": [
@@ -1642,28 +2148,16 @@
   "confidence": "medium"
  },
  "202026": {
-  "level": 3,
+  "level": 2,
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
   },
-  "spread": 0,
-  "pending": false,
-  "mode": "major",
-  "pace": "slow",
-  "character": [
-   "tender",
-   "lyrical"
-  ],
-  "confidence": "high"
- },
- "202059": {
-  "level": 4,
-  "votes": {
-   "researcher": 4,
-   "a": 4,
-   "b": null
+  "graders": 3,
+  "syllabus": {
+   "level": 1,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1675,12 +2169,39 @@
   ],
   "confidence": "high"
  },
+ "202059": {
+  "level": 5,
+  "votes": {
+   "researcher": 4,
+   "a": 4,
+   "b": 5
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "spread": 1,
+  "pending": false,
+  "mode": null,
+  "pace": "slow",
+  "character": [
+   "lyrical",
+   "tender"
+  ],
+  "confidence": "high"
+ },
  "202145": {
   "level": 3,
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1688,7 +2209,8 @@
   "pace": "slow",
   "character": [
    "tender",
-   "lyrical"
+   "lyrical",
+   "folk"
   ],
   "confidence": "high"
  },
@@ -1697,7 +2219,12 @@
   "votes": {
    "researcher": 2,
    "a": 2,
-   "b": null
+   "b": 2
+  },
+  "graders": 2,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1714,9 +2241,14 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 2
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 3
+  },
+  "spread": 1,
   "pending": false,
   "mode": "major",
   "pace": "slow",
@@ -1731,9 +2263,14 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 2
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": "minor",
   "pace": "slow",
@@ -1744,14 +2281,19 @@
   "confidence": "high"
  },
  "202163": {
-  "level": 3,
+  "level": 4,
   "votes": {
    "researcher": 3,
    "a": 4,
-   "b": null
+   "b": 4
+  },
+  "graders": 4,
+  "syllabus": {
+   "level": 5,
+   "boards": 2
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": "major",
   "pace": "slow",
   "character": [
@@ -1765,7 +2307,12 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1782,11 +2329,16 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 2
   },
-  "spread": 0,
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 3
+  },
+  "spread": 1,
   "pending": false,
-  "mode": "major",
+  "mode": null,
   "pace": "slow",
   "character": [
    "tender",
@@ -1799,7 +2351,12 @@
   "votes": {
    "researcher": 7,
    "a": 7,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1816,7 +2373,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1833,9 +2395,14 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 6
   },
-  "spread": 0,
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "slow",
@@ -1850,7 +2417,12 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -1867,10 +2439,15 @@
   "votes": {
    "researcher": 3,
    "a": 2,
-   "b": null
+   "b": 2
+  },
+  "graders": 2,
+  "syllabus": {
+   "level": 2,
+   "boards": 3
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -1880,14 +2457,19 @@
   "confidence": "medium"
  },
  "202257": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 8
   },
-  "spread": 1,
-  "pending": true,
+  "graders": 7,
+  "syllabus": {
+   "level": 8,
+   "boards": 1
+  },
+  "spread": 2,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -1901,10 +2483,15 @@
   "votes": {
    "researcher": 5,
    "a": 6,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -1918,10 +2505,15 @@
   "votes": {
    "researcher": 6,
    "a": 7,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 5,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -1931,19 +2523,24 @@
   "confidence": "medium"
  },
  "202305": {
-  "level": 4,
+  "level": 6,
   "votes": {
    "researcher": 6,
    "a": 4,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 2,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
-   "folk",
-   "lyrical"
+   "lyrical",
+   "folk"
   ],
   "confidence": "medium"
  },
@@ -1952,32 +2549,43 @@
   "votes": {
    "researcher": 7,
    "a": 7,
-   "b": null
+   "b": 6
   },
-  "spread": 0,
+  "graders": 7,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
-   "dark",
-   "lyrical"
+   "lyrical",
+   "dark"
   ],
   "confidence": "medium"
  },
  "202324": {
-  "level": 5,
+  "level": 7,
   "votes": {
    "researcher": 7,
    "a": 5,
-   "b": null
+   "b": 8
   },
-  "spread": 2,
-  "pending": true,
+  "graders": 7,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
+  },
+  "spread": 3,
+  "pending": false,
   "mode": null,
   "pace": "lively",
   "character": [
    "virtuosic",
-   "folk"
+   "folk",
+   "dance"
   ],
   "confidence": "medium"
  },
@@ -1986,7 +2594,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -2003,7 +2616,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 2
   },
   "spread": 0,
   "pending": false,
@@ -2020,15 +2638,20 @@
   "votes": {
    "researcher": 9,
    "a": 7,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 2,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
-   "dramatic",
-   "lyrical"
+   "lyrical",
+   "dramatic"
   ],
   "confidence": "medium"
  },
@@ -2037,7 +2660,12 @@
   "votes": {
    "researcher": 5,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 6,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -2054,7 +2682,12 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 2,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
@@ -2067,14 +2700,19 @@
   "confidence": "high"
  },
  "202348": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 7,
    "a": 6,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 8,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -2088,11 +2726,16 @@
   "votes": {
    "researcher": 3,
    "a": 3,
-   "b": null
+   "b": 3
+  },
+  "graders": 3,
+  "syllabus": {
+   "level": 3,
+   "boards": 1
   },
   "spread": 0,
   "pending": false,
-  "mode": "major",
+  "mode": null,
   "pace": "moderate",
   "character": [
    "dance",
@@ -2101,31 +2744,42 @@
   "confidence": "high"
  },
  "202362": {
-  "level": 6,
+  "level": 5,
   "votes": {
    "researcher": 6,
    "a": 6,
-   "b": null
+   "b": 7
   },
-  "spread": 0,
+  "graders": 6,
+  "syllabus": {
+   "level": 4,
+   "boards": 1
+  },
+  "spread": 1,
   "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
    "dramatic",
-   "folk"
+   "folk",
+   "lyrical"
   ],
   "confidence": "medium"
  },
  "202366": {
-  "level": 5,
+  "level": 6,
   "votes": {
    "researcher": 6,
    "a": 5,
-   "b": null
+   "b": 6
+  },
+  "graders": 6,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -2135,14 +2789,19 @@
   "confidence": "low"
  },
  "202402": {
-  "level": 6,
+  "level": 7,
   "votes": {
    "researcher": 7,
    "a": 6,
-   "b": null
+   "b": 7
+  },
+  "graders": 7,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "moderate",
   "character": [
@@ -2151,14 +2810,19 @@
   "confidence": "low"
  },
  "202500": {
-  "level": 4,
+  "level": 6,
   "votes": {
    "researcher": 4,
    "a": 5,
-   "b": null
+   "b": 5
+  },
+  "graders": 5,
+  "syllabus": {
+   "level": 7,
+   "boards": 1
   },
   "spread": 1,
-  "pending": true,
+  "pending": false,
   "mode": null,
   "pace": "slow",
   "character": [
