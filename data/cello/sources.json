@@ -13433,18 +13433,6 @@
   "slice": "c12_ries-mendelssohn-reinecke",
   "levelGuess": 8,
   "levelBasis": "played on the A string alone, high positions",
-  "grading": {
-   "votes": {
-    "researcher": 8,
-    "a": 7,
-    "b": 8
-   },
-   "graders": 8,
-   "syllabus": {
-    "level": 7,
-    "boards": 3
-   }
-  },
   "confidence": "medium",
   "duoPartner": false,
   "gap": true,
@@ -25867,7 +25855,15 @@
   },
   "sources": [
    "https://www.deezer.com/album/587588502"
-  ]
+  ],
+  "verified": {
+   "chunk": "v039",
+   "sources": [
+    "https://musicweb-international.com/classrev/2008/July08/Zemlinsky_8570540.htm",
+    "https://imslp.org/wiki/List_of_works_by_Alexander_von_Zemlinsky"
+   ],
+   "note": "Composed 1891; Naxos 8:03; Ricordi edition (Beaumont) 2005"
+  }
  },
  "201123": {
   "slice": "tech:sets",
@@ -31385,13 +31381,6 @@
   "slice": "t03_classical-lind-will",
   "levelGuess": 5,
   "levelBasis": "concertante cello solo against violin",
-  "grading": {
-   "votes": {
-    "researcher": 5,
-    "a": 4,
-    "b": 5
-   }
-  },
   "confidence": "medium",
   "duoPartner": null,
   "gap": true,
@@ -41188,7 +41177,14 @@
   },
   "sources": [
    "https://api.deezer.com/album/ (Zimmermann: Cello, Oboe and Trumpet Concertos; Canto di speranza, Gielen)"
-  ]
+  ],
+  "verified": {
+   "chunk": "v039",
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto_(Zimmermann,_Bernd_Alois)"
+   ],
+   "note": "IMSLP composition 1965-66, premiere 1968, Schott 1972; five movements"
+  }
  },
  "201818": {
   "slice": "t07_late-romantic-wagh-arak",
@@ -52954,13 +52950,6 @@
   "slice": "x05_britain-2",
   "levelGuess": 7,
   "levelBasis": "three large movements, sustained lyrical solo",
-  "grading": {
-   "votes": {
-    "researcher": 7,
-    "a": 7,
-    "b": null
-   }
-  },
   "confidence": "medium",
   "duoPartner": false,
   "gap": true,
@@ -53002,13 +52991,6 @@
   "slice": "x05_britain-2",
   "levelGuess": 7,
   "levelBasis": "long lyrical lines, high register, stamina",
-  "grading": {
-   "votes": {
-    "researcher": 7,
-    "a": 7,
-    "b": null
-   }
-  },
   "confidence": "medium",
   "duoPartner": false,
   "gap": true,
@@ -53025,13 +53007,6 @@
   "slice": "x05_britain-2",
   "levelGuess": 7,
   "levelBasis": "sustained rhapsodic writing, wide range",
-  "grading": {
-   "votes": {
-    "researcher": 7,
-    "a": 6,
-    "b": 7
-   }
-  },
   "confidence": "medium",
   "duoPartner": true,
   "gap": true,
@@ -53679,7 +53654,15 @@
   "sources": [
    "https://de.wikipedia.org/wiki/Eric_Zeisl",
    "https://api.deezer.com/search?q=Zeisl+Concerto+grosso+cello"
-  ]
+  ],
+  "verified": {
+   "chunk": "v039",
+   "sources": [
+    "https://www.radiotimescds.com/classical/112230/Erich_Zeisl_-_Orchestral_Works.htm",
+    "https://itunes.apple.com/search?term=Zeisl+Concerto+Grosso+Lysy&media=music&entity=song&limit=10"
+   ],
+   "note": "Yarlung YAR96820 (Lysy, Stulberg), three movements, 29:49 total; composed 1955-56"
+  }
  },
  "202295": {
   "slice": "x12_german-2",
@@ -62821,7 +62804,15 @@
    "https://ficksmusic.com/products/zwilich-cello-concerto-presser",
    "https://live.prestomusic.com/classical/products/9367221--ellen-taaffe-zwilich-cello-concerto-other-works",
    "https://southfloridaclassicalreview.com/2020/03/composer-zwilich-burnishes-her-legacy-with-cello-concerto-premiere/"
-  ]
+  ],
+  "verified": {
+   "chunk": "v039",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cello_Concerto_(Zwilich)",
+    "https://www.prostudiomasters.com/album/page/145734"
+   ],
+   "note": "Premiere 5 Mar 2020 Bailey/South Florida SO; Delos DE3596 movements 18:36; Wikipedia ~19 min"
+  }
  },
  "202648": {
   "slice": "x23_usa",
@@ -62845,7 +62836,15 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Ellen_Taaffe_Zwilich",
    "https://api.deezer.com/search?q=Zwilich+Double+Concerto+violin+cello"
-  ]
+  ],
+  "verified": {
+   "chunk": "v039",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Double_Concerto_(Zwilich)",
+    "https://en.wikipedia.org/wiki/Ellen_Taaffe_Zwilich"
+   ],
+   "note": "1991, Laredo/Robinson, Louisville; Presser ~18 min. First Edition label recording not directly confirmed (NYPL record inferred)"
+  }
  },
  "202649": {
   "slice": "u01",
@@ -77992,6 +77991,13 @@
   "slice": "w01",
   "levelGuess": 5,
   "levelBasis": "long cantabile lines, extended range",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 6
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78010,6 +78016,13 @@
   "slice": "w01",
   "levelGuess": 7,
   "levelBasis": "jazz-inflected virtuoso solo part",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 8,
+    "b": 8
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78029,6 +78042,13 @@
   "slice": "w01",
   "levelGuess": 4,
   "levelBasis": "short lyrical pieces",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 3,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78048,6 +78068,13 @@
   "slice": "w01",
   "levelGuess": 6,
   "levelBasis": "sustained colour effects, wide dynamic range",
+  "grading": {
+   "votes": {
+    "researcher": 6,
+    "a": 5,
+    "b": 6
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78066,6 +78093,13 @@
   "slice": "w01",
   "levelGuess": 5,
   "levelBasis": "folk-based writing, moderate range",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 5
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78084,6 +78118,13 @@
   "slice": "w01",
   "levelGuess": 6,
   "levelBasis": "extended lyrical and rhythmic writing, high register",
+  "grading": {
+   "votes": {
+    "researcher": 6,
+    "a": 5,
+    "b": 6
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78102,6 +78143,13 @@
   "slice": "w01",
   "levelGuess": 5,
   "levelBasis": "short folk-flavoured solo, double stops",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78121,6 +78169,13 @@
   "slice": "w01",
   "levelGuess": 6,
   "levelBasis": "full-length romantic-style concerto",
+  "grading": {
+   "votes": {
+    "researcher": 6,
+    "a": 6,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78140,6 +78195,13 @@
   "slice": "w01",
   "levelGuess": 5,
   "levelBasis": "lyrical romantic writing, thumb position",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 5
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78158,6 +78220,18 @@
   "slice": "w01",
   "levelGuess": 3,
   "levelBasis": "RCM 6-7 placement; first to fourth positions",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 1
+   },
+   "graders": 2,
+   "syllabus": {
+    "level": 3,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78177,6 +78251,13 @@
   "slice": "w01",
   "levelGuess": 4,
   "levelBasis": "UIL Grade 1 placement; thumb position and fast passagework",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 2,
+    "b": 2
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78196,6 +78277,13 @@
   "slice": "w01",
   "levelGuess": 5,
   "levelBasis": "slow sustained lines, muted throughout",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 3
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78215,6 +78303,13 @@
   "slice": "w01",
   "levelGuess": 5,
   "levelBasis": "baroque concerto, moderate range",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 4
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78233,6 +78328,18 @@
   "slice": "w01",
   "levelGuess": 3,
   "levelBasis": "RCM 6 / UIL Gr 2; slow cantabile line",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 2,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78253,6 +78360,18 @@
   "slice": "w01",
   "levelGuess": 7,
   "levelBasis": "RCM ARCT placement",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 5,
+    "b": 7
+   },
+   "graders": 7,
+   "syllabus": {
+    "level": 7,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78271,6 +78390,13 @@
   "slice": "w01",
   "levelGuess": 6,
   "levelBasis": "unaccompanied, wide range and double stops",
+  "grading": {
+   "votes": {
+    "researcher": 6,
+    "a": 6,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78289,6 +78415,13 @@
   "slice": "w01",
   "levelGuess": 7,
   "levelBasis": "full romantic-style concerto",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 8,
+    "b": 8
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78308,6 +78441,13 @@
   "slice": "w01",
   "levelGuess": 8,
   "levelBasis": "post-serial, extended techniques",
+  "grading": {
+   "votes": {
+    "researcher": 8,
+    "a": 9,
+    "b": 8
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78327,6 +78467,13 @@
   "slice": "w01",
   "levelGuess": 7,
   "levelBasis": "large-scale romantic sonata",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 8,
+    "b": 7
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78346,6 +78493,18 @@
   "slice": "w01",
   "levelGuess": 5,
   "levelBasis": "Trinity Gr 8 placement",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 4
+   },
+   "graders": 4,
+   "syllabus": {
+    "level": 5,
+    "boards": 1
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78365,6 +78524,13 @@
   "slice": "w01",
   "levelGuess": 6,
   "levelBasis": "extended single-work concerto",
+  "grading": {
+   "votes": {
+    "researcher": 6,
+    "a": 6,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78383,6 +78549,18 @@
   "slice": "w01",
   "levelGuess": 1,
   "levelBasis": "RCM 4 / UIL Gr 3; first position",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   },
+   "graders": 1,
+   "syllabus": {
+    "level": 1,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78402,6 +78580,13 @@
   "slice": "w01",
   "levelGuess": 3,
   "levelBasis": "UIL Gr 2 rondo; retailer lists it for ABRSM Gr 6",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 4,
+    "b": 3
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78421,6 +78606,18 @@
   "slice": "w01",
   "levelGuess": 7,
   "levelBasis": "RCM 10; unaccompanied contemporary idioms",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 4,
+    "b": 6
+   },
+   "graders": 6,
+   "syllabus": {
+    "level": 6,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78440,6 +78637,18 @@
   "slice": "w03",
   "levelGuess": 6,
   "levelBasis": "Trinity LTCL list; fast, virtuoso 3-minute piece",
+  "grading": {
+   "votes": {
+    "researcher": 6,
+    "a": 6,
+    "b": null
+   },
+   "graders": 6,
+   "syllabus": {
+    "level": 7,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78459,6 +78668,18 @@
   "slice": "w03",
   "levelGuess": 5,
   "levelBasis": "Trinity Grade 8 list (placement)",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 3,
+    "b": 3
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 5,
+    "boards": 1
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78477,6 +78698,13 @@
   "slice": "w03",
   "levelGuess": 5,
   "levelBasis": "Advanced; fast outer movements, lyrical finale (estimate)",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 7
+   }
+  },
   "confidence": "medium",
   "duoPartner": true,
   "refs": [
@@ -78497,6 +78725,18 @@
   "slice": "w02",
   "levelGuess": 5,
   "levelBasis": "RCM 9 list; companion No. 2 sits at RCM 8",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 4,
+    "b": 3
+   },
+   "graders": 4,
+   "syllabus": {
+    "level": 5,
+    "boards": 1
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78516,6 +78756,18 @@
   "slice": "w02",
   "levelGuess": 3,
   "levelBasis": "ABRSM Grade 6 piece",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 2,
+    "boards": 2
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -78536,6 +78788,13 @@
   "slice": "w02",
   "levelGuess": 7,
   "levelBasis": "contemporary solo piece, extended techniques; competition list",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 8,
+    "b": 9
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78555,6 +78814,13 @@
   "slice": "w02",
   "levelGuess": 5,
   "levelBasis": "RCM Level 9 list; theme and variations for solo cello",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 6
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78573,6 +78839,13 @@
   "slice": "w02",
   "levelGuess": 7,
   "levelBasis": "15-minute unaccompanied concert work",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 7,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78592,6 +78865,13 @@
   "slice": "w02",
   "levelGuess": 7,
   "levelBasis": "seven-movement unaccompanied cello work, 23 minutes",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 8,
+    "b": 8
+   }
+  },
   "confidence": "high",
   "duoPartner": false,
   "refs": [
@@ -78611,6 +78891,18 @@
   "slice": "w02",
   "levelGuess": 3,
   "levelBasis": "ABRSM Grade 6 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 2,
+    "b": 1
+   },
+   "graders": 2,
+   "syllabus": {
+    "level": 3,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78630,6 +78922,18 @@
   "slice": "w02",
   "levelGuess": 3,
   "levelBasis": "ABRSM Grade 6 list piece",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 1,
+    "b": 1
+   },
+   "graders": 1,
+   "syllabus": {
+    "level": 3,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78649,6 +78953,18 @@
   "slice": "w02",
   "levelGuess": 1,
   "levelBasis": "ABRSM Grade 3 list piece (Largo)",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 2,
+    "b": 2
+   },
+   "graders": 2,
+   "syllabus": {
+    "level": 1,
+    "boards": 1
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78668,6 +78984,13 @@
   "slice": "w02",
   "levelGuess": 1,
   "levelBasis": "ABRSM Grade 3 list piece (2010-15)",
+  "grading": {
+   "votes": {
+    "researcher": 1,
+    "a": 1,
+    "b": null
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78687,6 +79010,18 @@
   "slice": "w02",
   "levelGuess": 3,
   "levelBasis": "short lyrical piece, Henle grade 3",
+  "grading": {
+   "votes": {
+    "researcher": 3,
+    "a": 3,
+    "b": null
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 4,
+    "boards": 1
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [
@@ -78706,6 +79041,13 @@
   "slice": "w02",
   "levelGuess": 7,
   "levelBasis": "imposed work of an international competition semi-final",
+  "grading": {
+   "votes": {
+    "researcher": 7,
+    "a": 9,
+    "b": 8
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78725,6 +79067,13 @@
   "slice": "w02",
   "levelGuess": 4,
   "levelBasis": "short march, 98 seconds",
+  "grading": {
+   "votes": {
+    "researcher": 4,
+    "a": 2,
+    "b": 4
+   }
+  },
   "confidence": "low",
   "duoPartner": false,
   "refs": [
@@ -78743,6 +79092,13 @@
   "slice": "w02",
   "levelGuess": 5,
   "levelBasis": "romantic concert piece for cello and piano",
+  "grading": {
+   "votes": {
+    "researcher": 5,
+    "a": 6,
+    "b": 6
+   }
+  },
   "confidence": "medium",
   "duoPartner": false,
   "refs": [

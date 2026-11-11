@@ -43,13 +43,6 @@
   "set": null,
   "notes": "Played on the A string alone",
   "popularity": "lesser-known",
-  "mode": null,
-  "pace": "lively",
-  "character": [
-   "virtuosic",
-   "dramatic",
-   "playful"
-  ],
   "imslpPage": "Mose-Fantasia (Paganini, Niccolò)",
   "rejectReason": "duplicate of 200583",
   "rejectNote": "Same work as 200583 (Moses variations, MS 23, Fournier arr.), which has the fuller title and year. Also: the note 'A string' is wrong for the original (G string); check 200583's note",
@@ -79,12 +72,6 @@
   "set": null,
   "notes": "For violin, cello and orchestra; two movements on the disc",
   "popularity": "lesser-known",
-  "mode": "major",
-  "pace": "moderate",
-  "character": [
-   "lyrical",
-   "playful"
-  ],
   "rejectReason": "not found",
   "rejectNote": "Disc is Gretry, Gossec, Pieltain & Gresnick: Pieltain's work there is Violin Concerto No. 3 in B-flat. The D-major violin-cello symphonie concertante belongs to another composer on the disc (by elimination Gossec; cellist Francois Poly per retailer listings); no Pieltain symphonie concertante found",
   "rejectSources": [
@@ -376,12 +363,6 @@
   "set": null,
   "notes": "Written for the Scottish Chamber Orchestra's principal cello, for amateur-friendly forces",
   "popularity": "lesser-known",
-  "mode": null,
-  "pace": "moderate",
-  "character": [
-   "lyrical",
-   "playful"
-  ],
   "rejectReason": "duplicate of 202768",
   "rejectNote": "Same work as 202768 (Davies, Peter Maxwell; composer spelled the other way round). Premiere soloist was William Conway, not Robin Miller as the note says",
   "rejectSources": [
@@ -414,12 +395,6 @@
   "set": null,
   "notes": "Written for Peers Coetmore; lyrical, Irish-inflected, long sustained lines",
   "popularity": "lesser-known",
-  "mode": "minor",
-  "pace": "moderate",
-  "character": [
-   "lyrical",
-   "folk"
-  ],
   "rejectReason": "duplicate of 201745",
   "rejectNote": "Same work as 201745",
   "rejectSources": [
@@ -445,13 +420,6 @@
   "set": null,
   "notes": "Written for Peers Coetmore; Irish-folk colour, rhapsodic first movement",
   "popularity": "lesser-known",
-  "mode": "minor",
-  "pace": "moderate",
-  "character": [
-   "lyrical",
-   "folk",
-   "dramatic"
-  ],
   "rejectReason": "duplicate of 201747",
   "rejectNote": "Same work as 201747",
   "rejectSources": [
@@ -484,5 +452,40 @@
    "https://recursos.march.es/culturales/documentos/conciertos/cc305.pdf"
   ],
   "chunk": "v010"
+ },
+ {
+  "id": 202646,
+  "composer": "Zhou Long",
+  "title": "Concerto (\"Three Continents\")",
+  "aka": [
+   "Cello Concerto \"Three Continents\""
+  ],
+  "type": "concerto",
+  "settings": [
+   "orchestra"
+  ],
+  "instruments": {
+   "cello": 1,
+   "orchestra": 1
+  },
+  "level": 8,
+  "year": "",
+  "minutes": 32,
+  "set": null,
+  "notes": "Three movements: Cello Cycles, Aria, Tipsy Poet; recorded by Jan Vogler",
+  "popularity": "lesser-known",
+  "mode": null,
+  "pace": "moderate",
+  "character": [
+   "dramatic",
+   "folk"
+  ],
+  "rejectReason": "doubtful attribution",
+  "rejectNote": "Three Continents (2019) is a joint concerto: Muhly, Helbig and Zhou Long wrote one movement each (~10 min each); Zhou wrote only 'Tipsy Poet'. Not a Zhou Long concerto",
+  "rejectSources": [
+   "https://www.planethugill.com/2019/05/three-continents-three-composers-one.html?m=1",
+   "https://gramophone.co.uk/review/shostakovich-cello-concerto-no-2-jan-vogler"
+  ],
+  "chunk": "v039"
  }
 ]
