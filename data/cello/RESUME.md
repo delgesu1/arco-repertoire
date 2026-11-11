@@ -63,6 +63,11 @@ folders live in the session scratchpad, not the repository.
 - With ten agents running the window will reach about 86%: **launch nothing more in window 2** beyond one or two replacements; on each notification just `import.ts` and commit in batches.
 - **Small things the checker reports** (fix in one cleanup pass once research is in, not one by one): ABRSM and Trinity scale books need a composer the checker accepts (see how the violin catalogue names exam-board books); Bellini and any other composer without metadata go into `data/cello/composers-extra.json`; Ševčík Op. 2 entries need a shared `set`; Castelnuovo-Tedesco's *I nottambuli* is in twice under two titles.
 
+## Update, 2026-11-10 21:30 EST (window 2 at 79%, resets 01:20 EST; weekly 51%; wake-up cron set for 01:33)
+- **Catalogue: 2,418 works.** Transcription track complete (a01–a05; 157 arrangements in the catalogue). Technical complete. IMSLP curation complete.
+- **Modern:** done x01–x09, x11, x12, x15, x16, x19–x22. **Running (last launches of window 2):** x10, x13, x14. **Left for window 3:** x17_south-1, x18_south-2, x23_usa-5. Second-look list for a later pass: the Canadian composers in x02 (the Canadian Music Centre could not be reached), and the "partial" composers each slice names in its `composers_checked`.
+- **Window 3 plan, in order:** (1) the three modern slices; (2) cleanup pass on what `check.ts` reports and the 5 composers without metadata (`import-report.json`); (3) production build and a look at hidden `/cello`; (4) coverage audit against `reference/` with the blind hit rate recorded first; (5) exam placements; (6) grading pilot and full grading; then verification, cross-listing, recordings, details, advisor.
+
 ## Findings worth keeping
 - The site's scale sits lower than a naive reading: violin Bach A minor = 3, Mozart No. 3 = 6, Bruch and Mendelssohn = 7,
   Beethoven = 8, Brahms and Tchaikovsky = 9. First cello proposals ran about one level high for the big sonatas and
