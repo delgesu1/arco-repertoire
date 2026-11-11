@@ -211,14 +211,14 @@ Duport, Jean-Louis | Étude No. 7 in G minor | etude | solo | vc | 1806 | 3 | 6 
 Duport, Jean-Louis | Étude No. 8 in D major | etude | solo | vc | 1806 | 4 | 7 | Double stops | | 21 Études
 Piatti, Alfredo | Caprice No. 1 in G minor | etude | solo | vc | 1865 | 3 | 8 | Self-accompanying string crossings | | 12 Caprices, Op. 25
 Piatti, Alfredo | Caprice No. 12 in E minor | etude | solo | vc | 1865 | 5 | 9 | | | 12 Caprices, Op. 25
-Dotzauer, Friedrich | 113 Studies, Book 1 (Nos. 1–34) | etude | solo | vc | c. 1900 | | 2 | The standard first study book, in Klingenberg's selection |
-Dotzauer, Friedrich | 113 Studies, Book 2 (Nos. 35–62) | etude | solo | vc | c. 1900 | | 4 | |
-Dotzauer, Friedrich | 113 Studies, Book 4 (Nos. 86–113) | etude | solo | vc | c. 1900 | | 7 | |
-Lee, Sebastian | 40 Melodic and Progressive Studies, Op. 31, Book 1 (Nos. 1–22) | etude | solo | vc | 1842 | | 3 | |
-Lee, Sebastian | 40 Melodic and Progressive Studies, Op. 31, Book 2 (Nos. 23–40) | etude | solo | vc | 1842 | | 5 | |
+Dotzauer, Friedrich | 113 Studies, Book 1 (Nos. 1–34) | etude | solo | vc | c. 1900 | | 2 | The standard first study book, in Klingenberg's selection | | 113 Studies
+Dotzauer, Friedrich | 113 Studies, Book 2 (Nos. 35–62) | etude | solo | vc | c. 1900 | | 4 | | | 113 Studies
+Dotzauer, Friedrich | 113 Studies, Book 4 (Nos. 86–113) | etude | solo | vc | c. 1900 | | 7 | | | 113 Studies
+Lee, Sebastian | 40 Melodic and Progressive Studies, Op. 31, Book 1 (Nos. 1–22) | etude | solo | vc | 1842 | | 3 | | | 40 Melodic and Progressive Studies, Op. 31
+Lee, Sebastian | 40 Melodic and Progressive Studies, Op. 31, Book 2 (Nos. 23–40) | etude | solo | vc | 1842 | | 5 | | | 40 Melodic and Progressive Studies, Op. 31
 Franchomme, Auguste | 12 Caprices, Op. 7 | etude | solo,duo | vc | 1835 | 35 | 7 | With an optional second cello |
-Grützmacher, Friedrich | Technology of Cello Playing, Op. 38, Book 1 (Nos. 1–12) | etude | solo | vc | 1854 | | 6 | |
-Grützmacher, Friedrich | Technology of Cello Playing, Op. 38, Book 2 (Nos. 13–24) | etude | solo | vc | 1854 | | 9 | |
+Grützmacher, Friedrich | Technology of Cello Playing, Op. 38, Book 1 (Nos. 1–12) | etude | solo | vc | 1854 | | 6 | | | Technology of Cello Playing, Op. 38
+Grützmacher, Friedrich | Technology of Cello Playing, Op. 38, Book 2 (Nos. 13–24) | etude | solo | vc | 1854 | | 9 | | | Technology of Cello Playing, Op. 38
 Servais, Adrien-François | Six Caprices, Op. 11 | etude | solo,duo | vc | 1854 | 22 | 8 | With an optional second cello |
 Schroeder, Alwin | 170 Foundation Studies, Volume 1 | etude | solo | vc | 1916 | | 3 | An anthology from Dotzauer, Lee, Franchomme and others |
 Kummer, Friedrich August | Ten Melodic Studies, Op. 57 | etude | solo,duo | vc | c. 1840 | 20 | 3 | With an optional second cello |

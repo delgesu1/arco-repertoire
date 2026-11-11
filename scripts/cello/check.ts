@@ -127,7 +127,7 @@ const seenIds = new Set<number>();
 const seenTitles = new Set<string>();
 /** "Op. 73 No. 1", "BWV 1007", "Hob. VIIb:1": the catalogue number and the number within it, as one key */
 const catalogueNumber = (title: string) =>
-  title.match(/\b(Op\.|BWV|K\.|Hob\.|RV|HWV|WoO|D\.|TWV|Sz\.|M\.|S\.|W)\s?([\w:.-]+?)(?:,? No\. (\d+))?(?=[\s,)]|$)/)?.slice(1).filter(Boolean).join(" ") ?? null;
+  title.match(/\b(Op\.|BWV|K\.|Hob\.|RV|HWV|WoO|Wq\.|WD|D\.|TWV|Sz\.|M\.|S\.|G\.|H\.|B\.)\s?([\w:.-]*\d[\w:.-]*?)(?:,? No\. (\d+))?(?=[\s,)]|$)/)?.slice(1).filter(Boolean).join(" ") ?? null;
 const numbers = new Map<string, SoloWork>();
 
 for (const w of works) {
@@ -147,7 +147,9 @@ for (const w of works) {
   for (const [k, alts] of Object.entries(w.alternatives ?? {})) if (!ins[k as keyof Scoring]) err(w, `alternatives.${k}: there is no ${k} part to replace (${alts.join(", ")})`);
   for (const m of settingErrors(w.settings, ins, w.alternatives)) err(w, m);
 
-  if (/\barr\./i.test(w.title) && !w.arranger) err(w, 'the title says "arr." but there is no arranger');
+  // "(arr. Feuillard)" names its arranger and needs the field; the generic "(arr. for cello)" may stand without one
+  // where no source names the arranger (a syllabus arrangement: the notes say so)
+  if (/\barr\. (?!for cello)/i.test(w.title) && !w.arranger) err(w, 'the title names an arranger but there is no arranger field');
   if (w.partLevels) {
     if (w.partLevels.cello == null && w.partLevels["cello 1"] == null) err(w, "partLevels has no cello part");
     else if ((w.partLevels.cello ?? w.partLevels["cello 1"]) !== w.level) err(w, `level ${w.level} but partLevels gives the cello ${w.partLevels.cello ?? w.partLevels["cello 1"]}`);
