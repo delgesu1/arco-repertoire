@@ -17,7 +17,12 @@
   "Duport, Jean-Louis: Étude No. 7 in G minor (c11_pleyel-hummel-bach, tech:sets)",
   "Duport, Jean-Louis: Étude No. 8 in D major (c11_pleyel-hummel-bach, tech:sets)",
   "Piatti, Alfredo: Caprice No. 1 in G minor (c15_servais-offenbach-piatti, tech:sets)",
-  "Piatti, Alfredo: Caprice No. 12 in E minor (c15_servais-offenbach-piatti, tech:sets)"
+  "Piatti, Alfredo: Caprice No. 12 in E minor (c15_servais-offenbach-piatti, tech:sets)",
+  "Casella, Alfredo: \"Notturno e Tarantella, Op. 54 (arr. for cello)\" merged into \"Notturno e Tarantella, Op. 54\"",
+  "Castelnuovo-Tedesco, Mario: \"I Nottambuli, Op. 47 (Variazioni fantastiche)\" merged into \"I nottambuli, Op. 47\"",
+  "Fauré, Gabriel: \"Berceuse, Op. 16 (arr. for cello)\" merged into \"Berceuse in D major, Op. 16\"",
+  "Godard, Benjamin: \"Berceuse, from Jocelyn, Op. 100 (arr. for cello)\" merged into \"Berceuse from Jocelyn, Op. 100\"",
+  "Tchaikovsky, Pyotr Ilyich: \"Andante cantabile, from String Quartet No. 1, Op. 11 (arr. for cello and orchestra)\" merged into \"Andante cantabile, from String Quartet No. 1, Op. 11 (version for cello)\""
  ],
  "benchmarksFromSlices": 175,
  "benchmarksAdded": [
@@ -287,6 +292,10 @@
   {
    "title": "Hovhaness, Alan: Fantasy for Double Bass and Piano, Op. 277",
    "why": "no cello in the scoring"
+  },
+  {
+   "title": "Ševčík, Otakar: School of Bowing Technique, Op. 2, Parts 1–6 (Feuillard edition)",
+   "why": "excluded: the same work as the three Bärenreiter volumes; low-confidence edition record"
   }
  ],
  "repaired": [
@@ -783,11 +792,5 @@
   "Whitehouse, William Edward: Scale and Arpeggio Album for the Violoncello: settings [] → [\"solo\"]",
   "Yampolsky, Mark: Violoncello Technique: settings [] → [\"solo\"]"
  ],
- "composersWithoutMetadata": [
-  "Bacri, Nicolas",
-  "Bellini, Vincenzo",
-  "Dukas, Paul",
-  "Greif, Olivier",
-  "Jarrell, Michael"
- ]
+ "composersWithoutMetadata": []
 }

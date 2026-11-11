@@ -165,6 +165,8 @@ for (const path of sliceFiles) {
   }
 }
 // the technical track's groups (data/cello/technical/AGENT_BRIEF.md): the same flow, with the fields it names differently
+// single entries left out by hand, with the reason (data/cello/exclude.json: "Composer|Title" → why)
+const exclude: Record<string, string> = readIf("data/cello/exclude.json", {});
 const techDir = join(ROOT, "data/cello/technical/out");
 const trim: Record<string, string[]> = readIf("data/cello/technical/trim.json", {});
 interface Tech extends Omit<Curated, "popularity" | "settings"> {
@@ -273,6 +275,10 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
 
   const arranger = b ? b.arranger : (c.arranger ?? undefined);
   if (/\(arr\./.test(title) && !arranger && !/arr\. for cello/.test(title)) title = title.replace(/\s*\(arr\.[^)]*\)/, " (arr. for cello)");
+  if (exclude[`${composer}|${title}`]) {
+    report.dropped.push({ title: label, why: `excluded: ${exclude[`${composer}|${title}`]}` });
+    continue;
+  }
   const regKey = `${composer}|${title}`;
   const id = registry[regKey] ?? (registry[regKey] = next++);
   // an alternative must replace a part the scoring has: "orchestra" stands for the string orchestra where that is the
@@ -300,7 +306,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     year: str(b ? b.year : c.year),
     minutes: (b ? b.minutes : c.minutes) ?? null,
     set: (b ? b.set : c.set) ?? null,
-    notes: str(b ? b.notes : c.notes).slice(0, 160),
+    notes: str(b ? b.notes : c.notes).slice(0, 120),
     popularity: c.popularity === "well-known" ? "well-known" : b && !c.popularity ? null : "lesser-known",
     ...(b?.mode !== undefined ? { mode: b.mode } : {}),
     ...(b?.pace ? { pace: b.pace } : {}),
@@ -329,6 +335,42 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     floor: c.floor,
     sources: c.sources ?? [],
   };
+}
+// the same work entered by two research tracks under two titles ("Berceuse in D major, Op. 16" and "Berceuse, Op. 16
+// (arr. for cello)"): same composer, same catalogue number, and titles that share most of their words. The benchmark
+// stays, then the curators' entry, then the modern track's, the transcription track's, the technical track's.
+{
+  const STOP = new Set(["in", "for", "the", "a", "and", "of", "from", "major", "minor", "flat", "sharp", "cello", "piano", "no", "op", "arr", "version"]);
+  const main = (t: string) => new Set(fold(t.replace(/\([^)]*\)/g, " ")).split(" ").filter((x) => x.length > 1 && !STOP.has(x) && !/^\d+$/.test(x)));
+  const rank = (w: SoloWork) => {
+    const sl = String((sources[w.id] as { slice?: string }).slice ?? "");
+    return w.benchmark ? 0 : sl.startsWith("tech:") ? 4 : sl.startsWith("a") ? 3 : sl.startsWith("x") ? 2 : 1;
+  };
+  const groups = new Map<string, SoloWork[]>();
+  for (const w of works) {
+    const n = catNo(w.title);
+    if (n) groups.set(`${w.composer}|${n}`, [...(groups.get(`${w.composer}|${n}`) ?? []), w]);
+  }
+  const gone = new Set<number>();
+  for (const g of groups.values()) {
+    if (g.length < 2) continue;
+    g.sort((x, y) => rank(x) - rank(y) || x.id - y.id);
+    for (let i = 0; i < g.length; i++)
+      for (let j = i + 1; j < g.length; j++) {
+        if (gone.has(g[i].id) || gone.has(g[j].id) || (g[i].set && g[i].set === g[j].set)) continue;
+        const [a, b] = [main(g[i].title), main(g[j].title)];
+        const shared = [...a].filter((x) => b.has(x)).length / Math.max(1, Math.min(a.size, b.size));
+        if (shared >= 0.6) {
+          gone.add(g[j].id);
+          report.duplicatesAcrossSlices.push(`${g[j].composer}: "${g[j].title}" merged into "${g[i].title}"`);
+        }
+      }
+  }
+  for (let i = works.length - 1; i >= 0; i--)
+    if (gone.has(works[i].id)) {
+      delete sources[works[i].id];
+      works.splice(i, 1);
+    }
 }
 works.sort((a, b) => a.id - b.id);
 

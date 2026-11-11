@@ -36,7 +36,7 @@ const Work = z
     id: z.number().int().min(CELLO.ids.first).max(CELLO.ids.last),
     composer: z
       .string()
-      .regex(/^([^,]+, .+|\p{Lu}\p{Ll}+ \p{Lu}[\p{Ll}-]+|\p{Lu}[\p{Ll}-]+)$/u, 'composer must be "Surname, Given names" (or family name first: "Tan Dun", or one name)'),
+      .regex(/^([^,]+, .+|\p{Lu}\p{Ll}+ \p{Lu}[\p{Ll}-]+|\p{Lu}[\p{Ll}-]+|ABRSM|AMEB|Trinity College London|The Royal Conservatory|Royal Irish Academy of Music)$/u, 'composer must be "Surname, Given names" (or family name first: "Tan Dun", or one name)'),
     title: z.string().min(1),
     arranger: z.string().trim().min(1).optional(),
     aka: z.array(z.string().min(1)).optional(),
