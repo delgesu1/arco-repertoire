@@ -5,6 +5,7 @@
  *   data/cello/cross-listed.json  works another section owns that the cello list shows too, by id: the cello part's level,
  *                                 type and settings
  *   data/cello/composers.json     metadata for composers found neither in the violin rows nor in data/chamber/composers.json
+ *   data/cello/recordings-judged.json  YouTube picks for the cello section's own works (scripts/cello/recordings.ts); optional
  *   data/build/catalogue.json     the violin catalogue: composer metadata, and the violin works the cello section lists
  *   data/build/chamber.json       the chamber catalogue: the chamber works the cello section lists (ensembles of cellos)
  *   data/chamber/composers.json   metadata for chamber-only composers
@@ -40,6 +41,20 @@ const violin = (read("data/build/catalogue.json") as Catalogue).pieces;
 const chamber = (read("data/build/chamber.json") as ChamberCatalogue).pieces;
 const chamberComposers: Record<string, ChamberComposer> = read("data/chamber/composers.json");
 const levels = read("data/source/levels.json");
+interface Judged {
+  confidence: "high" | "medium" | "low" | "none";
+  video: { id: string; title: string | null; channel: string | null; seconds: number | null; views?: number | null } | null;
+  alternates: string[];
+  compilation?: boolean;
+}
+const judged: Record<string, Judged> = readIf("data/cello/recordings-judged.json", {});
+// the high- and medium-confidence picks, as scripts/build-chamber.ts attaches them
+const recordingOf = (id: number): Piece["recording"] => {
+  const j = judged[String(id)];
+  return j?.video && (j.confidence === "high" || j.confidence === "medium")
+    ? { id: j.video.id, title: j.video.title ?? "", channel: j.video.channel ?? "", seconds: j.video.seconds, alternates: j.alternates }
+    : null;
+};
 
 const errors: string[] = [];
 const err = (w: { id: number; title?: string }, m: string) => errors.push(`${w.id} ${w.title ?? ""}: ${m}`);
@@ -102,9 +117,8 @@ for (const w of works) {
     pace: w.pace ?? null,
     character: w.character ?? [],
     popularity: w.popularity,
-    fame: fame({ id: w.id, popularity: w.popularity, views: 0, examBoards: examBoards.length, benchmark: w.benchmark === "approved" }),
-    // recordings come later (docs/new-instrument-playbook.md, phase 8)
-    recording: null,
+    fame: fame({ id: w.id, popularity: w.popularity, views: judged[String(w.id)]?.video?.views ?? 0, examBoards: examBoards.length, benchmark: w.benchmark === "approved" }),
+    recording: recordingOf(w.id),
     sections: ["cello", ...(w.sections ?? []).filter((s) => s !== "cello")],
     ...(w.aka?.length ? { alsoTitled: w.aka } : {}),
   });
@@ -146,6 +160,28 @@ for (const [rawId, x] of Object.entries(crossListed)) {
 if (errors.length) {
   console.error(`Cello build failed with ${errors.length} problem(s):\n  ` + errors.slice(0, 40).join("\n  "));
   process.exit(1);
+}
+
+// a video two of the section's own works share (one search answering two) stays with the work its length fits best, unless
+// it is an album or programme that includes both (compilation); cross-listed works keep their owner's recording
+{
+  const own = new Set(works.map((w) => w.id));
+  const byVideo = new Map<string, Piece[]>();
+  for (const p of pieces)
+    if (p.recording && own.has(p.id) && !judged[String(p.id)]?.compilation) byVideo.set(p.recording.id, [...(byVideo.get(p.recording.id) ?? []), p]);
+  let dropped = 0;
+  for (const group of byVideo.values()) {
+    if (group.length < 2) continue;
+    const secs = group[0].recording!.seconds;
+    const fit = (p: Piece) => (p.minutes && secs ? Math.abs(Math.log(secs / 60 / p.minutes)) : 9);
+    const keep = [...group].sort((a, b) => fit(a) - fit(b))[0];
+    for (const p of group)
+      if (p !== keep) {
+        p.recording = null;
+        dropped++;
+      }
+  }
+  if (dropped) console.log(`Recordings: dropped ${dropped} that shared a video with another work`);
 }
 
 assertNoExcludedPerformers(pieces); // docs/recording-rules.md
