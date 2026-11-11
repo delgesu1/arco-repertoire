@@ -22,6 +22,7 @@
   "Duport, Jean-Louis: Étude No. 8 in D major (c11_pleyel-hummel-bach, tech:sets)",
   "Piatti, Alfredo: Caprice No. 1 in G minor (c15_servais-offenbach-piatti, tech:sets)",
   "Piatti, Alfredo: Caprice No. 12 in E minor (c15_servais-offenbach-piatti, tech:sets)",
+  "Albert, Eugen d': \"Concerto in C major, Op. 20\" merged into \"Concerto in C major, Op. 20\"",
   "Brahms, Johannes: \"Hungarian Dances, WoO 1 (arr. for cello)\" merged into \"21 Hungarian Dances, WoO 1 (arr. for cello)\"",
   "Casella, Alfredo: \"Notturno e Tarantella, Op. 54 (arr. for cello)\" merged into \"Notturno e Tarantella, Op. 54\"",
   "Castelnuovo-Tedesco, Mario: \"I Nottambuli, Op. 47 (Variazioni fantastiche)\" merged into \"I nottambuli, Op. 47\"",
@@ -455,6 +456,18 @@
    "why": "excluded: the same work as violin 4807 (same score and scoring), which the cello section now lists by id (data/cello/cross-listed-extra.json)"
   },
   {
+   "title": "Romberg, Andreas: Duo for Violin and Cello, Op. 2 No. 1",
+   "why": "excluded: the three Duos concertants Op. 2 were published jointly by Andreas and Bernhard Romberg; the entry under Bernhard Romberg is kept"
+  },
+  {
+   "title": "Romberg, Andreas: Duo for Violin and Cello, Op. 2 No. 2",
+   "why": "excluded: the three Duos concertants Op. 2 were published jointly by Andreas and Bernhard Romberg; the entry under Bernhard Romberg is kept"
+  },
+  {
+   "title": "Romberg, Andreas: Duo for Violin and Cello, Op. 2 No. 3",
+   "why": "excluded: the three Duos concertants Op. 2 were published jointly by Andreas and Bernhard Romberg; the entry under Bernhard Romberg is kept"
+  },
+  {
    "title": "Scelsi, Giacinto: Duo for Violin and Cello",
    "why": "excluded: the same work as violin 4847 (same score and scoring), which the cello section now lists by id (data/cello/cross-listed-extra.json)"
   },
@@ -497,7 +510,7 @@
   "Aho, Kalevi: Triple Concerto for Violin, Cello and Piano: settings [\"other\",\"orchestra\"] → [\"piano\",\"orchestra\",\"other\"]",
   "Alborea, Francesco: Sonata in C major: settings [\"continuo\",\"piano\"] → [\"piano\"]",
   "Alborea, Francesco: Sonata in C major: alternative for \"continuo\" dropped (no such part, or an instrument the vocabulary lacks)",
-  "Aldrovandini, Giuseppe: Sonata in B-flat major: settings [\"continuo\",\"piano\"] → [\"piano\"]",
+  "Aldrovandini, Giuseppe Antonio Vincenzo: Sonata in B-flat major: settings [\"continuo\",\"piano\"] → [\"piano\"]",
   "Alexanian, Diran: Traité théorique et pratique du violoncelle: settings [] → [\"solo\"]",
   "Bach, Carl Philipp Emanuel: Sonata in C major, Wq. 136, H. 558: settings [\"piano\"] → [\"piano\",\"continuo\"]",
   "Bach, Carl Philipp Emanuel: Sonata in D major, Wq. 137, H. 559: settings [\"piano\"] → [\"piano\",\"continuo\"]",
@@ -594,7 +607,7 @@
   "Dotzauer, Friedrich: Cello Etudes, Vol. 3 (ed. Kennaway): settings [] → [\"solo\"]",
   "Dotzauer, Friedrich: Études for Cello (selection, ed. Alwin Schroeder): settings [] → [\"solo\"]",
   "Dotzauer, Friedrich: Flageolett-Schule (School of Harmonics), Op. 147: settings [] → [\"solo\"]",
-  "Dounis, Demetrius C.: The Cellist's Guide to Finger Independence: settings [] → [\"solo\"]",
+  "Dounis, Demetrius Constantine: The Cellist's Guide to Finger Independence: settings [] → [\"solo\"]",
   "Dubois, Théodore: Suite concertante: settings [\"other\",\"orchestra\"] → [\"piano\",\"orchestra\"]",
   "Duport, Jean-Louis: Étude No. 1 in F major: settings [] → [\"solo\"]",
   "Duport, Jean-Louis: Étude No. 10 in A major: settings [] → [\"solo\"]",
@@ -771,7 +784,7 @@
   "Lee, Sebastian: Étude No. 7 in E-flat major: settings [] → [\"solo\"]",
   "Lee, Sebastian: Étude No. 8 in G major: settings [] → [\"solo\"]",
   "Lee, Sebastian: Étude No. 9 in B minor: settings [] → [\"solo\"]",
-  "Legg, Pat; Gout, Alan: Learning the Tenor Clef: settings [] → [\"solo\"]",
+  "Legg, Pat: Learning the Tenor Clef: settings [] → [\"solo\"]",
   "Leighton, Kenneth: Elegy, Op. 5: settings [\"piano\",\"orchestra\"] → [\"piano\"]",
   "Leighton, Kenneth: Elegy, Op. 5: alternative for \"orchestra\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Liebmann, Helene: Grande Sonate in B-flat major, Op. 11: alternative for \"piano\" dropped (no such part, or an instrument the vocabulary lacks)",
@@ -1036,13 +1049,13 @@
   "Zwilich, Ellen Taaffe: Double Concerto for Violin and Cello: settings [\"orchestra\"] → [\"orchestra\",\"other\"]"
  ],
  "composersWithoutMetadata": [],
- "graded": 3042,
- "ungraded": 25,
+ "graded": 3038,
+ "ungraded": 26,
  "verify": {
   "counts": {
-   "confirmed": 1617,
+   "confirmed": 1615,
    "fixed": 686,
-   "doubt": 270,
+   "doubt": 267,
    "reject": 19
   },
   "fields": {

@@ -41,6 +41,8 @@ export interface SoloConfig {
   peek: string;
   /** the étude sets listed study by study, by the composer's surname slug: the Arco line names the study (components/ArcoLine.tsx) */
   studySets: Record<string, string>;
+  /** the "Exam lists" filter's boards, when they are not the violin's (lib/vocab.ts EXAM_BOARDS) */
+  examBoards?: readonly string[];
   /** the advisor's copy, when the section has one (lib/sections.ts `advisor`) */
   ask?: AskCopy;
 }

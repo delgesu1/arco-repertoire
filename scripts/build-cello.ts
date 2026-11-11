@@ -26,7 +26,7 @@ import { join } from "node:path";
 import type { ChamberCatalogue, ChamberComposer } from "../lib/chamber/types";
 import { section, sectionOfId, type SectionKey } from "../lib/sections";
 import type { CrossListed, SoloComposer, SoloWork } from "../lib/solo/types";
-import type { Catalogue, EraKey, Piece } from "../lib/types";
+import type { Catalogue, EraKey, Piece, Scoring, SettingKey } from "../lib/types";
 import { fame } from "./fame";
 import { firstLast, slugify, surname } from "./names";
 import { assertNoExcludedPerformers } from "./recording-rules";
@@ -73,6 +73,28 @@ const composerMeta = (name: string): SoloComposer | null => {
   return chamberComposers[name] ?? celloComposers[name] ?? null;
 };
 
+/**
+ * A work's settings with the one its own scoring names first: rows, the sheet and the page's description show only the
+ * first ("Concerto · With orchestra"). The cello data lists a concerto for cello and orchestra that has a piano reduction
+ * as ["piano", "orchestra"]; the violin catalogue puts the orchestra first ("Orchestra or piano") or leaves the piano out.
+ * An orchestra in the scoring comes first; then the other settings the scoring names; then the rest, in their order.
+ */
+const ORCHESTRA = /orchestra/;
+function orderSettings(settings: SettingKey[], instruments: Scoring): SettingKey[] {
+  const parts = Object.keys(instruments);
+  const others = parts.filter((k) => k !== "cello");
+  const named: Record<SettingKey, boolean> = {
+    orchestra: parts.some((k) => ORCHESTRA.test(k)),
+    piano: "piano" in instruments,
+    continuo: "continuo" in instruments || "harpsichord" in instruments,
+    duo: (instruments.cello ?? 0) >= 2,
+    solo: others.length === 0 && (instruments.cello ?? 0) === 1,
+    other: others.some((k) => !ORCHESTRA.test(k) && !["piano", "continuo", "harpsichord"].includes(k)),
+  };
+  const rank = (s: SettingKey) => (s === "orchestra" && named.orchestra ? 0 : named[s] ? 1 : 2);
+  return [...settings].sort((a, b) => rank(a) - rank(b));
+}
+
 const chamberById = new Map(chamber.map((p) => [p.id, p]));
 const CELLO = section("cello");
 const pieces: Piece[] = [];
@@ -100,7 +122,7 @@ for (const w of works) {
     ...(arranger ? { arranger } : {}),
     level: w.level,
     type: w.type,
-    settings: w.settings,
+    settings: orderSettings(w.settings, w.instruments),
     // the violin catalogue's raw Sheet text; the cello data has settings and a scoring instead
     accompaniment: "",
     instruments: w.instruments,
@@ -149,7 +171,7 @@ for (const [rawId, x] of Object.entries(crossListed)) {
     ...base,
     level: x.level,
     type: x.type,
-    settings: x.settings,
+    settings: orderSettings(x.settings, scoring.instruments),
     // the owner's accompaniment text and exam listings are about its own instrument's part
     accompaniment: "",
     exams: "",

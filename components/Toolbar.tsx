@@ -251,6 +251,8 @@ function MorePanel({
   counts: ToolbarCounts;
   examBoards: boolean;
 }) {
+  // the boards whose syllabi the section's placements come from (lib/solo/config.ts `examBoards`)
+  const boards = useSolo().examBoards ?? EXAM_BOARDS;
   return (
     <>
       <Group label="Era">
@@ -283,7 +285,7 @@ function MorePanel({
       </Group>
       {examBoards && (
         <Group label="Exam lists">
-          {EXAM_BOARDS.map((b) => (
+          {boards.map((b) => (
             <Chip
               key={b}
               on={f.board === b}

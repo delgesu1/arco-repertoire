@@ -131,6 +131,7 @@ interface Graded {
 }
 const graded = readIf<Record<number, Graded>>("data/cello/grading/levels.json", {});
 const aliases = readIf<Record<string, string>>("data/cello/composer-aliases.json", {});
+const setsExtra = readIf<Record<string, string>>("data/cello/sets-extra.json", {});
 
 // ---------- gather ----------
 const byBenchmark = new Map(benchmarks.map((b) => [b.key, b]));
@@ -339,7 +340,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     level,
     year: str(b ? b.year : c.year),
     minutes: (b ? b.minutes : c.minutes) ?? null,
-    set: (b ? b.set : c.set) ?? null,
+    set: (b ? b.set : c.set) ?? setsExtra[regKey] ?? null,
     notes: str(b ? b.notes : c.notes).slice(0, 120),
     popularity: c.popularity === "well-known" ? "well-known" : b && !c.popularity ? null : "lesser-known",
     ...(b?.mode !== undefined ? { mode: b.mode } : g ? { mode: g.mode } : {}),

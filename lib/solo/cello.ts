@@ -34,5 +34,7 @@ export const CELLO: SoloConfig = {
   },
   backLabel: "All cello repertoire",
   peek: "Teaching or learning cello?",
+  // the boards the cello placements come from (docs/cello-plan.md, phase 1: AMEB, ASTA and NYSSMA could not be read)
+  examBoards: ["ABRSM", "Trinity", "RCM", "UIL", "Henle", "Suzuki"],
   studySets: { popper: "Popper", duport: "Duport", franchomme: "Franchomme", piatti: "Piatti" },
 };
