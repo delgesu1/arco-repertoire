@@ -68,6 +68,15 @@ folders live in the session scratchpad, not the repository.
 - **Modern:** done x01–x09, x11, x12, x15, x16, x19–x22. **Running (last launches of window 2):** x10, x13, x14. **Left for window 3:** only `x23_usa` (input `data/cello/modern/input/x23_usa.json`; the regrouping renamed it from x23_usa-5; x17 and x18 are done). Second-look list for a later pass: the Canadian composers in x02 (the Canadian Music Centre could not be reached), and the "partial" composers each slice names in its `composers_checked`.
 - **Window 3 plan, in order:** (1) the three modern slices; (2) cleanup pass on what `check.ts` reports and the 5 composers without metadata (`import-report.json`); (3) production build and a look at hidden `/cello`; (4) coverage audit against `reference/` with the blind hit rate recorded first; (5) exam placements; (6) grading pilot and full grading; then verification, cross-listing, recordings, details, advisor.
 
+## Update, 2026-11-11 about 01:45 EST (window 3: 01:30–06:30 EST; weekly 52%; wake-up cron set for 06:33)
+- Modern `x23_usa` running (the last research slice).
+- **Coverage audit under way** (`scripts/cello/coverage.ts`, brief `reference/coverage/BRIEF.md`):
+  1. `npx tsx scripts/cello/coverage.ts match 8` matched by script: graded 476 of 1,548 (31%), Wikipedia 1,192 of 3,443 (35%), competitions 198 of 225 (88%), auditions 51 of 57 (89%); 3,356 unmatched items cut into 8 chunks (`reference/coverage/in-N.json`, git-ignored).
+  2. `python3 scripts/cello/coverage_lookup.py` is running in the background (log `data/cache/cello-coverage-lookup.log`): one Deezer search per unmatched ungraded item. **When it prints `done`, rerun `coverage.ts match 8`** (it then attaches the hits to the chunk items; run it only once the catalogue is final for the audit, i.e. after x23 is imported), then launch **8 judging agents** (Sonnet, no web): "Read data/cello/reference/coverage/BRIEF.md … your chunk is N: input …/in-N.json, output …/out-N.json".
+  3. `npx tsx scripts/cello/coverage.ts report` writes `reference/COVERAGE.md` with the **blind hit rates** (present ÷ in scope) per source and category: record them in the plan's phase-5 Status **before** adding anything. A category under ~90% gets another research pass.
+  4. Then research the `missing` items (a slice per chunk, curation output format into a new folder such as `data/cello/audit/out/`, added to the importer's `sliceFiles`), give matched works their exam placements (`exams`, `examBoards` from `reference/works.json` through `match.json` and the agents' `present` ids; violin format "ABRSM Gr 8 (mvt) · RCM 10"), and go on to grading.
+- Judgment calls made in the audit brief (tell the owner in the write-up): a teaching-album piece or an arrangement that only **one** board sets stays out; two boards, or a known recorded transcription, bring it in.
+
 ## Findings worth keeping
 - The site's scale sits lower than a naive reading: violin Bach A minor = 3, Mozart No. 3 = 6, Bruch and Mendelssohn = 7,
   Beethoven = 8, Brahms and Tchaikovsky = 9. First cello proposals ran about one level high for the big sonatas and
