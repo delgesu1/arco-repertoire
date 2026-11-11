@@ -59,7 +59,8 @@ const chunked = () => {
 // whole catalogue entry (scripts/cello/placements.ts)
 function syllabusLevels() {
   const out = new Map<number, { level: number; boards: number }>();
-  for (const [id, p] of placedWorks(works)) if (p.syllabus) out.set(id, p.syllabus);
+  const answered = new Map(works.map((w) => [w.id, ((sources[w.id] as { refs?: string[] })?.refs ?? []) as string[]]));
+  for (const [id, p] of placedWorks(works, answered)) if (p.syllabus) out.set(id, p.syllabus);
   return out;
 }
 

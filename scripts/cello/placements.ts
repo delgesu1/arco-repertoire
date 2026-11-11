@@ -51,7 +51,7 @@ export const isItemOf = (refTitle: string, workTitle: string) => {
   return [...numbers(refTitle)].some((n) => !have.has(n));
 };
 
-export function placedWorks(works: { id: number; title: string; set?: string | null }[]): Map<number, Placed> {
+export function placedWorks(works: { id: number; title: string; set?: string | null }[], answered: Map<number, string[]> = new Map()): Map<number, Placed> {
   const refs = new Map(readIf<Ref[]>("data/cello/reference/works.json", []).map((r) => [r.key, r]));
   const title = new Map(works.map((w) => [w.id, `${w.title} ${w.set ?? ""}`]));
   const pairs: [number, Ref][] = [];
@@ -64,6 +64,12 @@ export function placedWorks(works: { id: number; title: string; set?: string | n
     for (const v of (JSON.parse(readFileSync(join(cov, f), "utf8")).verdicts ?? []) as { ref: string; verdict: string; id?: number }[]) {
       const r = v.ref.startsWith("graded:") ? refs.get(v.ref.slice(7)) : undefined;
       if (r && v.verdict === "present" && v.id) pairs.push([v.id, r]);
+    }
+  // works the coverage audit added name the reference items they answer (data/cello/audit/out: `refs`)
+  for (const [id, rs] of answered)
+    for (const ref of rs) {
+      const r = ref.startsWith("graded:") ? refs.get(ref.slice(7)) : undefined;
+      if (r) pairs.push([id, r]);
     }
   const out = new Map<number, Placed>();
   const labels = new Map<number, Map<string, boolean>>(); // label → every placement of it is of the whole entry

@@ -497,7 +497,15 @@
    "https://imslp.org/wiki/Viola_da_Gamba_Sonata_in_D_major,_H.559_(Bach,_Carl_Philipp_Emanuel)",
    "https://www.henle.de/Gamba-Sonatas-Wq-88-136-137/HN-991",
    "https://www.deezer.com/album/578605171"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/Viola_da_Gamba_Sonata_in_D_major,_H.559_(Bach,_Carl_Philipp_Emanuel)",
+    "https://www.henle.de/Gamba-Sonatas-Wq-88-136-137/HN-991"
+   ],
+   "note": "FLAG SETTLED: 'Henle 7' is Henle's own difficulty rating (Wq 137 '7 difficult'; Wq 88 and 136 '6 medium'), the work is right. IMSLP: composed 1746"
+  }
  },
  "200007": {
   "slice": "c09_bruni-lolli-kraft",
@@ -527,7 +535,15 @@
    "https://imslp.org/wiki/Viola_da_Gamba_Sonata_in_G_minor,_H.510_(Bach,_Carl_Philipp_Emanuel)",
    "https://www.henle.de/Gamba-Sonatas-Wq-88-136-137/HN-991",
    "https://www.deezer.com/album/578605171"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/Viola_da_Gamba_Sonata_in_G_minor,_H.510_(Bach,_Carl_Philipp_Emanuel)",
+    "https://api.deezer.com/album/578605171"
+   ],
+   "note": "IMSLP composed 1759; Naxos 18:56"
+  }
  },
  "200008": {
   "slice": "c11_pleyel-hummel-bach",
@@ -1400,7 +1416,7 @@
     "a": 4,
     "b": 5
    },
-   "graders": 4,
+   "graders": 5,
    "syllabus": {
     "level": 6,
     "boards": 2
@@ -3740,6 +3756,11 @@
     "researcher": 4,
     "a": 5,
     "b": 5
+   },
+   "graders": 5,
+   "syllabus": {
+    "level": 6,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -4665,6 +4686,11 @@
     "researcher": 5,
     "a": 6,
     "b": 6
+   },
+   "graders": 6,
+   "syllabus": {
+    "level": 7,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -6786,6 +6812,11 @@
     "researcher": 3,
     "a": 3,
     "b": null
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 3,
+    "boards": 2
    }
   },
   "confidence": "high",
@@ -8509,7 +8540,15 @@
    "https://imslp.org/wiki/String_Duo_in_D_major,_Hob.VI:D1_(Haydn,_Joseph)",
    "https://www.deezer.com/album/584955852",
    "https://www.prestomusic.com/classical/works/150024--haydn-duet-for-violin-and-cello-in-d-major-hob-vi-d1/browse"
-  ]
+  ],
+  "verified": {
+   "chunk": "v014",
+   "sources": [
+    "https://imslp.org/wiki/String_Duo_in_D_major,_Hob.VI:D1_(Haydn,_Joseph)",
+    "https://api.deezer.com/album/584955852"
+   ],
+   "note": "Grumiaux/Beckerath SWR 12:11 confirms 12 min (IMSLP 6-8 is wrong); IMSLP first pub. 1782 or earlier; 'Forster, London' claim not found"
+  }
  },
  "200386": {
   "slice": "c12_ries-mendelssohn-reinecke",
@@ -12681,6 +12720,11 @@
     "researcher": 3,
     "a": 4,
     "b": 5
+   },
+   "graders": 4,
+   "syllabus": {
+    "level": 3,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -12797,6 +12841,11 @@
     "researcher": 8,
     "a": 7,
     "b": 8
+   },
+   "graders": 8,
+   "syllabus": {
+    "level": 7,
+    "boards": 3
    }
   },
   "confidence": "medium",
@@ -15216,7 +15265,14 @@
   "sources": [
    "https://imslp.org/wiki/2_Pieces,_Op.2_(Rachmaninoff,_Sergei)",
    "https://itunes.apple.com/lookup?id=1452622007&entity=song"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces,_Op.2_(Rachmaninoff,_Sergei)"
+   ],
+   "note": "IMSLP composition date 1891-92; 9 min for the pair matches 5+4"
+  }
  },
  "200696": {
   "slice": "c17_martucci-strauss-grutzmacher",
@@ -15238,7 +15294,15 @@
   "sources": [
    "https://imslp.org/wiki/2_Pieces,_Op.2_(Rachmaninoff,_Sergei)",
    "https://itunes.apple.com/lookup?id=1452622007&entity=song"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces,_Op.2_(Rachmaninoff,_Sergei)",
+    "https://api.deezer.com/album/12919908"
+   ],
+   "note": "IMSLP 1891-92; Chiesa prelude 4:26"
+  }
  },
  "200697": {
   "slice": "c17_martucci-strauss-grutzmacher",
@@ -15386,7 +15450,16 @@
   "sources": [
    "https://imslp.org/wiki/2_Fantasiestücke,_Op.86_(Raff,_Joachim)",
    "https://api.deezer.com/album/581136591"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://imslp.org/wiki/2_Fantasiest%C3%BCcke,_Op.86_(Raff,_Joachim)",
+    "https://api.deezer.com/album/280979881",
+    "https://api.deezer.com/album/581136591"
+   ],
+   "note": "Croisé recorded both pieces (7:20 + 8:10)"
+  }
  },
  "200704": {
   "slice": "c12_ries-mendelssohn-reinecke",
@@ -15486,7 +15559,15 @@
   "sources": [
    "https://imslp.org/wiki/Romanze,_WoO_II/10_(Reger,_Max)",
    "https://www.deezer.com/album/13209188"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://imslp.org/wiki/Romanze,_WoO_II/10_(Reger,_Max)",
+    "https://api.deezer.com/album/13209188"
+   ],
+   "note": "IMSLP: composed 1902, Klengel cello arrangement. Recording is by Peter Bruns (Querstand), not Waki"
+  }
  },
  "200709": {
   "slice": "c14_saint-saens-davydov-klengel",
@@ -16168,12 +16249,12 @@
     "a": 5,
     "b": 5
    },
-   "graders": 5,
+   "graders": 4,
    "syllabus": {
     "level": 1,
     "boards": 1
    },
-   "flag": "one board implies level 1, the graders say 5"
+   "flag": "one board implies level 1, the graders say 4"
   },
   "confidence": "medium",
   "duoPartner": false,
@@ -18399,6 +18480,11 @@
     "researcher": 6,
     "a": 5,
     "b": 5
+   },
+   "graders": 5,
+   "syllabus": {
+    "level": 7,
+    "boards": 1
    }
   },
   "confidence": "high",
@@ -20910,6 +20996,11 @@
     "researcher": 3,
     "a": 3,
     "b": null
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 4,
+    "boards": 1
    }
   },
   "confidence": "high",
@@ -23317,6 +23408,11 @@
     "researcher": 5,
     "a": 6,
     "b": 6
+   },
+   "graders": 6,
+   "syllabus": {
+    "level": 6,
+    "boards": 3
    }
   },
   "confidence": "high",
@@ -24604,7 +24700,13 @@
     "researcher": 4,
     "a": 4,
     "b": null
-   }
+   },
+   "graders": 4,
+   "syllabus": {
+    "level": 8,
+    "boards": 1
+   },
+   "flag": "one board implies level 8, the graders say 4"
   },
   "confidence": "medium",
   "duoPartner": null,
@@ -26289,6 +26391,11 @@
     "researcher": 2,
     "a": 4,
     "b": 1
+   },
+   "graders": 1,
+   "syllabus": {
+    "level": 1,
+    "boards": 1
    }
   },
   "confidence": "low",
@@ -27172,7 +27279,15 @@
   "sources": [
    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
    "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+    "https://api.deezer.com/album/46572852"
+   ],
+   "note": "No. 5 on Hemiolia/Paraty 2017 (cello+continuo); IMSLP: no composition date, first pub. Le Cene c. 1740; Nos 1-5 cello+continuo, 6-12 two cellos or viols"
+  }
  },
  "201238": {
   "slice": "t01_early-music-bass-barm",
@@ -27195,7 +27310,15 @@
   "sources": [
    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
    "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+    "https://api.deezer.com/album/46572852"
+   ],
+   "note": "No. 11 on Hemiolia/Paraty 2017 (cello+continuo); IMSLP: no composition date, first pub. Le Cene c. 1740; Nos 1-5 cello+continuo, 6-12 two cellos or viols"
+  }
  },
  "201239": {
   "slice": "t01_early-music-bass-barm",
@@ -27218,7 +27341,15 @@
   "sources": [
    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
    "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+    "https://api.deezer.com/album/46572852"
+   ],
+   "note": "No. 3 on Hemiolia/Paraty 2017 (cello+continuo); IMSLP: no composition date, first pub. Le Cene c. 1740; Nos 1-5 cello+continuo, 6-12 two cellos or viols"
+  }
  },
  "201240": {
   "slice": "t01_early-music-bass-barm",
@@ -27241,7 +27372,15 @@
   "sources": [
    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
    "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+    "https://api.deezer.com/album/46572852"
+   ],
+   "note": "No. 4 on Hemiolia/Paraty 2017 (cello+continuo); IMSLP: no composition date, first pub. Le Cene c. 1740; Nos 1-5 cello+continuo, 6-12 two cellos or viols"
+  }
  },
  "201241": {
   "slice": "t01_early-music-bass-barm",
@@ -27264,7 +27403,15 @@
   "sources": [
    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
    "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+    "https://api.deezer.com/album/46572852"
+   ],
+   "note": "No. 6 on Hemiolia/Paraty 2017 (cello+continuo); IMSLP: no composition date, first pub. Le Cene c. 1740; Nos 1-5 cello+continuo, 6-12 two cellos or viols"
+  }
  },
  "201242": {
   "slice": "t01_early-music-bass-barm",
@@ -27287,7 +27434,15 @@
   "sources": [
    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
    "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+    "https://api.deezer.com/album/46572852"
+   ],
+   "note": "No. 2 on Hemiolia/Paraty 2017 (cello+continuo); IMSLP: no composition date, first pub. Le Cene c. 1740; Nos 1-5 cello+continuo, 6-12 two cellos or viols"
+  }
  },
  "201243": {
   "slice": "t01_early-music-bass-barm",
@@ -27310,7 +27465,15 @@
   "sources": [
    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
    "https://itunes.apple.com/search?term=Antoniotto&media=music&entity=song&attribute=composerTerm&limit=50"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.1_(Antoniotto,_Giorgio)",
+    "https://api.deezer.com/album/46572852"
+   ],
+   "note": "No. 10 on Hemiolia/Paraty 2017 (cello+continuo); IMSLP: no composition date, first pub. Le Cene c. 1740; Nos 1-5 cello+continuo, 6-12 two cellos or viols"
+  }
  },
  "201244": {
   "slice": "t01_early-music-bass-barm",
@@ -27986,7 +28149,7 @@
     "a": 3,
     "b": 2
    },
-   "graders": 2,
+   "graders": 3,
    "syllabus": {
     "level": 4,
     "boards": 1
@@ -29764,7 +29927,16 @@
   "sources": [
    "https://imslp.org/wiki/3_Cello_Sonatas_(Raoul,_Jean_Marie)",
    "https://www.deezer.com/album/579400641"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://imslp.org/wiki/3_Cello_Sonatas_(Raoul,_Jean_Marie)",
+    "https://www.qobuz.com/fr-fr/album/the-golden-age-of-the-cello-in-britain-emanuela-vozza-claudio-ronco/pw4jy66h6yocc",
+    "https://api.deezer.com/album/579400641"
+   ],
+   "note": "IMSLP: bass is unfigured continuo (2nd cello); recorded No. 2 in D major runs 16:14"
+  }
  },
  "201355": {
   "slice": "t03_classical-lind-will",
@@ -30943,7 +31115,15 @@
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata,_Op.24_(Ansorge,_Conrad)",
    "https://api.deezer.com/album/1058964792"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.24_(Ansorge,_Conrad)",
+    "https://api.deezer.com/album/1058964792"
+   ],
+   "note": "IMSLP composed 1908, pub. 1909; CPO movements total 23:27"
+  }
  },
  "201410": {
   "slice": "t04_classical-winn-cucc",
@@ -30966,7 +31146,15 @@
   "sources": [
    "https://imslp.org/wiki/Melodia_for_Cello_(Baci,_Adolfo)",
    "https://itunes.apple.com/lookup?id=1643724191&entity=song"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/Melodia_for_Cello_(Baci,_Adolfo)",
+    "https://itunes.apple.com/lookup?id=1643724191&entity=song"
+   ],
+   "note": "IMSLP composed 16 Mar 1869; Infinitum Duo 2022, 4.1 min"
+  }
  },
  "201411": {
   "slice": "tech:franco_belgian",
@@ -34000,7 +34188,15 @@
   "sources": [
    "https://imslp.org/wiki/Ricercate_sopra_il_violoncello_o'_clavicembalo,_Op.1_(Antonii,_Giovanni_Battista_degli)",
    "https://api.deezer.com/search/track?q=degli%20Antonii%20ricercate%20sopra%20il%20violoncello"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://imslp.org/wiki/Ricercate_sopra_il_violoncello_o'_clavicembalo,_Op.1_(Antonii,_Giovanni_Battista_degli)",
+    "https://api.deezer.com/album/579358381"
+   ],
+   "note": "IMSLP gives only first publication 1687 (no composition date); Palmeri/Tactus 2012 recording ~51 min"
+  }
  },
  "201557": {
   "slice": "m01_early-music-susa-mano",
@@ -35755,7 +35951,15 @@
   },
   "sources": [
    "https://entirebooks.com/c-harvey-publications?page=2"
-  ]
+  ],
+  "verified": {
+   "chunk": "v014",
+   "sources": [
+    "https://entirebooks.com/c-harvey-publications?page=2",
+    "https://entirebooks.com/p/9781635230697"
+   ],
+   "note": "Product page: extended first, then 4th, 2nd, 3rd positions"
+  }
  },
  "201646": {
   "slice": "tech:british_american",
@@ -37324,6 +37528,11 @@
     "researcher": 1,
     "a": 1,
     "b": null
+   },
+   "graders": 1,
+   "syllabus": {
+    "level": 1,
+    "boards": 2
    }
   },
   "confidence": "high",
@@ -37345,6 +37554,11 @@
     "researcher": 2,
     "a": 2,
     "b": null
+   },
+   "graders": 2,
+   "syllabus": {
+    "level": 3,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -37365,6 +37579,11 @@
     "researcher": 3,
     "a": 3,
     "b": null
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 4,
+    "boards": 1
    }
   },
   "confidence": "high",
@@ -38995,7 +39214,15 @@
    "https://www.prestomusic.com/sheet-music/products/8204698--samuel-adler-concerto-for-cello-and-orchestra",
    "https://www.prestomusic.com/classical/works/279967--adler-s-concerto-for-cello/browse",
    "https://en.wikipedia.org/wiki/List_of_compositions_for_cello_and_orchestra"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://www.classical-music.com/reviews/orchestral/maximilian-hornung-performs-adlers-symphony-no-6-cello-concerto-drifting-winds-and-currents",
+    "https://www.prestoclassical.co.uk/classical/products/8123210--jose-serebrier-conducts-samuel-adler"
+   ],
+   "note": "Linn CKD 545 (2016) Hornung/RSNO/Serebrier confirmed; reviews give four movements, not three. Year 1995 disputed (one review: late 1980s) - left as is"
+  }
  },
  "201824": {
   "slice": "x04_britain-1",
@@ -39040,7 +39267,15 @@
   },
   "sources": [
    "https://boosey.com/shop/prod/Ali-Zadeh-Franghiz-Habil-sajahy/2322356"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://itunes.apple.com/search?media=music&entity=song&term=Ali-Zadeh+Habil-Sajahy",
+    "https://www.wisemusicclassical.com/work/37682/Habil-Sayagy-in-the-style-of-Habil--Franghiz-Ali-Zadeh/"
+   ],
+   "note": "Manaev 17.1, Barley 15.0, Wise 20 min; 1979 and cello+prepared piano per IRCAM/Wise. Yo-Yo Ma claim in notes not verified"
+  }
  },
  "201826": {
   "slice": "x15_russia-1",
@@ -39063,7 +39298,14 @@
   },
   "sources": [
    "https://boosey.com/shop/prod/Ali-Zadeh-Franghiz-Oyan/2322116"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://itunes.apple.com/search?media=music&entity=song&term=Ali-Zadeh+Oyan"
+   ],
+   "note": "Manaev 10.6 min (Classic Clips 2014); year left blank, not found"
+  }
  },
  "201827": {
   "slice": "x04_britain-1",
@@ -40786,7 +41028,15 @@
   },
   "sources": [
    "https://www.pointculture.be/mediatheque/musique-classique/detto-ii-10-preludes-violoncelle-in-croce-fg9068"
-  ]
+  ],
+  "verified": {
+   "chunk": "v014",
+   "sources": [
+    "https://brahms.ircam.fr/work/in-croce",
+    "https://api.deezer.com/album/776861"
+   ],
+   "note": "IRCAM and Telesto Trio recording give 15 min (not 12); 1979 cello/organ premiere Kazan"
+  }
  },
  "201902": {
   "slice": "x15_russia-1",
@@ -41520,7 +41770,15 @@
   "sources": [
    "https://imslp.org/wiki/2_Pieces_for_Cello_and_Piano,_Op.3_(Potolovsky,_Nikolay)",
    "https://music.apple.com/album/1630821375"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces_for_Cello_and_Piano,_Op.3_(Potolovsky,_Nikolay)",
+    "https://api.deezer.com/album/328984707"
+   ],
+   "note": "IMSLP gives no composition date, first publication '1905?'; recorded by Domzal (Larghetto 2:37)"
+  }
  },
  "201933": {
   "slice": "t06_late-romantic-mezz-wach",
@@ -42344,6 +42602,11 @@
     "researcher": 8,
     "a": 7,
     "b": 7
+   },
+   "graders": 7,
+   "syllabus": {
+    "level": 7,
+    "boards": 2
    }
   },
   "confidence": "medium",
@@ -43777,6 +44040,11 @@
     "researcher": 5,
     "a": 5,
     "b": null
+   },
+   "graders": 5,
+   "syllabus": {
+    "level": 4,
+    "boards": 2
    }
   },
   "confidence": "medium",
@@ -44273,7 +44541,15 @@
    "https://fr.wikipedia.org/wiki/Gilbert_Amy",
    "https://api.deezer.com/search/track?q=Amy%20Concerto%20violoncelle%20orchestre",
    "https://musicbrainz.org/ws/2/work?inc=recording-rels&artist=c0f43106-2abf-426a-b950-cba2bda1bb21"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://api.deezer.com/album/110711572",
+    "https://fr.wikipedia.org/wiki/Gilbert_Amy"
+   ],
+   "note": "Hortus 2019: seven sections 29:58; old note was cut off mid-word. Year 1999-2000 not independently checked"
+  }
  },
  "202053": {
   "slice": "x09_france-1",
@@ -45221,6 +45497,11 @@
     "researcher": 3,
     "a": 4,
     "b": 3
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 5,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -46741,6 +47022,11 @@
     "researcher": 3,
     "a": 4,
     "b": 4
+   },
+   "graders": 4,
+   "syllabus": {
+    "level": 3,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -47386,13 +47672,6 @@
   "slice": "a04_merca-saint",
   "levelGuess": 4,
   "levelBasis": "slow lyrical line, expressive range",
-  "grading": {
-   "votes": {
-    "researcher": 4,
-    "a": 5,
-    "b": 5
-   }
-  },
   "confidence": "medium",
   "duoPartner": false,
   "floor": {
@@ -47426,7 +47705,14 @@
   },
   "sources": [
    "https://api.deezer.com/search?q=Rostropovich%20Prokofiev%20March%20Rostropovich%20arr%20cello"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://api.deezer.com/album/619943061"
+   ],
+   "note": "Gerhardt track 'March (Arr. Rostropovich for Cello)' 1:45; a Rostropovich recording was not found"
+  }
  },
  "202183": {
   "slice": "a04_merca-saint",
@@ -47472,7 +47758,14 @@
   "sources": [
    "https://imslp.org/wiki/Morceaux_de_fantaisie,_Op.3_(Rachmaninoff,_Sergei)",
    "https://api.deezer.com/search?q=Maisky%20Rachmaninoff%20Elegie%20Op.%203"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://api.deezer.com/album/371913"
+   ],
+   "note": "Maisky's recording runs 5:10"
+  }
  },
  "202185": {
   "slice": "a04_merca-saint",
@@ -47495,7 +47788,15 @@
   "sources": [
    "https://imslp.org/wiki/10_Preludes,_Op.23_(Rachmaninoff,_Sergei)",
    "https://api.deezer.com/search?q=Silvia%20Chiesa%20Rachmaninoff%20Prelude%20Op.%2023"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://api.deezer.com/album/371913",
+    "https://api.deezer.com/album/12919908"
+   ],
+   "note": "Maisky's disc titles it 'Prelude in G-flat, Op. 23 No. 10 - Adapted by Mischa Maisky' (3:49); Chiesa 3:40"
+  }
  },
  "202186": {
   "slice": "a04_merca-saint",
@@ -47519,7 +47820,15 @@
    "https://imslp.org/wiki/2_Mélodies_hébraïques,_M.A_22_(Ravel,_Maurice)",
    "https://api.deezer.com/search?q=Fournier%20Ravel%20Kaddisch",
    "https://api.deezer.com/search?q=Camille%20Thomas%20Ravel%20Kaddisch"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://api.deezer.com/album/616055",
+    "https://api.deezer.com/album/147379592"
+   ],
+   "note": "Fournier 5:12, Thomas 4:59"
+  }
  },
  "202187": {
   "slice": "x06_britain-3",
@@ -47571,7 +47880,15 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Alan_Rawsthorne",
    "https://www.chandos.net/"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://api.deezer.com/album/10997002",
+    "https://api.deezer.com/album/587095182"
+   ],
+   "note": "Recorded by Lloyd Webber (14:45) and Peter Adams; the Chandos/Watkins recording was not found"
+  }
  },
  "202189": {
   "slice": "x06_britain-3",
@@ -48368,7 +48685,16 @@
   "sources": [
    "https://api.deezer.com/search?q=Jonathan%20Harvey%20cello%20concerto",
    "https://en.wikipedia.org/wiki/List_of_compositions_for_cello_and_orchestra"
-  ]
+  ],
+  "verified": {
+   "chunk": "v014",
+   "sources": [
+    "https://brahms.ircam.fr/en/work/cello-concerto",
+    "https://api.deezer.com/album/6223101",
+    "https://www.fabermusic.com/composers/jonathan-harvey/works"
+   ],
+   "note": "IRCAM: dedicated to Uitti, premiere 7 Dec 1990 RFH (Uitti, BBC SO); revised 2005; no Isserlis link found; Uitti recording 19:01"
+  }
  },
  "202223": {
   "slice": "x05_britain-2",
@@ -48391,7 +48717,15 @@
   },
   "sources": [
    "https://api.deezer.com/search?q=Jonathan%20Harvey%20cello%20curve%20plateaux"
-  ]
+  ],
+  "verified": {
+   "chunk": "v014",
+   "sources": [
+    "https://api.deezer.com/album/6223101",
+    "https://www.fabermusic.com/composers/jonathan-harvey/works"
+   ],
+   "note": "Faber: 1982, 12 min; search result: premiere by Helen Verney, commissioned by Gemini; Uitti 10:11. 'Written for' not established"
+  }
  },
  "202224": {
   "slice": "x05_britain-2",
@@ -49610,7 +49944,15 @@
   },
   "sources": [
    "https://gramophone.co.uk/review/20th-century-works-for-solo-cello"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://evs-musikstiftung.ch/en/music-prize/aribert-reimann/aribert-reimann-works/",
+    "https://www.bibliotheek.nl/catalogus/titel.367290847.html/per-violoncello"
+   ],
+   "note": "Siemens Foundation work list gives 1981; Wen-Sinn Yang recording 7:45"
+  }
  },
  "202275": {
   "slice": "x12_german-2",
@@ -50347,7 +50689,7 @@
     "a": 4,
     "b": 6
    },
-   "graders": 6,
+   "graders": 5,
    "syllabus": {
     "level": 6,
     "boards": 1
@@ -50508,7 +50850,15 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Shulamit_Ran",
    "https://api.deezer.com/search?q=Ran+Fantasy+Variations"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shulamit_Ran",
+    "https://api.deezer.com/album/1111736"
+   ],
+   "note": "Wikipedia: 1979, rev. 1984; Brofsky recording 14:43"
+  }
  },
  "202312": {
   "slice": "x22_usa-4",
@@ -50886,6 +51236,11 @@
     "researcher": 3,
     "a": 2,
     "b": 2
+   },
+   "graders": 2,
+   "syllabus": {
+    "level": 1,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -50940,6 +51295,11 @@
     "researcher": 4,
     "a": 2,
     "b": 2
+   },
+   "graders": 2,
+   "syllabus": {
+    "level": 1,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -51435,6 +51795,11 @@
     "researcher": 3,
     "a": 3,
     "b": null
+   },
+   "graders": 3,
+   "syllabus": {
+    "level": 3,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -52098,7 +52463,15 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Camargo_Guarnieri",
    "https://api.deezer.com/album/1265463"
-  ]
+  ],
+  "verified": {
+   "chunk": "v014",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Camargo_Guarnieri",
+    "https://api.deezer.com/album/1265463"
+   ],
+   "note": "1977 confirmed; Meneses (Avie, 2009) runs 19:13; notes were evaluative"
+  }
  },
  "202378": {
   "slice": "x01_americas-1",
@@ -52704,6 +53077,11 @@
     "researcher": 8,
     "a": 7,
     "b": 7
+   },
+   "graders": 7,
+   "syllabus": {
+    "level": 6,
+    "boards": 1
    }
   },
   "confidence": "medium",
@@ -52763,7 +53141,15 @@
   },
   "sources": [
    "https://www.deezer.com/album/586516822"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://www.boosey.com/cr/music/Karol-Rathaus-Rapsodia-Notturna/58182",
+    "https://api.deezer.com/album/586516822"
+   ],
+   "note": "Boosey & Hawkes gives 1950; Koziak 7:42"
+  }
  },
  "202406": {
   "slice": "x08_central-east-2",
@@ -54251,7 +54637,14 @@
   "sources": [
    "https://core.musicfinland.fi/works/secondo-concerto-96c8356c-91ea-4137-960f-2611674ca3fd",
    "https://bis.eclassical.com/label/bis/kalevi-aho-concertos-for-violin-and-for-cello.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://core.musicfinland.fi/works/secondo-concerto-96c8356c-91ea-4137-960f-2611674ca3fd"
+   ],
+   "note": "Music Finland: composed 2014, 30 min, six movements, premiere 5 Jun 2014 Noras/Lahti/Vanska; note said five"
+  }
  },
  "202469": {
   "slice": "x13_nordic-baltic-1",
@@ -54274,7 +54667,14 @@
   },
   "sources": [
    "https://core.musicfinland.fi/works/concerto-for-two-violoncelli-and-orchestra-8ac2379a-0580-49ba-8ac4-d9497e597de2"
-  ]
+  ],
+  "verified": {
+   "chunk": "v001",
+   "sources": [
+    "https://core.musicfinland.fi/works/concerto-for-two-violoncelli-and-orchestra-8ac2379a-0580-49ba-8ac4-d9497e597de2"
+   ],
+   "note": "Fennica Gehrman/Music Finland: 2003, 18 min, premiere 5 May 2004 Helmerson/Gustafsson/BBC Phil. No commercial recording found"
+  }
  },
  "202470": {
   "slice": "x13_nordic-baltic-1",
@@ -55552,7 +55952,14 @@
   },
   "sources": [
    "https://en.wikipedia.org/wiki/Towards_the_Horizon_(composition)"
-  ]
+  ],
+  "verified": {
+   "chunk": "v027",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Towards_the_Horizon_(composition)"
+   ],
+   "note": "Wikipedia: 2008-2009, roughly 20 min, single movement with central variations, for Truls Mørk; titled Concerto No. 2"
+  }
  },
  "202524": {
   "slice": "x14_nordic-baltic-2",

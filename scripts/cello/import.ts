@@ -63,6 +63,7 @@ interface Curated {
   sources?: string[];
   confidence?: string;
   gap?: boolean;
+  refs?: string[]; // coverage audit: the reference items this entry answers
 }
 interface Benchmark {
   key: string;
@@ -151,7 +152,7 @@ interface Item {
 const items = new Map<string, Item>();
 const authors: Record<string, SoloComposer> = {};
 // the curators' slices, then the modern track's (same format: data/cello/modern/AGENT_BRIEF.md)
-const sliceFiles = ["data/cello/curation/out", "data/cello/modern/out", "data/cello/transcriptions/out"].flatMap((d) => (existsSync(join(ROOT, d)) ? readdirSync(join(ROOT, d)).filter((x) => x.endsWith(".json")).sort().map((x) => join(ROOT, d, x)) : []));
+const sliceFiles = ["data/cello/curation/out", "data/cello/modern/out", "data/cello/transcriptions/out", "data/cello/audit/out"].flatMap((d) => (existsSync(join(ROOT, d)) ? readdirSync(join(ROOT, d)).filter((x) => x.endsWith(".json")).sort().map((x) => join(ROOT, d, x)) : []));
 for (const path of sliceFiles) {
   const f = path.split("/").pop()!;
   const d = JSON.parse(readFileSync(path, "utf8")) as { works: Curated[]; authors?: (SoloComposer & { name: string })[] };
@@ -361,6 +362,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     confidence: c.confidence ?? (b ? "benchmark" : undefined),
     duoPartner: c.duo_partner ?? null,
     ...(c.gap ? { gap: true } : {}),
+    ...(c.refs?.length ? { refs: c.refs } : {}),
     ...(c.violin_id ? { relatedViolinId: c.violin_id } : {}),
     floor: c.floor,
     sources: c.sources ?? [],
@@ -471,7 +473,8 @@ works.sort((a, b) => a.id - b.id);
 
 // ---------- exam placements, from the reference list through the coverage audit's matches ----------
 {
-  const placed = placedWorks(works);
+  const answered = new Map(works.map((w) => [w.id, ((sources[w.id] as { refs?: string[] })?.refs ?? []) as string[]]));
+  const placed = placedWorks(works, answered);
   for (const w of works) {
     const p = placed.get(w.id);
     if (!p || !p.exams) continue;

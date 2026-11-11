@@ -797,12 +797,24 @@
   "Zwilich, Ellen Taaffe: Double Concerto for Violin and Cello: settings [\"orchestra\"] → [\"orchestra\",\"other\"]"
  ],
  "composersWithoutMetadata": [],
- "graded": 2375,
- "ungraded": 5,
+ "graded": 2374,
+ "ungraded": 6,
  "verify": {
-  "counts": {},
-  "fields": {},
+  "counts": {
+   "confirmed": 103,
+   "fixed": 39,
+   "doubt": 7,
+   "reject": 1
+  },
+  "fields": {
+   "notes": 12,
+   "minutes": 11,
+   "year": 20,
+   "arranger": 1,
+   "instruments": 1,
+   "type": 1
+  },
   "unreadable": []
  },
- "placed": 357
+ "placed": 422
 }

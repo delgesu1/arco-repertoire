@@ -1,0 +1,533 @@
+{
+ "chunk": "v027",
+ "results": [
+  {
+   "id": 200689,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/61505902"
+   ],
+   "note": "Brilliant/Musica Perduta track list: Sinfonia di violoncello con VV e Basso in C, 4 mvts, 10:41"
+  },
+  {
+   "id": 200690,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/61505902"
+   ],
+   "note": "Sonata di violoncello e Basso in C minor, 4 mvts, 6:39"
+  },
+  {
+   "id": 200691,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/61505902",
+    "https://imslp.org/wiki/Cello_Sonata_in_F_major_(Porpora,_Nicola_Antonio)"
+   ],
+   "note": "Recorded on same Brilliant album (F major sonata, 7:34); the floor recordings the researcher named were not verified"
+  },
+  {
+   "id": 201932,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1905"
+   },
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces_for_Cello_and_Piano,_Op.3_(Potolovsky,_Nikolay)",
+    "https://api.deezer.com/album/328984707"
+   ],
+   "note": "IMSLP gives no composition date, first publication '1905?'; recorded by Domzal (Larghetto 2:37)"
+  },
+  {
+   "id": 202309,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/6993637",
+    "https://api.deezer.com/album/584798842"
+   ],
+   "note": "Sonata dated 1993 on the DG album; recordings run 30-31 min (29 is within tolerance)"
+  },
+  {
+   "id": 202402,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/891960932"
+   ],
+   "note": "Dyachkov, Doberman, 7:18"
+  },
+  {
+   "id": 202403,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/891960932"
+   ],
+   "note": "Dyachkov 14:43; 1990 date and publisher not independently confirmed"
+  },
+  {
+   "id": 201073,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/10_Pieces_from_Cinderella,_Op.97_(Prokofiev,_Sergey)",
+    "https://api.deezer.com/album/544797392"
+   ],
+   "note": "IMSLP: Prokofiev arranged No. 10 as Op. 97bis in 1944, published as Op. 97b; Moser 4:52"
+  },
+  {
+   "id": 201074,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Ballade,_Op.15_(Prokofiev,_Sergey)",
+    "https://api.deezer.com/album/467096905"
+   ],
+   "note": "IMSLP: C minor, 1912, 11 min; Isserlis 10:53"
+  },
+  {
+   "id": 201075,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/15731890",
+    "https://api.deezer.com/album/14803287"
+   ],
+   "note": "Rostropovich 17:29, Harrell 19:27"
+  },
+  {
+   "id": 201076,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto,_Op.58_(Prokofiev,_Sergey)",
+    "https://api.deezer.com/album/467096445"
+   ],
+   "note": ""
+  },
+  {
+   "id": 201077,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sonata_for_Solo_Cello_(Prokofiev)",
+    "https://api.deezer.com/album/590043782"
+   ],
+   "note": "Single movement completed by Blok 1972; Poltera 7:35, Wikipedia says 8-12 min; 12 is at the top of the range"
+  },
+  {
+   "id": 202181,
+   "verdict": "reject",
+   "reason": "duplicate of 201073",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/10_Pieces_from_Cinderella,_Op.97_(Prokofiev,_Sergey)",
+    "https://api.deezer.com/album/395908057"
+   ],
+   "note": "Praga track is 'Adagio for Cello and Piano, Op. 97b (from Cinderella)' = Prokofiev's own Op. 97bis already in as 201073"
+  },
+  {
+   "id": 202182,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Rostropovich's transcription; recorded by Alban Gerhardt"
+   },
+   "sources": [
+    "https://api.deezer.com/album/619943061"
+   ],
+   "note": "Gerhardt track 'March (Arr. Rostropovich for Cello)' 1:45; a Rostropovich recording was not found"
+  },
+  {
+   "id": 202404,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://polishmusic.usc.edu/?p=17526"
+   ],
+   "note": "Only a 22 Nov 2019 Krakow premiere found (year probably 2019); no recording (the Chopin University Press disc found is accordion works) and no edition"
+  },
+  {
+   "id": 202310,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.kevinputs.com/works/vision-cello-concerto",
+    "https://en.wikipedia.org/wiki/Kevin_Puts"
+   ],
+   "note": "2006, 30 min, premiere Yo-Yo Ma/Zinman at Aspen; no recording found, floor is performance plus rental/sale material"
+  },
+  {
+   "id": 200695,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1891–92"
+   },
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces,_Op.2_(Rachmaninoff,_Sergei)"
+   ],
+   "note": "IMSLP composition date 1891-92; 9 min for the pair matches 5+4"
+  },
+  {
+   "id": 200696,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1891–92"
+   },
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces,_Op.2_(Rachmaninoff,_Sergei)",
+    "https://api.deezer.com/album/12919908"
+   ],
+   "note": "IMSLP 1891-92; Chiesa prelude 4:26"
+  },
+  {
+   "id": 202183,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/371913"
+   ],
+   "note": "Maisky 'Rachmaninov - Elegie' DG, Elegie 6:18"
+  },
+  {
+   "id": 202184,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 5
+   },
+   "sources": [
+    "https://api.deezer.com/album/371913"
+   ],
+   "note": "Maisky's recording runs 5:10"
+  },
+  {
+   "id": 202185,
+   "verdict": "fixed",
+   "fixes": {
+    "arranger": "Mischa Maisky",
+    "notes": "Adapted by Maisky (Deutsche Grammophon); also recorded by Silvia Chiesa"
+   },
+   "sources": [
+    "https://api.deezer.com/album/371913",
+    "https://api.deezer.com/album/12919908"
+   ],
+   "note": "Maisky's disc titles it 'Prelude in G-flat, Op. 23 No. 10 - Adapted by Mischa Maisky' (3:49); Chiesa 3:40"
+  },
+  {
+   "id": 200699,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/2_Romances,_Op.182_(Raff,_Joachim)",
+    "https://api.deezer.com/album/280979881"
+   ],
+   "note": "IMSLP: horn (or cello) and piano; Croisé 5:09 + 5:12"
+  },
+  {
+   "id": 200700,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto_No.1,_Op.193_(Raff,_Joachim)",
+    "https://api.deezer.com/album/581136591"
+   ],
+   "note": "IMSLP key 'd' is a formatting difference; D major, Mueller-Schott 23:15"
+  },
+  {
+   "id": 200701,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/581136591"
+   ],
+   "note": "Mueller-Schott 29:52"
+  },
+  {
+   "id": 200703,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 15,
+    "notes": "Two pieces (1854); recorded complete by Croisé, No. 1 also by Müller-Schott"
+   },
+   "sources": [
+    "https://imslp.org/wiki/2_Fantasiest%C3%BCcke,_Op.86_(Raff,_Joachim)",
+    "https://api.deezer.com/album/280979881",
+    "https://api.deezer.com/album/581136591"
+   ],
+   "note": "Croisé recorded both pieces (7:20 + 8:10)"
+  },
+  {
+   "id": 200704,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.183_(Raff,_Joachim)",
+    "https://api.deezer.com/album/280979881"
+   ],
+   "note": "IMSLP 25-30 min; Croisé 30:08"
+  },
+  {
+   "id": 202521,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://core.musicfinland.fi/works/sellokonsertto-37beb460-a2c5-4cc9-8bc2-865f81042fe8"
+   ],
+   "note": "Music Finland: 2006, 24 min, Fennica Gehrman, premiere 18 Jan 2007 Sundsvall"
+  },
+  {
+   "id": 202311,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1979, rev. 1984"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shulamit_Ran",
+    "https://api.deezer.com/album/1111736"
+   ],
+   "note": "Wikipedia: 1979, rev. 1984; Brofsky recording 14:43"
+  },
+  {
+   "id": 202312,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Behzad_Ranjbaran",
+    "https://api.deezer.com/album/579381081"
+   ],
+   "note": "Wikipedia dates cello-orchestra version 1998; the only recording found is the cello and strings version (6:25)"
+  },
+  {
+   "id": 201354,
+   "verdict": "fixed",
+   "fixes": {
+    "instruments": {
+     "cello": 1,
+     "continuo": 1
+    },
+    "minutes": 16
+   },
+   "sources": [
+    "https://imslp.org/wiki/3_Cello_Sonatas_(Raoul,_Jean_Marie)",
+    "https://www.qobuz.com/fr-fr/album/the-golden-age-of-the-cello-in-britain-emanuela-vozza-claudio-ronco/pw4jy66h6yocc",
+    "https://api.deezer.com/album/579400641"
+   ],
+   "note": "IMSLP: bass is unfigured continuo (2nd cello); recorded No. 2 in D major runs 16:14"
+  },
+  {
+   "id": 202405,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1950"
+   },
+   "sources": [
+    "https://www.boosey.com/cr/music/Karol-Rathaus-Rapsodia-Notturna/58182",
+    "https://api.deezer.com/album/586516822"
+   ],
+   "note": "Boosey & Hawkes gives 1950; Koziak 7:42"
+  },
+  {
+   "id": 202522,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580113961",
+    "https://api.deezer.com/album/584843832"
+   ],
+   "note": "Op. 41, 1968; Starker and Ylönen recordings"
+  },
+  {
+   "id": 202523,
+   "verdict": "fixed",
+   "fixes": {
+    "type": "concerto",
+    "year": "2008–09",
+    "minutes": 20
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Towards_the_Horizon_(composition)"
+   ],
+   "note": "Wikipedia: 2008-2009, roughly 20 min, single movement with central variations, for Truls Mørk; titled Concerto No. 2"
+  },
+  {
+   "id": 202524,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587663132",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Einojuhani_Rautavaara"
+   ],
+   "note": "Tetzlaff, Ondine, 14 min"
+  },
+  {
+   "id": 202525,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587663132",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Einojuhani_Rautavaara"
+   ],
+   "note": "Tetzlaff 17:55"
+  },
+  {
+   "id": 202526,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587663132",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Einojuhani_Rautavaara"
+   ],
+   "note": "Tetzlaff, three movements, 18 min"
+  },
+  {
+   "id": 202527,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587663132",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Einojuhani_Rautavaara"
+   ],
+   "note": "Tetzlaff 3:19 (arr. cello and piano)"
+  },
+  {
+   "id": 202528,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587663132",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Einojuhani_Rautavaara"
+   ],
+   "note": "Tetzlaff: II is 'Epitaph for Béla Bartók'"
+  },
+  {
+   "id": 201078,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/616055",
+    "https://api.deezer.com/album/381925"
+   ],
+   "note": "Fournier and Müller-Schott play Bazelaire's transcription"
+  },
+  {
+   "id": 202186,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 5
+   },
+   "sources": [
+    "https://api.deezer.com/album/616055",
+    "https://api.deezer.com/album/147379592"
+   ],
+   "note": "Fournier 5:12, Thomas 4:59"
+  },
+  {
+   "id": 202187,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alan_Rawsthorne",
+    "https://api.deezer.com/album/586050922"
+   ],
+   "note": "Baillie (Naxos 8.554763) 33:26"
+  },
+  {
+   "id": 202188,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Three movements; recorded by Julian Lloyd Webber and Peter Adams"
+   },
+   "sources": [
+    "https://api.deezer.com/album/10997002",
+    "https://api.deezer.com/album/587095182"
+   ],
+   "note": "Recorded by Lloyd Webber (14:45) and Peter Adams; the Chandos/Watkins recording was not found"
+  },
+  {
+   "id": 200707,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Suite,_Op.103a_(Reger,_Max)",
+    "https://api.deezer.com/album/387224287"
+   ],
+   "note": "IMSLP: Aria for cello and piano (or organ) dedicated to Klengel; Wispelwey 4:46, Bruns 4:56"
+  },
+  {
+   "id": 200708,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1902"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Romanze,_WoO_II/10_(Reger,_Max)",
+    "https://api.deezer.com/album/13209188"
+   ],
+   "note": "IMSLP: composed 1902, Klengel cello arrangement. Recording is by Peter Bruns (Querstand), not Waki"
+  },
+  {
+   "id": 200715,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/3_Suites_for_Solo_Cello,_Op.131c_(Reger,_Max)",
+    "https://api.deezer.com/album/387224287"
+   ],
+   "note": "IMSLP 1914-15, dedicated Grümmer; Wispelwey 19:56"
+  },
+  {
+   "id": 202313,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/search?q=Reich+Cello+Counterpoint"
+   ],
+   "note": "Reich's own recording 11:29; Gregson 11:30"
+  },
+  {
+   "id": 201772,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto_in_A_major_(Reicha,_Joseph)",
+    "https://api.deezer.com/album/12879212"
+   ],
+   "note": "Wallfisch labels it Op. 4 No. 1, IMSLP 'op.1'; recording runs about 26 min"
+  },
+  {
+   "id": 202273,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.schott-music.com/en/aria-noc332425.html"
+   ],
+   "note": "Schott (via search): 1962, about 4 min, premiere Jan 1963 Berlin"
+  },
+  {
+   "id": 202274,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1981",
+    "minutes": 8
+   },
+   "sources": [
+    "https://evs-musikstiftung.ch/en/music-prize/aribert-reimann/aribert-reimann-works/",
+    "https://www.bibliotheek.nl/catalogus/titel.367290847.html/per-violoncello"
+   ],
+   "note": "Siemens Foundation work list gives 1981; Wen-Sinn Yang recording 7:45"
+  },
+  {
+   "id": 202275,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.schott-music.com/en/solo-ii-noc129242.html"
+   ],
+   "note": "Schott: 2001, 11 min, premiere 18 Nov 2002"
+  }
+ ],
+ "note": "202181 duplicates 201073 (Prokofiev's own Op. 97bis). 202404 has no recording or edition found. Researcher's floor recordings were wrong in a few places (Reger Romanze is Bruns not Waki; Rawsthorne/Watkins not found)."
+}
