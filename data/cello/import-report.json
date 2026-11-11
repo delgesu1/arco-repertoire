@@ -294,6 +294,14 @@
    "why": "trimmed (technical/trim.json)"
   },
   {
+   "title": "Bach, Johann Christian: Concerto in C minor",
+   "why": "excluded: the same work as Casadesus's \"Concerto in C minor (in the style of J. C. Bach)\" (a benchmark)"
+  },
+  {
+   "title": "Frescobaldi, Girolamo: Toccata (arr. for cello)",
+   "why": "excluded: the same work as Cassadó's \"Toccata (in the style of Frescobaldi)\" (a benchmark)"
+  },
+  {
    "title": "Hovhaness, Alan: Fantasy for Double Bass and Piano, Op. 277",
    "why": "no cello in the scoring"
   },
@@ -856,31 +864,34 @@
   "Yampolsky, Mark: Violoncello Technique: settings [] → [\"solo\"]",
   "Zwilich, Ellen Taaffe: Double Concerto for Violin and Cello: settings [\"orchestra\"] → [\"orchestra\",\"other\"]"
  ],
- "composersWithoutMetadata": [],
- "graded": 2943,
+ "composersWithoutMetadata": [
+  "Schultheiss, Ulrich"
+ ],
+ "graded": 2941,
  "ungraded": 23,
  "verify": {
   "counts": {
-   "confirmed": 1088,
-   "fixed": 532,
-   "doubt": 172,
-   "reject": 18
+   "confirmed": 1499,
+   "fixed": 664,
+   "doubt": 257,
+   "reject": 19
   },
   "fields": {
-   "notes": 195,
-   "minutes": 165,
-   "year": 257,
-   "aka": 15,
-   "title": 22,
-   "arranger": 21,
-   "instruments": 22,
-   "alternatives": 25,
-   "type": 9,
+   "notes": 237,
+   "minutes": 196,
+   "year": 325,
+   "aka": 20,
+   "title": 30,
+   "arranger": 24,
+   "instruments": 25,
+   "alternatives": 34,
+   "type": 10,
    "imslpPage": 1,
-   "set": 10,
-   "optional": 2
+   "set": 13,
+   "optional": 2,
+   "composer": 2
   },
   "unreadable": []
  },
- "placed": 706
+ "placed": 704
 }

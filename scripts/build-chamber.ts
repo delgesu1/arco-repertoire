@@ -6,12 +6,16 @@
  *   data/build/catalogue.json     the violin catalogue: composer metadata, and the works listed in both sections
  *   data/source/levels.json       level names / exam equivalents
  *   data/chamber/recordings-judged.json   YouTube picks for chamber-only works (scripts/chamber/recordings.ts); optional
+ *   data/cello/works.json         the cello section's records, for the duos it owns (celloId); optional, with
+ *                                 data/cello/composers.json and data/cello/recordings-judged.json
  *
  * Writes data/build/chamber.json (server), public/data/chamber.json (client), the chamber advisor's catalogue
  * (lib/advisor/chamber-catalogue-text.ts) and the composers with chamber works only (lib/chamber/chamber-only-composers.ts).
  * Run it after scripts/build-data.ts.
  * A work also in the violin catalogue (violinId) keeps its violin id, address and recording, so it is one entry in both. Its
  * level here is the hardest part's; a duo's violin part keeps the violin catalogue's level (partLevels, scripts/chamber/duos.ts).
+ * A duo the cello section owns (celloId, scripts/cello/duos.ts) likewise keeps its cello id, address, notes, IMSLP page and
+ * recording, read from data/cello/works.json (the source, not data/build/cello.json, which is built after this script).
  *
  *   npx tsx scripts/build-chamber.ts
  */
@@ -21,6 +25,7 @@ import { join } from "node:path";
 import { FORM_CODES, hardestCode, scoringCode } from "../lib/advisor/chamber-codes";
 import type { ChamberCatalogue, ChamberComposer, ChamberPiece, ChamberWork, InstrumentKey } from "../lib/chamber/types";
 import { FORMATIONS, FORMS, INSTRUMENTS } from "../lib/chamber/vocab";
+import type { SoloWork } from "../lib/solo/types";
 import type { Catalogue, EraKey, Piece } from "../lib/types";
 import { fame } from "./fame";
 import { firstLast, slugify, surname } from "./names";
@@ -46,8 +51,13 @@ const imslpDetails: Record<string, { minutes?: number }> = existsSync(join(ROOT,
 const workDetails: Record<string, { otherTitles?: string[] }> = existsSync(join(ROOT, "data/details/works.json")) ? read("data/details/works.json") : {};
 // the violin section's picks, for the views of the works listed in both sections
 const violinJudged: Record<string, Judged> = existsSync(join(ROOT, "data/recordings-judged.json")) ? read("data/recordings-judged.json") : {};
-const recordingOf = (id: number): Piece["recording"] => {
-  const j = judged[String(id)];
+// the cello section's own records and picks, for the duos it owns
+const readIf = <T>(p: string, empty: T): T => (existsSync(join(ROOT, p)) ? read(p) : empty);
+const celloById = new Map(readIf<SoloWork[]>("data/cello/works.json", []).map((w) => [w.id, w]));
+const celloComposers: Record<string, ChamberComposer> = readIf("data/cello/composers.json", {});
+const celloJudged: Record<string, Judged> = readIf("data/cello/recordings-judged.json", {});
+const recordingOf = (id: number, from: Record<string, Judged> = judged): Piece["recording"] => {
+  const j = from[String(id)];
   return j?.video && (j.confidence === "high" || j.confidence === "medium")
     ? { id: j.video.id, title: j.video.title ?? "", channel: j.video.channel ?? "", seconds: j.video.seconds, alternates: j.alternates }
     : null;
@@ -67,7 +77,7 @@ for (const p of violin) {
 const composerMeta = (name: string): ChamberComposer | null => {
   const v = fromViolin.get(name);
   if (v) return { dates: v.dates, nationality: v.nationality, gender: v.gender, era: [...v.eras].sort((a, b) => b[1] - a[1])[0][0] };
-  return chamberComposers[name] ?? null;
+  return chamberComposers[name] ?? celloComposers[name] ?? null;
 };
 
 const known = <K extends string>(keys: Iterable<K>, k: string): k is K => [...keys].includes(k as K);
@@ -93,9 +103,11 @@ for (const w of works) {
 
   const v = w.violinId != null ? violinById.get(w.violinId) : undefined;
   if (w.violinId != null && !v) err(w, `violinId ${w.violinId} is not in the violin catalogue`);
-  if (!v && (w.id < 100001 || violinById.has(w.id))) err(w, `id ${w.id} is not a chamber id (100001 up)`);
-  const id = v?.id ?? w.id;
-  const rawArranger = w.arranger ?? v?.arranger;
+  const o = w.celloId != null ? celloById.get(w.celloId) : undefined;
+  if (w.celloId != null && !o) err(w, `celloId ${w.celloId} is not in data/cello/works.json`);
+  if (!v && !o && (w.id < 100001 || violinById.has(w.id))) err(w, `id ${w.id} is not a chamber id (100001 up)`);
+  const id = v?.id ?? o?.id ?? w.id;
+  const rawArranger = w.arranger ?? v?.arranger ?? o?.arranger;
   const arranger = typeof rawArranger === "string" ? rawArranger.trim() : undefined;
   if (rawArranger !== undefined && !arranger) err(w, "arranger must be a non-empty display name");
   if (seen.has(id)) err(w, `duplicate id ${id}`);
@@ -104,7 +116,8 @@ for (const w of works) {
   const key = w.title.match(/\bin [A-G](?:-flat|-sharp)? (major|minor)\b/)?.[1] as "major" | "minor" | undefined;
   pieces.push({
     id,
-    slug: v?.slug ?? slugify(`${surname(w.composer)} ${w.title}`),
+    // a cello-owned duo's address is the cello record's (scripts/build-cello.ts makes it the same way)
+    slug: v?.slug ?? slugify(`${surname((o ?? w).composer)} ${(o ?? w).title}`),
     composer: w.composer,
     composerName: firstLast(w.composer),
     composerSlug: slugify(w.composer),
@@ -115,9 +128,9 @@ for (const w of works) {
     dates: meta?.dates ?? "",
     nationality: meta?.nationality ?? "",
     gender: meta?.gender ?? "",
-    minutes: w.minutes ?? imslpDetails[String(id)]?.minutes ?? null,
-    notes: w.notes || v?.notes || "",
-    ...(w.imslpPage ?? v?.imslpPage ? { imslpPage: w.imslpPage ?? v?.imslpPage } : {}),
+    minutes: w.minutes ?? o?.minutes ?? imslpDetails[String(id)]?.minutes ?? null,
+    notes: w.notes || v?.notes || o?.notes || "",
+    ...(w.imslpPage ?? v?.imslpPage ?? o?.imslpPage ? { imslpPage: w.imslpPage ?? v?.imslpPage ?? o?.imslpPage } : {}),
     set: w.set,
     setKey: w.set ? slugify(`${surname(w.composer)} ${w.set}`) : null,
     mode: w.mode ?? key ?? null,
@@ -125,9 +138,9 @@ for (const w of works) {
     character: w.character ?? [],
     popularity: w.popularity,
     // without the violin list's syllabus points, which the chamber works have no counterpart for
-    fame: fame({ id, popularity: w.popularity, views: (v ? violinJudged : judged)[String(id)]?.video?.views ?? 0, benchmark: w.benchmark === "approved" }),
-    recording: v ? v.recording : recordingOf(w.id),
-    sections: v ? ["violin", "chamber"] : ["chamber"],
+    fame: fame({ id, popularity: w.popularity, views: (v ? violinJudged : o ? celloJudged : judged)[String(id)]?.video?.views ?? 0, benchmark: w.benchmark === "approved" }),
+    recording: v ? v.recording : o ? recordingOf(o.id, celloJudged) : recordingOf(w.id),
+    sections: v ? ["violin", "chamber"] : o ? ["cello", "chamber"] : ["chamber"],
     ...(w.partLevels ? { partLevels: w.partLevels } : {}),
     ...(workDetails[String(id)]?.otherTitles?.length ? { alsoTitled: workDetails[String(id)].otherTitles } : {}),
     chamber: {
@@ -154,7 +167,7 @@ if (errors.length) {
 {
   const byVideo = new Map<string, ChamberPiece[]>();
   for (const p of pieces)
-    if (p.recording && !p.sections.includes("violin") && !judged[String(p.id)]?.compilation) byVideo.set(p.recording.id, [...(byVideo.get(p.recording.id) ?? []), p]);
+    if (p.recording && p.sections.length === 1 && !judged[String(p.id)]?.compilation) byVideo.set(p.recording.id, [...(byVideo.get(p.recording.id) ?? []), p]);
   let dropped = 0;
   for (const group of byVideo.values()) {
     if (group.length < 2) continue;
@@ -185,9 +198,9 @@ writeFileSync(join(ROOT, "public/data/chamber.json"), json);
 // tokens, which leaves a conversation room for several turns of tool results. Every work stays reachable through the tools.
 // Renown: the "well-known" mark, an approved benchmark, and the views of the work's recording on the site.
 const PROMPT_CHARS = Number(process.env.CHAMBER_PROMPT_CHARS ?? 85_000);
-const workOf = new Map(works.map((w) => [w.violinId ?? w.id, w]));
+const workOf = new Map(works.map((w) => [w.violinId ?? w.celloId ?? w.id, w]));
 const views = (p: ChamberPiece) =>
-  p.recording ? ((p.sections.includes("violin") ? violinJudged : judged)[String(p.id)]?.video?.views ?? 0) : 0;
+  p.recording ? ((p.sections.includes("violin") ? violinJudged : p.sections.includes("cello") ? celloJudged : judged)[String(p.id)]?.video?.views ?? 0) : 0;
 const renown = (p: ChamberPiece) => {
   const v = views(p);
   return (
@@ -261,6 +274,7 @@ writeFileSync(
 );
 
 console.log(
-  `chamber ${version}: ${pieces.length} works (${pieces.filter((p) => p.sections.includes("violin")).length} also in the violin catalogue), ` +
+  `chamber ${version}: ${pieces.length} works (${pieces.filter((p) => p.sections.includes("violin")).length} also in the violin catalogue, ` +
+    `${pieces.filter((p) => p.sections.includes("cello")).length} owned by the cello section), ` +
     `${(json.length / 1024).toFixed(0)} KB`,
 );

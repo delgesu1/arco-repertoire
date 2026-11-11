@@ -7,7 +7,8 @@
  *   data/cello/composers.json     metadata for composers found neither in the violin rows nor in data/chamber/composers.json
  *   data/cello/recordings-judged.json  YouTube picks for the cello section's own works (scripts/cello/recordings.ts); optional
  *   data/build/catalogue.json     the violin catalogue: composer metadata, and the violin works the cello section lists
- *   data/build/chamber.json       the chamber catalogue: the chamber works the cello section lists (ensembles of cellos)
+ *   data/build/chamber.json       the chamber catalogue: the chamber works the cello section lists (ensembles of cellos),
+ *                                 and the cello duos it lists too (under their cello id: scripts/cello/duos.ts)
  *   data/chamber/composers.json   metadata for chamber-only composers
  *   data/source/levels.json       level names / exam equivalents
  *
@@ -72,6 +73,7 @@ const composerMeta = (name: string): SoloComposer | null => {
   return chamberComposers[name] ?? celloComposers[name] ?? null;
 };
 
+const chamberById = new Map(chamber.map((p) => [p.id, p]));
 const CELLO = section("cello");
 const pieces: Piece[] = [];
 const seen = new Set<number>();
@@ -85,6 +87,9 @@ for (const w of works) {
   const arranger = w.arranger?.trim();
   const key = w.title.match(/\bin [A-G](?:-flat|-sharp)? (major|minor)\b/)?.[1] as "major" | "minor" | undefined;
   const examBoards = w.examBoards ?? [];
+  // a duo the chamber section lists too (scripts/cello/duos.ts): its sections, and its part levels from the chamber entry
+  const inChamber = chamberById.get(w.id);
+  const partLevels = w.partLevels ?? inChamber?.partLevels;
   pieces.push({
     id: w.id,
     slug: slugify(`${surname(w.composer)} ${w.title}`),
@@ -101,7 +106,7 @@ for (const w of works) {
     instruments: w.instruments,
     ...(w.alternatives ? { alternatives: w.alternatives } : {}),
     ...(w.optional ? { optional: w.optional } : {}),
-    ...(w.partLevels ? { partLevels: w.partLevels } : {}),
+    ...(partLevels ? { partLevels } : {}),
     era: w.era ?? meta?.era ?? "20th-century",
     dates: meta?.dates ?? "",
     nationality: meta?.nationality ?? "",
@@ -119,14 +124,13 @@ for (const w of works) {
     popularity: w.popularity,
     fame: fame({ id: w.id, popularity: w.popularity, views: judged[String(w.id)]?.video?.views ?? 0, examBoards: examBoards.length, benchmark: w.benchmark === "approved" }),
     recording: recordingOf(w.id),
-    sections: ["cello", ...(w.sections ?? []).filter((s) => s !== "cello")],
+    sections: ["cello", ...new Set([...(w.sections ?? []), ...(inChamber ? (["chamber"] as const) : [])].filter((s) => s !== "cello"))],
     ...(w.aka?.length ? { alsoTitled: w.aka } : {}),
   });
 }
 
 // works another section owns: their record as the owner has it, with the cello part's level, type and settings
 const violinById = new Map(violin.map((p) => [p.id, p]));
-const chamberById = new Map(chamber.map((p) => [p.id, p]));
 for (const [rawId, x] of Object.entries(crossListed)) {
   const id = Number(rawId);
   const owner = sectionOfId(id)?.key;

@@ -4,16 +4,18 @@
  *   data/chamber/works.json       the works (source of truth)
  *   data/chamber/composers.json   metadata for composers who have no violin entries
  *   data/build/catalogue.json     the violin catalogue (composer metadata, cross-listed works)
+ *   data/cello/works.json         the cello section's records, for the duos it owns (celloId)
  *
  * Prints a level × formation table; exits 1 on any error.
  *   npx tsx scripts/chamber/check.ts
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { z } from "zod";
 import type { ChamberComposer, ChamberWork, FormationKey, InstrumentKey } from "../../lib/chamber/types";
 import { chamberScopeErrors } from "../../lib/chamber/scope";
 import { FORMATIONS, FORMS, INSTRUMENTS, formationFor, partNames, playersFor } from "../../lib/chamber/vocab";
+import type { SoloWork } from "../../lib/solo/types";
 import type { Catalogue } from "../../lib/types";
 import { CHARACTER, ERAS } from "../../lib/vocab";
 
@@ -62,6 +64,7 @@ const Work = z
     character: z.array(z.enum(CHARACTER)).optional(),
     imslpPage: z.string().min(1).optional(),
     violinId: z.number().int().positive().optional(),
+    celloId: z.number().int().positive().optional(),
     benchmark: z.enum(["proposed", "approved"]).optional(),
     basis: z.string().min(1).optional(),
   })
@@ -84,6 +87,11 @@ const rawComposers: Record<string, unknown> = read(inputPath("--composers", "dat
 const violin = (read("data/build/catalogue.json") as Catalogue).pieces;
 const violinById = new Map(violin.map((p) => [p.id, p]));
 const violinComposers = new Set(violin.map((p) => p.composer));
+// the cello section's own records, for the duos it owns (celloId)
+const celloById = new Map(
+  (existsSync(resolve(ROOT, "data/cello/works.json")) ? (read("data/cello/works.json") as SoloWork[]) : []).map((w) => [w.id, w]),
+);
+const celloComposers: Record<string, unknown> = existsSync(resolve(ROOT, "data/cello/composers.json")) ? read("data/cello/composers.json") : {};
 
 const composers = new Map<string, ChamberComposer>();
 for (const [name, c] of Object.entries(rawComposers)) {
@@ -107,18 +115,21 @@ const seenTitles = new Set<string>();
 for (const w of works) {
   if (seenIds.has(w.id)) err(w, "duplicate id");
   seenIds.add(w.id);
-  const t = `${w.composer}|${w.title}`;
+  // the cello section titles its works for the cello ("Sonata No. 1" is a cello sonata there), so its duos are compared
+  // among themselves
+  const t = `${w.composer}|${w.title}${w.celloId != null ? "|cello" : ""}`;
   if (seenTitles.has(t)) err(w, "duplicate title for this composer");
   seenTitles.add(t);
 
-  if (!violinComposers.has(w.composer) && !composers.has(w.composer))
+  // a cello-owned duo's composer may be in data/cello/composers.json alone (one pool, in that order: docs/cello-plan.md)
+  if (!violinComposers.has(w.composer) && !composers.has(w.composer) && !(w.celloId != null && celloComposers[w.composer]))
     err(w, `composer "${w.composer}" is neither in the violin catalogue nor in data/chamber/composers.json`);
 
   // Existing chamber scope, extended to 3–12 parts for one kind of violin-family string instrument.
   const ins = w.instruments;
   const players = playersFor(ins);
   if (w.players !== players) err(w, `players is ${w.players} but the instruments make ${players}`);
-  for (const message of chamberScopeErrors(ins, w.violinId)) err(w, message);
+  for (const message of chamberScopeErrors(ins, w.violinId ?? w.celloId)) err(w, message);
 
   // alternatives replace a part of the scoring; ad lib. parts sit outside it
   for (const [k, alts] of Object.entries(w.alternatives ?? {}) as [InstrumentKey, InstrumentKey[]][]) {
@@ -171,6 +182,19 @@ for (const w of works) {
       if (violinPart !== v.level) err(w, `the violin part's level ${violinPart} differs from violin ${v.id} (${v.level})`);
     }
   }
+
+  // a work the cello section owns (scripts/cello/duos.ts): the same composer and title as its record, and the cello part's
+  // level the cello catalogue's (re-run `duos.ts apply` when the cello level has moved)
+  if (w.celloId != null) {
+    const c = celloById.get(w.celloId);
+    if (w.violinId != null) err(w, "both violinId and celloId: a work has one owner");
+    if (!c) err(w, `celloId ${w.celloId} is not in data/cello/works.json`);
+    else {
+      for (const f of ["composer", "title"] as const) if (c[f] !== w[f]) err(w, `${f} differs from cello ${c.id} ("${c[f]}")`);
+      const cello = w.partLevels ? (w.partLevels.cello ?? w.partLevels["cello 1"]) : w.level;
+      if (cello !== c.level) err(w, `the cello part's level ${cello} differs from cello ${c.id} (${c.level})`);
+    }
+  }
 }
 
 // level × formation table
@@ -187,7 +211,7 @@ console.log(`${"All".padEnd(24)}${all.map((n) => pad(n || "·", 5)).join("")}${p
 const bench = works.filter((w) => w.benchmark);
 console.log(
   `\n${works.length} works (${bench.length} benchmarks: ${bench.filter((w) => w.benchmark === "approved").length} approved), ` +
-    `${works.filter((w) => w.violinId).length} cross-listed, ${new Set(works.map((w) => w.composer)).size} composers`,
+    `${works.filter((w) => w.violinId).length} cross-listed with violin, ${works.filter((w) => w.celloId).length} with cello,${new Set(works.map((w) => w.composer)).size} composers`,
 );
 
 if (errors.length) {

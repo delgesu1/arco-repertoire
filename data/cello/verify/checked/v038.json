@@ -1,0 +1,569 @@
+{
+ "chunk": "v038",
+ "results": [
+  {
+   "id": 201537,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Die_Kunst_der_Bogenf%C3%BChrung,_Op.43_(Werner,_Josef)"
+   ],
+   "note": "Exists (C.F. Schmidt 1894, supplement VII to Werner's school; IMSLP lists cello, 2 cellos, cello+piano), but no sign of use in teaching or a modern print found"
+  },
+  {
+   "id": 201538,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Melodische_Ton-_und_Vortragsstudien,_Op.13_(Werner,_Josef)"
+   ],
+   "note": "No evidence of teaching use or modern edition; IMSLP lists a 2nd cello ad lib. (optional {cello:1} missing)"
+  },
+  {
+   "id": 201539,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Praktische_Violoncell-Schule,_Op.12_(Werner,_Josef)",
+    "https://www.teachingcello.com/exercises-for-early-advanced-cello-skills.html",
+    "https://www.silpayamanant.com/cello/pedagogy/method-books/"
+   ],
+   "note": "Op. 12 Vol. 2 (positions 2-7) in Carl Fischer edition; first pub. Tonger 1882"
+  },
+  {
+   "id": 201540,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Praktische_Violoncell-Schule,_Op.12_(Werner,_Josef)",
+    "https://www.teachingcello.com/exercises-for-early-advanced-cello-skills.html",
+    "https://www.silpayamanant.com/cello/pedagogy/method-books/"
+   ],
+   "note": "Op. 12 Vol. 4 (Daumenaufsatz) per IMSLP; Carl Fischer edition and studio lists name Op. 12"
+  },
+  {
+   "id": 201541,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Studien,_Op.15_(Werner,_Josef)"
+   ],
+   "note": "Hofmeister 8113 per IMSLP; no teaching-use evidence found; 2nd cello ad lib. (optional missing)"
+  },
+  {
+   "id": 201542,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Studien,_Op.18_(Werner,_Josef)"
+   ],
+   "note": "Hofmeister 8188 per IMSLP; no teaching-use evidence found; 2nd cello ad lib. (optional missing)"
+  },
+  {
+   "id": 201543,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Technische_Studien,_Op.50_(Werner,_Josef)"
+   ],
+   "note": "Augener 1900 per IMSLP; no teaching-use or in-print evidence found"
+  },
+  {
+   "id": 201544,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Technische_Studien,_Op.50_(Werner,_Josef)"
+   ],
+   "note": "Augener 1900 per IMSLP; no teaching-use or in-print evidence found"
+  },
+  {
+   "id": 201545,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Universal-Studien_zum_t%C3%A4glichen_Gebrauche,_Op.17_(Werner,_Josef)"
+   ],
+   "note": "Hofmeister 1889 (50 studies; IMSLP: Book 1 = 1-30, Book 2 = 31-50); no teaching-use evidence found; 2nd cello ad lib."
+  },
+  {
+   "id": 201546,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Universal-Studien_zum_t%C3%A4glichen_Gebrauche,_Op.17_(Werner,_Josef)"
+   ],
+   "note": "Hofmeister 1889; no teaching-use evidence found; 2nd cello ad lib."
+  },
+  {
+   "id": 201809,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Scale_and_Arpeggio_Album_for_the_Violoncello_(Whitehouse,_William_Edward)"
+   ],
+   "note": "Schott, by Whitehouse and R.V. Tabb; retailer listings (Schott ED 11215) show it in print, but those pages were not readable"
+  },
+  {
+   "id": 200925,
+   "verdict": "reject",
+   "reason": "duplicate of 201107",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580783711",
+    "https://imslp.org/wiki/Cello_Sonata,_Op.27_(Vierne,_Louis)"
+   ],
+   "note": "Op. 27 in B-flat/B minor is Louis Vierne's Cello Sonata (IMSLP: comp. 1910, ILV 5), already id 201107; the Haenssler disc pairs Widor Op. 80 and Op. 21 with Vierne's sonata and Deezer labels the sonata under Widor. Widor's own cello sonata is Op. 80"
+  },
+  {
+   "id": 200926,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/3_Pi%C3%A8ces,_Op.21_(Widor,_Charles-Marie)",
+    "https://api.deezer.com/album/580783711"
+   ],
+   "note": "Hamelle c. 1875; Bruns recording runs 8:42; Heugel 1912 suite adds a 4th movement (separate)"
+  },
+  {
+   "id": 201810,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1878"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.26_(Wieniawski,_J%C3%B3zef)",
+    "https://api.deezer.com/album/224984402"
+   ],
+   "note": "IMSLP gives only first publication (Durand 1878), no composition date; recording 29 min"
+  },
+  {
+   "id": 202633,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 30
+   },
+   "sources": [
+    "https://api.deezer.com/album/6928621",
+    "https://api.deezer.com/album/579471471",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_John_Williams"
+   ],
+   "note": "Four movements; Ma (Sony) runs 30:16, deMaine (Portara) 29:23; premiere Tanglewood 7 Jul 1994, Ma"
+  },
+  {
+   "id": 202634,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1997, rev. 2002"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_John_Williams",
+    "https://api.deezer.com/album/6928621"
+   ],
+   "note": "Wikipedia list gives '1997 rev. 2002' (cello and orchestra version); cello-piano recording by Pedroni 7:21, Ma 6:22"
+  },
+  {
+   "id": 202635,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "2001"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_John_Williams",
+    "https://api.deezer.com/album/6928621"
+   ],
+   "note": "Composed 2001 for Yo-Yo Ma, premiered Aug 2002 (2002 was the premiere year); Ma recording 15:43"
+  },
+  {
+   "id": 202636,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_John_Williams",
+    "https://api.deezer.com/search?q=John+Williams+Highwood%27s+Ghost"
+   ],
+   "note": "Cello, harp, orchestra; Ma and Zhou, Tanglewood 19 Aug 2018; recorded on 'A Gathering of Friends' (15:13)"
+  },
+  {
+   "id": 202637,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_John_Williams",
+    "https://api.deezer.com/album/6928621"
+   ],
+   "note": "Rosewood, Pickin', The Long Way North; Ma recording 14:26"
+  },
+  {
+   "id": 201811,
+   "verdict": "fixed",
+   "fixes": {
+    "aka": [
+     "Concerto for Cello and Orchestra, Op. 31",
+     "Cello Concerto \"Invocazione\""
+    ]
+   },
+   "sources": [
+    "https://imslp.org/wiki/Fantasia_Concertante,_Op.31_(Wolf-Ferrari,_Ermanno)",
+    "https://en.wikipedia.org/wiki/Ermanno_Wolf-Ferrari",
+    "https://api.deezer.com/search?q=Wolf-Ferrari+Cello+Concerto+Op.+31"
+   ],
+   "note": "Recording (CPO, Rivinius) 22:22 as 'Cello Concerto \"Invocazione\"'. Doubts left open: Wikipedia dates it 1945 (IMSLP 1944, but its manuscript reduction is dated 1945); the piano reduction on IMSLP is a manuscript 'Composer?', so the alternative is not firmly established"
+  },
+  {
+   "id": 201812,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.30_(Wolf-Ferrari,_Ermanno)",
+    "https://api.deezer.com/search?q=Wolf-Ferrari+Cello+Sonata+Op.+30"
+   ],
+   "note": "Comp. 1945, pub. Leuckart 1985; Guadagnini recording c. 14:50"
+  },
+  {
+   "id": 202638,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://juliawolfemusic.com/works/emunah/",
+    "https://brahms4.ircam.fr/en/work/emunah",
+    "https://api.deezer.com/album/583983932"
+   ],
+   "note": "Red Poppy, 10', premiered by Beiser 29 Jan 2015; Innova 'TranceClassical' 2016 (8:01)"
+  },
+  {
+   "id": 202639,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.charleswuorinen.com/compositions/an-orbicle-of-jasp/",
+    "https://api.deezer.com/search?q=Wuorinen+Orbicle+of+Jasp"
+   ],
+   "note": "Cello and piano, 1999, 8', Peters ep67912; Sherry recording 8:35"
+  },
+  {
+   "id": 202640,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.charleswuorinen.com/compositions/andante-espressivo/",
+    "https://api.deezer.com/search?q=Wuorinen+Andante+espressivo"
+   ],
+   "note": "Cello and piano, Dec 2001, 6', Peters ep68010; Sherry recording 6:05"
+  },
+  {
+   "id": 202641,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.stokar.com/site/assets/files/1034/wuorinen_chamber_works_170830.pdf",
+    "https://www.alfred.com/products/cello-variations-i-98-ep66385",
+    "https://api.deezer.com/search?q=Wuorinen+Cello+Variations+Sherry"
+   ],
+   "note": "Unaccompanied, 1970, 9'; Peters EP66385; Sherry recording 10:26"
+  },
+  {
+   "id": 202642,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.stokar.com/site/assets/files/1034/wuorinen_chamber_works_170830.pdf",
+    "https://api.deezer.com/search?q=Wuorinen+Cello+Variations+Sherry"
+   ],
+   "note": "Unaccompanied, 1975, 7'; Sherry recording 7:31"
+  },
+  {
+   "id": 202643,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.stokar.com/site/assets/files/1034/wuorinen_chamber_works_170830.pdf",
+    "https://api.deezer.com/search?q=Wuorinen+Cello+Variations+Sherry"
+   ],
+   "note": "Unaccompanied, 1997, 11', for Sherry; recording 12:09"
+  },
+  {
+   "id": 202644,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.charleswuorinen.com/compositions/fast-fantasy/",
+    "https://imslp.org/wiki/Edition_Peters/Plate_Numbers",
+    "https://www.stokar.com/site/assets/files/1034/wuorinen_chamber_works_170830.pdf"
+   ],
+   "note": "Cello and piano 1977, 15', Peters EP66785; Sherry/Wuorinen recording 15:52-16:29"
+  },
+  {
+   "id": 202645,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Charles_Wuorinen",
+    "https://en.wikipedia.org/wiki/Five_(ballet)",
+    "https://api.deezer.com/search?q=Wuorinen+Five+concerto+amplified+cello"
+   ],
+   "note": "Commissioned for NYCB (ballet premiere 28 Apr 1988); Sherry/Wuorinen recording 'The Golden Dance' runs c. 20-22 min, left blank"
+  },
+  {
+   "id": 201962,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://musicweb-international.com/classrev/2012/Mar12/Xenakis_cello_AECD1109.htm",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis"
+   ],
+   "note": "Cello and 11-12 players (Wikipedia lists 11 others, review says 12 instruments); Deforce 12:27"
+  },
+  {
+   "id": 201963,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://musicweb-international.com/classrev/2012/Mar12/Xenakis_cello_AECD1109.htm",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis"
+   ],
+   "note": "1996, Deforce and Aerts 3:19"
+  },
+  {
+   "id": 201964,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://musicweb-international.com/classrev/2012/Mar12/Xenakis_cello_AECD1109.htm",
+    "https://www.boosey.com/shop/prod/Nomos-Alpha-for-Cello-Solo/687126"
+   ],
+   "note": "Boosey BH 1200155; Deforce 19:13"
+  },
+  {
+   "id": 201965,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://musicweb-international.com/classrev/2012/Mar12/Xenakis_cello_AECD1109.htm",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis"
+   ],
+   "note": "1992; Deforce and de Saram recordings about 5:15-5:20"
+  },
+  {
+   "id": 201966,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://musicweb-international.com/classrev/2012/Mar12/Xenakis_cello_AECD1109.htm",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis"
+   ],
+   "note": "1996; Deforce and Leire 7:46"
+  },
+  {
+   "id": 201814,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Scales and arpeggios in many bowing, fingering and rhythm patterns"
+   },
+   "sources": [
+    "https://www.barnesandnoble.com/w/violoncello-technique-mark-yampolsky/1007722966",
+    "https://charleskrblich.substack.com/p/cello-method-and-study-books"
+   ],
+   "note": "Hal Leonard (ed. Epperson), earlier MCA; on a college cello curriculum list. 'Doubled' in notes was unclear"
+  },
+  {
+   "id": 202465,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 21
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Akio_Yashiro",
+    "https://ja.wikipedia.org/wiki/%E7%9F%A2%E4%BB%A3%E7%A7%8B%E9%9B%84",
+    "https://api.deezer.com/search?q=Yashiro+cello+concerto"
+   ],
+   "note": "Cello Concerto 1960 confirmed; score published 2019 (ja.wikipedia); Tsutsumi/Iwaki recordings run 20.8-21.0 min; live Poland 20.5"
+  },
+  {
+   "id": 201120,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "c. 1910"
+   },
+   "sources": [
+    "https://imslp.org/wiki/S%C3%A9r%C3%A9nade,_Op.22_(Ysa%C3%BFe,_Eug%C3%A8ne)",
+    "https://www.deezer.com/album/496749171"
+   ],
+   "note": "IMSLP dates it 'ca. 1910'; Schott 1921 cello-piano version is the composer's; Gerhardt (Hyperion) 6:56"
+  },
+  {
+   "id": 202289,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 24,
+    "notes": "Premiered by Siegfried Palm, Royan 1976; orchestra without cellos; glissando-based solo line"
+   },
+   "sources": [
+    "https://www.boosey.com/cr/music/Isang-Yun-Cello-Concerto/1909",
+    "https://brahms.ircam.fr/en/works/work/54503/",
+    "https://de.wikipedia.org/wiki/Isang_Yun"
+   ],
+   "note": "Premiered by Siegfried Palm (Royan, 25 Mar 1976, Cerha), not Heinrich Schiff; Boosey and IRCAM give 24'. Recordings run c. 22-30 min with cadenzas"
+  },
+  {
+   "id": 202290,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://de.wikipedia.org/wiki/Isang_Yun",
+    "https://api.deezer.com/search?q=Yun+Duo+cello+harp"
+   ],
+   "note": "1984; three movements; Grimmer/Graf 14:36"
+  },
+  {
+   "id": 202291,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.boosey.com/cr/music/Isang-Yun-Espace-I/2179",
+    "https://de.wikipedia.org/wiki/Isang_Yun"
+   ],
+   "note": "Bote & Bock, 1992, 11'; Piovano 12:00, Enders 11:54"
+  },
+  {
+   "id": 202292,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://de.wikipedia.org/wiki/Isang_Yun",
+    "https://api.deezer.com/search?q=Yun+Gliss%C3%A9es+cello"
+   ],
+   "note": "1970, four sections; recordings run 14-16 min (Haimovitz, Palm, Bitter)"
+  },
+  {
+   "id": 202293,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://de.wikipedia.org/wiki/Isang_Yun",
+    "https://api.deezer.com/search?q=Yun+Nore+cello+piano"
+   ],
+   "note": "1964 (rev. 1968); 'Cantabile for cello and piano'; recordings 8:30-8:54"
+  },
+  {
+   "id": 202134,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Written for Mischa Maisky's 60th birthday; premiered Lucerne 2008 with Maisky, Yusupov conducting"
+   },
+   "sources": [
+    "https://www.boosey.com/cr/music/Benjamin-Yusupov-Concerto-for-Violoncello-and-Orchestra/107995",
+    "https://www.imi.org.il/en/authors/benjamin-yusupov/",
+    "https://en.wikipedia.org/wiki/Benjamin_Yusupov"
+   ],
+   "note": "Sikorski, 25' per Boosey, written for Maisky's 60th, premiere Lucerne 10 Jan 2008, Maisky/Yusupov; DG '20th Century Classics'. The 'four movements marked by metronome speeds' claim was not found"
+  },
+  {
+   "id": 201815,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata,_Op.72_(Zanella,_Amilcare)",
+    "https://api.deezer.com/search?q=Zanella+Sonata+cello+Op.+72"
+   ],
+   "note": "Bongiovanni 1916; Tactus recording (Berthold/Alpi, Rogliano on the disc); 27 min; 1916 is also the date in Italian sources"
+  },
+  {
+   "id": 201548,
+   "verdict": "fixed",
+   "fixes": {
+    "alternatives": {
+     "cello": [
+      "violin"
+     ]
+    }
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+    "https://api.deezer.com/album/586019612"
+   ],
+   "note": "Title page 'pour un violon, et violoncelle ou deux violons': cello part may be played by a second violin. Coletti (Urania 2021) runs about 8 min"
+  },
+  {
+   "id": 201549,
+   "verdict": "fixed",
+   "fixes": {
+    "alternatives": {
+     "cello": [
+      "violin"
+     ]
+    }
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+    "https://api.deezer.com/album/586019612"
+   ],
+   "note": "Title page 'pour un violon, et violoncelle ou deux violons': cello part may be played by a second violin. Coletti (Urania 2021) runs about 8 min"
+  },
+  {
+   "id": 201550,
+   "verdict": "fixed",
+   "fixes": {
+    "alternatives": {
+     "cello": [
+      "violin"
+     ]
+    }
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+    "https://api.deezer.com/album/586019612"
+   ],
+   "note": "Title page 'pour un violon, et violoncelle ou deux violons': cello part may be played by a second violin. Coletti (Urania 2021) runs about 7 min"
+  },
+  {
+   "id": 201551,
+   "verdict": "fixed",
+   "fixes": {
+    "alternatives": {
+     "cello": [
+      "violin"
+     ]
+    }
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+    "https://api.deezer.com/album/586019612"
+   ],
+   "note": "Title page 'pour un violon, et violoncelle ou deux violons': cello part may be played by a second violin. Coletti (Urania 2021) runs about 7 min"
+  },
+  {
+   "id": 201552,
+   "verdict": "fixed",
+   "fixes": {
+    "alternatives": {
+     "cello": [
+      "violin"
+     ]
+    }
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+    "https://api.deezer.com/album/586019612"
+   ],
+   "note": "Title page 'pour un violon, et violoncelle ou deux violons': cello part may be played by a second violin. Coletti (Urania 2021) runs about 6 min"
+  },
+  {
+   "id": 201553,
+   "verdict": "fixed",
+   "fixes": {
+    "alternatives": {
+     "cello": [
+      "violin"
+     ]
+    }
+   },
+   "sources": [
+    "https://imslp.org/wiki/6_Duets_for_Violin_and_Cello_(Zappa,_Francesco)",
+    "https://api.deezer.com/album/586019612"
+   ],
+   "note": "Title page 'pour un violon, et violoncelle ou deux violons': cello part may be played by a second violin. Coletti (Urania 2021) runs about 9 min"
+  }
+ ],
+ "note": "Widor 200925 is Vierne's Op. 27 sonata (duplicate of 201107). Yun concerto: premiere was Palm, not Schiff, 24'. Seven Werner entries (Op. 13, 15, 17, 18, 43, 50) lack any teaching-use evidence (doubt); Op. 12 volumes pass. Wolf-Ferrari concerto date 1944/1945 unresolved."
+}
