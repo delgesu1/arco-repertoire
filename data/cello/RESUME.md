@@ -77,6 +77,11 @@ folders live in the session scratchpad, not the repository.
   4. Then research the `missing` items (a slice per chunk, curation output format into a new folder such as `data/cello/audit/out/`, added to the importer's `sliceFiles`), give matched works their exam placements (`exams`, `examBoards` from `reference/works.json` through `match.json` and the agents' `present` ids; violin format "ABRSM Gr 8 (mvt) · RCM 10"), and go on to grading.
 - Judgment calls made in the audit brief (tell the owner in the write-up): a teaching-album piece or an arrangement that only **one** board sets stays out; two boards, or a known recorded transcription, bring it in.
 
+## Update, 2026-11-11 about 02:00 EST (window 3)
+- **Cleanup done:** 2,558 works; `check.ts` leaves three real conflicts for verification (Piatti Op. 20 twice, Cirri Op. 1 No. 1 as sonata and concerto, Castelnuovo-Tedesco Op. 53 under two titles). The importer now merges cross-track duplicates, reads `data/cello/exclude.json` and `composers-extra.json`.
+- **Grading set up** (`scripts/cello/grading.ts`, brief `data/cello/grading/GRADER_BRIEF.md`): `prep pilot|a|b` cuts chunks into `grading/to-grade/`, graders write `grading/grades/<chunk>.json`, `apply` writes `grading/levels.json` and prints the gate figure. **Pilot `p01` (128 syllabus-placed works) is running** on Sonnet. Then: `npx tsx scripts/cello/grading.ts apply`; if within one level of the syllabus for ≥ 90% → `prep a` (about ten chunks of 250, Sonnet, launch prompt as for p01), then `prep b` (Opus, only where A and the researcher differ), `apply`. **The importer does not read `grading/levels.json` yet**: add that (level, mode, pace, character for non-benchmark works) when grading lands. Works added later by the audit are picked up by another `prep a`.
+- **Not yet seen in a browser:** hidden `/cello`. The main checkout's `.claude/launch.json` has no entry for this worktree and this session should not edit the main checkout; either ask the owner to allow a launch entry, or build here (`npx next build`) and inspect the prerendered piece pages.
+
 ## Findings worth keeping
 - The site's scale sits lower than a naive reading: violin Bach A minor = 3, Mozart No. 3 = 6, Bruch and Mendelssohn = 7,
   Beethoven = 8, Brahms and Tchaikovsky = 9. First cello proposals ran about one level high for the big sonatas and
