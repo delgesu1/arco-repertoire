@@ -1,6 +1,6 @@
 {
- "slices": 67,
- "curated": 2642,
+ "slices": 68,
+ "curated": 2694,
  "duplicatesAcrossSlices": [
   "Boccherini, Luigi: Concerto in B-flat major, G. 482 (arr. Grützmacher) (c06_boccherini-beethoven-graziani, c06_boccherini-beethoven-graziani)",
   "Cassadó, Gaspar: Toccata in the Style of Frescobaldi (c04_masse-canavas-vandini, c22_hindemith-cassado-martinu)",
@@ -302,6 +302,9 @@
   "ABRSM: Cello Scales & Arpeggios, Grades 1–5: settings [] → [\"solo\"]",
   "ABRSM: Cello Scales & Arpeggios, Grades 6–8: settings [] → [\"solo\"]",
   "Aho, Kalevi: Triple Concerto for Violin, Cello and Piano: settings [\"other\",\"orchestra\"] → [\"piano\",\"orchestra\",\"other\"]",
+  "Alborea, Francesco: Sonata in C major: settings [\"continuo\",\"piano\"] → [\"piano\"]",
+  "Alborea, Francesco: Sonata in C major: alternative for \"continuo\" dropped (no such part, or an instrument the vocabulary lacks)",
+  "Aldrovandini, Giuseppe: Sonata in B-flat major: settings [\"continuo\",\"piano\"] → [\"piano\"]",
   "Alexanian, Diran: Traité théorique et pratique du violoncelle: settings [] → [\"solo\"]",
   "Bach, Carl Philipp Emanuel: Sonata in C major, Wq. 136, H. 558: settings [\"piano\"] → [\"piano\",\"continuo\"]",
   "Bach, Carl Philipp Emanuel: Sonata in D major, Wq. 137, H. 559: settings [\"piano\"] → [\"piano\",\"continuo\"]",
@@ -327,6 +330,8 @@
   "Benoy, Arthur William: The Second Year Violoncello Method: settings [] → [\"solo\"]",
   "Benoy, Arthur William: The Third Year Violoncello Method: settings [] → [\"solo\"]",
   "Berio, Luciano: Il ritorno degli Snovidenia: settings [\"orchestra\"] → [\"other\"]",
+  "Bernardi, Bartolomeo: Sonata in G minor: settings [\"continuo\",\"piano\"] → [\"piano\"]",
+  "Bernardi, Bartolomeo: Sonata in G minor: alternative for \"continuo\" dropped (no such part, or an instrument the vocabulary lacks)",
   "Bockmühl, Robert Emile: Études pour le développement du mécanisme, Op. 47: settings [] → [\"duo\"]",
   "Boris Tchaikovsky: Partita: settings [\"orchestra\"] → [\"other\"]",
   "Brahms, Johannes: Double Concerto in A minor, Op. 102: settings [\"orchestra\"] → [\"orchestra\",\"other\"]",
@@ -798,23 +803,28 @@
  ],
  "composersWithoutMetadata": [],
  "graded": 2374,
- "ungraded": 6,
+ "ungraded": 58,
  "verify": {
   "counts": {
-   "confirmed": 103,
-   "fixed": 39,
-   "doubt": 7,
-   "reject": 1
+   "confirmed": 348,
+   "fixed": 172,
+   "doubt": 42,
+   "reject": 8
   },
   "fields": {
-   "notes": 12,
-   "minutes": 11,
-   "year": 20,
-   "arranger": 1,
-   "instruments": 1,
-   "type": 1
+   "notes": 63,
+   "minutes": 50,
+   "year": 84,
+   "aka": 11,
+   "title": 11,
+   "arranger": 3,
+   "instruments": 10,
+   "alternatives": 8,
+   "type": 7,
+   "imslpPage": 1,
+   "set": 6
   },
   "unreadable": []
  },
- "placed": 422
+ "placed": 455
 }

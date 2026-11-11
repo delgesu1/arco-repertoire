@@ -79,6 +79,7 @@ const rawWorks: unknown[] = read("data/cello/works.json");
 const rawCross: Record<string, unknown> = readIf("data/cello/cross-listed.json", {});
 const rawComposers: Record<string, unknown> = readIf("data/cello/composers.json", {});
 const registry: Record<string, number> = readIf("data/cello/id-registry.json", {});
+const registeredIds = new Set(Object.values(registry));
 const violin = (read("data/build/catalogue.json") as Catalogue).pieces;
 const chamber = (read("data/build/chamber.json") as ChamberCatalogue).pieces;
 const chamberComposers: Record<string, unknown> = read("data/chamber/composers.json");
@@ -136,7 +137,8 @@ for (const w of works) {
   const t = `${w.composer}|${w.title}`;
   if (seenTitles.has(t)) err(w, "duplicate title for this composer");
   seenTitles.add(t);
-  if (registry[t] !== w.id) err(w, registry[t] ? `the id registry has ${registry[t]} for this work` : "not in data/cello/id-registry.json");
+  // the fact-check may correct a title or a composer's spelling: the id then stays the one registered under the old key
+  if (registry[t] !== undefined ? registry[t] !== w.id : !registeredIds.has(w.id)) err(w, registry[t] ? `the id registry has ${registry[t]} for this work` : "not in data/cello/id-registry.json");
 
   if (!violinComposers.has(w.composer) && !chamberComposers[w.composer] && !rawComposers[w.composer])
     err(w, `composer "${w.composer}" is in none of the violin rows, data/chamber/composers.json, data/cello/composers.json`);
