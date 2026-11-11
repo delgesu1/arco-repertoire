@@ -21,6 +21,7 @@ import type { SoloWork } from "../../lib/solo/types";
 import { soloVocab } from "../../lib/solo/vocab";
 import type { Catalogue } from "../../lib/types";
 import { CHARACTER, PACE } from "../../lib/vocab";
+import { placedWorks } from "./placements";
 
 const ROOT = join(__dirname, "..", "..");
 const read = <T>(p: string): T => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
@@ -54,20 +55,11 @@ const chunked = () => {
     for (const it of JSON.parse(readFileSync(join(dir, f), "utf8")).items as { key: string }[]) out.set(Number(it.key), f.replace(/\.json$/, ""));
   return out;
 };
-// the syllabus level of a catalogue work, through the coverage audit's matches (script matches, and agents' "present")
+// the syllabus level of a catalogue work, through the coverage audit's matches: only where the syllabus entry is the
+// whole catalogue entry (scripts/cello/placements.ts)
 function syllabusLevels() {
-  const refs = new Map(readIf<{ key: string; syllabus: { level: number; boards: number } | null }[]>("data/cello/reference/works.json", []).map((r) => [r.key, r.syllabus]));
   const out = new Map<number, { level: number; boards: number }>();
-  for (const m of readIf<{ ref: string; match: { id: number } | null }[]>("data/cello/reference/coverage/match.json", [])) {
-    const s = m.ref.startsWith("graded:") ? refs.get(m.ref.slice(7)) : null;
-    if (s && m.match) out.set(m.match.id, s);
-  }
-  const cov = join(ROOT, "data/cello/reference/coverage");
-  for (const f of existsSync(cov) ? readdirSync(cov).filter((x) => /^out-\d+\.json$/.test(x)) : [])
-    for (const v of JSON.parse(readFileSync(join(cov, f), "utf8")).verdicts as { ref: string; verdict: string; id?: number }[]) {
-      const s = v.ref.startsWith("graded:") ? refs.get(v.ref.slice(7)) : null;
-      if (s && v.verdict === "present" && v.id) out.set(v.id, s);
-    }
+  for (const [id, p] of placedWorks(works)) if (p.syllabus) out.set(id, p.syllabus);
   return out;
 }
 

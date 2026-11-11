@@ -22,6 +22,7 @@ import { join } from "node:path";
 import type { ChamberComposer, ChamberWork } from "../../lib/chamber/types";
 import type { CrossListed, SoloComposer, SoloWork } from "../../lib/solo/types";
 import type { Catalogue, SettingKey, TypeKey } from "../../lib/types";
+import { placedWorks } from "./placements";
 
 const ROOT = join(__dirname, "..", "..");
 const read = (p: string) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
@@ -112,6 +113,7 @@ const report = {
   composersWithoutMetadata: [] as string[],
   graded: 0,
   ungraded: 0,
+  placed: 0,
 };
 interface Graded {
   level: number;
@@ -396,6 +398,18 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
 }
 works.sort((a, b) => a.id - b.id);
 
+// ---------- exam placements, from the reference list through the coverage audit's matches ----------
+{
+  const placed = placedWorks(works);
+  for (const w of works) {
+    const p = placed.get(w.id);
+    if (!p || !p.exams) continue;
+    w.exams = p.exams;
+    w.examBoards = p.examBoards;
+    report.placed++;
+  }
+}
+
 // ---------- composers ----------
 const composers: Record<string, SoloComposer> = {};
 for (const name of [...new Set(works.map((w) => w.composer))].sort()) {
@@ -417,3 +431,4 @@ console.log(`${report.slices} slices, ${report.curated} curated entries → ${wo
 console.log(`benchmarks: ${report.benchmarksFromSlices} met in the slices, ${report.benchmarksAdded.length} added directly; ${report.duplicatesAcrossSlices.length} duplicates across slices; ${report.dropped.length} dropped; ${report.repaired.length} settings repaired`);
 console.log(`composers new to the site: ${Object.keys(composers).length} described, ${report.composersWithoutMetadata.length} without metadata`);
 console.log(`levels: ${JSON.stringify(byLevel)}`);
+console.log(`graded: ${report.graded}, still on the researcher's estimate: ${report.ungraded}; with an exam placement: ${report.placed}`);
