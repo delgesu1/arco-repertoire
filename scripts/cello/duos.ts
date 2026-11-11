@@ -9,6 +9,14 @@
  *   npx tsx scripts/cello/duos.ts prep     # candidates → data/cello/duos/to-grade/dNN.json, anchors.json, cross-listing.json
  *   npx tsx scripts/cello/duos.ts third    # the items graders A and B disagree on → to-grade/cNN.json
  *   npx tsx scripts/cello/duos.ts apply    # combine the grades → entries in data/chamber/works.json (+ result.json)
+ *   npx tsx scripts/cello/duos.ts concertos  # violin double/triple concertos with no cello level → data/cello/grading/to-grade/xa1.json, xb1.json
+ *   npx tsx scripts/cello/duos.ts crosslist  # → data/cello/cross-listed-extra.json, then run scripts/cello/import.ts
+ *
+ * `crosslist` lists in the cello section, by id, what other sections own and research did not cross-list: the violin and
+ * cello duos (the cello level from chamber's partLevels), the chamber ensembles of cellos (the harder cello part), the
+ * records TWINS names (cello records dropped as the same work), and the concertos once the two blind graders of
+ * data/cello/grading/grades/xa1.json and xb1.json have answered (within one level: the higher; further apart: left for the
+ * owner). The importer merges the file into data/cello/cross-listed.json, with the settings the owner's scoring gives.
  *
  * Candidates (each still has to pass the grader's partnership and floor test):
  *   sonata   sonatas for cello and one keyboard (piano, or the obbligato harpsichord or organ of the Baroque sonatas)
@@ -234,6 +242,109 @@ if (cmd === "prep") {
       `${concertosNeed.length} not; cello ensembles ${ensembles.filter((w) => crossListed[String(w.id)]).length} in cello, ` +
       `${ensembles.filter((w) => !crossListed[String(w.id)]).length} not; ${disagree.length} level disagreements`,
   );
+  process.exit(0);
+}
+
+// ---------- the cello section's listing of works other sections own (phase 7) ----------
+// What research cross-listed (data/cello/sources.json marks it `crossListed`) stays as the importer made it. The rest
+// comes from here: data/cello/cross-listed-extra.json, which scripts/cello/import.ts merges into cross-listed.json.
+const ENSEMBLE_PARTS = new Set(["orchestra", "string-orchestra", "ensemble"]);
+/**
+ * Cello records that were the same work as another section's record (decision 6), dropped through data/cello/exclude.json:
+ * the owner's id → the cello record's id, whose blind-graded level (data/cello/grading/levels.json) is the cello part's
+ * where the owner has no cello part level of its own.
+ */
+const TWINS: Record<number, number> = {
+  104866: 201518, 4324: 201870, 466: 201902, 5007: 201963, 4864: 202051, 4807: 202314, 4545: 202441, 4847: 202606,
+  4595: 202813, 5020: 202648, 4326: 202737,
+};
+const CONCERTO_CHUNKS = ["xa1", "xb1"]; // data/cello/grading/to-grade: one chunk, under a name per grader
+/** violin records with a cello soloist beside the violin, and no cello level yet: graded blind for the cello part */
+function concertosToGrade(researched: Set<number>) {
+  return violin.filter((p) => {
+    const ins = p.instruments as Record<string, number>;
+    return (
+      ins.cello &&
+      Object.keys(ins).some((k) => ENSEMBLE_PARTS.has(k)) &&
+      (ins.violin ?? 0) <= 2 && // Vivaldi's concertos for four violins and cello: the cello is one of five, not a principal soloist
+      !researched.has(p.id) &&
+      TWINS[p.id] == null
+    );
+  });
+}
+
+if (cmd === "concertos") {
+  const sources = read<Record<string, { crossListed?: boolean }>>("data/cello/sources.json");
+  const researched = new Set(Object.keys(sources).filter((k) => sources[k].crossListed).map(Number));
+  const items = concertosToGrade(researched).map((p) => ({
+    key: String(p.id),
+    composer: p.composer,
+    title: p.title,
+    kind: !/concert/i.test(p.title) ? "Concert piece" : (p.instruments as Record<string, number>).piano ? "Triple concerto" : "Double concerto",
+    // as scripts/cello/grading.ts writes a scoring ("violin, cello, orchestra")
+    scoring: Object.entries(p.instruments).map(([k, n]) => ((n ?? 1) > 1 ? `${n} ${k.replace("-", " ")}s` : k.replace("-", " "))).join(", "),
+    year: "",
+    minutes: p.minutes ?? 0,
+    set: p.set ?? "",
+    notes: "Grade the CELLO soloist's part (the violin soloist's part is graded elsewhere).",
+  }));
+  for (const name of CONCERTO_CHUNKS) write(`data/cello/grading/to-grade/${name}.json`, { chunk: name, items });
+  console.log(`${items.length} concertos → data/cello/grading/to-grade/${CONCERTO_CHUNKS.join(".json, ")}.json`);
+  process.exit(0);
+}
+
+if (cmd === "crosslist") {
+  const sources = read<Record<string, { crossListed?: boolean }>>("data/cello/sources.json");
+  const researched = new Set(Object.keys(sources).filter((k) => sources[k].crossListed).map(Number));
+  const graded = readIf<Record<string, { level: number }>>("data/cello/grading/levels.json", {});
+  const extra: Record<string, { level: number; type: "duet"; basis: string }> = {};
+  const notes: string[] = [];
+  const add = (id: number, level: number | undefined, basis: string, label: string) => {
+    if (researched.has(id)) return;
+    if (level == null) notes.push(`${id} ${label}: no cello level (${basis})`);
+    else extra[id] = { level, type: "duet", basis };
+  };
+  const celloParts = (pl?: Record<string, number>) => {
+    const xs = Object.entries(pl ?? {}).filter(([k]) => k === "cello" || k.startsWith("cello ")).map(([, v]) => v);
+    return xs.length ? Math.max(...xs) : undefined;
+  };
+  // violin and cello duos the violin section owns: the cello part's level as the chamber duo graders gave it
+  const chamberOf = new Map(works.filter((w) => w.violinId != null).map((w) => [w.violinId!, w]));
+  for (const p of violin) {
+    const ins = p.instruments as Record<string, number>;
+    if (!ins.cello || Object.keys(ins).some((k) => ENSEMBLE_PARTS.has(k)) || Object.values(ins).reduce((a, b) => a + b, 0) !== 2) continue;
+    add(p.id, celloParts(chamberOf.get(p.id)?.partLevels), "chamber partLevels", p.title);
+  }
+  // ensembles of cellos the chamber section owns (alone, with continuo or percussion): the harder cello part, which is
+  // the chamber level where a cello part is the hardest (it may include a level for holding the ensemble together)
+  for (const w of works) {
+    if (w.violinId != null || w.celloId != null || !w.instruments.cello) continue;
+    const twin = TWINS[w.id];
+    const cellosOnly = Object.keys(w.instruments).every((k) => ["cello", "continuo", "percussion", "electronics"].includes(k));
+    if (!cellosOnly && twin == null) continue;
+    const fromParts = celloParts(w.partLevels);
+    const celloHardest = w.hardestPart === "balanced" || w.hardestPart.startsWith("cello");
+    const level = fromParts ?? (celloHardest && cellosOnly ? w.level : twin != null ? graded[twin]?.level : undefined);
+    add(w.id, level, fromParts != null ? "chamber partLevels" : celloHardest && cellosOnly ? "chamber level (a cello part is the hardest)" : `cello grading of ${twin}`, w.title);
+  }
+  // concertos: the twins' blind-graded cello level, then the two blind graders of the concerto chunk
+  const gradeFile = (name: string) =>
+    new Map(readIf<{ grades: { key: string; level: number }[] }>(`data/cello/grading/grades/${name}.json`, { grades: [] }).grades.map((g) => [g.key, g.level]));
+  const [ga, gb] = CONCERTO_CHUNKS.map(gradeFile);
+  for (const p of violin) {
+    const twin = TWINS[p.id];
+    if (twin == null || chamberOf.has(p.id)) continue;
+    add(p.id, graded[twin]?.level, `cello grading of ${twin}`, p.title);
+  }
+  for (const p of concertosToGrade(researched)) {
+    const a = ga.get(String(p.id)), b = gb.get(String(p.id));
+    if (a == null || b == null) notes.push(`${p.id} ${p.title}: waiting for the graders (${CONCERTO_CHUNKS.join(", ")})`);
+    else if (Math.abs(a - b) > 1) notes.push(`${p.id} ${p.title}: graders ${a} and ${b} are two or more apart; settle it by hand`);
+    else add(p.id, Math.max(a, b), `blind graders ${a}, ${b}`, p.title);
+  }
+  write("data/cello/cross-listed-extra.json", Object.fromEntries(Object.entries(extra).sort(([a], [b]) => Number(a) - Number(b))));
+  console.log(`${Object.keys(extra).length} works for the cello section to list by id → data/cello/cross-listed-extra.json`);
+  if (notes.length) console.log(`not listed yet:\n  ${notes.join("\n  ")}`);
   process.exit(0);
 }
 

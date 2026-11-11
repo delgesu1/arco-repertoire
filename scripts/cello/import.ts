@@ -7,6 +7,7 @@
  *         data/cello/benchmarks/benchmarks.json  the benchmarks: their facts and levels win over a curator's
  *         data/cello/benchmarks/composers.json   new composers the fact-checkers described
  *         data/cello/id-registry.json            "Composer|Title" → id (kept; only ever added to)
+ *         data/cello/cross-listed-extra.json  other sections' works research did not cross-list (scripts/cello/duos.ts crosslist)
  *         data/build/catalogue.json, data/chamber/works.json, data/chamber/composers.json
  * Writes  data/cello/works.json          the works the cello section owns (lib/solo/types.ts, SoloWork)
  *         data/cello/cross-listed.json   works another section owns that the cello list shows too
@@ -408,6 +409,25 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     }
 }
 works.sort((a, b) => a.id - b.id);
+
+// ---------- works other sections own that research did not cross-list (scripts/cello/duos.ts crosslist) ----------
+// the cello part's level and type from data/cello/cross-listed-extra.json; the settings from the owner's scoring
+{
+  const extra = readIf<Record<string, { level: number; type: TypeKey; basis?: string }>>("data/cello/cross-listed-extra.json", {});
+  for (const [rawId, x] of Object.entries(extra)) {
+    const id = Number(rawId);
+    if (crossListed[id]) continue; // research's own cross-listing stands
+    const owner = violinById.get(id) ?? chamberById.get(id);
+    if (!owner || !owner.instruments.cello || !TYPES.includes(x.type)) {
+      report.crossListedUnknownId.push(`cross-listed-extra ${id}: ${!owner ? "no such violin or chamber record" : !owner.instruments.cello ? "the owner's scoring has no cello" : `type "${x.type}"`}`);
+      continue;
+    }
+    const ins = owner.instruments as Record<string, number>;
+    // the other section's instrument is a part like any other here: the violin of a duo is the cello's partner
+    crossListed[id] = { level: x.level, type: x.type, settings: settingsFor(ins, (owner.alternatives ?? {}) as Record<string, string[]>, []) };
+    report.crossListed.push(`${id} ${owner.composer}: ${owner.title} (cross-listed-extra)`);
+  }
+}
 
 // ---------- the fact-check (data/cello/verify/checked/*.json, written by agents after data/cello/verify/BRIEF.md) ----------
 // "fixed": the corrected fields replace the researcher's (facts only: never the level or the tags); a changed scoring
