@@ -98,6 +98,7 @@ const benchmarks: Benchmark[] = readIf("data/cello/benchmarks/benchmarks.json", 
 const registry: Record<string, number> = readIf("data/cello/id-registry.json", {});
 const violinById = new Map(violin.map((p) => [p.id, p]));
 const chamberById = new Map(chamber.map((w) => [w.id, w]));
+const chamberByViolinId = new Map(chamber.filter((w) => w.violinId != null).map((w) => [w.violinId as number, w]));
 const known = new Set([...violin.map((p) => p.composer), ...Object.keys(chamberComposers)]);
 
 const fold = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -293,7 +294,9 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
   const sharedChamber = c.chamber_id && chamberById.has(c.chamber_id);
   if (sharedViolin || sharedChamber) {
     const id = (sharedViolin ? c.violin_id : c.chamber_id)!;
-    crossListed[id] = { level, type, settings };
+    // where chamber lists the work too, its cello part level came from two blind graders: it stands (owner, 2026-11-11)
+    const viaChamber = (chamberByViolinId.get(id) ?? chamberById.get(id))?.partLevels?.cello;
+    crossListed[id] = { level: typeof viaChamber === "number" ? viaChamber : level, type, settings };
     report.crossListed.push(`${id} ${label}`);
     sources[id] = { slice, crossListed: true, levelGuess: c.level_guess, levelBasis: c.level_basis, confidence: c.confidence, sources: c.sources ?? [] };
     continue;

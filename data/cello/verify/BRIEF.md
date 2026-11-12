@@ -41,6 +41,13 @@ Not your job: `level`, `popularity`, tags, exam placements. They are not in your
 - Every result needs at least one source URL you actually opened. A fix or a reject needs a source that shows it. **Reject only on evidence**: a failed or blocked lookup (`FetchError`, a 403, a search that may have missed a spelling) is never evidence that a work is not recorded; make it a "doubt".
 - Keep `note` short and factual.
 
+## Second check of a doubt (chunks named `w…`)
+Every item of a `w` chunk carries `tier: "doubt"` and `firstCheck`: what an earlier checker could not settle (`doubt`) and the pages they opened. The entry is shown as it stands today, with its exam placements (`exams`) where it has any. Your job is to **end the doubt**: look where the first checker did not (another recording catalogue, the publisher, a library record such as WorldCat or a national library, the composer's work list, the exam board's own syllabus PDF for a placement, IMSLP's work page and first-edition notes), then decide.
+- **confirmed**: the entry is right as it stands; say in `note` what settled it.
+- **fixed**: correct the field in doubt. Where two dates or durations compete and neither can be shown right, blank the field (`"year": ""`, `"minutes": null`): no fact is better than a doubtful one. Where a scoring alternative, a nickname, a catalogue number or a claim in `notes` cannot be supported, take it out.
+- **reject**: for a work that does not pass its floor on the evidence you can find (a repertoire work with no recording of a version with cello and no modern edition plus performance or exam placement; an arrangement with neither an edition nor a recording; a work that is not what the entry says), or that duplicates another entry. An exam placement shown in `exams` is floor evidence: a placed work stays.
+- **doubt** only when lookups were blocked for you too and nothing else could be found; say what you tried.
+
 ## Working rules
 - **Tool-call budget: about 90 calls; use them.** Batch: one Python script (through `fetch_throttled`) can fetch the IMSLP pages, the Deezer and Apple searches and the MusicBrainz browse for several works at once and print only what you need. Do one composer's works together. **WebSearch is shared by several checkers: at most about 15 searches in total**; prefer `WebFetch` and `curl` on known pages.
 - **Save early and often**: write the output file (valid JSON) after the first 10 works and then after every 10. If the file already exists when you start, keep its results and check only the ids not yet in it.
