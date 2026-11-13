@@ -13,7 +13,7 @@ function useDetails(id: number, given?: WorkDetails | null) {
   useEffect(() => {
     if (given !== undefined) return;
     let live = true;
-    loadDetails().then((all) => live && setLoaded({ id, d: all[String(id)] ?? null }));
+    loadDetails(id).then((all) => live && setLoaded({ id, d: all[String(id)] ?? null }));
     return () => {
       live = false;
     };

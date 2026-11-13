@@ -49,6 +49,14 @@ interface Judged {
   compilation?: boolean;
 }
 const judged: Record<string, Judged> = readIf("data/cello/recordings-judged.json", {});
+// the works' details (scripts/cello/details.py), as scripts/build-data.ts attaches the violin ones: IMSLP's average duration
+// fills a missing length, and the other titles are searched (the piece page reads the rest from data/cello/details/works.json)
+const imslpDetails: Record<string, { minutes?: number }> = readIf("data/cello/details/imslp.json", {});
+const workDetails: Record<string, { otherTitles?: string[] }> = readIf("data/cello/details/works.json", {});
+const alsoTitled = (w: SoloWork): string[] => {
+  const seen = new Set<string>();
+  return [...(w.aka ?? []), ...(workDetails[String(w.id)]?.otherTitles ?? [])].filter((t) => !seen.has(t.toLowerCase()) && !!seen.add(t.toLowerCase()));
+};
 // the high- and medium-confidence picks, as scripts/build-chamber.ts attaches them
 const recordingOf = (id: number): Piece["recording"] => {
   const j = judged[String(id)];
@@ -133,7 +141,7 @@ for (const w of works) {
     dates: meta?.dates ?? "",
     nationality: meta?.nationality ?? "",
     gender: meta?.gender ?? "",
-    minutes: w.minutes,
+    minutes: w.minutes ?? imslpDetails[String(w.id)]?.minutes ?? null,
     notes: w.notes,
     exams: w.exams ?? "",
     examBoards,
@@ -147,7 +155,7 @@ for (const w of works) {
     fame: fame({ id: w.id, popularity: w.popularity, views: judged[String(w.id)]?.video?.views ?? 0, examBoards: examBoards.length, benchmark: w.benchmark === "approved" }),
     recording: recordingOf(w.id),
     sections: ["cello", ...new Set([...(w.sections ?? []), ...(inChamber ? (["chamber"] as const) : [])].filter((s) => s !== "cello"))],
-    ...(w.aka?.length ? { alsoTitled: w.aka } : {}),
+    ...(alsoTitled(w).length ? { alsoTitled: alsoTitled(w) } : {}),
   });
 }
 

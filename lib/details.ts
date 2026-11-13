@@ -1,3 +1,4 @@
+import { sectionOfId } from "./sections";
 import type { PieceBase } from "./types";
 
 /**
@@ -52,9 +53,18 @@ export function programText(p: PieceBase & { type?: string; settings?: string[] 
   return lines.join("\n");
 }
 
-// the sheet's copy of the details, fetched once when a piece is first opened
-let cache: Promise<Record<string, WorkDetails>> | null = null;
-export const loadDetails = (): Promise<Record<string, WorkDetails>> =>
-  (cache ??= fetch("/data/details.json")
-    .then((r) => (r.ok ? r.json() : {}))
-    .catch(() => ({})));
+// the sheet's copy of the details, fetched once when a piece is first opened: the violin and chamber works' file, or the
+// cello section's own for an id in its range (scripts/cello/details.py), so neither section loads the other's
+const cache = new Map<string, Promise<Record<string, WorkDetails>>>();
+export const detailsFile = (id?: number): string => (id !== undefined && sectionOfId(id)?.key === "cello" ? "/data/cello-details.json" : "/data/details.json");
+export function loadDetails(id?: number): Promise<Record<string, WorkDetails>> {
+  const file = detailsFile(id);
+  let p = cache.get(file);
+  if (!p) {
+    p = fetch(file)
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => ({}));
+    cache.set(file, p);
+  }
+  return p;
+}
