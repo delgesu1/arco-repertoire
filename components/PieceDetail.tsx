@@ -59,7 +59,8 @@ export function PieceDetail({
   const down = ladder(all, p, -1);
   const up = ladder(all, p, 1);
   const byComposer = all
-    .filter((x) => x.composerSlug === p.composerSlug && x.id !== p.id && x.setKey !== p.setKey)
+    // the work's set-mates are listed above ("Also in"); a work in no set leaves out none of the composer's others
+    .filter((x) => x.composerSlug === p.composerSlug && x.id !== p.id && (p.setKey == null || x.setKey !== p.setKey))
     .sort((a, b) => Math.abs(a.level - p.level) - Math.abs(b.level - p.level) || a.level - b.level)
     .slice(0, 6);
   const fix = correctionUrl(p);

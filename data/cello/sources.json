@@ -3538,7 +3538,15 @@
   "sources": [
    "https://imslp.org/wiki/6_Cello_Sonatas,_Op.2_(Canavas,_Jean-Baptiste)",
    "https://api.deezer.com/album/663135021"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Sonatas,_Op.2_(Canavas,_Jean-Baptiste)",
+    "https://itunes.apple.com/search?media=music&entity=song&term=Canavas+Sonata+Op.+2+cello"
+   ],
+   "note": "IMSLP gives 1773 as first publication only. Ciaconna from No. 4 recorded (Arcantus 2020), Nos 1-2 on Apple; the key D major of No. 4 could not be confirmed"
+  }
  },
  "200146": {
   "slice": "benchmarks",
@@ -6982,7 +6990,16 @@
   "sources": [
    "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1b_(Fesch,_Willem_de)",
    "https://itunes.apple.com/search?term=Fesch+sonata+two+cellos&media=music&entity=song"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1b_(Fesch,_Willem_de)",
+    "https://itunes.apple.com/search?media=music&entity=song&term=Fesch+sonata+for+2+cellos+Dieltiens",
+    "https://webshop.donemus.com/action/front/sheetmusic/9583/Six+sonatas+for+two+violoncellos"
+   ],
+   "note": "IMSLP lists No. 5 in A minor (Jaksch edition); Donemus (Tusler) publishes the set. Dieltiens/van der Meer record a 'Sonata for 2 Cellos in A Minor' (Accent 2007), the only A minor of the set; Tutti Bassi record Op. 1b No. 2. Date: c. 1745 (IMSLP) vs 1712-15 (Donemus/Wikipedia), neither shown, so blank"
+  }
  },
  "200297": {
   "slice": "c03_boismortier-cervetto-fesch",
@@ -7026,7 +7043,16 @@
   "sources": [
    "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1b_(Fesch,_Willem_de)",
    "https://itunes.apple.com/search?term=Fesch+sonata+two+cellos&media=music&entity=song"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://imslp.org/wiki/6_Cello_Sonatas,_Op.1b_(Fesch,_Willem_de)",
+    "https://www.prestomusic.com/classical/works/5571--fesch-sonata-for-two-cellos-in-c-major-op-1b-no-6/browse",
+    "https://webshop.donemus.com/action/front/sheetmusic/9583/Six+sonatas+for+two+violoncellos"
+   ],
+   "note": "Presto has a work page for Sonata for two cellos in C major, Op. 1b No. 6 (page itself blocked to me); Donemus edition. Set partly recorded (Tutti Bassi, No. 2). Date competes (c. 1745 vs 1712-15), so blank"
+  }
  },
  "200299": {
   "slice": "c03_boismortier-cervetto-fesch",
@@ -18020,7 +18046,14 @@
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata_in_G_minor_(Sammartini,_Giovanni_Battista)",
    "https://www.deezer.com/album/400440537"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://api.deezer.com/search?q=Sammartini%20sonata%20G%20minor%20cello"
+   ],
+   "note": "Ensemble Dolci Accenti recordings of the Cello Sonata in G minor; IMSLP lists it under G.B. Sammartini; 'attribution uncertain' has no source"
+  }
  },
  "200781": {
   "slice": "benchmarks",
@@ -19889,7 +19922,15 @@
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata_in_B-flat_major,_IAV_2_(Vandini,_Antonio)",
    "https://api.deezer.com/album/580706651"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vandini",
+    "https://api.deezer.com/album/587248942"
+   ],
+   "note": "'IAV' is IMSLP-only; Wikipedia uses the Frey/Vanscheeuwijk Van. numbers (D-B KHM 5527). Recorded by Galligioni (complete works) and Mostacci"
+  }
  },
  "200871": {
   "slice": "c04_masse-canavas-vandini",
@@ -19912,7 +19953,15 @@
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata_in_B-flat_major,_IAV_3_(Vandini,_Antonio)",
    "https://api.deezer.com/album/580706651"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vandini",
+    "https://api.deezer.com/album/587248942"
+   ],
+   "note": "'IAV' is IMSLP-only; Wikipedia uses the Frey/Vanscheeuwijk Van. numbers (F-Pn VM7-6285). Recorded by Galligioni (complete works) and Mostacci"
+  }
  },
  "200872": {
   "slice": "c04_masse-canavas-vandini",
@@ -19935,7 +19984,15 @@
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata_in_C_major,_IAV_4_(Vandini,_Antonio)",
    "https://api.deezer.com/album/580706651"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vandini",
+    "https://api.deezer.com/album/587248942"
+   ],
+   "note": "'IAV' is IMSLP-only; Wikipedia uses the Frey/Vanscheeuwijk Van. numbers (D-B KHM 5528). Recorded by Galligioni (complete works) and Mostacci"
+  }
  },
  "200873": {
   "slice": "c04_masse-canavas-vandini",
@@ -19958,7 +20015,15 @@
   "sources": [
    "https://imslp.org/wiki/Cello_Sonata_in_C_major,_IAV_5_(Vandini,_Antonio)",
    "https://api.deezer.com/album/580706651"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Vandini",
+    "https://api.deezer.com/album/587248942"
+   ],
+   "note": "'IAV' is IMSLP-only; Wikipedia uses the Frey/Vanscheeuwijk Van. numbers (I-Vnm Mss. It.IV.1095, dated 1717). Recorded by Galligioni (complete works) and Mostacci"
+  }
  },
  "200874": {
   "slice": "c04_masse-canavas-vandini",
@@ -21584,7 +21649,14 @@
   "sources": [
    "https://imslp.org/wiki/Liebesleben,_Op.7_(Becker,_Hugo)",
    "https://music.apple.com/album/1743371356"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://imslp.org/wiki/Liebesleben,_Op.7_(Becker,_Hugo)"
+   ],
+   "note": "1894 is the IMSLP print date, not composition; Trinity Gr 6 placement stands; Nos. 5-6 recorded (SOMM 2024)"
+  }
  },
  "200947": {
   "slice": "c22_hindemith-cassado-martinu",
@@ -21976,7 +22048,14 @@
    "https://imslp.org/wiki/Oration,_H.180_(Bridge,_Frank)",
    "https://www.deezer.com/album/311104",
    "https://www.deezer.com/album/12868704"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://api.deezer.com/album/311104"
+   ],
+   "note": "Work, 1930, 28 min stand (Isserlis, Wallfisch); no published piano reduction found, so the piano alternative is removed"
+  }
  },
  "200963": {
   "slice": "c22_hindemith-cassado-martinu",
@@ -29922,7 +30001,15 @@
   },
   "sources": [
    "https://api.deezer.com/album/977911871"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://api.deezer.com/album/1026223342",
+    "https://api.deezer.com/search?q=Giardini%20duo%20violin%20cello"
+   ],
+   "note": "Duo Giardini album 'Galante 2' (Deezer 1026223342) has Duos 4, 5 and 6 complete, three movements each; Azul Music"
+  }
  },
  "201295": {
   "slice": "t02_classical-barn-linc",
@@ -30036,7 +30123,15 @@
   },
   "sources": [
    "https://api.deezer.com/album/1007315061"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://api.deezer.com/album/1026223342",
+    "https://api.deezer.com/search?q=Giardini%20duo%20violin%20cello"
+   ],
+   "note": "Duo No. 4 in G complete on Duo Giardini 'Galante 2' (Deezer 1026223342), 6:07 + 3:29 + 2:55"
+  }
  },
  "201299": {
   "slice": "t02_classical-barn-linc",
@@ -31497,7 +31592,14 @@
   "sources": [
    "https://imslp.org/wiki/3_Cello_Sonatas_with_Favorite_Airs_(Reinagle,_Joseph)",
    "https://www.deezer.com/album/579400641"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://imslp.org/wiki/3_Cello_Sonatas_with_Favorite_Airs_(Reinagle,_Joseph)"
+   ],
+   "note": "Same scoring as No. 1 (IMSLP: 2 cellos); the note gave the set title"
+  }
  },
  "201357": {
   "slice": "t03_classical-lind-will",
@@ -34054,7 +34156,14 @@
   },
   "sources": [
    "https://imslp.org/wiki/Technical_Cello_Studies_(Klengel,_Julius)"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.imslp.org/wiki/Technical_Cello_Studies_(Klengel,_Julius)"
+   ],
+   "note": "IMSLP: four volumes, 1902-06, Breitkopf edition nos. 1939, 2041, 2151, 2217 (Lehigh library), so Vol. 4 = EB 2217. Contents of Vol. 4 not seen, so the vague note is replaced; Klengel's studies are standard teaching literature"
+  }
  },
  "201475": {
   "slice": "tech:german_b",
@@ -45216,7 +45325,15 @@
   },
   "sources": [
    "https://api.deezer.com/search?q=Borodin+Nocturne+String+Quartet+cello"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://caswells-strings.co.uk/wp-content/uploads/2025/07/ABRSM-cello-syllabus-from-2024.pdf",
+    "https://api.deezer.com/search/album?q=Borodin+Nocturne+cello+Cullen"
+   ],
+   "note": "ABRSM Gr5 C4 sets Borodin Nocturne arr. Lanning (Classic Experience Encores, Cramer), not Cullen; Cullen's arr. runs about 4 min on record; 8 min is the full quartet movement; floor met by the ABRSM placement"
+  }
  },
  "201976": {
   "slice": "a01_abbia-breva",
@@ -45515,7 +45632,15 @@
   "sources": [
    "https://imslp.org/wiki/Preludes,_Op.28_(Chopin,_Frédéric)",
    "https://api.deezer.com/search?q=Chopin%20Prelude%20Op.28%20cello%20Franchomme"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://imslp.org/wiki/Preludes,_Op.28_(Chopin,_Frédéric)",
+    "https://api.deezer.com/album/404973067"
+   ],
+   "note": "Op. 28 was composed 1835-39; Franchomme's arrangements recorded by Camille Thomas (Decca 2023) for selected preludes; RCM placement stands"
+  }
  },
  "201988": {
   "slice": "x20_usa-2",
@@ -45935,7 +46060,15 @@
   "sources": [
    "https://mohammedfairouz.com/cello-concerto-desert-sorrows-2015/",
    "https://slippedisc.com/2016/01/a-palestinians-concerto-is-premiered-in-a-us-synagogue"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://mohammedfairouz.com/cello-concerto-desert-sorrows-2015/",
+    "https://slippedisc.com/2016/01/a-palestinians-concerto-is-premiered-in-a-us-synagogue"
+   ],
+   "note": "Composer's page: 2015, DSO commission for Beiser, three movements; premiere 16 Jan 2016. Duration 30 and 'amplified' not shown on any page I opened, so removed. Publisher edition still unconfirmed, floor rests on the commissioned premiere"
+  }
  },
  "202004": {
   "slice": "a02_bridg-grana",
@@ -48100,7 +48233,16 @@
   },
   "sources": [
    "https://interlude.hk/cello-music-by-women-composers-vi-florence-price-sally-beamish-jennifer-higdon-and-libby-larsen/"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://librarycatalog.ecu.edu/catalog/2523175",
+    "https://exhibits.library.umkc.edu/s/shining-a-light/item/3779",
+    "https://interlude.hk/cello-music-by-women-composers-vi-florence-price-sally-beamish-jennifer-higdon-and-libby-larsen/"
+   ],
+   "note": "UMKC and ECU catalogues: Nocturne for cello and piano, 2006, Lawdon Press (score 5 p. + part). Not solo cello"
+  }
  },
  "202088": {
   "slice": "x09_france-1",
@@ -50492,7 +50634,14 @@
   "sources": [
    "https://theamusgrave.com/works",
    "https://www.wisemusicclassical.com/"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://wisemusicclassical.com/work/58439"
+   ],
+   "note": "Wise/Novello: 2017, 21 min, commissioned for cellist Josephine Knight, reworking of Journey into Light (2005); established composer with published score and commissioned soloist. 'Cello answers an outburst' not supported"
+  }
  },
  "202175": {
   "slice": "x06_britain-3",
@@ -50515,7 +50664,14 @@
   },
   "sources": [
    "https://brahms.ircam.fr/en/works/work/49748"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Michael_Nyman"
+   ],
+   "note": "Nyman's work list: 2007 cello concerto; Chester/Wise page lists 29 min, 2222/2220/vib/str. Major composer's catalogued concert work. 'Minimalist idiom' is vague and removed"
+  }
  },
  "202176": {
   "slice": "a04_merca-saint",
@@ -51531,7 +51687,15 @@
   "sources": [
    "https://boosey.com/shop/prod/Turnage-Mark-Anthony-Kai-cello-and-ensemble-study-score/2140386",
    "https://www.chimesmusic.com/products/kai.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mark-Anthony_Turnage",
+    "https://www.schott-music.com/en/kai-no156423.html"
+   ],
+   "note": "Wikipedia and Schott: 1989-90, 20 min, Schott; premiered 18 Dec 1990 (Heinen, Birmingham CMG, Rattle). 'Established in the repertoire' unsupported"
+  }
  },
  "202213": {
   "slice": "x06_britain-3",
@@ -51845,7 +52009,15 @@
   },
   "sources": [
    "https://api.deezer.com/search?q=Jonathan%20Harvey%20cello%20concerto"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://gramophone.co.uk/review/jonathan-harvey-works-for-cello",
+    "https://api.deezer.com/search?q=Jonathan%20Harvey%20Philia's%20Dream"
+   ],
+   "note": "Gramophone dates Philia's Dream 1992 (cello and synthesizer); no source for 1969. Uitti recording 10:10 on Harvey's cello-works disc stands"
+  }
  },
  "202225": {
   "slice": "x05_britain-2",
@@ -52807,7 +52979,16 @@
   },
   "sources": [
    "https://api.deezer.com/search?q=Colin%20Matthews%20cello%20concerto"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://colinmatthews.net/work/cello-concerto-no-1-1983-4-cello-orchestra/",
+    "https://www.fabermusic.com/music/concerto-for-cello-no-1-887",
+    "https://api.deezer.com/search?q=Colin%20Matthews%20cello%20concerto"
+   ],
+   "note": "Composer's site dates it 1983-4 (BBC commission, Proms 1984, Baillie); Faber score 1984; NMC recording 11:35 + 15:45 and Apple 27:16 agree on 27 min. Op. 27 appears on the recording titles"
+  }
  },
  "202261": {
   "slice": "x05_britain-2",
@@ -52830,7 +53011,15 @@
   },
   "sources": [
    "https://api.deezer.com/search?q=Colin%20Matthews%20cello%20concerto"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://colinmatthews.net/work/cello-concerto-no-2-1995-6-cello-orchestra/",
+    "https://api.deezer.com/search?q=Colin%20Matthews%20cello%20concerto%20no.%202"
+   ],
+   "note": "Composer's site: commissioned after Memorial (1993), written for Rostropovich, composed Sept 1994-Apr 1996; Karttunen only recorded it. NMC timing about 26:40"
+  }
  },
  "202262": {
   "slice": "x05_britain-2",
@@ -52853,7 +53042,14 @@
   },
   "sources": [
    "https://colinmatthews.net/?p=884"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://colinmatthews.net/work/three-enigmas-1985-cello-piano/"
+   ],
+   "note": "Exists: Faber, commissioned by Alexander Baillie, premiered Dec 1985 with Piers Lane; recording on NMC (Baillie/Ball) per Presto/search, not opened"
+  }
  },
  "202263": {
   "slice": "x05_britain-2",
@@ -52877,7 +53073,15 @@
   "sources": [
    "https://www.fabermusic.com/shop/concerto-in-azzurro-p3525",
    "https://www.thestrad.com/david-matthews-concerto-in-azzurro-the-music-of-dawn-a-vision-and-a-journey/1771.article"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://www.fabermusic.com/music/concerto-in-azzurro-4046",
+    "https://en.wikipedia.org/wiki/David_Matthews_(composer)"
+   ],
+   "note": "Faber: year 2002, 21 min; composer's note just under 25; Chandos CD (Johnston) 23:47. Premiere 5 Oct 2002 (Isserlis)"
+  }
  },
  "202264": {
   "slice": "x05_britain-2",
@@ -55580,7 +55784,15 @@
   },
   "sources": [
    "https://en.wikipedia.org/wiki/Alexander_Brott"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf",
+    "https://www.allmusic.com/album/brott-violin-concerto-arabesque-etc-mw0001395245"
+   ],
+   "note": "RCM lists Brott in the repertoire; AllMusic shows an album 'Brott: Violin Concerto, Arabesque, etc.' with Denis Brott (1995); the 2005 album claim removed"
+  }
  },
  "202367": {
   "slice": "x01_americas-1",
@@ -57236,7 +57448,15 @@
   },
   "sources": [
    "https://www.daifujikura.com/cello"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.daifujikura.com/cello",
+    "https://itunes.apple.com/search?media=music&entity=song&term=Fujikura+Dolphins"
+   ],
+   "note": "Composer's site gives Dolphins as a viola commission with a 2-cello version, 8 min, Ricordi; only recording is the 2-cello version (Mari Endo, Flare 2013). No solo cello version shown"
+  }
  },
  "202431": {
   "slice": "x03_asia-other",
@@ -57778,7 +57998,15 @@
   },
   "sources": [
    "https://www.wisemusicclassical.com/composer/work/47935"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bright_Sheng",
+    "https://api.deezer.com/search?q=Sheng%20Spring%20Dreams"
+   ],
+   "note": "Wikipedia: Spring Dreams for cello and Chinese orchestra (1997), commissioned by Yo-Yo Ma; the Naxos recording is the violin version. Chinese orchestra is not a Western orchestra"
+  }
  },
  "202453": {
   "slice": "x03_asia-other",
@@ -58031,7 +58259,14 @@
   "sources": [
    "https://brahms-old.ircam.fr/en/works/work/37362",
    "https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon_(soundtrack)"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tan_Dun"
+   ],
+   "note": "Wikipedia: Crouching Tiger Concerto for cello, video and chamber orchestra (2000), made from the film score; Schirmer score and Yo-Yo Ma performances not opened"
+  }
  },
  "202463": {
   "slice": "x03_asia-other",
@@ -60265,7 +60500,14 @@
   "sources": [
    "https://www.nypl.org/research/research-catalog/bib/b16742536",
    "https://fr.wikipedia.org/wiki/Henri_Sauguet"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Henri_Sauguet"
+   ],
+   "note": "fr.wikipedia dates it 1964 (Rostropovich/Sauguet Russian Disc 1964), a catalogue gives 1963; neither shown, so blanked"
+  }
  },
  "202551": {
   "slice": "x10_france-2",
@@ -60740,7 +60982,14 @@
   },
   "sources": [
    "https://en.wikipedia.org/wiki/Olav_Anton_Thommessen"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://itunes.apple.com/search?media=music&entity=song&term=Thommessen%20Phantom%20of%20Light"
+   ],
+   "note": "Recorded: Ernst Simon Glaser with the Norwegian Navy Band (Zvezdochka in Orbit) and Oslo Sinfonietta (14:09); NB noter about 15 min"
+  }
  },
  "202569": {
   "slice": "x14_nordic-baltic-2",
@@ -61493,7 +61742,15 @@
   "sources": [
    "https://it.wikipedia.org/wiki/Ildebrando_Pizzetti",
    "https://classite.com/composition/Ildebrando-Pizzetti_Cello-Concerto-c195855"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ildebrando_Pizzetti",
+    "https://it.wikipedia.org/wiki/Ildebrando_Pizzetti"
+   ],
+   "note": "en.wikipedia and a review of the Chiesa/Rovaris Sony disc say C minor, it.wikipedia says 'in do'; key not settled so removed. Chiesa/Rovaris Sony recording (about 33 min) reported by a press blog and forum, not opened on a catalogue"
+  }
  },
  "202599": {
   "slice": "x18_south-2",
@@ -64434,7 +64691,14 @@
   },
   "sources": [
    "https://www.sheetmusicplus.com/en/product/melodious-etudes-for-cello-8031488.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "RCM syllabus lists 'Twenty-four Easy Vocalises in Progressive Order SCH' separately from Gazda's Melodious Etudes (FIS); the cello edition is Schirmer"
+  }
  },
  "202707": {
   "slice": "u02",
@@ -64575,7 +64839,16 @@
    "https://musicwebinternational.com/2025/10/bosmans-concertos-resonus/",
    "https://europadisc.co.uk/classical/245842/Bosmans_-_Cello_Concertos_1_&_2,_Poeme.htm",
    "https://api.deezer.com/album/757627601"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henriëtte_Bosmans",
+    "https://nl.wikipedia.org/wiki/Henriëtte_Bosmans",
+    "https://api.deezer.com/album/757627601"
+   ],
+   "note": "English and Dutch Wikipedia both date Concerto No. 2 to 1923 (No. 1 to 1921/22); CPO recording exists, about 26.5 min"
+  }
  },
  "202712": {
   "slice": "u02",
@@ -64628,7 +64901,14 @@
   "sources": [
    "https://imslp.org/wiki/D'un_soir_triste_(Boulanger,_Lili)",
    "https://www.henle.de/cn/D-un-soir-triste-for-Violoncello-and-Piano/HN-1716"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://itunes.apple.com/search?media=music&entity=song&term=Lili+Boulanger+D'un+soir+triste+cello+piano"
+   ],
+   "note": "Cello-piano recordings: Ma/Stott (Merci, 9.8 min), Duo Avad (reconstr. Krieger); 'played from the start' and Henle edition unsupported, removed"
+  }
  },
  "202714": {
   "slice": "u02",
@@ -65260,7 +65540,14 @@
   },
   "sources": [
    "https://www.thesoundpost.com/en/product/CARRA001"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "RCM Gr 9 lists Carrabré 'Dark Moon CMC' under List C, which is accompanied (unaccompanied pieces are List D); piano taken as the accompaniment"
+  }
  },
  "202735": {
   "slice": "u02",
@@ -65657,7 +65944,15 @@
   "sources": [
    "https://www.sheetmusicplus.com/en/product/nocturne-in-e-flat-major-op-9-no-2-4300322.html",
    "https://classite.com/composition/Frederic-Chopin_David-Popper_3-Nocturnes-no-1-3-_Nocturn-c111530"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://itunes.apple.com/search?media=music&entity=song&term=Starker+Moore+Chopin+Nocturne+Popper",
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "Apple: Starker/Moore 'Nocturne No. 2 in E-flat, Op. 9 No. 2 (Arr. Popper for Cello and Piano)'; RCM lists it (transc. David Popper); IMC number unsupported, removed"
+  }
  },
  "202749": {
   "slice": "u03",
@@ -66111,7 +66406,14 @@
   "sources": [
    "https://www.thecanadianencyclopedia.ca/en/article/jean-coulthard",
    "https://cmccanada.org/fr/compositeur/jean-coulthard-fr/page/5/"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "RCM 2016 syllabus lists Earth Music (CMC) with a movement at a lower level; the movement titles in the old note could not be confirmed"
+  }
  },
  "202763": {
   "slice": "u03",
@@ -66751,7 +67053,14 @@
   "sources": [
    "https://www.henle.de/en/Potpourri-Fantasy-op.-95-for-Viola-and-Orchestra-Version-for-Violoncello/HN-839",
    "https://www.halleonard.com/product/51480839/potpourri-op-95-fantasy"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.henle.de/en/Potpourri-Fantasy-op.-95-for-Viola-and-Orchestra-Version-for-Violoncello/HN-839"
+   ],
+   "note": "Henle: Hummel made the cello version himself, Op. 95 (Henle numbering), level 9. IMSLP says 1821, entry 1822 (probably first edition): neither shown as composition date, so blank"
+  }
  },
  "202786": {
   "slice": "u06",
@@ -67307,7 +67616,14 @@
   "sources": [
    "https://www.tfront.com/p-431632-diversions-on-a-gypsy-song-for-violoncello-and-piano-edited-by-brian-mcdonagh.aspx",
    "https://www.thesoundpost.com/en/product/KENIN004"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "RCM syllabus lists Kenins, Diversions on a Gypsy Song CMC. The McDonagh/Plangere 2017 claim and 'variations' remark are unconfirmed, so out of the note"
+  }
  },
  "202807": {
   "slice": "u06",
@@ -71128,7 +71444,15 @@
   },
   "sources": [
    "https://itunes.apple.com/search?media=music&entity=song&term=Horrocks+Irish+Melody+Country+Dance"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.notendownload.com/en/irish-melody-grade-6-b13-from-the-abrsm-cello-syllabus-from-2024/smd-1341859",
+    "https://boosey.com/shop/syllabus/ABRSM-Cello-from-2024-Grade-6/12406/443/6"
+   ],
+   "note": "ABRSM Gr 6 (from 2024, B13) sets Irish Melody alone, Op. 17/1; Country Dance is Op. 17/2. Composer is Amy Elsie Horrocks. Recording 'Cello Century of British Women Composers' has both pieces"
+  }
  },
  "202943": {
   "slice": "u05",
@@ -71564,7 +71888,15 @@
   "sources": [
    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/292693-lisznyay-gabor-osz-cello-and-piano-9790080025253.html",
    "https://www.chimesmusic.com/latest/abrsm-cello-grade-7-2024/"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/292693-lisznyay-gabor-osz-cello-and-piano-9790080025253.html",
+    "https://www.chimesmusic.com/latest/abrsm-cello-grade-7-2024/"
+   ],
+   "note": "Work and ABRSM Gr 7 placement confirmed by the first checker; 1958 and the Kodály remark are in no source, so removed"
+  }
  },
  "202958": {
   "slice": "u07",
@@ -71990,7 +72322,14 @@
   },
   "sources": [
    "https://www.thesoundpost.com/en/product/MANN003"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "RCM syllabus: 'Mann, Leslie, Suite for Violoncello Solo CMC, two movements'; entry title adjusted to the printed title"
+  }
  },
  "202975": {
   "slice": "u07",
@@ -74067,7 +74406,14 @@
   "sources": [
    "https://tuklas.up.edu.ph/Record/UP-99796217606520981",
    "https://www.performersmusicchicago.com/persichetti-vocalise-cf-164-00024"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vincent_Persichetti"
+   ],
+   "note": "Wikipedia work list dates Vocalise, Op. 27 to 1945 (1958 is a publication/copyright year); edition Presser; UIL placement stands"
+  }
  },
  "203043": {
   "slice": "u08",
@@ -74099,7 +74445,14 @@
   "sources": [
    "https://www.chimesmusic.com/latest/trinity-cello-exam-grade-4/",
    "https://www.chimesmusic.com/products/9-easy-sonatas-cello-and-bass-continuo.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giacomo_Antonio_Perti"
+   ],
+   "note": "Trinity Gr 4 sets Grave and Balletto from this sonata (placement stands); c. 1695 has no source, so blanked"
+  }
  },
  "203044": {
   "slice": "u08",
@@ -74150,7 +74503,14 @@
   "sources": [
    "https://musicandarts.com/product/aaron-copland-four-unpublished-cello-pieces-terry-king-cello-and-pianist-john-jensen-and-shizue-sano/",
    "https://piatigorskyarchives.colburnschool.edu/?p=16990"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://itunes.apple.com/search?media=music&entity=song&term=Piatigorsky%20Stroll%20Terry%20King"
+   ],
+   "note": "Recording (Cello America Vol. 3) titled 'Stroll'; archive calls it Promenade (Stroll), from Four Pieces for Solo Cello; 'A Stroll' and the Prokofiev/Shostakovich subtitle are unsupported"
+  }
  },
  "203046": {
   "slice": "u08",
@@ -75065,7 +75425,15 @@
   },
   "sources": [
    "https://itunes.apple.com/search?media=music&entity=song&term=%C5%A0ulek%20Concerto%20in%20D%20minor%20cello"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stjepan_%C5%A0ulek",
+    "https://hr.wikipedia.org/wiki/Stjepan_%C5%A0ulek"
+   ],
+   "note": "en.wikipedia says 1950, hr.wikipedia 1949; neither shown, so blanked; recording (Despalj, D minor, 28 min) confirmed"
+  }
  },
  "203078": {
   "slice": "u10",
@@ -76135,7 +76503,14 @@
    "https://www.classical-music.com/reviews/chamber/adrian-williams",
    "https://britishmusiccollection.org.uk/node/46916",
    "https://boosey.com/shop/prod/Williams-Adrian-Images-of-a-Mind-cello-piano/2116009"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://itunes.apple.com/search?media=music&entity=song&term=Adrian%20Williams%20Images%20of%20a%20Mind"
+   ],
+   "note": "Wallfisch recording (17:56) confirms the work; 1986 is the date of Nolan's self-portrait, not shown as composition year"
+  }
  },
  "203118": {
   "slice": "u11",
@@ -76811,7 +77186,15 @@
   },
   "sources": [
    "https://www.deezer.com/album/211665452"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://api.deezer.com/search?q=Zelezny%20Lubomir%20cello%20concerto",
+    "https://cs.wikipedia.org/wiki/Lubom%C3%ADr_%C5%BDelezn%C3%BD"
+   ],
+   "note": "Vectomov recording (Supraphon album), 3 movements, 18:50, confirms the work; 1968 not found in any source, so blanked"
+  }
  },
  "203144": {
   "slice": "u11",
@@ -78038,7 +78421,15 @@
   },
   "sources": [
    "https://www.deezer.com/album/48870452"
-  ]
+  ],
+  "verified": {
+   "chunk": "w003",
+   "sources": [
+    "https://brahms.ircam.fr/en/work/voyages",
+    "https://api.deezer.com/search?q=Scelsi%20Voyages%20cello"
+   ],
+   "note": "IRCAM dates Voyages 1976 (Salabert), Le fleuve magique premiered by Uitti; Simonacci (Brilliant) records both movements, 9:03. 1985 unsupported"
+  }
  },
  "203186": {
   "slice": "u09",
@@ -78720,7 +79111,14 @@
   "sources": [
    "https://www.deezer.com/album/578873361",
    "https://www.prestomusic.com/classical/composers/15099/browse"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://api.deezer.com/album/578873361"
+   ],
+   "note": "Centaur CRC 2898 (2007): four movements totalling 32 min, so minutes ok; composition year and 'published 2008' unsupported, blanked"
+  }
  },
  "203209": {
   "slice": "w01",
@@ -78893,7 +79291,15 @@
    "https://www.forsyths.co.uk/music/sheet-music/by-instrument-family/strings/cello-sheet-music/162048-claude-debussy-romance-transcription-pour-violoncelle-et-piano-9790044012954.html",
    "https://boosey.com/shop/prod/Debussy-Claude-Romance-for-Cello-Piano/675177",
    "https://www.deezer.com/album/531301472"
-  ]
+  ],
+  "verified": {
+   "chunk": "w001",
+   "sources": [
+    "https://content.alfred.com/catpages/00-21030X.pdf",
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "Alfred 'Solos for Young Cellists' Vol.3 opens with Debussy's Romance, and RCM lists it; the 'source piece not confirmed' remark dropped"
+  }
  },
  "203215": {
   "slice": "w01",
@@ -78974,7 +79380,16 @@
   "sources": [
    "https://www.deezer.com/album/580369721",
    "https://musicweb-international.com/classrev/2008/Jan08/Duke_8559286.htm"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://musicweb-international.com/classrev/2008/Jan08/Duke_8559286.htm",
+    "https://en.wikipedia.org/wiki/Vernon_Duke",
+    "https://www.deezer.com/album/580369721"
+   ],
+   "note": "Date competes: MusicWeb 1938, Wikipedia 1946, entry 1945; none shown right, so blank. Koussevitzky commission not supported. Naxos 8.559286 recording stands; 26:37"
+  }
  },
  "203218": {
   "slice": "w01",
@@ -79082,7 +79497,15 @@
   },
   "sources": [
    "https://www.deezer.com/album/274656872"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://live.prestomusic.com/classical/products/9500374--jorge-grundman-piano-cello-concertos",
+    "https://www.deezer.com/album/274656872"
+   ],
+   "note": "Presto lists Concerto for Cello and String Orchestra Op. 76 'Act of Contrition', 32:04, Sony Classical 2021 (Fanlo, Halffter): title and Op. 76 hold. 2021 is the release, composition year not shown, so blank"
+  }
  },
  "203222": {
   "slice": "w01",
@@ -79296,7 +79719,14 @@
   "sources": [
    "https://www.thesoundpost.com/en/product/HOLT005",
    "https://thecanadianencyclopedia.ca/en/article/patricia-blomfield-holt-emc"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf"
+   ],
+   "note": "RCM syllabus lists Holt, Lyric Piece No. 1 CMC. The year 1937 appears in no source I could open, so blank"
+  }
  },
  "203229": {
   "slice": "w02",
@@ -79379,7 +79809,15 @@
   },
   "sources": [
    "https://arcs-atom.uottawa.ca/index.php/elegiac-variations-for-violin-or-cello-or-viola"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://files.rcmusic.com/sites/default/files/files/S37_CelloSyl_2016_online_SECURED.pdf",
+    "https://arcs-atom.uottawa.ca/index.php/elegiac-variations-for-violin-or-cello-or-viola"
+   ],
+   "note": "RCM syllabus lists Kates, Elegiac Variations CMC (theme and two variations); archive record titles it for violin or cello or viola; dates 1973/1986 as the entry has them"
+  }
  },
  "203232": {
   "slice": "w02",
@@ -80809,7 +81247,15 @@
   },
   "sources": [
    "https://www.cmc.ie/music/sonata-3"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.cmc.ie/music/sonata-3",
+    "https://www.riam.ie/sites/default/files/media/file-uploads/2025-05/RIAM%20Bowed%20String%20Exam%20Syllabus%202019%20%28final%29.pdf"
+   ],
+   "note": "CMC: Groocock Sonata for cello and piano, 1985, 12 min, premiered 1989 (O'Loughlin). RIAM Grade V list C: Groocock 1st mvt Moderato, Sonata in C, Drummartin Music. Same composer's only cello sonata; year and minutes stand"
+  }
  },
  "203285": {
   "slice": "y02",
@@ -80890,7 +81336,14 @@
   "sources": [
    "https://justflutes.com/shop/product/cello-piano-ii-arpad-pejtsik-1",
    "https://thesoundpost.com/en/product/MAYHE001"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.riam.ie/sites/default/files/media/file-uploads/2025-05/RIAM%20Bowed%20String%20Exam%20Syllabus%202019%20%28final%29.pdf"
+   ],
+   "note": "RIAM Grade V list lists 'Haydn, Scherzando in G Major, Cello Meets Piano, Kevin Mayhew'; Hob. number and arranger still unknown, so the note drops that remark"
+  }
  },
  "203288": {
   "slice": "y02",
@@ -81186,7 +81639,14 @@
   "sources": [
    "https://pwm.com.pl/en/sklep/publikacja/meditation-at-the-wandas-tomb,karol-kurpinski,13829,shop.htm",
    "https://www.imslp.org/wiki/Dumanie_nad_mogi%C5%82%C4%85_Wandy_(Kurpi%C5%84ski,_Karol)"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://www.imslp.org/wiki/Dumanie_nad_mogi%C5%82%C4%85_Wandy_(Kurpi%C5%84ski,_Karol)"
+   ],
+   "note": "IMSLP gives only first publication, Warsaw 1820, for the violin and piano original; composition date unknown. PWM cello edition PWM9976 and Edexcel 7 as entered"
+  }
  },
  "203300": {
   "slice": "y02",
@@ -81402,7 +81862,14 @@
   "sources": [
    "https://hsiaoya.com/en/products/sette-studi-brevi-ed5764",
    "https://www.sheetmusicplus.com/en/product/studi-e-pezzi-21908874.html"
-  ]
+  ],
+  "verified": {
+   "chunk": "w002",
+   "sources": [
+    "https://hsiaoya.com/en/products/sette-studi-brevi-ed5764"
+   ],
+   "note": "Schott edition (16 pages, ISMN 9790001063210) confirmed. Year 1961 and 14 min rest on one retailer and are doubtful for seven short studies in 16 pages, so blank"
+  }
  },
  "203308": {
   "slice": "y02",

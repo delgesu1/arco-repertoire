@@ -6,7 +6,10 @@ import { SOLO_CATALOGUES } from "@/lib/solo/catalogue";
 
 export const metadata: Metadata = {
   title: "Composers",
-  description: "Every composer in Arco Atlas, with their graded violin works.",
+  // from the cello section's launch (lib/sections.ts) the list counts its works too
+  description: section("cello").live
+    ? `Every composer in Arco Atlas, with their graded ${section("chamber").live ? "violin, chamber and cello" : "violin and cello"} works.`
+    : "Every composer in Arco Atlas, with their graded violin works.",
   alternates: { canonical: "/composers" },
 };
 
