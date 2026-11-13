@@ -20,9 +20,9 @@ describe("sections", () => {
     expect(sectionOfId(300000)).toBeNull();
   });
 
-  it("keep the cello hidden unless NEXT_PUBLIC_CELLO_LIVE=1, and without an advisor", () => {
+  it("keep the cello hidden unless NEXT_PUBLIC_CELLO_LIVE=1, its advisor with it", () => {
     expect(section("cello").live).toBe(process.env.NEXT_PUBLIC_CELLO_LIVE === "1");
-    expect(section("cello").advisor).toBe(false);
+    expect(section("cello").advisor).toBe(section("cello").live);
     expect(section("cello").kind).toBe("solo");
   });
 

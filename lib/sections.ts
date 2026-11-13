@@ -49,7 +49,9 @@ export const SECTIONS: readonly Section[] = [
     ids: { first: 200001, last: 299999 },
     // hidden unless NEXT_PUBLIC_CELLO_LIVE=1: built and reachable by its address until the owner launches it
     live: process.env.NEXT_PUBLIC_CELLO_LIVE === "1",
-    advisor: false,
+    // its advisor launches with it (the Ask dock on /cello, the header's Ask button, /api/advisor with section "cello");
+    // until then the hidden pages have none, and the violin and chamber advisors don't mention the section
+    advisor: process.env.NEXT_PUBLIC_CELLO_LIVE === "1",
   },
 ];
 

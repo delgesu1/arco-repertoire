@@ -3,9 +3,9 @@ import { createHash, createHmac, randomUUID, timingSafeEqual } from "node:crypto
 import { isConversationId, logTurn } from "@/lib/advisor/chat-log";
 import { buildChamberSystem } from "@/lib/advisor/chamber-prompt";
 import { CHAMBER_TOOLS, runChamberTool } from "@/lib/advisor/chamber-tools";
-import { MODEL, buildSystem } from "@/lib/advisor/prompt";
-import { repeats, type AdvisorKit, type UiEvent } from "@/lib/advisor/shared";
-import { TOOLS, runTool } from "@/lib/advisor/tools";
+import { MODEL, buildCelloSystem, buildSystem } from "@/lib/advisor/prompt";
+import { advisorSection, repeats, type AdvisorKit, type AdvisorSection, type UiEvent } from "@/lib/advisor/shared";
+import { CELLO_TOOLS, TOOLS, runCelloTool, runTool } from "@/lib/advisor/tools";
 
 export const maxDuration = 120;
 
@@ -38,10 +38,12 @@ function verify(s: string, sig: string) {
 type Body = { history?: string; sig?: string; cid?: string; message?: string; context?: string; section?: string };
 
 
-// the violin list's advisor, and the chamber list's (/chamber), which knows its own catalogue and matches works to a group
-const KITS: Record<"violin" | "chamber", AdvisorKit> = {
+// the violin list's advisor, the chamber list's (/chamber), which knows its own catalogue and matches works to a group, and
+// the cello list's (/cello: the violin's tools over the cello catalogue, in cello words), once the cello section has one
+const KITS: Record<AdvisorSection, AdvisorKit> = {
   violin: { buildSystem, tools: TOOLS, runTool },
   chamber: { buildSystem: buildChamberSystem, tools: CHAMBER_TOOLS, runTool: runChamberTool },
+  cello: { buildSystem: buildCelloSystem, tools: CELLO_TOOLS, runTool: runCelloTool },
 };
 
 export async function POST(req: Request) {
@@ -60,10 +62,10 @@ export async function POST(req: Request) {
   const text = (body.message ?? "").trim().slice(0, MAX_MESSAGE);
   if (!text) return Response.json({ error: "Empty message" }, { status: 400 });
 
-  const section = body.section === "chamber" ? "chamber" : "violin";
+  const section = advisorSection(body.section);
   const kit = KITS[section];
-  // a chamber conversation is signed with its section, so it can't be continued by the violin advisor (or the other way round)
-  const signed = (h: string) => (section === "chamber" ? `chamber:${h}` : h);
+  // a chamber or cello conversation is signed with its section, so another section's advisor can't continue it
+  const signed = (h: string) => (section === "violin" ? h : `${section}:${h}`);
 
   let history: Anthropic.MessageParam[] = [];
   if (body.history) {

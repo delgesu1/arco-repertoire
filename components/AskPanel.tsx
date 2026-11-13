@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
-import type { UiEvent } from "@/lib/advisor/shared";
+import type { AdvisorSection, UiEvent } from "@/lib/advisor/shared";
 import type { PieceBase } from "@/lib/types";
 import { writeUrl } from "@/lib/url-state";
 import { MinimizeIcon } from "./icons";
@@ -12,7 +12,7 @@ type Turn =
 
 /** What the panel says, per section: a solo list's advisor (lib/solo, `ask`) or the chamber list's. */
 export interface AskCopy {
-  section: "violin" | "chamber";
+  section: AdvisorSection;
   store: string; // sessionStorage key for the conversation
   starters: string[];
   dock: string; // the dock's line before any conversation

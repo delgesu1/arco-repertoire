@@ -1,6 +1,6 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
-import { chamberPieces, getChamberPiece } from "../chamber/catalogue";
+import { CELLO_DUOS_LISTED, chamberPieces, getChamberPiece } from "../chamber/catalogue";
 import { fitGroup, groupLabel, partTakers, withPlayers, type Group } from "../chamber/ensemble";
 import { MAX_CHAMBER_PLAYERS } from "../chamber/scope";
 import { EMPTY_CHAMBER_FILTERS, matchesChamber, type ChamberFilters } from "../chamber/filter";
@@ -417,6 +417,8 @@ export async function runChamberTool(name: string, input: unknown): Promise<Tool
           ...detailLines(p.id),
           `recording on site: ${p.recording ? "yes" : "no"}`,
           p.sections.includes("violin") && "also listed in the violin section",
+          // from the cello section's launch, as the cello duos themselves (lib/chamber/catalogue.ts)
+          CELLO_DUOS_LISTED && p.sections.includes("cello") && "also listed in the cello section",
         ]
           .filter(Boolean)
           .join("\n  ");
