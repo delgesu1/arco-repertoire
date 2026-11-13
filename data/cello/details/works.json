@@ -723,13 +723,19 @@
   "otherTitles": [
    "Rhapsodie hébraïque pour violoncelle et grand orchestre"
   ],
+  "kind": "single",
   "source": {
    "composed": "imslp",
    "dedication": "imslp",
    "firstPerformance": "imslp",
    "published": "imslp",
-   "otherTitles": "imslp"
+   "otherTitles": "imslp",
+   "kind": "research"
   },
+  "researchSources": [
+   "https://en.wikipedia.org/wiki/Schelomo",
+   "https://imslp.org/wiki/Schelomo,_B.39_(Bloch,_Ernest)"
+  ],
   "imslpPage": "Schelomo, B.39 (Bloch, Ernest)"
  },
  "200054": {
@@ -775,6 +781,23 @@
   },
   "imslpPage": "Cello Concerto in A major, G.475 (Boccherini, Luigi)"
  },
+ "200057": {
+  "movements": [
+   "Allegro moderato",
+   "Adagio (non troppo)",
+   "Rondo (Allegro)"
+  ],
+  "kind": "movements",
+  "composed": "1895",
+  "source": {
+   "movements": "research",
+   "composed": "research"
+  },
+  "researchSources": {
+   "movements": "https://en.wikipedia.org/wiki/Cello_Concerto_No._9_(Boccherini)",
+   "composed": "https://en.wikipedia.org/wiki/Cello_Concerto_No._9_(Boccherini)"
+  }
+ },
  "200062": {
   "movements": [
    "Allegro",
@@ -800,6 +823,18 @@
    "composed": "imslp"
   },
   "imslpPage": "Cello Concerto in E-flat major, G.474 (Boccherini, Luigi)"
+ },
+ "200065": {
+  "otherTitles": [
+   "Cello Concerto No. 7"
+  ],
+  "source": {
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/List_of_compositions_by_Luigi_Boccherini"
+  },
+  "imslpPage": "Cello Concerto in G major, G.480 (Boccherini, Luigi)"
  },
  "200070": {
   "published": "1771",
@@ -1330,11 +1365,16 @@
   "imslpPage": "6 Cello Sonatas, Op.2 (Canavas, Jean-Baptiste)"
  },
  "200148": {
+  "composed": "1934",
   "dedication": "Pablo Casals",
   "published": "1931",
   "source": {
+   "composed": "research",
    "dedication": "imslp",
    "published": "imslp"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Gaspar_Cassadó"
   },
   "imslpPage": "Requiebros (Cassadó, Gaspar)"
  },
@@ -1360,9 +1400,14 @@
   "imslpPage": "Suite for Cello Solo (Cassadó, Gaspar)"
  },
  "200150": {
+  "composed": "1925",
   "published": "1925",
   "source": {
+   "composed": "research",
    "published": "imslp"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Gaspar_Cassadó"
   },
   "imslpPage": "Toccata in the Style of Frescobaldi (Cassadó, Gaspar)"
  },
@@ -2408,10 +2453,17 @@
   "composed": "1877 (No.1), 1870? (No.2), 1873 (No.3)",
   "dedication": "Madame Marguerite Baugnies; Monsieur Félix Lévy; Madame Pauline Viardot",
   "published": "1871",
+  "otherTitles": [
+   "After a Dream"
+  ],
   "source": {
    "composed": "imslp",
    "dedication": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/Trois_Mélodies,_Op._7_(Fauré)"
   },
   "imslpPage": "3 Songs, Op.7 (Fauré, Gabriel)"
  },
@@ -3430,6 +3482,17 @@
   },
   "imslpPage": "6 Cello Sonatas, Op.9 (Guerini, Francesco)"
  },
+ "200381": {
+  "composed": "1897",
+  "kind": "single",
+  "source": {
+   "composed": "research",
+   "kind": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Johan_Halvorsen"
+  }
+ },
  "200382": {
   "movements": [
    "Moderato",
@@ -3504,15 +3567,25 @@
   "imslpPage": "Cello Concerto No.1, Op.8 (Herbert, Victor)"
  },
  "200388": {
+  "movements": [
+   "Allegro impetuoso",
+   "Andante tranquillo",
+   "Allegro"
+  ],
+  "kind": "movements",
   "composed": "1894",
   "dedication": "The New York Philharmonic Society",
   "firstPerformance": "10 March 1894 in New York, New York Philharmonic Society; Victor Herbert (cello), Philharmonic Society Orchestra, Anton Seidl (conductor)",
   "published": "1898",
   "source": {
+   "movements": "research",
    "composed": "imslp",
    "dedication": "imslp",
    "firstPerformance": "imslp",
    "published": "imslp"
+  },
+  "researchSources": {
+   "movements": "https://musicbrainz.org/release/c7325933-1e75-42da-b4b7-e8e9d23693b9"
   },
   "imslpPage": "Cello Concerto No.2, Op.30 (Herbert, Victor)"
  },
@@ -5618,9 +5691,16 @@
  "200656": {
   "dedication": "Franz Neruda",
   "published": "1881",
+  "otherTitles": [
+   "Dance of the Elves"
+  ],
   "source": {
    "dedication": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://imslp.org/wiki/Elfentanz,_Op.39_(Popper,_David)"
   },
   "imslpPage": "Elfentanz, Op.39 (Popper, David)"
  },
@@ -5691,10 +5771,17 @@
   "composed": "1893",
   "dedication": "Jean Gérardy",
   "published": "1894",
+  "otherTitles": [
+   "Ungarische Rhapsodie"
+  ],
   "source": {
    "composed": "imslp",
    "dedication": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://imslp.org/wiki/Hungarian_Rhapsody,_Op.68_(Popper,_David)"
   },
   "imslpPage": "Hungarian Rhapsody, Op.68 (Popper, David)"
  },
@@ -7054,6 +7141,14 @@
   "imslpPage": "Fantasiestücke, Op.73 (Schumann, Robert)"
  },
  "200787": {
+  "movements": [
+   "Vanitas vanitatum: Mit Humor",
+   "Langsam",
+   "Nicht schnell, mit viel Ton zu spielen",
+   "Nicht zu rasch",
+   "Stark und markiert"
+  ],
+  "kind": "movements",
   "composed": "1849",
   "dedication": "Andreas Grabau",
   "published": "1851",
@@ -7062,10 +7157,14 @@
    "Cinq Pieces en ton populaire"
   ],
   "source": {
+   "movements": "research",
    "composed": "imslp",
    "dedication": "imslp",
    "published": "imslp",
    "otherTitles": "imslp"
+  },
+  "researchSources": {
+   "movements": "https://en.wikipedia.org/wiki/Five_Pieces_in_Folk_Style"
   },
   "imslpPage": "5 Stücke im Volkston, Op.102 (Schumann, Robert)"
  },
@@ -15735,10 +15834,19 @@
   "kind": "movements",
   "composed": "1730 ca.",
   "published": "1854",
+  "otherTitles": [
+   "Air on the G String",
+   "Air for G String",
+   "Celebrated Air"
+  ],
   "source": {
    "movements": "imslp",
    "composed": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/Air_on_the_G_String"
   },
   "imslpPage": "Orchestral Suite No.3 in D major, BWV 1068 (Bach, Johann Sebastian)"
  },
@@ -15817,9 +15925,17 @@
  "201977": {
   "composed": "1867–68",
   "published": "1868",
+  "otherTitles": [
+   "Lullaby",
+   "Cradle Song"
+  ],
   "source": {
    "composed": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/Wiegenlied_(Brahms)"
   },
   "imslpPage": "5 Lieder, Op.49 (Brahms, Johannes)"
  },
@@ -15857,6 +15973,21 @@
   },
   "imslpPage": "Vocalise-Étude, Op.53 (Castelnuovo-Tedesco, Mario)"
  },
+ "201986": {
+  "composed": "2006–2008",
+  "dedication": "Alban Gerhardt",
+  "firstPerformance": "13 August 2009, The Proms, Royal Albert Hall, London; Alban Gerhardt, BBC Scottish Symphony Orchestra, Ilan Volkov (revised version 10 June 2013, Munich)",
+  "source": {
+   "composed": "research",
+   "dedication": "research",
+   "firstPerformance": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Cello_Concerto_(Unsuk_Chin)",
+   "dedication": "https://en.wikipedia.org/wiki/Cello_Concerto_(Unsuk_Chin)",
+   "firstPerformance": "https://en.wikipedia.org/wiki/Cello_Concerto_(Unsuk_Chin)"
+  }
+ },
  "201987": {
   "composed": "1838-39",
   "dedication": "Camille Pleyel, French edition; Joseph Christoph Kessler, German edition",
@@ -15871,9 +16002,16 @@
  "201995": {
   "composed": "1880 ca., rev.1890-91",
   "published": "1891",
+  "otherTitles": [
+   "Beautiful Evening"
+  ],
   "source": {
    "composed": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/Beau_soir"
   },
   "imslpPage": "Beau soir, CD 84 (Debussy, Claude)"
  },
@@ -15887,10 +16025,17 @@
   "kind": "movements",
   "composed": "1890–1905",
   "published": "1905",
+  "otherTitles": [
+   "Moonlight"
+  ],
   "source": {
    "movements": "imslp",
    "composed": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/Suite_bergamasque"
   },
   "imslpPage": "Suite bergamasque, CD 82 (Debussy, Claude)"
  },
@@ -15898,10 +16043,17 @@
   "composed": "1909-10",
   "firstPerformance": "25 May 1910 in Paris (Nos.1, 2, 10, 11); Société musicale indépendante, Claude Debussy (piano) 3 May 1911 in Paris, Salle Pleyel (complete); Jane Mortier (piano)",
   "published": "1910",
+  "otherTitles": [
+   "The Girl with the Flaxen Hair"
+  ],
   "source": {
    "composed": "imslp",
    "firstPerformance": "imslp",
-   "published": "imslp"
+   "published": "imslp",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/La_fille_aux_cheveux_de_lin"
   },
   "imslpPage": "Préludes, Livre 1, CD 125 (Debussy, Claude)"
  },
@@ -15956,6 +16108,15 @@
    "published": "imslp"
   },
   "imslpPage": "Nocturne No.4, Op.36 (Fauré, Gabriel)"
+ },
+ "202011": {
+  "composed": "1981",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/List_of_compositions_by_Morton_Feldman"
+  }
  },
  "202023": {
   "composed": "2001",
@@ -16025,6 +16186,67 @@
   "researchSources": {
    "movements": "https://en.wikipedia.org/wiki/Cello_Concerto_(Ligeti)",
    "composed": "https://en.wikipedia.org/wiki/Cello_Concerto_(Ligeti)"
+  }
+ },
+ "202043": {
+  "movements": [
+   "Pesante – Moderato",
+   "Largo",
+   "Allegro vivace",
+   "Largo"
+  ],
+  "kind": "movements",
+  "composed": "1985–86",
+  "dedication": "Natalia Gutman",
+  "source": {
+   "movements": "research",
+   "composed": "research",
+   "dedication": "research"
+  },
+  "researchSources": {
+   "movements": "https://www.cdkmusic.com/Schnittke%20Concerto%20No%201.htm",
+   "composed": "https://boosey.com/cr/music/Alfred-Schnittke-Cello-Concerto-No-1/5268",
+   "dedication": "https://www.cdkmusic.com/Schnittke%20Concerto%20No%201.htm"
+  }
+ },
+ "202044": {
+  "movements": [
+   "Moderato",
+   "Allegro",
+   "Lento",
+   "Allegretto vivo",
+   "Grave"
+  ],
+  "kind": "movements",
+  "composed": "1990",
+  "dedication": "Mstislav Rostropovich",
+  "firstPerformance": "27 May 1990, Evian; Mstislav Rostropovich, Orchestra of the Curtis Institute of Music, Theodor Guschlbauer",
+  "source": {
+   "movements": "research",
+   "composed": "research",
+   "dedication": "research",
+   "firstPerformance": "research"
+  },
+  "researchSources": {
+   "movements": "https://musicbrainz.org/release/a9798b07-c9db-49db-ba4a-376066e2d0f6",
+   "composed": "https://www.boosey.com/cr/music/Alfred-Schnittke-Concerto-for-Violoncello-and-Orchestra-No-2/7462",
+   "dedication": "https://brahms.ircam.fr/en/work/concerto-n-2-2",
+   "firstPerformance": "https://brahms.ircam.fr/en/work/concerto-n-2-2"
+  }
+ },
+ "202126": {
+  "movements": [
+   "Adagio",
+   "Moderato",
+   "Allegro",
+   "Allegro"
+  ],
+  "kind": "movements",
+  "source": {
+   "movements": "research"
+  },
+  "researchSources": {
+   "movements": "https://classical.music.apple.com/lr/album/1703833670"
   }
  },
  "202135": {
@@ -16371,6 +16593,25 @@
   },
   "imslpPage": "24 Caprices for Solo Violin, Op.1 (Paganini, Niccolò)"
  },
+ "202178": {
+  "movements": [
+   "Adagio",
+   "Vivace"
+  ],
+  "kind": "movements",
+  "composed": "1991",
+  "firstPerformance": "24 June 1992; Mstislav Rostropovich, London Symphony Orchestra, Hugh Wolff",
+  "source": {
+   "movements": "research",
+   "composed": "research",
+   "firstPerformance": "research"
+  },
+  "researchSources": {
+   "movements": "https://en.wikipedia.org/wiki/Cello_Concerto_(Panufnik)",
+   "composed": "https://en.wikipedia.org/wiki/Cello_Concerto_(Panufnik)",
+   "firstPerformance": "https://en.wikipedia.org/wiki/Cello_Concerto_(Panufnik)"
+  }
+ },
  "202182": {
   "composed": "1919",
   "firstPerformance": "1921/12/30 in Chicago, Auditorium Theatre; Chicago Opera, Sergey Prokofiev (conductor); French translation by Vera Janacópulos",
@@ -16538,6 +16779,15 @@
    "composed": "https://en.wikipedia.org/wiki/Six_Studies_in_English_Folk_Song"
   }
  },
+ "202241": {
+  "composed": "1969–70",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Helmut_Lachenmann"
+  }
+ },
  "202255": {
   "movements": [
    "The Mockery",
@@ -16550,6 +16800,38 @@
   },
   "researchSources": {
    "movements": "https://en.wikipedia.org/wiki/Cello_Concerto_(MacMillan)"
+  }
+ },
+ "202280": {
+  "composed": "2005–06",
+  "firstPerformance": "15 August 2006, Salzburg Festival; Steven Isserlis, Deutsche Kammerphilharmonie Bremen, Paavo Järvi",
+  "kind": "single",
+  "source": {
+   "composed": "research",
+   "firstPerformance": "research",
+   "kind": "research"
+  },
+  "researchSources": {
+   "composed": "https://de.wikipedia.org/wiki/Liste_der_Kompositionen_von_Wolfgang_Rihm",
+   "firstPerformance": "https://de.wikipedia.org/wiki/Liste_der_Kompositionen_von_Wolfgang_Rihm"
+  }
+ },
+ "202289": {
+  "composed": "1975–76",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Isang_Yun"
+  }
+ },
+ "202292": {
+  "composed": "1970",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Isang_Yun"
   }
  },
  "202313": {
@@ -16776,6 +17058,15 @@
   },
   "imslpPage": "2 Pezzi, Op.24 (Sgambati, Giovanni)"
  },
+ "202349": {
+  "composed": "1955",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/The_Gadfly_Suite"
+  }
+ },
  "202350": {
   "composed": "1903-04 (No.1, revised in 1904); 1906 (No.2)",
   "firstPerformance": "#25 April 1904 at the Helsinki National Theatre #14 December 1906 in Vaasa",
@@ -16806,6 +17097,26 @@
    "published": "imslp"
   },
   "imslpPage": "Der Rosenkavalier, Op.59 (Strauss, Richard)"
+ },
+ "202354": {
+  "otherTitles": [
+   "Russian Song"
+  ],
+  "source": {
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "otherTitles": "https://en.wikipedia.org/wiki/Mavra"
+  }
+ },
+ "202355": {
+  "composed": "1932–33",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Pulcinella_(ballet)"
+  }
  },
  "202357": {
   "composed": "1882",
@@ -16856,6 +17167,26 @@
   },
   "imslpPage": "Cello Sonata (Malipiero, Gian Francesco)"
  },
+ "202601": {
+  "movements": [
+   "Allegretto grazioso",
+   "Adagietto",
+   "Rondo giocoso"
+  ],
+  "kind": "movements",
+  "composed": "1949",
+  "firstPerformance": "4 November 1949, Palacio de la Música, Madrid; Gaspar Cassadó, Orquesta Nacional de España, Ataulfo Argenta",
+  "source": {
+   "movements": "research",
+   "composed": "research",
+   "firstPerformance": "research"
+  },
+  "researchSources": {
+   "movements": "https://www.joaquin-rodrigo.com/index.php/en/solo-instr-with-orchestra/violoncello-and-orchcestra/concerto-in-modo-galante-1949",
+   "composed": "https://www.joaquin-rodrigo.com/index.php/en/solo-instr-with-orchestra/violoncello-and-orchcestra/concerto-in-modo-galante-1949",
+   "firstPerformance": "https://www.joaquin-rodrigo.com/index.php/en/solo-instr-with-orchestra/violoncello-and-orchcestra/concerto-in-modo-galante-1949"
+  }
+ },
  "202602": {
   "composed": "1929",
   "dedication": "José Ricart Matas",
@@ -16866,6 +17197,15 @@
    "published": "imslp"
   },
   "imslpPage": "Sicilienne (Rodrigo, Joaquín)"
+ },
+ "202654": {
+  "composed": "1958",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Adagio_in_G_minor"
+  }
  },
  "202680": {
   "movements": [
@@ -16891,6 +17231,15 @@
    "movements": "https://en.wikipedia.org/wiki/Romanian_Folk_Dances",
    "composed": "https://en.wikipedia.org/wiki/Romanian_Folk_Dances",
    "otherTitles": "https://en.wikipedia.org/wiki/Romanian_Folk_Dances"
+  }
+ },
+ "202682": {
+  "composed": "c. 1795",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Minuet_WoO_10,_No._2_(Beethoven)"
   }
  },
  "202713": {
@@ -16972,6 +17321,20 @@
    "published": "imslp"
   },
   "imslpPage": "3 Charakterstücke, Op.83 (Lachner, Ignaz)"
+ },
+ "202846": {
+  "composed": "1915",
+  "otherTitles": [
+   "Danza ritual del fuego"
+  ],
+  "source": {
+   "composed": "research",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Ritual_Fire_Dance",
+   "otherTitles": "https://en.wikipedia.org/wiki/Ritual_Fire_Dance"
+  }
  },
  "202880": {
   "published": "1733",
@@ -17136,6 +17499,21 @@
    "published": "imslp"
   },
   "imslpPage": "Pièces de viole, Livre 4 (Marais, Marin)"
+ },
+ "202977": {
+  "composed": "c. 1887",
+  "otherTitles": [
+   "The Fiftieth Anniversary",
+   "Air dans le style ancien"
+  ],
+  "source": {
+   "composed": "research",
+   "otherTitles": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/La_Cinquantaine",
+   "otherTitles": "https://en.wikipedia.org/wiki/La_Cinquantaine"
+  }
  },
  "202979": {
   "movements": [
@@ -17430,6 +17808,15 @@
    "otherTitles": "imslp"
   },
   "imslpPage": "Cello Sonata in G major (Vandini, Antonio)"
+ },
+ "203347": {
+  "composed": "1934",
+  "source": {
+   "composed": "research"
+  },
+  "researchSources": {
+   "composed": "https://en.wikipedia.org/wiki/Greensleeves"
+  }
  },
  "203354": {
   "published": "1888",
