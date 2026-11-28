@@ -27,7 +27,7 @@ import { join } from "node:path";
 import { INSTRUMENTS } from "../../lib/chamber/vocab";
 import { fold } from "../../lib/search";
 import type { SoloWork } from "../../lib/solo/types";
-import type { EnsembleKey, PartKey, Scoring } from "../../lib/types";
+import type { EnsembleKey, PartKey } from "../../lib/types";
 import { featuresExcludedPerformer } from "../recording-rules";
 
 const ROOT = join(__dirname, "..", "..");

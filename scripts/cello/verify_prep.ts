@@ -14,7 +14,7 @@
  * data/cello/verify/imslp-crosscheck.json. Agents follow data/cello/verify/BRIEF.md and write
  * data/cello/verify/checked/<chunk>.json; scripts/cello/import.ts applies them on every run.
  */
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { SoloWork } from "../../lib/solo/types";
 
