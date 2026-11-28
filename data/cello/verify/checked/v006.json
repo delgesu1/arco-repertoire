@@ -1,0 +1,573 @@
+{
+ "chunk": "v006",
+ "results": [
+  {
+   "id": 200972,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gaspar_Cassad%C3%B3",
+    "https://api.deezer.com/album/665436",
+    "https://api.deezer.com/album/479959965",
+    "https://imslp.org/wiki/Cello_Sonata_(Cassad%C3%B3,_Gaspar)"
+   ],
+   "note": "Wikipedia work list gives 1925; two recordings"
+  },
+  {
+   "id": 201584,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587779072",
+    "https://api.deezer.com/album/6287372",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "Op. 47 dated 1927, dedicated to Cassado (IMSLP); recordings 14:49/15:24"
+  },
+  {
+   "id": 201871,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 31
+   },
+   "sources": [
+    "https://api.deezer.com/album/578788401",
+    "https://en.wikipedia.org/wiki/Mario_Castelnuovo-Tedesco"
+   ],
+   "note": "Brinton Averil Smith, Naxos 2018, 13:43+5:35+11:20; premiere 1935 Piatigorsky/Toscanini; year 1932-35 not confirmed (sources say 1935) - left as is"
+  },
+  {
+   "id": 201872,
+   "verdict": "reject",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw",
+    "https://imslp.org/wiki/Vocalise-%C3%89tude,_Op.53_(Castelnuovo-Tedesco,_Mario)",
+    "https://api.deezer.com/album/587779072"
+   ],
+   "note": "Chant hebraique is the title of Cassado's cello arrangement of Op. 53 Vocalise-Etude; same work as 201984 (IMSLP alt title)",
+   "reason": "duplicate of 201984"
+  },
+  {
+   "id": 201873,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/6287372",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "1943 per Wikipedia work list; Nancy Green JRI 5:40"
+  },
+  {
+   "id": 201875,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1935",
+    "notes": "Subtitled 'in riva all'Arno, alla Gonfolina, in una sera di Giugno'"
+   },
+   "sources": [
+    "https://api.deezer.com/album/587779072",
+    "https://api.deezer.com/album/6287372",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "Year 1935 from Wikipedia work list; old note 'Barcarolle-like' unsupported"
+  },
+  {
+   "id": 201876,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1935"
+   },
+   "sources": [
+    "https://api.deezer.com/album/587779072",
+    "https://api.deezer.com/album/6287372",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "Year 1935 from Wikipedia work list; recordings 4:03-4:29"
+  },
+  {
+   "id": 201877,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "Op. 208 cello and harp 1967 exists (Wikipedia); no commercial recording found in Deezer search; the Stutch/Chertok recording not verified"
+  },
+  {
+   "id": 201878,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587779072",
+    "https://api.deezer.com/album/6287372",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "1928; two movements; recordings 17:32 and 20:06 (JRI slower); minutes 17 ok"
+  },
+  {
+   "id": 201879,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/587779072",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "Op. 130 1946 for bassoon (or cello); Dindo 12:29 for three movements, minutes 10 within tolerance"
+  },
+  {
+   "id": 201880,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1935"
+   },
+   "sources": [
+    "https://api.deezer.com/album/587779072",
+    "https://api.deezer.com/album/6287372",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "Wikipedia work list dates Toccata Op. 83 to 1935 (written for Piatigorsky); recordings 10:58 and 11:46"
+  },
+  {
+   "id": 201984,
+   "verdict": "fixed",
+   "fixes": {
+    "title": "Chant hébraïque, Op. 53 (arr. for cello)",
+    "aka": [
+     "Vocalise-Étude, Op. 53",
+     "Chant hébraïque"
+    ],
+    "year": "1928"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Vocalise-%C3%89tude,_Op.53_(Castelnuovo-Tedesco,_Mario)",
+    "https://api.deezer.com/album/587779072",
+    "https://en.wikipedia.org/w/index.php?title=List_of_compositions_by_Mario_Castelnuovo-Tedesco&action=raw"
+   ],
+   "note": "Survivor of duplicate pair with 201872. Original vocalise 1928, cello arr. Cassado 1930 (Leduc); Dindo Naxos titles it Chant hebraique. Title change optional; keep Vocalise-Etude if house prefers IMSLP name"
+  },
+  {
+   "id": 201441,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto_(Castro,_Ricardo)",
+    "https://api.deezer.com/album/892998712"
+   ],
+   "note": "Sagaydo recording 26:01. Composition year disputed (1893/1895/1903 across sources), left blank"
+  },
+  {
+   "id": 201985,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/6450611"
+   ],
+   "note": "Schiff recording three movements, 35:25"
+  },
+  {
+   "id": 200156,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Cello_Sonatas,_Op.2_(Cervetto,_Giacobbe_Basevi)",
+    "https://api.deezer.com/search?q=Cervetto%20cello%20sonata"
+   ],
+   "note": "No recording of Op. 2 found; the 'Caccia' movement attribution may be Lanzetti's; Deezer finds Cervetto Op.1-type sonatas and a Six Sonatas disc, not Op. 2 No. 9; key F major unconfirmed"
+  },
+  {
+   "id": 201585,
+   "verdict": "fixed",
+   "fixes": {
+    "alternatives": {
+     "cello": [
+      "viola",
+      "violin"
+     ]
+    },
+    "notes": "Late-romantic lyrical piece, also for viola or violin; dedicated to Jacques Gaillard"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Pi%C3%A8ce,_Op.39_(Chausson,_Ernest)"
+   ],
+   "note": "IMSLP shows cello/viola/violin and piano, 1897; no orchestral version found, so 'later orchestrated' and piano->orchestra alternative removed (settings still lists orchestra: drop it)"
+  },
+  {
+   "id": 201881,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1998",
+    "notes": "Commissioned for the 50th anniversary of the Universal Declaration of Human Rights; dedicated to Eleanor Roosevelt"
+   },
+   "sources": [
+    "https://www.carlfischer.com/416-41203-eleanor-27s-gift.html"
+   ],
+   "note": "Premiere 10 Dec 1998; publisher Presser, 15:00. Paul Tobias as dedicatee not supported; Albany recording not re-opened (Presto 403)"
+  },
+  {
+   "id": 202060,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Qigang_Chen",
+    "https://api.deezer.com/album/384416"
+   ],
+   "note": "1995-96 per Wikipedia; Yo-Yo Ma/Dutoit recording 24:35"
+  },
+  {
+   "id": 201986,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "2008, rev. 2013"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Unsuk_Chin",
+    "https://api.deezer.com/album/507186781"
+   ],
+   "note": "Wikipedia: Cello Concerto (2008, rev. 2013); recording 26:36, four movements, second one 2:54"
+  },
+  {
+   "id": 200159,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1834"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%89tude_Op._25,_No._7_(Chopin)",
+    "https://api.deezer.com/album/581104741",
+    "https://imslp.org/wiki/%C3%89tudes,_Op.25_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+   ],
+   "note": "Composed 1834 per Wikipedia (not 1836); Glazunov cello-piano arr. on IMSLP and Kliegel Naxos"
+  },
+  {
+   "id": 200160,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1830"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%89tude_Op._10,_No._6_(Chopin)",
+    "https://api.deezer.com/album/581104741",
+    "https://imslp.org/wiki/%C3%89tudes,_Op.10_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+   ],
+   "note": "Composed 1830 per Wikipedia (not 1832); Glazunov arr. on IMSLP and Kliegel Naxos"
+  },
+  {
+   "id": 200163,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/581104741",
+    "https://api.deezer.com/album/436747877"
+   ],
+   "note": "Piatigorsky arr. named on two recordings; composed 1830"
+  },
+  {
+   "id": 201987,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/404973067",
+    "https://imslp.org/wiki/Preludes,_Op.28_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+   ],
+   "note": "IMSLP lists Franchomme cello-piano arrangements, but Camille Thomas disc plays Franchomme's 4-cello/solo versions of selected preludes, so no cello-piano recording seen; Op. 28 composed 1835-39, not 1839"
+  },
+  {
+   "id": 201586,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/Francesco_Cilea",
+    "https://imslp.org/wiki/Cello_Sonata,_Op.38_(Cilea,_Francesco)"
+   ],
+   "note": "Op. 38 sonata 1888 per Wikipedia; Naxos recording by Macri"
+  },
+  {
+   "id": 200165,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Recorded complete by Balázs Máté (Hungaroton, 2014)"
+   },
+   "sources": [
+    "https://api.deezer.com/album/581608162",
+    "https://imslp.org/wiki/List_of_works_by_Giovanni_Battista_Cirri"
+   ],
+   "note": "Minutes 15:16 ok. Old note 'high-register passagework' unsupported"
+  },
+  {
+   "id": 200166,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/581608162",
+    "https://api.deezer.com/album/287390812"
+   ],
+   "note": "Maté 16:07; Gaillard also records it"
+  },
+  {
+   "id": 200167,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Recorded complete by Balázs Máté (Hungaroton, 2014)"
+   },
+   "sources": [
+    "https://api.deezer.com/album/581608162"
+   ],
+   "note": "Maté 16:59; old note unsupported"
+  },
+  {
+   "id": 200168,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Recorded complete by Balázs Máté (Hungaroton, 2014)"
+   },
+   "sources": [
+    "https://api.deezer.com/album/581608162"
+   ],
+   "note": "Maté 16:35; old note unsupported"
+  },
+  {
+   "id": 200169,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Recorded complete by Balázs Máté (Hungaroton, 2014)"
+   },
+   "sources": [
+    "https://api.deezer.com/album/581608162"
+   ],
+   "note": "Maté 15:01; old note unsupported"
+  },
+  {
+   "id": 200170,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Recorded complete by Balázs Máté (Hungaroton, 2014)"
+   },
+   "sources": [
+    "https://api.deezer.com/album/581608162"
+   ],
+   "note": "Maté 15:21; old note unsupported"
+  },
+  {
+   "id": 200171,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/8_Cello_Duets_(Cirri,_Giovanni_Battista)",
+    "https://api.deezer.com/album/292128282",
+    "https://imslp.org/wiki/List_of_works_by_Giovanni_Battista_Cirri"
+   ],
+   "note": "No. 7 A minor; Op. 8 London 1772 per IMSLP list; recording 6:57"
+  },
+  {
+   "id": 200172,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/8_Cello_Duets_(Cirri,_Giovanni_Battista)",
+    "https://api.deezer.com/album/292128282",
+    "https://imslp.org/wiki/List_of_works_by_Giovanni_Battista_Cirri"
+   ],
+   "note": "No. 2 B-flat per IMSLP (album mislabels as No. 3); recording 6:35"
+  },
+  {
+   "id": 200173,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/8_Cello_Duets_(Cirri,_Giovanni_Battista)",
+    "https://api.deezer.com/album/292128282"
+   ],
+   "note": "No. 8 F major; recording 6:29"
+  },
+  {
+   "id": 200174,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/8_Cello_Duets_(Cirri,_Giovanni_Battista)",
+    "https://api.deezer.com/album/292128282"
+   ],
+   "note": "No. 3 G major; recording 6:32"
+  },
+  {
+   "id": 200175,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/586235212",
+    "https://imslp.org/wiki/List_of_works_by_Giovanni_Battista_Cirri"
+   ],
+   "note": "Op. 12 No. 4 G major, 1770 per IMSLP list; Eight Strings recording 10:56"
+  },
+  {
+   "id": 200176,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/292128282",
+    "https://imslp.org/wiki/12_Cello_Sonatas,_I-Vc_Torr.Ms.B.9_(Cirri,_Giovanni_Battista)"
+   ],
+   "note": "Brilliant recording, No. 10 C major, 7:14"
+  },
+  {
+   "id": 200177,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/292128282"
+   ],
+   "note": "No. 2 A major, 7:36"
+  },
+  {
+   "id": 200178,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/292128282"
+   ],
+   "note": "No. 5 C minor, 7:22"
+  },
+  {
+   "id": 200179,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/292128282"
+   ],
+   "note": "No. 6 G major, 7:39"
+  },
+  {
+   "id": 201257,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://itunes.apple.com/lookup?id=1612081093&entity=song",
+    "https://imslp.org/wiki/6_Solos_for_2_Cellos_(Clagget,_Walter)"
+   ],
+   "note": "Apple album has several composers' duets (a 'Sonata No. 4 in D major for cello duet', 6:22) with no composer shown per track; attribution to Clagget not confirmed"
+  },
+  {
+   "id": 201882,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/583360672",
+    "https://api.deezer.com/album/353524957"
+   ],
+   "note": "Two recordings 5:33-5:38; Wikipedia gives Rhapsody 1923, Epilogue date not re-checked"
+  },
+  {
+   "id": 201883,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/353524957",
+    "https://en.wikipedia.org/wiki/Rebecca_Clarke_(composer)"
+   ],
+   "note": "c. 1916 per Wikipedia; Dutton recording 5:27 total"
+  },
+  {
+   "id": 201884,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "In four movements: Molto lento, Adagio e molto calmato, Allegro ritmico, Lento"
+   },
+   "sources": [
+    "https://api.deezer.com/album/583360672",
+    "https://api.deezer.com/album/353524957",
+    "https://en.wikipedia.org/wiki/Rebecca_Clarke_(composer)"
+   ],
+   "note": "1923 ok; recordings 24:22 and 23:34 (minutes 22 acceptable); 'her largest cello work' unsupported"
+  },
+  {
+   "id": 201885,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/143972012",
+    "https://en.wikipedia.org/wiki/Anna_Clyne"
+   ],
+   "note": "2019 per Wikipedia; Segev recording 25:06, five movements"
+  },
+  {
+   "id": 201886,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://boosey.com/shop/prod/2531023",
+    "https://www.thestrad.com/reviews/the-world-is-yours-clyne-sibelius-fujikura-rautavaara-ullen-etc/9415.article"
+   ],
+   "note": "B&H: 2009 for solo violin, viola or cello, 9 min; Raitinen recording reviewed in The Strad"
+  },
+  {
+   "id": 202061,
+   "verdict": "fixed",
+   "fixes": {
+    "aka": [],
+    "minutes": 25,
+    "notes": "Dedicated to Jérôme Pernoo; recorded by him with the Monte-Carlo Philharmonic (Deutsche Grammophon, 2014)"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guillaume_Connesson",
+    "https://www.allmusic.com/album/guillaume-connesson-lucifer-mw0002749565"
+   ],
+   "note": "2008 ok. 'Lucifer' is the disc/ballet, not a name of the concerto; movement titles not verified so dropped"
+  },
+  {
+   "id": 202062,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/55524222"
+   ],
+   "note": "Pernoo on Sony Musique de chambre 2018, 11:45 for three pieces. Year 2008 not independently confirmed"
+  },
+  {
+   "id": 201988,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://johncorigliano.com/works/fancy-on-a-bach-air-1996",
+    "https://api.deezer.com/album/7022970"
+   ],
+   "note": "1996, viola version exists; composer gives 5 min, Ma 7:01, minutes 7 left"
+  },
+  {
+   "id": 201989,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/7022970",
+    "https://www.wisemusicclassical.com/composer/work/26993"
+   ],
+   "note": "1993 cello-piano (Schirmer ED 4015), about 16 min; Ma/Ax recording 16:25"
+  },
+  {
+   "id": 201587,
+   "verdict": "fixed",
+   "fixes": {
+    "title": "Sonata in B-flat major, Op. 20 No. 4",
+    "type": "sonata",
+    "instruments": {
+     "cello": 1,
+     "continuo": 1
+    },
+    "alternatives": {
+     "cello": [
+      "viola da gamba",
+      "bassoon"
+     ]
+    },
+    "notes": "From Les délices de la solitude; published for cello, viol or bassoon with figured bass; recorded on two cellos"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Les_d%C3%A9lices_de_la_solitude,_Op.20_(Corrette,_Michel)",
+    "https://en.wikipedia.org/wiki/Michel_Corrette",
+    "https://api.deezer.com/album/800599201"
+   ],
+   "note": "IMSLP and Wikipedia title: sonatas for cello, viola da gamba, bassoon with continuo; not a printed two-cello duet. Year 1738-39 per Wikipedia (1739 left). settings should be continuo"
+  }
+ ],
+ "note": ""
+}

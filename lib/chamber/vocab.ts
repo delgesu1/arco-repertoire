@@ -9,9 +9,9 @@ export const CHAMBER_LEVEL_NOTE =
   "A chamber work's level is the level its hardest part asks of its player, on the violin scale, raised by up to one when the ensemble asks more than the notes do. For piano, wind and other parts, read it as the same exam grade on that instrument.";
 
 export const FORMATIONS: { key: FormationKey; label: string; singular: string }[] = [
-  { key: "duo-piano", label: "Violin & piano", singular: "Violin & piano duo" },
+  { key: "duo-piano", label: "Duos with piano", singular: "Duo with piano" },
   { key: "duo-strings", label: "String duos", singular: "String duo" },
-  { key: "duo-other", label: "Violin & guitar or harp", singular: "Duo with guitar or harp" },
+  { key: "duo-other", label: "Duos with guitar or harp", singular: "Duo with guitar or harp" },
   { key: "string-trio", label: "String trios", singular: "String trio" },
   { key: "string-quartet", label: "String quartets", singular: "String quartet" },
   { key: "string-quintet", label: "String quintets", singular: "String quintet" },

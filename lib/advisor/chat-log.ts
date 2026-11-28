@@ -1,4 +1,5 @@
 import { Pool } from "pg";
+import type { AdvisorSection } from "./shared";
 
 // Advisor chat log: one row per turn in the `atlas` schema of the Arco Supabase project.
 // It connects as `atlas_logger`, a role that can only INSERT into atlas.advisor_turns and cannot read
@@ -7,7 +8,7 @@ import { Pool } from "pg";
 
 export type TurnLog = {
   conversationId: string;
-  section: "violin" | "chamber";
+  section: AdvisorSection;
   userMessage: string;
   browsingContext: string;
   assistantMessage: string;

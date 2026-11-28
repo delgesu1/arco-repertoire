@@ -12,9 +12,12 @@ import Anthropic from "@anthropic-ai/sdk";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Catalogue, Piece } from "../lib/types";
-import { settingLabel, typeSingular } from "../lib/vocab";
+import { VIOLIN } from "../lib/solo/violin";
+import { soloVocab } from "../lib/solo/vocab";
 import { fold } from "../lib/search";
 import { featuresExcludedPerformer } from "./recording-rules";
+
+const { settingLabel, typeSingular } = soloVocab(VIOLIN);
 
 const ROOT = join(__dirname, "..");
 const CACHE = join(ROOT, "data/cache/yt");

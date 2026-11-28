@@ -1,3 +1,4 @@
+import type { SectionKey } from "./sections";
 import type { ChamberFacts, InstrumentKey, PartLevels } from "./chamber/types";
 
 export type SettingKey = "solo" | "piano" | "orchestra" | "continuo" | "duo" | "other";
@@ -29,8 +30,8 @@ export type PartKey = InstrumentKey | EnsembleKey;
 /** a work's whole scoring, the violin part included: instrument or ensemble → how many */
 export type Scoring = Partial<Record<PartKey, number>>;
 
-/** the site's sections: the violin catalogue and chamber music (docs/chamber-music-plan.md) */
-export type SectionKey = "violin" | "chamber";
+/** the site's sections (lib/sections.ts) */
+export type { SectionKey };
 
 /** What every work has, whichever section lists it. */
 export interface PieceBase {

@@ -1661,6 +1661,11 @@ button {
 .level-table b {
   font: 700 17px var(--display);
 }
+/* a level's works in each solo section, one link a line (app/levels/page.tsx) */
+.level-table .level-lists a {
+  display: block;
+  white-space: nowrap;
+}
 .footer {
   border-top: 1px solid var(--rule-2);
   margin-top: 60px;

@@ -2,17 +2,17 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import type { Filters } from "@/lib/filter";
+import { soloVocab, type SoloVocab } from "@/lib/solo/vocab";
 import {
   CHARACTER,
   ERAS,
   EXAM_BOARDS,
   PACE,
-  SETTINGS,
-  TYPES,
   eraLabel,
 } from "@/lib/vocab";
 import { writeUrl } from "@/lib/url-state";
 import type { Counts } from "./Explorer";
+import { useSolo } from "./SoloScope";
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -251,6 +251,8 @@ function MorePanel({
   counts: ToolbarCounts;
   examBoards: boolean;
 }) {
+  // the boards whose syllabi the section's placements come from (lib/solo/config.ts `examBoards`)
+  const boards = useSolo().examBoards ?? EXAM_BOARDS;
   return (
     <>
       <Group label="Era">
@@ -283,7 +285,7 @@ function MorePanel({
       </Group>
       {examBoards && (
         <Group label="Exam lists">
-          {EXAM_BOARDS.map((b) => (
+          {boards.map((b) => (
             <Chip
               key={b}
               on={f.board === b}
@@ -305,6 +307,7 @@ function activeChips(
   update: Update,
   clearQ: () => void,
   sectionChips: ActiveChip[],
+  vocab: SoloVocab,
 ): ActiveChip[] {
   const out: ActiveChip[] = [];
   if (f.q.trim())
@@ -312,13 +315,13 @@ function activeChips(
   if (f.type)
     out.push({
       key: "type",
-      label: TYPES.find((t) => t.key === f.type)!.label,
+      label: vocab.typeLabel(f.type),
       remove: () => update({ type: null }),
     });
   if (f.setting)
     out.push({
       key: "set",
-      label: SETTINGS.find((s) => s.key === f.setting)!.label,
+      label: vocab.settingLabel(f.setting),
       remove: () => update({ setting: null }),
     });
   out.push(...sectionChips);
@@ -402,7 +405,8 @@ export function Toolbar({
   clearAll,
   sectionChips = [],
   examBoards = true,
-  example = "“op 35”",
+  example,
+  knownTitle = "Only the works most violinists know",
 }: {
   f: Filters;
   update: Update;
@@ -411,11 +415,15 @@ export function Toolbar({
   clearAll: () => void;
   /** chips for the section's own filters (the chamber list's form, ensemble and instruments), shown after the search */
   sectionChips?: ActiveChip[];
-  /** the "Exam lists" filter (violin only) */
+  /** the "Exam lists" filter (the solo lists) */
   examBoards?: boolean;
   /** what the search box suggests typing, after "composer, title" */
-  example?: string;
+  example: string;
+  /** the "Well-known" button's tooltip (a solo list's names its players; the chamber list keeps the violin's wording) */
+  knownTitle?: string;
 }) {
+  // the type and setting chips of a solo list (the chamber list has neither)
+  const vocab = soloVocab(useSolo());
   // the box keeps its own text (so spaces survive while typing); the URL holds the query
   const [q, setQ] = useState(f.q);
   const [lastQ, setLastQ] = useState(f.q);
@@ -441,7 +449,7 @@ export function Toolbar({
     (f.popularity ? 1 : 0);
   const lengthCount = f.minMin != null || f.maxMin != null ? 1 : 0;
   const moreCount = (f.era ? 1 : 0) + (f.gender ? 1 : 0) + (f.board ? 1 : 0);
-  const chips = activeChips(f, update, () => search(""), sectionChips);
+  const chips = activeChips(f, update, () => search(""), sectionChips, vocab);
   const narrowing = chips.some((c) => c.key !== "q");
 
   const sorts: { key: Filters["sort"]; label: string }[] = [
@@ -506,7 +514,7 @@ export function Toolbar({
             className="fbtn known-btn"
             aria-pressed={f.popularity === "well-known"}
             onClick={() => update({ popularity: f.popularity === "well-known" ? null : "well-known" })}
-            title="Only the works most violinists know"
+            title={knownTitle}
           >
             Well-known
             {f.popularity !== "well-known" && <span className="n">{(counts.popularity.get("well-known") ?? 0).toLocaleString("en")}</span>}

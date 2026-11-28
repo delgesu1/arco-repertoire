@@ -52,7 +52,13 @@ Write them into the plan before any research. Each one cost rework when it was s
    triple the code. For a solo instrument, generalize the violin section instead: one solo-section module configured per
    instrument (types, settings, finder sentence, intro line, search filler words), with `isChamberPath`-style routing
    turned into a lookup of section by path and id range. Do this refactor first, behind the violin pages, and prove the
-   violin pages render unchanged before adding data.
+   violin pages render unchanged before adding data. *Done 2026-11-10:* `lib/sections.ts` (sections, id ranges, live
+   flags, `sectionOfPath`), `lib/solo/{config,violin,cello,vocab,catalogue,types}.ts` (one config per instrument), and
+   `scripts/compare-prerender.ts` (two builds in, differing pages out). A new solo instrument adds: its key and section in
+   `lib/sections.ts`, `lib/solo/<instrument>.ts` registered in `SOLO` and `SOLO_CATALOGUES`, `app/<instrument>/page.tsx`,
+   `app/<instrument>/piece/[id]/[slug]/page.tsx` (its views of works other sections own), its own works in
+   `app/piece/[id]/[slug]/page.tsx`, `data/<instrument>/`, `scripts/build-<instrument>.ts` and `scripts/<instrument>/check.ts`
+   (copy the cello's), and its works on composer pages, `/composers` and the sitemap at launch. The cello is the worked example.
 7. **Working rules.** A local branch, mockups in `design/` for the owner to pick from, nothing on `main` or pushed until
    the owner calls it ready (`lib/<section>/launch.ts`-style switch keeps it hidden and noindexed until then).
 

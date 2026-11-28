@@ -1,28 +1,39 @@
 import type { Metadata } from "next";
 import { composers } from "@/lib/catalogue";
 import { chamberOnly } from "@/lib/chamber/catalogue";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
+import { section } from "@/lib/sections";
+import { SOLO_CATALOGUES } from "@/lib/solo/catalogue";
 
 export const metadata: Metadata = {
   title: "Composers",
-  description: "Every composer in Arco Atlas, with their graded violin works.",
+  // from the cello section's launch (lib/sections.ts) the list counts its works too
+  description: section("cello").live
+    ? `Every composer in Arco Atlas, with their graded ${section("chamber").live ? "violin, chamber and cello" : "violin and cello"} works.`
+    : "Every composer in Arco Atlas, with their graded violin works.",
   alternates: { canonical: "/composers" },
 };
 
-type Entry = { slug: string; sortName: string; gender: string; violin: number; chamber: number };
+type Entry = { slug: string; sortName: string; gender: string; violin: number; chamber: number; cello: number };
 
-/** the violin catalogue's composers; from the chamber section's launch, its works and composers too */
+/** the violin catalogue's composers; from each other section's launch (lib/sections.ts), its works and composers too */
 function entries(): Entry[] {
   const m = new Map<string, Entry>(
     composers.map((c) => [
       c.slug,
-      { slug: c.slug, sortName: c.sortName, gender: c.gender, violin: c.pieces.length, chamber: 0 },
+      { slug: c.slug, sortName: c.sortName, gender: c.gender, violin: c.pieces.length, chamber: 0, cello: 0 },
     ]),
   );
-  if (CHAMBER_LIVE)
+  if (section("chamber").live)
     for (const p of chamberOnly) {
-      const e = m.get(p.composerSlug) ?? { slug: p.composerSlug, sortName: p.composer, gender: p.gender, violin: 0, chamber: 0 };
+      const e = m.get(p.composerSlug) ?? { slug: p.composerSlug, sortName: p.composer, gender: p.gender, violin: 0, chamber: 0, cello: 0 };
       e.chamber++;
+      m.set(e.slug, e);
+    }
+  // the cello list, cross-listed works included (a composer's Brahms Double counts as a violin and a cello work)
+  if (section("cello").live)
+    for (const p of SOLO_CATALOGUES.cello.pieces) {
+      const e = m.get(p.composerSlug) ?? { slug: p.composerSlug, sortName: p.composer, gender: p.gender, violin: 0, chamber: 0, cello: 0 };
+      e.cello++;
       m.set(e.slug, e);
     }
   return [...m.values()].sort((a, b) => a.sortName.localeCompare(b.sortName));
@@ -32,7 +43,7 @@ const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
 /** "12 violin · 3 chamber": what the composer has in each section */
 const counts = (e: Entry) =>
-  [e.violin && `${e.violin} violin`, e.chamber && `${e.chamber} chamber`].filter(Boolean).join(" · ");
+  [e.violin && `${e.violin} violin`, e.chamber && `${e.chamber} chamber`, e.cello && `${e.cello} cello`].filter(Boolean).join(" · ");
 
 export default function ComposersPage() {
   const all = entries();

@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
-import type { UiEvent } from "@/lib/advisor/shared";
+import type { AdvisorSection, UiEvent } from "@/lib/advisor/shared";
 import type { PieceBase } from "@/lib/types";
 import { writeUrl } from "@/lib/url-state";
 import { MinimizeIcon } from "./icons";
@@ -10,9 +10,9 @@ type Turn =
   | { role: "user"; text: string }
   | { role: "assistant"; text: string; thinking: string; status: string[]; question?: { question: string; options: string[] }; error?: string; done: boolean };
 
-/** What the panel says, per section: the violin list's advisor or the chamber list's. */
+/** What the panel says, per section: a solo list's advisor (lib/solo, `ask`) or the chamber list's. */
 export interface AskCopy {
-  section: "violin" | "chamber";
+  section: AdvisorSection;
   store: string; // sessionStorage key for the conversation
   starters: string[];
   dock: string; // the dock's line before any conversation
@@ -20,30 +20,13 @@ export interface AskCopy {
   intro: string;
 }
 
-export const VIOLIN_ASK: AskCopy = {
-  section: "violin",
-  store: "advisor-v1",
-  starters: [
-    "Just finished the Mendelssohn Concerto. What could come next?",
-    "Something lyrical and unaccompanied around level 6",
-    "A recital opener under 4 minutes, not too hard",
-    "Lesser-known pieces by women composers, level 3–5",
-  ],
-  // open questions first (what next, an occasion, a mood), which the filters can't answer; filtering second. Written for
-  // teachers and players alike
-  dock: "Ask me anything, from a short recital opener to what to play after the Mendelssohn Concerto.",
-  dockPlaceholder: "A lyrical encore for a recital…",
-  intro:
-    "Ask me about what to play next, music for a recital or occasion, a mood or a technique to work on, or anything else you have in mind. My picks appear in the main list.",
-};
-
 export interface AskRequest {
   text: string;
   nonce: number;
 }
 
 export function AskPanel<P extends PieceBase>({
-  copy = VIOLIN_ASK,
+  copy,
   byId,
   request,
   getContext,
@@ -51,7 +34,7 @@ export function AskPanel<P extends PieceBase>({
   onFilters,
   onOpenPiece,
 }: {
-  copy?: AskCopy;
+  copy: AskCopy;
   byId: Map<number, P>;
   request: AskRequest | null;
   getContext: () => string;

@@ -1,0 +1,708 @@
+{
+ "note": "Exam placement → the median level of the violin works that carry it (scripts/cello/exam_levels.ts). `whole`: the complete work is set; `part`: a movement or a selection. A line with fewer than `min` works falls back to `all`, then to `fallback` (the scale's stated meaning). UIL, NYSSMA and Suzuki are not calibrated.",
+ "min": 8,
+ "table": {
+  "ABRSM ARSM": {
+   "whole": {
+    "level": 5,
+    "n": 49
+   },
+   "part": {
+    "level": 6,
+    "n": 29
+   },
+   "all": {
+    "level": 5,
+    "n": 78
+   }
+  },
+  "ABRSM FRSM": {
+   "whole": {
+    "level": 8,
+    "n": 32
+   },
+   "part": {
+    "level": 8,
+    "n": 34
+   },
+   "all": {
+    "level": 8,
+    "n": 66
+   }
+  },
+  "ABRSM Gr 3": {
+   "whole": {
+    "level": 1,
+    "n": 1
+   },
+   "all": {
+    "level": 1,
+    "n": 1
+   }
+  },
+  "ABRSM Gr 4": {
+   "whole": {
+    "level": 1,
+    "n": 2
+   },
+   "part": {
+    "level": 4,
+    "n": 2
+   },
+   "all": {
+    "level": 2,
+    "n": 4
+   }
+  },
+  "ABRSM Gr 5": {
+   "whole": {
+    "level": 2,
+    "n": 7
+   },
+   "part": {
+    "level": 3,
+    "n": 5
+   },
+   "all": {
+    "level": 2,
+    "n": 12
+   }
+  },
+  "ABRSM Gr 6": {
+   "whole": {
+    "level": 3,
+    "n": 19
+   },
+   "part": {
+    "level": 4,
+    "n": 4
+   },
+   "all": {
+    "level": 3,
+    "n": 23
+   }
+  },
+  "ABRSM Gr 7": {
+   "whole": {
+    "level": 4,
+    "n": 42
+   },
+   "part": {
+    "level": 4,
+    "n": 8
+   },
+   "all": {
+    "level": 4,
+    "n": 50
+   }
+  },
+  "ABRSM Gr 8": {
+   "whole": {
+    "level": 5,
+    "n": 23
+   },
+   "part": {
+    "level": 6,
+    "n": 22
+   },
+   "all": {
+    "level": 5,
+    "n": 45
+   }
+  },
+  "ABRSM LRSM": {
+   "whole": {
+    "level": 7,
+    "n": 40
+   },
+   "part": {
+    "level": 7,
+    "n": 30
+   },
+   "all": {
+    "level": 7,
+    "n": 70
+   }
+  },
+  "AMEB AMusA": {
+   "whole": {
+    "level": 6,
+    "n": 15
+   },
+   "part": {
+    "level": 6,
+    "n": 30
+   },
+   "all": {
+    "level": 6,
+    "n": 45
+   }
+  },
+  "AMEB CertPerf": {
+   "whole": {
+    "level": 6,
+    "n": 10
+   },
+   "part": {
+    "level": 5,
+    "n": 18
+   },
+   "all": {
+    "level": 6,
+    "n": 28
+   }
+  },
+  "AMEB Gr 2": {
+   "whole": {
+    "level": 1,
+    "n": 1
+   },
+   "all": {
+    "level": 1,
+    "n": 1
+   }
+  },
+  "AMEB Gr 4": {
+   "whole": {
+    "level": 2,
+    "n": 11
+   },
+   "part": {
+    "level": 2,
+    "n": 6
+   },
+   "all": {
+    "level": 2,
+    "n": 17
+   }
+  },
+  "AMEB Gr 5": {
+   "whole": {
+    "level": 3,
+    "n": 15
+   },
+   "part": {
+    "level": 3,
+    "n": 11
+   },
+   "all": {
+    "level": 3,
+    "n": 26
+   }
+  },
+  "AMEB Gr 6": {
+   "whole": {
+    "level": 3,
+    "n": 19
+   },
+   "part": {
+    "level": 4,
+    "n": 29
+   },
+   "all": {
+    "level": 4,
+    "n": 48
+   }
+  },
+  "AMEB Gr 7": {
+   "whole": {
+    "level": 5,
+    "n": 20
+   },
+   "part": {
+    "level": 5,
+    "n": 11
+   },
+   "all": {
+    "level": 5,
+    "n": 31
+   }
+  },
+  "AMEB Gr 8": {
+   "whole": {
+    "level": 5,
+    "n": 9
+   },
+   "part": {
+    "level": 5,
+    "n": 18
+   },
+   "all": {
+    "level": 5,
+    "n": 27
+   }
+  },
+  "AMEB LMusA": {
+   "whole": {
+    "level": 8,
+    "n": 18
+   },
+   "part": {
+    "level": 8,
+    "n": 21
+   },
+   "all": {
+    "level": 8,
+    "n": 39
+   }
+  },
+  "ASTA CAP 5": {
+   "whole": {
+    "level": 2,
+    "n": 16
+   },
+   "part": {
+    "level": 2,
+    "n": 7
+   },
+   "all": {
+    "level": 2,
+    "n": 23
+   }
+  },
+  "ASTA CAP 6": {
+   "whole": {
+    "level": 3,
+    "n": 25
+   },
+   "part": {
+    "level": 4,
+    "n": 3
+   },
+   "all": {
+    "level": 3,
+    "n": 28
+   }
+  },
+  "ASTA CAP 7": {
+   "whole": {
+    "level": 4,
+    "n": 29
+   },
+   "part": {
+    "level": 3,
+    "n": 3
+   },
+   "all": {
+    "level": 4,
+    "n": 32
+   }
+  },
+  "ASTA CAP 8": {
+   "whole": {
+    "level": 5,
+    "n": 26
+   },
+   "part": {
+    "level": 5,
+    "n": 5
+   },
+   "all": {
+    "level": 5,
+    "n": 31
+   }
+  },
+  "ASTA CAP 9": {
+   "whole": {
+    "level": 6,
+    "n": 29
+   },
+   "part": {
+    "level": 5,
+    "n": 3
+   },
+   "all": {
+    "level": 6,
+    "n": 32
+   }
+  },
+  "ASTA CAP 10": {
+   "whole": {
+    "level": 7,
+    "n": 57
+   },
+   "part": {
+    "level": 4,
+    "n": 3
+   },
+   "all": {
+    "level": 6,
+    "n": 60
+   }
+  },
+  "Henle 2": {
+   "whole": {
+    "level": 2,
+    "n": 5
+   },
+   "all": {
+    "level": 2,
+    "n": 5
+   }
+  },
+  "Henle 3": {
+   "whole": {
+    "level": 4,
+    "n": 13
+   },
+   "all": {
+    "level": 4,
+    "n": 13
+   }
+  },
+  "Henle 4": {
+   "whole": {
+    "level": 5,
+    "n": 51
+   },
+   "all": {
+    "level": 5,
+    "n": 51
+   }
+  },
+  "Henle 5": {
+   "whole": {
+    "level": 6,
+    "n": 53
+   },
+   "all": {
+    "level": 6,
+    "n": 53
+   }
+  },
+  "Henle 6": {
+   "whole": {
+    "level": 7,
+    "n": 27
+   },
+   "all": {
+    "level": 7,
+    "n": 27
+   }
+  },
+  "Henle 7": {
+   "whole": {
+    "level": 8,
+    "n": 18
+   },
+   "all": {
+    "level": 8,
+    "n": 18
+   }
+  },
+  "Henle 8": {
+   "whole": {
+    "level": 8,
+    "n": 9
+   },
+   "all": {
+    "level": 8,
+    "n": 9
+   }
+  },
+  "Henle 9": {
+   "whole": {
+    "level": 9,
+    "n": 2
+   },
+   "all": {
+    "level": 9,
+    "n": 2
+   }
+  },
+  "RCM 4": {
+   "whole": {
+    "level": 2,
+    "n": 1
+   },
+   "part": {
+    "level": 1,
+    "n": 10
+   },
+   "all": {
+    "level": 2,
+    "n": 11
+   }
+  },
+  "RCM 5": {
+   "whole": {
+    "level": 2,
+    "n": 14
+   },
+   "part": {
+    "level": 2,
+    "n": 19
+   },
+   "all": {
+    "level": 2,
+    "n": 33
+   }
+  },
+  "RCM 6": {
+   "whole": {
+    "level": 2,
+    "n": 21
+   },
+   "part": {
+    "level": 3,
+    "n": 42
+   },
+   "all": {
+    "level": 3,
+    "n": 63
+   }
+  },
+  "RCM 7": {
+   "whole": {
+    "level": 3,
+    "n": 63
+   },
+   "part": {
+    "level": 4,
+    "n": 75
+   },
+   "all": {
+    "level": 4,
+    "n": 138
+   }
+  },
+  "RCM 8": {
+   "whole": {
+    "level": 4,
+    "n": 66
+   },
+   "part": {
+    "level": 4,
+    "n": 73
+   },
+   "all": {
+    "level": 4,
+    "n": 139
+   }
+  },
+  "RCM 9": {
+   "whole": {
+    "level": 5,
+    "n": 52
+   },
+   "part": {
+    "level": 5,
+    "n": 64
+   },
+   "all": {
+    "level": 5,
+    "n": 116
+   }
+  },
+  "RCM 10": {
+   "whole": {
+    "level": 6,
+    "n": 90
+   },
+   "part": {
+    "level": 6,
+    "n": 42
+   },
+   "all": {
+    "level": 6,
+    "n": 132
+   }
+  },
+  "RCM ARCT": {
+   "whole": {
+    "level": 7,
+    "n": 47
+   },
+   "part": {
+    "level": 7,
+    "n": 55
+   },
+   "all": {
+    "level": 7,
+    "n": 102
+   }
+  },
+  "RCM LRCM": {
+   "whole": {
+    "level": 8,
+    "n": 115
+   },
+   "part": {
+    "level": 8,
+    "n": 2
+   },
+   "all": {
+    "level": 8,
+    "n": 117
+   }
+  },
+  "Trinity ATCL": {
+   "whole": {
+    "level": 6,
+    "n": 41
+   },
+   "part": {
+    "level": 8,
+    "n": 5
+   },
+   "all": {
+    "level": 6,
+    "n": 46
+   }
+  },
+  "Trinity FTCL": {
+   "whole": {
+    "level": 8,
+    "n": 43
+   },
+   "part": {
+    "level": 9,
+    "n": 5
+   },
+   "all": {
+    "level": 8,
+    "n": 48
+   }
+  },
+  "Trinity Gr 4": {
+   "whole": {
+    "level": 3,
+    "n": 2
+   },
+   "part": {
+    "level": 4,
+    "n": 24
+   },
+   "all": {
+    "level": 4,
+    "n": 26
+   }
+  },
+  "Trinity Gr 5": {
+   "whole": {
+    "level": 2,
+    "n": 6
+   },
+   "part": {
+    "level": 4,
+    "n": 4
+   },
+   "all": {
+    "level": 3,
+    "n": 10
+   }
+  },
+  "Trinity Gr 6": {
+   "whole": {
+    "level": 3,
+    "n": 10
+   },
+   "part": {
+    "level": 4,
+    "n": 23
+   },
+   "all": {
+    "level": 4,
+    "n": 33
+   }
+  },
+  "Trinity Gr 7": {
+   "whole": {
+    "level": 4,
+    "n": 23
+   },
+   "part": {
+    "level": 5,
+    "n": 9
+   },
+   "all": {
+    "level": 4,
+    "n": 32
+   }
+  },
+  "Trinity Gr 8": {
+   "whole": {
+    "level": 5,
+    "n": 9
+   },
+   "part": {
+    "level": 6,
+    "n": 12
+   },
+   "all": {
+    "level": 6,
+    "n": 21
+   }
+  },
+  "Trinity LTCL": {
+   "whole": {
+    "level": 7,
+    "n": 31
+   },
+   "part": {
+    "level": 7,
+    "n": 4
+   },
+   "all": {
+    "level": 7,
+    "n": 35
+   }
+  }
+ },
+ "fallback": {
+  "ABRSM Gr 3": 1,
+  "ABRSM Gr 4": 1,
+  "ABRSM Gr 5": 2,
+  "ABRSM Gr 6": 3,
+  "ABRSM Gr 7": 4,
+  "ABRSM Gr 8": 5,
+  "ABRSM ARSM": 6,
+  "ABRSM DipABRSM": 7,
+  "ABRSM LRSM": 8,
+  "ABRSM FRSM": 9,
+  "RCM 4": 1,
+  "RCM 5": 1,
+  "RCM 6": 2,
+  "RCM 7": 3,
+  "RCM 8": 4,
+  "RCM 9": 5,
+  "RCM 10": 6,
+  "RCM ARCT": 7,
+  "RCM LRCM": 8,
+  "Trinity Gr 3": 1,
+  "Trinity Gr 4": 1,
+  "Trinity Gr 5": 2,
+  "Trinity Gr 6": 3,
+  "Trinity Gr 7": 4,
+  "Trinity Gr 8": 5,
+  "Trinity ATCL": 7,
+  "Trinity LTCL": 8,
+  "Trinity FTCL": 9,
+  "AMEB Gr 3": 1,
+  "AMEB Gr 4": 2,
+  "AMEB Gr 5": 3,
+  "AMEB Gr 6": 4,
+  "AMEB Gr 7": 5,
+  "AMEB Gr 8": 5,
+  "AMEB CertPerf": 6,
+  "AMEB AMusA": 6,
+  "AMEB LMusA": 8,
+  "ASTA CAP 3": 1,
+  "ASTA CAP 4": 1,
+  "ASTA CAP 5": 2,
+  "ASTA CAP 6": 3,
+  "ASTA CAP 7": 4,
+  "ASTA CAP 8": 5,
+  "ASTA CAP 9": 6,
+  "ASTA CAP 10": 6,
+  "Henle 1": 2,
+  "Henle 2": 3,
+  "Henle 3": 4,
+  "Henle 4": 5,
+  "Henle 5": 6,
+  "Henle 6": 7,
+  "Henle 7": 8,
+  "Henle 8": 9,
+  "Henle 9": 10
+ }
+}

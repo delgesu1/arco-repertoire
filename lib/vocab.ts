@@ -1,17 +1,15 @@
+import { VIOLIN } from "./solo/violin";
 import type { EraKey, SettingKey, TypeKey } from "./types";
 
-/** what Atlas is, beside the counts at the top of the home page (components/Ledger.tsx; the loading skeleton shows it too) */
-export const INTRO = "Arco Atlas is a free and open catalogue of violin works, searchable every way you’d want.";
+/** the settings a solo work is played in; each solo section names them (lib/solo) */
+export const SETTING_KEYS: SettingKey[] = ["solo", "piano", "orchestra", "duo", "continuo", "other"];
+/** the violin section's settings, as the violin advisor (lib/advisor/tools.ts) names them */
+export const SETTINGS = VIOLIN.settings;
 
-export const SETTINGS: { key: SettingKey; label: string; short: string }[] = [
-  { key: "solo", label: "Unaccompanied", short: "Solo" },
-  { key: "piano", label: "With piano", short: "Piano" },
-  { key: "orchestra", label: "With orchestra", short: "Orchestra" },
-  { key: "duo", label: "Two or more violins", short: "Violins" },
-  { key: "continuo", label: "With continuo", short: "Continuo" },
-  { key: "other", label: "Other ensembles", short: "Other" },
-];
-
+/**
+ * The types of solo works; a section's config may relabel one that names its instrument (lib/solo/config.ts typeLabels).
+ * `sheet` is the type's name in the violin Sheet's snapshot (scripts/build-data.ts).
+ */
 export const TYPES: { key: TypeKey; label: string; singular: string; sheet: string }[] = [
   { key: "concerto", label: "Concertos", singular: "Concerto", sheet: "Concerto" },
   { key: "sonata", label: "Sonatas & duos", singular: "Sonata", sheet: "Sonata / Duo (vln & pno)" },
@@ -48,42 +46,10 @@ export const CHARACTER = [
   "humorous",
 ] as const;
 
-/**
- * How the finder's choices read in a sentence: "Show me sonatas WITH piano at level 6", "...FOR solo violin around level 4",
- * "any piece IN any setting at any level". One place, so the sentence at the top and the results heading under it agree.
- * (The Record type means a new setting cannot be added without saying how it reads.)
- */
-export const SETTING_PHRASE: Record<SettingKey, { lead: "with" | "for"; noun: string }> = {
-  solo: { lead: "for", noun: "solo violin" },
-  piano: { lead: "with", noun: "piano" },
-  orchestra: { lead: "with", noun: "orchestra" },
-  duo: { lead: "for", noun: "two or more violins" },
-  continuo: { lead: "with", noun: "continuo" },
-  other: { lead: "for", noun: "other ensembles" },
-};
-export const settingPhrase = (k: SettingKey | null): { lead: string; noun: string } =>
-  k ? SETTING_PHRASE[k] : { lead: "in", noun: "any setting" };
-/** the type as a plural noun phrase ("concertos", "études & caprices"), or "any piece" */
-export const typePhrase = (k: TypeKey | null): string => (k ? (TYPES.find((t) => t.key === k)?.label ?? k).toLowerCase() : "any piece");
 /** "at level 5", "around level 5" (the neighbouring levels count too) or "at any level" */
 export const levelPhrase = (level: number | null, exact: boolean): { lead: string; noun: string } =>
   level ? { lead: exact ? "at" : "around", noun: `level ${level}` } : { lead: "at", noun: "any level" };
-/** the whole sentence, as plain text (the page renders the same parts as menus) */
-export const finderSentence = (type: TypeKey | null, setting: SettingKey | null, level: number | null, exact: boolean): string => {
-  const s = settingPhrase(setting);
-  const l = levelPhrase(level, exact);
-  return `Show me ${typePhrase(type)} ${s.lead} ${s.noun} ${l.lead} ${l.noun}`;
-};
-/** the heading over the results: "Concertos with orchestra", "Pieces for solo violin" (no type chosen → "Pieces") */
-export const resultsHeading = (type: TypeKey | null, setting: SettingKey | null): string => {
-  if (!type && !setting) return "";
-  const label = type ? (TYPES.find((t) => t.key === type)?.label ?? type) : "Pieces";
-  return setting ? `${label} ${settingPhrase(setting).lead} ${settingPhrase(setting).noun}` : label;
-};
 
 export const EXAM_BOARDS = ["ABRSM", "Trinity", "RCM", "AMEB", "ASTA", "NYSSMA", "UIL", "Henle"] as const;
 
-export const settingLabel = (k: SettingKey) => SETTINGS.find((s) => s.key === k)?.label ?? k;
-export const typeLabel = (k: TypeKey) => TYPES.find((t) => t.key === k)?.label ?? k;
-export const typeSingular = (k: TypeKey) => TYPES.find((t) => t.key === k)?.singular ?? k;
 export const eraLabel = (k: EraKey) => ERAS.find((e) => e.key === k)?.label ?? k;

@@ -1,0 +1,674 @@
+{
+ "generated": "2026-11-10",
+ "pagesHarvested": 6272,
+ "originalPages": 4382,
+ "originalWorks": 6065,
+ "repertoirePages": 4053,
+ "repertoireWorks": 5705,
+ "technicalPages": 329,
+ "arrangementOnlyPages": 1298,
+ "excludedComposerPages": 592,
+ "composers": 1808,
+ "alreadyInViolin": 57,
+ "alreadyInChamber": 13,
+ "byGroup": [
+  {
+   "group": "solo",
+   "label": "Unaccompanied",
+   "pages": 217,
+   "works": 239,
+   "recorded": 34,
+   "technicalPages": 229,
+   "arrangementPages": 104,
+   "arrangementsRecorded": 64
+  },
+  {
+   "group": "piano",
+   "label": "With piano",
+   "pages": 2313,
+   "works": 2337,
+   "recorded": 283,
+   "technicalPages": 53,
+   "arrangementPages": 970,
+   "arrangementsRecorded": 599
+  },
+  {
+   "group": "orchestra",
+   "label": "With orchestra or strings",
+   "pages": 567,
+   "works": 588,
+   "recorded": 139,
+   "technicalPages": 4,
+   "arrangementPages": 13,
+   "arrangementsRecorded": 11
+  },
+  {
+   "group": "continuo",
+   "label": "With continuo or harpsichord",
+   "pages": 264,
+   "works": 830,
+   "recorded": 179,
+   "technicalPages": 2,
+   "arrangementPages": 10,
+   "arrangementsRecorded": 7
+  },
+  {
+   "group": "organ-harp-guitar",
+   "label": "With organ, harmonium, harp or guitar",
+   "pages": 54,
+   "works": 55,
+   "recorded": 4,
+   "technicalPages": 0,
+   "arrangementPages": 24,
+   "arrangementsRecorded": 6
+  },
+  {
+   "group": "two-cellos",
+   "label": "Two cellos",
+   "pages": 216,
+   "works": 799,
+   "recorded": 62,
+   "technicalPages": 20,
+   "arrangementPages": 104,
+   "arrangementsRecorded": 81
+  },
+  {
+   "group": "string-duo",
+   "label": "With violin, viola or double bass",
+   "pages": 356,
+   "works": 781,
+   "recorded": 66,
+   "technicalPages": 21,
+   "arrangementPages": 72,
+   "arrangementsRecorded": 56
+  },
+  {
+   "group": "several-soloists",
+   "label": "Double and triple concertos",
+   "pages": 66,
+   "works": 76,
+   "recorded": 23,
+   "technicalPages": 0,
+   "arrangementPages": 1,
+   "arrangementsRecorded": 1
+  }
+ ],
+ "byEra": {
+  "early-music": 3,
+  "baroque": 794,
+  "classical": 1498,
+  "early-romantic": 360,
+  "late-romantic": 2027,
+  "20th-century": 563,
+  "contemporary": 458,
+  "unknown": 2
+ },
+ "floorTiers": {
+  "B published, no recording found": 2293,
+  "E no publication data": 1812,
+  "A recorded (IMSLP links a commercial recording)": 790,
+  "C not public domain (recent uploads), no recording found": 478,
+  "D manuscript only": 332
+ },
+ "chamberTierRates": {
+  "A": 0.932,
+  "B": 0.325,
+  "C": 0,
+  "D": 0.1,
+  "E": 0.425
+ },
+ "estimateAtChamberRates": 2285,
+ "flags": {
+  "easy": 105,
+  "fragment": 7,
+  "collection": 552,
+  "alsoForAnotherInstrument": 909
+ },
+ "arrangements": {
+  "pages": 1298,
+  "recorded": 825,
+  "withNamedArranger": 935
+ },
+ "topComposers": [
+  {
+   "composer": "Dotzauer, Friedrich",
+   "pages": 55,
+   "works": 131,
+   "recorded": 1,
+   "technical": 22,
+   "inCatalogue": true,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Yılmaz, Hasan Hüseyin",
+   "pages": 3,
+   "works": 87,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "contemporary"
+  },
+  {
+   "composer": "Romberg, Bernhard",
+   "pages": 56,
+   "works": 67,
+   "recorded": 2,
+   "technical": 4,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Cirri, Giovanni Battista",
+   "pages": 10,
+   "works": 65,
+   "recorded": 6,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Lee, Sebastian",
+   "pages": 52,
+   "works": 65,
+   "recorded": 2,
+   "technical": 12,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Bréval, Jean-Baptiste",
+   "pages": 22,
+   "works": 57,
+   "recorded": 6,
+   "technical": 3,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Kummer, Friedrich August",
+   "pages": 34,
+   "works": 52,
+   "recorded": 13,
+   "technical": 6,
+   "inCatalogue": false,
+   "era": "early-romantic"
+  },
+  {
+   "composer": "Anonymous",
+   "pages": 23,
+   "works": 49,
+   "recorded": 1,
+   "technical": 1,
+   "inCatalogue": false,
+   "era": "baroque"
+  },
+  {
+   "composer": "Goltermann, Georg",
+   "pages": 49,
+   "works": 49,
+   "recorded": 1,
+   "technical": 1,
+   "inCatalogue": true,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Popper, David",
+   "pages": 48,
+   "works": 48,
+   "recorded": 23,
+   "technical": 4,
+   "inCatalogue": true,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Vivaldi, Antonio",
+   "pages": 36,
+   "works": 41,
+   "recorded": 33,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "baroque"
+  },
+  {
+   "composer": "Lanzetti, Salvatore",
+   "pages": 9,
+   "works": 40,
+   "recorded": 26,
+   "technical": 1,
+   "inCatalogue": false,
+   "era": "baroque"
+  },
+  {
+   "composer": "Oudshoorn, Anton",
+   "pages": 38,
+   "works": 38,
+   "recorded": 0,
+   "technical": 1,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Servais, Adrien-François",
+   "pages": 36,
+   "works": 36,
+   "recorded": 8,
+   "technical": 4,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Gross, Johann Benjamin",
+   "pages": 12,
+   "works": 35,
+   "recorded": 0,
+   "technical": 1,
+   "inCatalogue": false,
+   "era": "early-romantic"
+  },
+  {
+   "composer": "Piatti, Alfredo",
+   "pages": 31,
+   "works": 34,
+   "recorded": 7,
+   "technical": 6,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Boismortier, Joseph Bodin de",
+   "pages": 6,
+   "works": 32,
+   "recorded": 12,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "baroque"
+  },
+  {
+   "composer": "Dall'Abaco, Joseph",
+   "pages": 5,
+   "works": 32,
+   "recorded": 0,
+   "technical": 2,
+   "inCatalogue": false,
+   "era": "baroque"
+  },
+  {
+   "composer": "Danzi, Franz",
+   "pages": 7,
+   "works": 32,
+   "recorded": 2,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Franchomme, Auguste",
+   "pages": 32,
+   "works": 32,
+   "recorded": 4,
+   "technical": 5,
+   "inCatalogue": true,
+   "era": "early-romantic"
+  },
+  {
+   "composer": "Fesch, Willem de",
+   "pages": 4,
+   "works": 30,
+   "recorded": 6,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "baroque"
+  },
+  {
+   "composer": "Klein, Jacob",
+   "pages": 3,
+   "works": 30,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "baroque"
+  },
+  {
+   "composer": "Platti, Giovanni Benedetto",
+   "pages": 19,
+   "works": 30,
+   "recorded": 13,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "baroque"
+  },
+  {
+   "composer": "Siprutini, Emanuel",
+   "pages": 5,
+   "works": 30,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Nölck, August",
+   "pages": 28,
+   "works": 29,
+   "recorded": 5,
+   "technical": 7,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Fitzenhagen, Wilhelm",
+   "pages": 27,
+   "works": 27,
+   "recorded": 2,
+   "technical": 2,
+   "inCatalogue": true,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Klengel, Julius",
+   "pages": 27,
+   "works": 27,
+   "recorded": 9,
+   "technical": 3,
+   "inCatalogue": true,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Nichifor, Serban",
+   "pages": 27,
+   "works": 27,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "contemporary"
+  },
+  {
+   "composer": "Barrière, Jean-Baptiste",
+   "pages": 6,
+   "works": 26,
+   "recorded": 24,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "baroque"
+  },
+  {
+   "composer": "Boccherini, Luigi",
+   "pages": 21,
+   "works": 26,
+   "recorded": 20,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Offenbach, Jacques",
+   "pages": 26,
+   "works": 26,
+   "recorded": 6,
+   "technical": 3,
+   "inCatalogue": false,
+   "era": "early-romantic"
+  },
+  {
+   "composer": "Masse, Jean Baptiste",
+   "pages": 5,
+   "works": 25,
+   "recorded": 6,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "baroque"
+  },
+  {
+   "composer": "Duport, Jean-Pierre",
+   "pages": 5,
+   "works": 24,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Janson, Jean-Baptiste",
+   "pages": 4,
+   "works": 24,
+   "recorded": 6,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Stamitz, Carl",
+   "pages": 19,
+   "works": 24,
+   "recorded": 8,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Various",
+   "pages": 19,
+   "works": 24,
+   "recorded": 1,
+   "technical": 4,
+   "inCatalogue": false,
+   "era": "early-romantic"
+  },
+  {
+   "composer": "Cervetto, James",
+   "pages": 6,
+   "works": 23,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Galeotti, Stefano",
+   "pages": 6,
+   "works": 23,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Goens, Daniel van",
+   "pages": 23,
+   "works": 23,
+   "recorded": 1,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Marcello, Benedetto",
+   "pages": 4,
+   "works": 23,
+   "recorded": 22,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "baroque"
+  },
+  {
+   "composer": "Schuberth, Carl",
+   "pages": 22,
+   "works": 22,
+   "recorded": 0,
+   "technical": 3,
+   "inCatalogue": true,
+   "era": "early-romantic"
+  },
+  {
+   "composer": "Viotti, Giovanni Battista",
+   "pages": 6,
+   "works": 21,
+   "recorded": 10,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Cervetto, Giacobbe",
+   "pages": 4,
+   "works": 20,
+   "recorded": 7,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "baroque"
+  },
+  {
+   "composer": "Davydov, Karl",
+   "pages": 20,
+   "works": 20,
+   "recorded": 9,
+   "technical": 2,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Grützmacher, Friedrich",
+   "pages": 18,
+   "works": 20,
+   "recorded": 2,
+   "technical": 4,
+   "inCatalogue": true,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Pleyel, Ignaz",
+   "pages": 8,
+   "works": 20,
+   "recorded": 2,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "classical"
+  },
+  {
+   "composer": "Batta, Alexandre",
+   "pages": 19,
+   "works": 19,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Werner, Josef",
+   "pages": 19,
+   "works": 19,
+   "recorded": 0,
+   "technical": 12,
+   "inCatalogue": true,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Baur, Jean",
+   "pages": 3,
+   "works": 18,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Lepin, Henry-Noël",
+   "pages": 3,
+   "works": 18,
+   "recorded": 0,
+   "technical": 1,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Lidl, Andreas",
+   "pages": 3,
+   "works": 18,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Neruda, Franz",
+   "pages": 18,
+   "works": 18,
+   "recorded": 1,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Schetky, Johann Georg Christoph",
+   "pages": 2,
+   "works": 18,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Bohrer, Antoine",
+   "pages": 8,
+   "works": 17,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "early-romantic"
+  },
+  {
+   "composer": "Reinagle, Joseph",
+   "pages": 3,
+   "works": 16,
+   "recorded": 0,
+   "technical": 1,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Sanguinazzo, Niccolò",
+   "pages": 4,
+   "works": 16,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "baroque"
+  },
+  {
+   "composer": "Anzoletti, Marco",
+   "pages": 15,
+   "works": 15,
+   "recorded": 0,
+   "technical": 0,
+   "inCatalogue": false,
+   "era": "late-romantic"
+  },
+  {
+   "composer": "Cassadó, Gaspar",
+   "pages": 15,
+   "works": 15,
+   "recorded": 9,
+   "technical": 0,
+   "inCatalogue": true,
+   "era": "20th-century"
+  },
+  {
+   "composer": "Duport, Jean-Louis",
+   "pages": 10,
+   "works": 15,
+   "recorded": 1,
+   "technical": 1,
+   "inCatalogue": false,
+   "era": "classical"
+  },
+  {
+   "composer": "Martinů, Bohuslav",
+   "pages": 15,
+   "works": 15,
+   "recorded": 6,
+   "technical": 1,
+   "inCatalogue": true,
+   "era": "20th-century"
+  }
+ ]
+}

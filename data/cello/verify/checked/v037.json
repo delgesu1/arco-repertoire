@@ -1,0 +1,566 @@
+{
+ "chunk": "v037",
+ "results": [
+  {
+   "id": 202215,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.fabermusic.com/music/cello-concerto"
+   ],
+   "note": "Faber: 2004, 19 min, commissioned by Symphony Australia; Faber duration is the only one found, left blank"
+  },
+  {
+   "id": 202216,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 16,
+    "notes": "Three movements; Musica Viva commission; recorded by Julian Smiles (Hyperion)"
+   },
+   "sources": [
+    "https://www.fabermusic.com/music/strutt-sonata",
+    "https://api.deezer.com/album/943726481",
+    "https://en.wikipedia.org/wiki/Carl_Vine"
+   ],
+   "note": "Three movements (4:11+5:49+5:41 = about 16 min on the Hyperion disc; Faber gives 15), not a 6-min piece"
+  },
+  {
+   "id": 201806,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 53,
+    "notes": "Hour-long sonata in eight sections; recorded by Ben Capps with the composer (Innova 832)"
+   },
+   "sources": [
+    "https://innova.mu/album/sonatas-for-cello-and-clarinet/",
+    "https://imslp.org/wiki/Cello_Sonata_(Violette,_Andrew)"
+   ],
+   "note": "Innova 832 track times add to 52:40; IMSLP says 53 min"
+  },
+  {
+   "id": 200881,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "Key, RV number and minutes hold against both complete sets"
+  },
+  {
+   "id": 200882,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "Key, RV number and minutes hold (recordings run about 8-13 min)"
+  },
+  {
+   "id": 200884,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "Key, RV number and minutes hold against both complete sets"
+  },
+  {
+   "id": 200886,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "Key, RV number and minutes hold against both complete sets"
+  },
+  {
+   "id": 200891,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "Key, RV number and minutes hold against both complete sets"
+  },
+  {
+   "id": 200897,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "Key, RV number and minutes hold against both complete sets"
+  },
+  {
+   "id": 200893,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "RV 404 is filed by IMSLP as Anonymous but both complete sets record it under Vivaldi; the existing note says so"
+  },
+  {
+   "id": 200904,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227"
+   ],
+   "note": "Key, RV number and minutes hold"
+  },
+  {
+   "id": 200905,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.deezer.com/album/9209227",
+    "https://www.deezer.com/album/73988"
+   ],
+   "note": "Key, RV number and minutes hold"
+  },
+  {
+   "id": 200907,
+   "verdict": "fixed",
+   "fixes": {
+    "set": "Six Sonatas (Paris, 1740)",
+    "minutes": 12
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_in_A_minor,_RV_43_(Vivaldi,_Antonio)",
+    "https://en.wikipedia.org/wiki/Cello_sonatas_(Vivaldi)",
+    "https://api.deezer.com/album/95253",
+    "https://api.deezer.com/album/545603812"
+   ],
+   "note": "Wikipedia: the 1740 Paris print (Leclerc/Boivin) carried no opus number, 'Op. 14' is improper. Recordings run 10-15 min"
+  },
+  {
+   "id": 200908,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.chimesmusic.com/latest/abrsm-cello-grade-8-2024/",
+    "https://www.justflutes.com/apps/exam-music-finder/abrsm-cello-grade-8-syllabus-2024",
+    "https://en.wikipedia.org/wiki/Cello_sonatas_(Vivaldi)",
+    "https://api.deezer.com/album/545603812"
+   ],
+   "note": "Flag settled: the ABRSM Gr 8 List A piece is 'Largo and Allegro poco (1st and 2nd movts from Sonata in A minor, RV 44)', Barenreiter ed.; it is this work, two movements of it. Recordings about 11 min"
+  },
+  {
+   "id": 200909,
+   "verdict": "fixed",
+   "fixes": {
+    "set": "Six Sonatas (Paris, 1740)",
+    "minutes": 12
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_in_B-flat_major,_RV_45_(Vivaldi,_Antonio)",
+    "https://en.wikipedia.org/wiki/Cello_sonatas_(Vivaldi)",
+    "https://api.deezer.com/album/95253",
+    "https://api.deezer.com/album/545603812"
+   ],
+   "note": "Recordings run 10:17 (Tortelier) to about 13:45 (Watkin/King); IMSLP 10. No opus in the 1740 print"
+  },
+  {
+   "id": 200911,
+   "verdict": "fixed",
+   "fixes": {
+    "set": "Six Sonatas (Paris, 1740)"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_in_B-flat_major,_RV_47_(Vivaldi,_Antonio)",
+    "https://en.wikipedia.org/wiki/Cello_sonatas_(Vivaldi)",
+    "https://api.deezer.com/album/95253",
+    "https://api.deezer.com/album/545603812"
+   ],
+   "note": "IMSLP's 1740 is the Paris print; composition 1720-30 (Wikipedia, Ryom) stands. 'Op. 14' is improper"
+  },
+  {
+   "id": 200915,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_in_G_minor,_RV_42_(Vivaldi,_Antonio)",
+    "https://en.wikipedia.org/wiki/Cello_sonatas_(Vivaldi)",
+    "https://api.deezer.com/album/545603812",
+    "https://api.deezer.com/album/610330972"
+   ],
+   "note": "Recordings run 14:44 (Watkin) to about 16 min, so 15 min holds against IMSLP's 10; Amadeus 1975 (Kolneder) per Wikipedia"
+  },
+  {
+   "id": 202425,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1941",
+    "notes": "Recorded by Ventseslav Nikolov (Capriccio C8064); some sources give 1948"
+   },
+   "sources": [
+    "https://www.musicweb-international.com/classrev/2021/Mar/Vladigerov-VCs-C8064.htm",
+    "https://en.wikipedia.org/wiki/Pancho_Vladigerov",
+    "https://api.deezer.com/album/580282801"
+   ],
+   "note": "AllMusic and Musicalics give 1941; Op. 33 is 1939 and Op. 31 1937, so Op. 35 fits 1941, not 1948. Recording 12:25; 13 min kept"
+  },
+  {
+   "id": 201407,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Exercises_pour_le_violoncelle,_Op.23_(Voigt,_Carl_Ludwig)"
+   ],
+   "note": "Exists (Schott plate 2178, scan only; 2nd cello ad lib.). No in-print edition, teaching use or date found; title is 'Exercises pour le violoncelle'"
+  },
+  {
+   "id": 200918,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1854"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Romanze,_Op.7_(Volkmann,_Robert)",
+    "https://api.deezer.com/album/370307647",
+    "https://api.deezer.com/album/586626642"
+   ],
+   "note": "1854 is the first-publication year (IMSLP); no composition date found. Recordings 7:24 and 7:30 confirm 7 min"
+  },
+  {
+   "id": 200919,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1870",
+    "minutes": 14
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Robert_Volkmann",
+    "https://imslp.org/wiki/Serenade_No.3,_Op.69_(Volkmann,_Robert)",
+    "https://api.deezer.com/album/587322992",
+    "https://api.deezer.com/album/579273711"
+   ],
+   "note": "German Wikipedia dates it 1870 (1871 is the Pest print); recordings 13:32 (CPO) and 15:02 (Hungaroton)"
+  },
+  {
+   "id": 202360,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/496747091"
+   ],
+   "note": "Hyperion 'Casals Encores' (Gerhardt/Licad) has 'To the Evening Star (Arr. Schulz)' 5:02; arranger and minutes hold"
+  },
+  {
+   "id": 202630,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Commissioned by the Cleveland Orchestra; recorded with Sinfonia Varsovia (Albany Troy 1334)"
+   },
+   "sources": [
+    "https://keiserproductions.com/catalog/lauren-keiser-music-publishing/dialogus-for-cello-and-orchestra-r00915",
+    "https://itunes.apple.com/search?term=George+Walker+Dialogus&media=music&entity=song&attribute=composerTerm"
+   ],
+   "note": "Keiser: 13 min, Cleveland Orchestra commission, recorded on Albany Troy 1334. Sources give the cellist as Dmitri Kouzov (Keiser) and Judith Kouzov (Apple), so no name in notes"
+  },
+  {
+   "id": 202631,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1982, rev. 2012",
+    "aka": [
+     "Cello Concerto"
+    ],
+    "notes": "Formerly Cello Concerto (NY Philharmonic commission, 1982); three movements; recorded by Dmitry Kouzov"
+   },
+   "sources": [
+    "https://www.halleonard.com/product/40775/movements",
+    "https://api.deezer.com/album/9358160"
+   ],
+   "note": "Hal Leonard/LKM: commissioned 1982 by the NY Philharmonic for Lorne Munroe as Cello Concerto, revised 2012 and retitled. Recording 12:05+5:03+6:57 = 24 min"
+  },
+  {
+   "id": 202632,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://searchworks.stanford.edu/view/10766370",
+    "https://www.earsense.org/chamber-music/George-Walker-Cello-Sonata/",
+    "https://api.deezer.com/album/560877492"
+   ],
+   "note": "1957, three movements, about 17 min (Ekstasis Duo 17:01); Keiser publishes it"
+  },
+  {
+   "id": 202217,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.wisemusicclassical.com/work/68345/Cello-Concerto--Errollyn-Wallen/"
+   ],
+   "note": "Peters: 2007, one movement, 15 min, cello and strings, Orchestra of the Swan commission. (Her 2002 'Cello Concerto' on 'Photography' is an earlier, separate work)"
+  },
+  {
+   "id": 202218,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://wisemusicclassical.com/work/69843/Dervish--Errollyn-Wallen",
+    "https://api.deezer.com/album/6291578"
+   ],
+   "note": "Peters: 2001, 6 min, commissioned by Sharp and Harlan; the Sharp/Harlan recording runs 7:24"
+  },
+  {
+   "id": 202576,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.wisemusicclassical.com/work/13227/Ground-for-Cello-and-15-solo-strings--Rolf-Wallin/",
+    "https://itunes.apple.com/search?term=Rolf+Wallin+Ground&media=music&entity=song"
+   ],
+   "note": "Chester: 1996, 20 min (recording 20:04), cello and 15 solo strings; one IRCAM page says 1997"
+  },
+  {
+   "id": 201961,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_William_Walton",
+    "https://api.deezer.com/album/467099295",
+    "https://api.deezer.com/album/617972011"
+   ],
+   "note": "1980, solo cello, written for Rostropovich; recordings run 5:29 to 6:39"
+  },
+  {
+   "id": 202219,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.eamdc.com/news/world-premiere-of-huw-watkins-cello-concerto-at-the-bbc-proms/",
+    "https://en.wikipedia.org/wiki/Huw_Watkins"
+   ],
+   "note": "BBC commission, premiere 12 Aug 2016 (Proms, Paul Watkins, BBC NOW, Sondergard); 26 min not checked, Schott page blocked, no recording found"
+  },
+  {
+   "id": 202220,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "2000",
+    "notes": "Three movements; recorded by Paul and Huw Watkins (Nimbus NI 5699)"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Huw_Watkins",
+    "https://itunes.apple.com/search?term=Paul+Watkins+Huw+Watkins+British+Cello+Sonatas&media=music&entity=song"
+   ],
+   "note": "Wikipedia: Sonata for cello and piano (2000), recorded by Paul and Huw Watkins on Nimbus NI 5699 (British Cello Sonatas, 3 mvts, about 14 min). The floor cited, Chandos Vol. 4, is Richard Rodney Bennett's sonata, not Watkins's"
+  },
+  {
+   "id": 201807,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Four linked sections on opera-style themes; Wallfisch recording on Nimbus"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Grand_potpourri,_Op.20_(Weber,_Carl_Maria_von)",
+    "https://api.deezer.com/album/12879212"
+   ],
+   "note": "Four linked sections (Maestoso, Andante, Adagio-Allegro-Adagio, Finale), 18:36 on Wallfisch's recording; not a theme-and-variations piece"
+  },
+  {
+   "id": 201117,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "One-movement Rondo of 1914; published 1966, first performed 1970; recorded by Hagen and Weinmeister"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Anton_Webern",
+    "https://imslp.org/wiki/Cello_Sonata_(Webern,_Anton)",
+    "https://api.deezer.com/album/6486043",
+    "https://api.deezer.com/album/7056461"
+   ],
+   "note": "Wikipedia lists it as Sonatensatz (Rondo), 1914; no source calls it unfinished. Hagen 1:45, Weinmeister 1:56 confirm 2 min"
+  },
+  {
+   "id": 202124,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 46
+   },
+   "sources": [
+    "https://api.deezer.com/album/579360851",
+    "https://itunes.apple.com/search?term=Weinberg+24+Preludes+Op.+100+cello&media=music&entity=song",
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg"
+   ],
+   "note": "Tarasova 48:24, Feigelson 43:02 (Apple); 24 Preludes Op. 100, 1968 confirmed"
+  },
+  {
+   "id": 202125,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Concertino%20cello%20Op.%2043bis"
+   ],
+   "note": "Op. 43bis, 1948; four recordings of 15-17 min. A shortened strings version of Op. 43, a separate recorded work, not a duplicate"
+  },
+  {
+   "id": 202126,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Cello%20Concerto%20Op.%2043"
+   ],
+   "note": "C minor, Op. 43, 1948; recordings 30-33 min (some Deezer titles say D minor in error)"
+  },
+  {
+   "id": 202127,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Fantasia%20cello%20orchestra%20Op.%2052"
+   ],
+   "note": "Op. 52, 1951-53; recordings 15:47 to 19:01"
+  },
+  {
+   "id": 202128,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Sonata%20No.%201%20solo%20cello%20Op.%2072"
+   ],
+   "note": "Op. 72, 1960; seven recordings run 11:53 to 16:13"
+  },
+  {
+   "id": 202129,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Cello%20Sonata%20No.%201%20Op.%2021"
+   ],
+   "note": "Op. 21 in C, 1945, two movements; recordings 17-20 min"
+  },
+  {
+   "id": 202130,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Sonata%20No.%202%20solo%20cello%20Op.%2086"
+   ],
+   "note": "Op. 86, 1965 (Op. 121 = 1977 revision per Wikipedia); Tarasova 26:43"
+  },
+  {
+   "id": 202131,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Cello%20Sonata%20No.%202%20Op.%2063"
+   ],
+   "note": "Op. 63 in G minor, 1958-59; nine recordings run 19:38 to 22:27, 19 min is at the low end"
+  },
+  {
+   "id": 202132,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Sonata%20No.%203%20solo%20cello%20Op.%20106"
+   ],
+   "note": "Op. 106, 1971; recordings 19:32 to 22:39"
+  },
+  {
+   "id": 202133,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Mieczys%C5%82aw_Weinberg",
+    "https://api.deezer.com/search?q=Weinberg%20Sonata%20No.%204%20solo%20cello"
+   ],
+   "note": "1986; recordings list it as Op. 140 or Op. 140bis, so no opus is right; 15:53 and 16:38 on two discs"
+  },
+  {
+   "id": 202426,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Romance for cello and piano; Editio Musica Budapest Z 4152; recorded by Miklos Perenyi (Hungaroton)"
+   },
+   "sources": [
+    "https://www.earsense.org/chamber-music/composer/Leo-Weiner/",
+    "https://en.wikipedia.org/wiki/Le%C3%B3_Weiner",
+    "https://api.deezer.com/search?q=Weiner%20Romance%20Op.%2014%20cello%20Perenyi"
+   ],
+   "note": "1921 is supported (Earsense, Wikipedia); the claim of an Op. 29 rework in 1949 was not found. Perenyi recording 7:15, EMB Z 4152"
+  },
+  {
+   "id": 202221,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://www.wisemusicclassical.com/work/56606/Three-Chorales--Judith-Weir/",
+    "https://api.deezer.com/search?q=Judith%20Weir%20Three%20Chorales%20cello"
+   ],
+   "note": "Chester: 2016, 14 min, premiere 23 Sept 2016; recordings 14:29 (Conway) and 15:29 (Miller)"
+  },
+  {
+   "id": 201808,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1889"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Sonata_for_Cello_and_Organ,_Op.58_(Wermann,_Oskar)",
+    "https://itunes.apple.com/search?term=Oskar+Wermann&media=music&entity=song&attribute=composerTerm"
+   ],
+   "note": "1889 is the Protze print year (IMSLP); no composition date found. Zagorinsky/Shmitov 22:37, Vinzens/Safari also recorded; piano accepted per IMSLP"
+  },
+  {
+   "id": 201533,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/10_Et%C3%BCden,_Op.16_(Werner,_Josef)",
+    "https://de.wikipedia.org/wiki/Josef_Werner",
+    "https://www.klassika.info/Komponisten/Werner_Josef/wv_gattung.html"
+   ],
+   "note": "Op. 16 exists (Hofmeister 1876, 2nd cello ad lib.); only scans found, no current edition or teaching use shown for the technical floor"
+  },
+  {
+   "id": 201534,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/12_Uebungen,_Op.14_(Werner,_Josef)",
+    "https://de.wikipedia.org/wiki/Josef_Werner"
+   ],
+   "note": "IMSLP scan only (full title '12 mittelschwere Vortrags-, Lagen- u. Bogen-Uebungen'); Op. 14 not in Werner's works lists checked, no publisher or date, no teaching use found"
+  },
+  {
+   "id": 201535,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/200_Scalen-Studien,_Op.53_(Werner,_Josef)",
+    "https://de.wikipedia.org/wiki/Josef_Werner"
+   ],
+   "note": "Op. 53, Hofmeister 1903, two books: facts hold; only scans found, no current edition or teaching use shown for the technical floor"
+  },
+  {
+   "id": 201536,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/200_Scalen-Studien,_Op.53_(Werner,_Josef)",
+    "https://de.wikipedia.org/wiki/Josef_Werner"
+   ],
+   "note": "Op. 53, Hofmeister 1903, two books: facts hold; only scans found, no current edition or teaching use shown for the technical floor"
+  }
+ ],
+ "note": "Vivaldi Paris sonatas: 'Op. 14' is improper (no opus in the 1740 print), set renamed here; other chunks' RV 40, 41, 46 may carry the same set name. Huw Watkins sonata: the floor cited was another composer's sonata, a real Nimbus recording exists. Werner/Voigt: facts hold, floor not shown."
+}

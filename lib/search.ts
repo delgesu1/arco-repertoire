@@ -1,12 +1,14 @@
+import { DEFAULT_SOLO, SOLO, type SoloConfig } from "./solo/config";
+import { soloVocab } from "./solo/vocab";
 import type { Piece, PieceBase } from "./types";
-import { eraLabel, settingLabel, typeLabel, typeSingular } from "./vocab";
+import { eraLabel } from "./vocab";
 
 /**
  * Search rules ported from the Sheet's "Finder calc" formula:
  * accents ignored, every word must match (any order), and catalogue numbers, keys and exam grades
  * are joined into single tokens ("op 35" → op35, "e minor" → eminor, "abrsm grade 7" → abrsmgr7).
  * Added for the site: prefix matching while typing, title/composer hits rank first, a bare number
- * finds a catalogue number ("brahms 78" → Op. 78), and "violin" and filler words are optional.
+ * finds a catalogue number ("brahms 78" → Op. 78), and the list's instrument and filler words are optional.
  * A work's other names ("Der Tod und das Mädchen", "Forellenquintett") count as much as its title.
  */
 export function fold(s: string): string {
@@ -31,11 +33,15 @@ function withBareNumbers(s: string): string {
   return nums.size ? `${s}${[...nums].join(" ")} ` : s;
 }
 
-/** Filler words never rule a piece out (unless they're all you typed); in the violin list, neither does "violin". */
+/** Filler words never rule a piece out (unless they're all you typed); in a solo list, neither does its instrument. */
 const FILLER = ["for", "and", "&", "the", "of", "in", "with", "by"];
-const OPTIONAL = new Set(["violin", ...FILLER]);
 /** the chamber list: "violin" is an instrument like any other there */
 export const CHAMBER_OPTIONAL = new Set(FILLER);
+/** a solo list's: "violin" in the violin list */
+export const soloOptional = (solo: SoloConfig) => new Set([...solo.searchOptional, ...FILLER]);
+// a caller that names no section searches the default one's list (the violin advisor, lib/advisor/tools.ts)
+const DEFAULT = SOLO[DEFAULT_SOLO];
+const DEFAULT_OPTIONAL = soloOptional(DEFAULT);
 
 export function normalize(s: string): string {
   return (
@@ -85,7 +91,8 @@ export function indexWorks<P extends PieceBase>(pieces: P[], rest: (p: P) => str
   });
 }
 
-export function indexPieces(pieces: Piece[]): IndexedPiece[] {
+export function indexPieces(pieces: Piece[], solo: SoloConfig = DEFAULT): IndexedPiece[] {
+  const { typeLabel, typeSingular, settingLabel } = soloVocab(solo);
   return indexWorks(pieces, (p) => [
     typeLabel(p.type),
     typeSingular(p.type),
@@ -114,7 +121,7 @@ function hit(hay: string, tok: string, prefix: boolean): boolean {
   }
 }
 
-export function queryTokens(q: string, optional: Set<string> = OPTIONAL): string[] {
+export function queryTokens(q: string, optional: Set<string> = DEFAULT_OPTIONAL): string[] {
   const all = normalize(q).trim().split(" ").filter(Boolean);
   const required = all.filter((t) => !optional.has(t));
   return required.length ? required : all;

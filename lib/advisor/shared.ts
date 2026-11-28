@@ -1,8 +1,19 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
 import { fold } from "../search";
+import { section } from "../sections";
 
-/** What both advisors (violin and chamber) send the page besides text. */
+/** the sections with an advisor of their own */
+export type AdvisorSection = "violin" | "chamber" | "cello";
+
+/**
+ * The advisor a request asks for (app/api/advisor/route.ts): chamber's, the cello's while the cello section has one
+ * (lib/sections.ts `advisor`, which follows its launch), else the violin's, as before.
+ */
+export const advisorSection = (asked: unknown): AdvisorSection =>
+  asked === "chamber" ? "chamber" : asked === "cello" && section("cello").advisor ? "cello" : "violin";
+
+/** What the advisors send the page besides text. */
 export type UiEvent =
   | { kind: "results"; title: string; items: { id: number; reason: string }[] }
   | { kind: "filters"; params: Record<string, string> }

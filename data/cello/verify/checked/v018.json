@@ -1,0 +1,527 @@
+{
+ "chunk": "v018",
+ "results": [
+  {
+   "id": 202445,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/44991701",
+    "https://en.wikipedia.org/wiki/Mark_Kopytman"
+   ],
+   "note": "Only recording found is the viola version (IMI, Kugel) and a cello-sextet arr.; cello version only in a 2024 recital"
+  },
+  {
+   "id": 201732,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1954"
+   },
+   "sources": [
+    "https://api.deezer.com/album/581647202",
+    "https://de.wikipedia.org/wiki/Egon_Kornauth"
+   ],
+   "note": "de.wikipedia dates Op. 47 to 1954 (IMSLP pub. 1955); 1939 is Op. 41. Recording 15:40 fits 16 min"
+  },
+  {
+   "id": 202234,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1924"
+   },
+   "sources": [
+    "https://api.deezer.com/album/581647202",
+    "https://en.wikipedia.org/wiki/Egon_Kornauth"
+   ],
+   "note": "Wikipedia gives only publication 1924; Benesch recording 26:04 fits 26 min"
+  },
+  {
+   "id": 201733,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Cello_Concerto,_Op.37_(Korngold,_Erich_Wolfgang)"
+   ],
+   "note": "IMSLP: 13 min, first perf. 1946, pub. 1950; Chandos Bamert recording not re-opened"
+  },
+  {
+   "id": 201734,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/1081547612"
+   ],
+   "note": "Recording is a 2026 iMusician release by a duo (27:39, fits 28 min); year 1923 not confirmed from any source I opened"
+  },
+  {
+   "id": 201476,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://dmsh20kurort.kurort.gov.spb.ru/public/users/421/2023-2024/Струнные/специальность_виолончель.pdf"
+   ],
+   "note": "Syllabus lists 'Избранные этюды для виолончели. М., 1968' (spelled Kozalupov)"
+  },
+  {
+   "id": 200443,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/3526001",
+    "https://imslp.org/wiki/3_Cello_Sonatas,_Op.2_(Kraft,_Anton)",
+    "https://en.wikipedia.org/wiki/Anton_Kraft"
+   ],
+   "note": "Op. 2 = sonatas in B-flat, G, C; IMSLP composition c.1783, pub. c.1799; Maintz 16:32"
+  },
+  {
+   "id": 202152,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1910"
+   },
+   "sources": [
+    "https://api.deezer.com/album/608404832",
+    "https://imslp.org/wiki/Allegretto_in_the_Style_of_Boccherini_(Kreisler,_Fritz)"
+   ],
+   "note": "IMSLP gives only first publication 1910; Starker 3:42"
+  },
+  {
+   "id": 202153,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1910"
+   },
+   "sources": [
+    "https://api.deezer.com/album/496747091",
+    "https://imslp.org/wiki/Chanson_Louis_XIII_et_Pavane_in_the_Style_of_Couperin_(Kreisler,_Fritz)"
+   ],
+   "note": "IMSLP gives only first publication 1910 (Schott); Gerhardt/Licad 4:00 on Hyperion"
+  },
+  {
+   "id": 202154,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/6687253",
+    "https://api.deezer.com/album/928463",
+    "https://imslp.org/wiki/3_Old_Viennese_Dances_(Kreisler,_Fritz)"
+   ],
+   "note": "Maisky arr. on DG 3:50"
+  },
+  {
+   "id": 202155,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/928463",
+    "https://imslp.org/wiki/3_Old_Viennese_Dances_(Kreisler,_Fritz)"
+   ],
+   "note": "Olefsky 2:11 (Amatius); Schiff/Philips not re-checked"
+  },
+  {
+   "id": 202235,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Ernst_Krenek",
+    "https://imslp.org/wiki/Capriccio,_Op.145_(Krenek,_Ernst)",
+    "https://discovery.nypl.org/research/research-catalog/bib/b14870396"
+   ],
+   "note": "1955 confirmed; IMSLP: 10 min, cello and chamber orchestra, premiere 1955; Koch Schwann 1999 Geringas"
+  },
+  {
+   "id": 202236,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Ernst_Krenek",
+    "https://discovery.nypl.org/research/research-catalog/bib/b14870396"
+   ],
+   "note": "Koch Schwann 1999 Geringas/Schneidt; premiere date not re-checked"
+  },
+  {
+   "id": 202237,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Late concerto for cello and orchestra (1982)"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Ernst_Krenek",
+    "https://discovery.nypl.org/research/research-catalog/bib/b14870396"
+   ],
+   "note": "Old note was praise ('best of his cello works'); not allowed in notes"
+  },
+  {
+   "id": 202238,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Ernst_Krenek",
+    "https://discovery.nypl.org/research/research-catalog/bib/b14870396"
+   ],
+   "note": "Op. 84, 1939; on Geringas Koch Schwann disc"
+  },
+  {
+   "id": 202381,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://reviewvancouver.org/sy_rolston06.htm",
+    "https://en.wikipedia.org/wiki/Gary_Kulesha"
+   ],
+   "note": "Premiered (CBC commission, Rolston, VSO) but no recording or published edition found; Canadian Music Centre not checked"
+  },
+  {
+   "id": 200445,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/586248522"
+   ],
+   "note": "Naxos Eichhorn 12:52, fits 13 min"
+  },
+  {
+   "id": 200446,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/586248522"
+   ],
+   "note": "Naxos 10:01"
+  },
+  {
+   "id": 200447,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 7,
+    "year": "pub. 1841"
+   },
+   "sources": [
+    "https://api.deezer.com/album/586248522",
+    "https://imslp.org/wiki/2_Concert_Duos_for_Violin_and_Cello,_Op.67_(Kummer,_Friedrich_August)"
+   ],
+   "note": "Naxos track is 7:06, not 14; 1841 is IMSLP first publication"
+  },
+  {
+   "id": 200448,
+   "verdict": "fixed",
+   "fixes": {
+    "minutes": 7,
+    "year": "pub. 1841"
+   },
+   "sources": [
+    "https://api.deezer.com/album/586248522",
+    "https://imslp.org/wiki/2_Concert_Duos_for_Violin_and_Cello,_Op.67_(Kummer,_Friedrich_August)"
+   ],
+   "note": "Naxos track is 7:05, not 12; 1841 is IMSLP first publication"
+  },
+  {
+   "id": 200450,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/1102510"
+   ],
+   "note": "Avie Carrai 7:58"
+  },
+  {
+   "id": 200451,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/1102510"
+   ],
+   "note": "Avie Carrai 14:30"
+  },
+  {
+   "id": 200452,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1870"
+   },
+   "sources": [
+    "https://api.deezer.com/album/1102510",
+    "https://imslp.org/wiki/6_Duos_for_2_Cellos,_Op.156_(Kummer,_Friedrich_August)"
+   ],
+   "note": "IMSLP gives first publication 1870 (Hofmeister); Carrai 9:11"
+  },
+  {
+   "id": 200454,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1835"
+   },
+   "sources": [
+    "https://api.deezer.com/album/586248522",
+    "https://imslp.org/wiki/2_Duos_Concertans_for_Violin_and_Cello_(Kummer,_Friedrich_August)"
+   ],
+   "note": "IMSLP first publication 1835; Naxos 12:50"
+  },
+  {
+   "id": 200455,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "pub. 1835"
+   },
+   "sources": [
+    "https://api.deezer.com/album/586248522",
+    "https://imslp.org/wiki/2_Duos_Concertans_for_Violin_and_Cello_(Kummer,_Friedrich_August)"
+   ],
+   "note": "IMSLP first publication 1835; Naxos 10:24"
+  },
+  {
+   "id": 201329,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/8_Studies,_Op.106_(Kummer,_Friedrich_August)"
+   ],
+   "note": "IMSLP: cello with 2nd cello ad lib. (optional {cello:1}); note 'position work' unsupported; no evidence of teaching use"
+  },
+  {
+   "id": 201330,
+   "verdict": "fixed",
+   "fixes": {
+    "optional": {
+     "cello": 1
+    },
+    "notes": "Eight studies; second cello ad lib."
+   },
+   "sources": [
+    "https://imslp.org/wiki/8_Grosse_Et%C3%BCden,_Op.44_(Kummer,_Friedrich_August)"
+   ],
+   "note": "IMSLP: cello solo with 2nd cello ad lib.; old note unsupported; Fick's page blocked (429)"
+  },
+  {
+   "id": 202382,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_compositions_by_Gy%C3%B6rgy_Kurt%C3%A1g",
+    "https://api.deezer.com/album/294538732"
+   ],
+   "note": "Op. 5b Jelek, solo cello 1961-84; Deezer credits the track to the pianist Tharaud; tracks run ~1:38"
+  },
+  {
+   "id": 202156,
+   "verdict": "fixed",
+   "fixes": {
+    "year": "1910"
+   },
+   "sources": [
+    "https://imslp.org/wiki/2_Pieces_for_Violin_and_Piano,_Op.22_(Kuula,_Toivo)",
+    "https://api.deezer.com/album/6315382"
+   ],
+   "note": "Joululaulu (later 'Chanson sans paroles') given Christmas 1910; IMSLP composition 1910-12; Rautio 3:31"
+  },
+  {
+   "id": 202239,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://de.wikipedia.org/wiki/Elisabeth_Kuyper",
+    "https://api.deezer.com/album/888724262"
+   ],
+   "note": "Ballade Op. 11 in Berlin library editions; no recording or modern edition found (Feminae disc has violin works only)"
+  },
+  {
+   "id": 201736,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Piano part for left hand, written for Paul Wittgenstein; recorded with Labor's clarinet trio"
+   },
+   "sources": [
+    "https://imslp.org/wiki/Cello_Sonata_No.2_(Labor,_Josef)",
+    "https://api.deezer.com/album/578700141"
+   ],
+   "note": "IMSLP: cello, piano left-hand; dedicated to Wittgenstein; Tris 25:22 fits 25 min; year not found (IMSLP holograph 1918 only)"
+  },
+  {
+   "id": 202240,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/1112047",
+    "https://de.wikipedia.org/wiki/Helmut_Lachenmann"
+   ],
+   "note": "1966-68, 19 min per de.wikipedia; 'revised 1985/1989' in notes not confirmed; Lindenbaum recording not re-opened"
+  },
+  {
+   "id": 202241,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/1112047",
+    "https://de.wikipedia.org/wiki/Helmut_Lachenmann"
+   ],
+   "note": "Grimmer 8:25 (EMG Classical), dated 1969"
+  },
+  {
+   "id": 201477,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://www.imslp.org/wiki/6_Deutsche_Tanzweisen_(Lachner,_Vinzenz)"
+   ],
+   "note": "Score real (Op. 65, pub. 1884, Cossmann; Thomi-Berg edition) but the Schiff/Zacharias recording was not found"
+  },
+  {
+   "id": 201478,
+   "verdict": "doubt",
+   "fixes": {},
+   "sources": [
+    "https://imslp.org/wiki/Pi%C3%A8ces_caract%C3%A9ristiques,_Op.16_(Lachner,_Vinzenz)"
+   ],
+   "note": "IMSLP real (c.1844, cello/piano); the cited 'Jost Michaels' recording looks like a clarinet disc; none found"
+  },
+  {
+   "id": 202383,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Lajtha",
+    "https://api.deezer.com/album/578862681"
+   ],
+   "note": "Wikipedia: concert (sonate) for cello and piano Op. 31, 1940, for Navarra; Hungaroton Szabó"
+  },
+  {
+   "id": 202384,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Lajtha",
+    "https://api.deezer.com/album/578862681"
+   ],
+   "note": "1932 per Wikipedia; Szabó 17:33"
+  },
+  {
+   "id": 200458,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/583994332",
+    "https://imslp.org/wiki/Cello_Sonata_(Lalo,_%C3%89douard)"
+   ],
+   "note": "Kliegel/Glemser 25:33; IMSLP 25 min"
+  },
+  {
+   "id": 202486,
+   "verdict": "fixed",
+   "fixes": {
+    "notes": "Concerto-cantata for soprano, cello and orchestra; written for Rostropovich and Vishnevskaya"
+   },
+   "sources": [
+    "https://www.pointculture.be/mediatheque/musique-classique/un-enfant-appelle-la-prison-el1681",
+    "https://api.deezer.com/album/15732306",
+    "https://fr.wikipedia.org/wiki/Marcel_Landowski"
+   ],
+   "note": "Scoring includes soprano (vocabulary has no voice part); cello is co-soloist; recording 23:38 fits 23 min"
+  },
+  {
+   "id": 201331,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://itunes.apple.com/lookup?id=1844790145&entity=song"
+   ],
+   "note": "Ronco/Vozza, Urania 2025, 3 movements ~9:50"
+  },
+  {
+   "id": 200459,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580216771"
+   ],
+   "note": "Ronco 11:40"
+  },
+  {
+   "id": 200466,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/586241752",
+    "https://api.deezer.com/album/580350531"
+   ],
+   "note": "Ronco 9:30, Mate 12:00"
+  },
+  {
+   "id": 200472,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/586241752",
+    "https://api.deezer.com/album/580350531"
+   ],
+   "note": "Mate 12:51"
+  },
+  {
+   "id": 200477,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580350531",
+    "https://api.deezer.com/album/586241752"
+   ],
+   "note": "Ronco 9:11 (Mate 17:17 with repeats)"
+  },
+  {
+   "id": 200479,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580350531",
+    "https://api.deezer.com/album/586241752"
+   ],
+   "note": "Ronco 7:19, Mate 9:30"
+  },
+  {
+   "id": 200481,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580350531",
+    "https://api.deezer.com/album/586241752"
+   ],
+   "note": "Ronco 10:00, Mate 10:23"
+  },
+  {
+   "id": 200482,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580216771"
+   ],
+   "note": "Ronco 4 movements 11:52"
+  },
+  {
+   "id": 200483,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580216771"
+   ],
+   "note": "Ronco 9:56"
+  },
+  {
+   "id": 200485,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580216771",
+    "https://api.deezer.com/album/54737072"
+   ],
+   "note": "Ronco 13:16 / Arte dell'Arco 9:01"
+  },
+  {
+   "id": 200487,
+   "verdict": "confirmed",
+   "fixes": {},
+   "sources": [
+    "https://api.deezer.com/album/580350531"
+   ],
+   "note": "Ronco 13:21"
+  }
+ ],
+ "note": "Fixed years use 'pub. YYYY' where IMSLP gives only a publication date. Kummer Op.52/103 and Lanzetti rest on Deezer track lists. Landowski work has a soprano part. Lachner, Kulesha, Kuyper, Kopytman floor evidence not found."
+}

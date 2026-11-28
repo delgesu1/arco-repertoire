@@ -4,9 +4,11 @@ import { useState } from "react";
 import type { PieceBase } from "@/lib/types";
 import { ExternalIcon } from "./icons";
 import { youtubeSearch } from "./pieces";
+import { useSolo } from "./SoloScope";
 
 /** Lightweight YouTube facade: thumbnail first, the iframe only loads when played. */
 export function YouTube({ piece, autoplay = false }: { piece: PieceBase; autoplay?: boolean }) {
+  const { instrument } = useSolo();
   const rec = piece.recording;
   const ids = rec ? [rec.id, ...rec.alternates] : [];
   const [which, setWhich] = useState(0);
@@ -16,7 +18,7 @@ export function YouTube({ piece, autoplay = false }: { piece: PieceBase; autopla
     return (
       <div className="no-video">
         <span>No recording picked yet.</span>
-        <a className="link-underline" href={youtubeSearch(piece)} target="_blank" rel="noreferrer">
+        <a className="link-underline" href={youtubeSearch(piece, instrument)} target="_blank" rel="noreferrer">
           Search YouTube <ExternalIcon />
         </a>
       </div>
@@ -60,7 +62,7 @@ export function YouTube({ piece, autoplay = false }: { piece: PieceBase; autopla
         <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noreferrer">
           Open on YouTube <ExternalIcon />
         </a>
-        <a href={youtubeSearch(piece)} target="_blank" rel="noreferrer">
+        <a href={youtubeSearch(piece, instrument)} target="_blank" rel="noreferrer">
           More recordings <ExternalIcon />
         </a>
       </div>

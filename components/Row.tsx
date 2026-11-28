@@ -1,9 +1,12 @@
 "use client";
 
 import type { MouseEvent } from "react";
+import { hasComposerPage } from "@/lib/sections";
+import { soloPieceHref } from "@/lib/solo/config";
+import { soloVocab } from "@/lib/solo/vocab";
 import type { Piece } from "@/lib/types";
-import { settingLabel, typeSingular } from "@/lib/vocab";
-import { ComposerLine, LevelBadge, memberTitle, pieceHref, tagList } from "./pieces";
+import { ComposerLine, LevelBadge, memberTitle, tagList } from "./pieces";
+import { useSolo } from "./SoloScope";
 
 /** True for a plain left click (let modified clicks open links normally). */
 export const isPlainClick = (e: MouseEvent) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0);
@@ -26,6 +29,10 @@ export function Row({
   /** an entry inside an opened set: short name, compact */
   member?: boolean;
 }) {
+  // the list's section names the type and setting, and links a work it lists from another section to its view of it
+  const solo = useSolo();
+  const { settingLabel, typeSingular } = soloVocab(solo);
+  const href = soloPieceHref(solo, p);
   const tags = tagList(p);
   const visible = [...tags.filter((t) => !t.pop).slice(0, maxTags - (tags.some((t) => t.pop) ? 1 : 0)), ...tags.filter((t) => t.pop)];
   return (
@@ -39,10 +46,10 @@ export function Row({
       }}
     >
       <div>
-        <a className="ttl" href={pieceHref(p)} onClick={(e) => onOpen && isPlainClick(e) && e.preventDefault()}>
+        <a className="ttl" href={href} onClick={(e) => onOpen && isPlainClick(e) && e.preventDefault()}>
           {member ? memberTitle(p) : p.title}
         </a>
-        {showComposer && <ComposerLine p={p} href={`/composer/${p.composerSlug}`} />}
+        {showComposer && <ComposerLine p={p} href={hasComposerPage(p.composerSlug) ? `/composer/${p.composerSlug}` : null} />}
         {note && <div className="note">{note}</div>}
       </div>
       <div className="meta">
@@ -82,7 +89,7 @@ export function Row({
           <i />
         </button>
       ) : (
-        <a className={`play${p.recording ? "" : " none"}`} href={`${pieceHref(p)}#listen`} aria-label={`Listen to ${p.title}`}>
+        <a className={`play${p.recording ? "" : " none"}`} href={`${href}#listen`} aria-label={`Listen to ${p.title}`}>
           <i />
         </a>
       )}

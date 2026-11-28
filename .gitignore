@@ -41,7 +41,7 @@ yarn-error.log*
 next-env.d.ts
 
 # local data caches
-/data/cache/
+/data/cache
 /data/chamber/same-instrument/staging/
 /data/chamber/same-instrument/scratch/
 /data/chamber/same-instrument/evidence/
@@ -74,5 +74,19 @@ __pycache__/
 
 # chamber curation: per-slice agent inputs (regenerate with npx tsx scripts/chamber/curation_slices.ts --inputs)
 /data/chamber/curation/input/
+# cello curation and merge: per-slice agent inputs (regenerate with npx tsx scripts/cello/curation_slices.ts --inputs,
+# npx tsx scripts/cello/reference_merge.ts prep)
+/data/cello/curation/input/
+/data/cello/reference/merge/in-*.json
+/data/cello/PAUSE
 # chamber recordings: the judges' inputs, built from the git-ignored YouTube cache (npx tsx scripts/chamber/recordings.ts export)
 /data/chamber/recordings/to-judge/
+
+# cello technical track: per-group agent inputs (npx tsx scripts/cello/technical_slices.ts)
+/data/cello/technical/input/
+/data/cello/modern/input/
+/data/cello/transcriptions/input/
+/data/cello/reference/coverage/in-*.json
+/data/cello/audit/input/
+/data/cello/reference/coverage2/in-*.json
+.playwright-mcp/

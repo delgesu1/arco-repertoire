@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { chamberFacetCounts, instrumentCounts, matchesChamber, type ChamberFilters } from "@/lib/chamber/filter";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
+import { section } from "@/lib/sections";
 import { indexChamber, searchChamber } from "@/lib/chamber/search";
 import type { ChamberCatalogue, ChamberPiece, InstrumentKey } from "@/lib/chamber/types";
 import { chamberFiltersFromParams, paramsFromChamberFilters } from "@/lib/chamber/url-state";
@@ -210,7 +210,7 @@ export function ChamberExplorer({
         );
       },
       // composer pages list chamber works only from launch, so before it "See all" would not show what it counts
-      composerHref: (p) => (CHAMBER_LIVE ? `/composer/${p.composerSlug}` : null),
+      composerHref: (p) => (section("chamber").live ? `/composer/${p.composerSlug}` : null),
     }),
     [],
   );

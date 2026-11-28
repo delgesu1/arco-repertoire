@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { LevelBadge } from "@/components/pieces";
-import { catalogue, pieces } from "@/lib/catalogue";
+import { catalogue } from "@/lib/catalogue";
+import { SECTIONS, type SoloKey } from "@/lib/sections";
+import { SOLO_CATALOGUES } from "@/lib/solo/catalogue";
 
 export const metadata: Metadata = {
   title: "How the levels work",
@@ -8,9 +10,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/levels" },
 };
 
-export default function LevelsPage() {
+// each launched solo section's works at a level, linked to its list at that level (lib/sections.ts); the violin's alone
+// until another solo section launches
+const lists = SECTIONS.filter((s) => s.kind === "solo" && s.live).map((s) => {
   const counts = new Map<number, number>();
-  for (const p of pieces) counts.set(p.level, (counts.get(p.level) ?? 0) + 1);
+  for (const p of SOLO_CATALOGUES[s.key as SoloKey].pieces) counts.set(p.level, (counts.get(p.level) ?? 0) + 1);
+  return { key: s.key, path: s.path, counts };
+});
+
+export default function LevelsPage() {
   return (
     <main className="wrap">
       <div className="page-head">
@@ -26,9 +34,19 @@ export default function LevelsPage() {
             <LevelBadge level={l.level} />
             <b>{l.name}</b>
             <span>About {l.exam}</span>
-            <a className="link-underline" href={`/violin?lv=${l.level}&exact=1`}>
-              {counts.get(l.level) ?? 0} works
-            </a>
+            {lists.length === 1 ? (
+              <a className="link-underline" href={`${lists[0].path}?lv=${l.level}&exact=1`}>
+                {lists[0].counts.get(l.level) ?? 0} works
+              </a>
+            ) : (
+              <span className="level-lists">
+                {lists.map((s) => (
+                  <a key={s.key} className="link-underline" href={`${s.path}?lv=${l.level}&exact=1`}>
+                    {`${s.counts.get(l.level) ?? 0} ${s.key}`}
+                  </a>
+                ))}
+              </span>
+            )}
           </div>
         ))}
       </div>

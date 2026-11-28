@@ -1,3 +1,4 @@
+import { sectionOfId } from "./sections";
 import type { PieceBase } from "./types";
 
 /**
@@ -30,19 +31,20 @@ export function roman(n: number): string {
 }
 
 /**
- * The work's title as a concert program prints it. The violin catalogue leaves the violin implicit ("Concerto in E minor,
- * Op. 64"); a program says "Violin Concerto in E minor, Op. 64". Chamber titles already name their ensemble.
+ * The work's title as a concert program prints it. A solo catalogue leaves its instrument implicit ("Concerto in E minor,
+ * Op. 64"); a program says "Violin Concerto in E minor, Op. 64" (`instrument`: the section's programName). Chamber titles
+ * already name their ensemble.
  */
-export function programTitle(p: PieceBase & { type?: string; settings?: string[] }): string {
+export function programTitle(p: PieceBase & { type?: string; settings?: string[] }, instrument: string): string {
   if (!p.type || /\bfor\b/i.test(p.title)) return p.title;
-  if (p.type === "concerto" && /^Concerto\b/.test(p.title)) return `Violin ${p.title}`;
-  if (p.type === "sonata" && /^Sonata\b/.test(p.title) && p.settings?.some((s) => s === "piano" || s === "continuo")) return `Violin ${p.title}`;
+  if (p.type === "concerto" && /^Concerto\b/.test(p.title)) return `${instrument} ${p.title}`;
+  if (p.type === "sonata" && /^Sonata\b/.test(p.title) && p.settings?.some((s) => s === "piano" || s === "continuo")) return `${instrument} ${p.title}`;
   return p.title;
 }
 
 /** Composer, program title, arranger when credited, then the movements. */
-export function programText(p: PieceBase & { type?: string; settings?: string[] }, d?: WorkDetails | null): string {
-  const lines = [`${p.composerName}${p.dates ? ` (${p.dates})` : ""}`, programTitle(p)];
+export function programText(p: PieceBase & { type?: string; settings?: string[] }, d: WorkDetails | null | undefined, instrument: string): string {
+  const lines = [`${p.composerName}${p.dates ? ` (${p.dates})` : ""}`, programTitle(p, instrument)];
   if (p.arranger) lines.push(`arr. ${p.arranger}`);
   if (d?.movements?.length) {
     const roman_ = isMovementList(d);
@@ -51,9 +53,18 @@ export function programText(p: PieceBase & { type?: string; settings?: string[] 
   return lines.join("\n");
 }
 
-// the sheet's copy of the details, fetched once when a piece is first opened
-let cache: Promise<Record<string, WorkDetails>> | null = null;
-export const loadDetails = (): Promise<Record<string, WorkDetails>> =>
-  (cache ??= fetch("/data/details.json")
-    .then((r) => (r.ok ? r.json() : {}))
-    .catch(() => ({})));
+// the sheet's copy of the details, fetched once when a piece is first opened: the violin and chamber works' file, or the
+// cello section's own for an id in its range (scripts/cello/details.py), so neither section loads the other's
+const cache = new Map<string, Promise<Record<string, WorkDetails>>>();
+export const detailsFile = (id?: number): string => (id !== undefined && sectionOfId(id)?.key === "cello" ? "/data/cello-details.json" : "/data/details.json");
+export function loadDetails(id?: number): Promise<Record<string, WorkDetails>> {
+  const file = detailsFile(id);
+  let p = cache.get(file);
+  if (!p) {
+    p = fetch(file)
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => ({}));
+    cache.set(file, p);
+  }
+  return p;
+}

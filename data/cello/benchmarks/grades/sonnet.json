@@ -1,0 +1,2529 @@
+{
+ "grader": "sonnet",
+ "grades": [
+  {
+   "key": "b001",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b002",
+   "level": 5,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dark",
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b003",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "heroic",
+    "dance"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b004",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b005",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dark",
+    "dramatic",
+    "dance"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b006",
+   "level": 8,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "heroic",
+    "dance",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b007",
+   "level": 9,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "folk",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b008",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b009",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "folk",
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b010",
+   "level": 8,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "folk",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b011",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b012",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b013",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic",
+    "folk"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b014",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "dark",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b015",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b016",
+   "level": 9,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b017",
+   "level": 3,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b018",
+   "level": 4,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b019",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b020",
+   "level": 6,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "dark"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b021",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "lyrical"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b022",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "folk",
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b023",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "tender",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b024",
+   "level": 10,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b025",
+   "level": 6,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "virtuosic",
+    "folk"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b026",
+   "level": 5,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "folk",
+    "playful",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b027",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "heroic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b028",
+   "level": 6,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b029",
+   "level": 7,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "heroic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b030",
+   "level": 7,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b031",
+   "level": 8,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "heroic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b032",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dark",
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b033",
+   "level": 8,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "heroic",
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b034",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b035",
+   "level": 7,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "heroic",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b036",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b037",
+   "level": 6,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b038",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "tender",
+    "playful"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b039",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "heroic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b040",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "folk",
+    "humorous",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b041",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "folk",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b042",
+   "level": 8,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b043",
+   "level": 7,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b044",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b045",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dark",
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b046",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "playful",
+    "dark",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b047",
+   "level": 8,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dramatic",
+    "virtuosic",
+    "heroic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b048",
+   "level": 7,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "heroic",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b049",
+   "level": 8,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "dark",
+    "humorous"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b050",
+   "level": 7,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "heroic",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b051",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "playful",
+    "dark"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b052",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b053",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "folk"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b054",
+   "level": 7,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "dance",
+    "folk"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b055",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "playful",
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b056",
+   "level": 9,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b057",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b058",
+   "level": 8,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b059",
+   "level": 6,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b060",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b061",
+   "level": 3,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b062",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b063",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b064",
+   "level": 3,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b065",
+   "level": 4,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b066",
+   "level": 4,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b067",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b068",
+   "level": 3,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dark",
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b069",
+   "level": 5,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b070",
+   "level": 4,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b071",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b072",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "playful",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b073",
+   "level": 4,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b074",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "dance",
+    "humorous"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b075",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "folk",
+    "dance",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b076",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "heroic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b077",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "playful",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b078",
+   "level": 4,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "heroic",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b079",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b080",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "humorous",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b081",
+   "level": 6,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dance",
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b082",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "folk",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b083",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "tender",
+    "dark"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b084",
+   "level": 2,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "tender",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b085",
+   "level": 5,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dark",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b086",
+   "level": 6,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "heroic",
+    "playful",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b087",
+   "level": 7,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "lyrical",
+    "playful"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b088",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b089",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b090",
+   "level": 4,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b091",
+   "level": 4,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dance",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b092",
+   "level": 6,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "lyrical",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b093",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b094",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b095",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "folk"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b096",
+   "level": 8,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "heroic",
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b097",
+   "level": 8,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b098",
+   "level": 8,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical",
+    "dark"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b099",
+   "level": 8,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "heroic",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b100",
+   "level": 7,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "heroic",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b101",
+   "level": 9,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "humorous",
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b102",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "dark",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b103",
+   "level": 9,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b104",
+   "level": 9,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b105",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b106",
+   "level": 9,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b107",
+   "level": 9,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "dramatic",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b108",
+   "level": 9,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "humorous",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b109",
+   "level": 6,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical",
+    "heroic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b110",
+   "level": 9,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "folk",
+    "virtuosic",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b111",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "dramatic",
+    "dark",
+    "folk"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b112",
+   "level": 5,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "dark",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b113",
+   "level": 5,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b114",
+   "level": 6,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b115",
+   "level": 5,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b116",
+   "level": 6,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "lyrical",
+    "dance",
+    "folk"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b117",
+   "level": 8,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b118",
+   "level": 5,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b119",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b120",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b121",
+   "level": 4,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "lyrical",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b122",
+   "level": 4,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b123",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b124",
+   "level": 4,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b125",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b126",
+   "level": 7,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b127",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "humorous",
+    "playful",
+    "dance"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b128",
+   "level": 5,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b129",
+   "level": 6,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "lyrical",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b130",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b131",
+   "level": 3,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b132",
+   "level": 3,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b133",
+   "level": 4,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b134",
+   "level": 6,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b135",
+   "level": 7,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b136",
+   "level": 7,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dance",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b137",
+   "level": 8,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "folk",
+    "virtuosic",
+    "dramatic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b138",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "playful"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b139",
+   "level": 5,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b140",
+   "level": 4,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dance",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b141",
+   "level": 4,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dance",
+    "folk",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b142",
+   "level": 4,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "playful"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b143",
+   "level": 6,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b144",
+   "level": 4,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b145",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance",
+    "folk"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b146",
+   "level": 5,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "folk",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b147",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "folk",
+    "dance",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b148",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "humorous",
+    "heroic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b149",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b150",
+   "level": 4,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "dark",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b151",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b152",
+   "level": 3,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dance",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b153",
+   "level": 6,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b154",
+   "level": 2,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b155",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b156",
+   "level": 4,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "humorous"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b157",
+   "level": 2,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b158",
+   "level": 2,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b159",
+   "level": 2,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b160",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b161",
+   "level": 3,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "dark",
+    "tender"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b162",
+   "level": 2,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "tender",
+    "lyrical"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b163",
+   "level": 9,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "folk",
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b164",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "playful",
+    "dark"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b165",
+   "level": 5,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "heroic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b166",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance",
+    "folk"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b167",
+   "level": 4,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "humorous"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b168",
+   "level": 6,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "humorous",
+    "virtuosic"
+   ],
+   "confidence": "high"
+  },
+  {
+   "key": "b169",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b170",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "playful",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b171",
+   "level": 4,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b172",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "playful",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b173",
+   "level": 4,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b174",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "playful",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b175",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b176",
+   "level": 7,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "dramatic",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b177",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b178",
+   "level": 6,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b179",
+   "level": 6,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b180",
+   "level": 7,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b181",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b182",
+   "level": 3,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b183",
+   "level": 4,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "dramatic",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b184",
+   "level": 5,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "virtuosic",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b185",
+   "level": 6,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b186",
+   "level": 8,
+   "mode": "minor",
+   "pace": "lively",
+   "character": [
+    "dramatic",
+    "virtuosic"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b187",
+   "level": 1,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b188",
+   "level": 2,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b189",
+   "level": 3,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b190",
+   "level": 2,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b191",
+   "level": 3,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b192",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b193",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b194",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b195",
+   "level": 8,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "virtuosic",
+    "dramatic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b196",
+   "level": 1,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b197",
+   "level": 2,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b198",
+   "level": 4,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b199",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b200",
+   "level": 4,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b201",
+   "level": 4,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b202",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b203",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b204",
+   "level": 3,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b205",
+   "level": 2,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "playful"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b206",
+   "level": 2,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b207",
+   "level": 4,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b208",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b209",
+   "level": 6,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b210",
+   "level": 4,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "dramatic",
+    "dark"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b211",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b212",
+   "level": 5,
+   "mode": "major",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b213",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "slow",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b214",
+   "level": 4,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "humorous",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b215",
+   "level": 4,
+   "mode": "minor",
+   "pace": "slow",
+   "character": [
+    "dark",
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b216",
+   "level": 3,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b217",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b218",
+   "level": 5,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "tender"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b219",
+   "level": 3,
+   "mode": "major",
+   "pace": "lively",
+   "character": [
+    "lyrical",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b220",
+   "level": 5,
+   "mode": "unsure",
+   "pace": "lively",
+   "character": [
+    "playful",
+    "virtuosic"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b221",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "lyrical"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b222",
+   "level": 3,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "playful",
+    "humorous"
+   ],
+   "confidence": "low"
+  },
+  {
+   "key": "b223",
+   "level": 2,
+   "mode": "minor",
+   "pace": "moderate",
+   "character": [
+    "lyrical",
+    "dance"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b224",
+   "level": 3,
+   "mode": "unsure",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "lyrical",
+    "folk"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b225",
+   "level": 3,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "humorous",
+    "playful"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "key": "b226",
+   "level": 2,
+   "mode": "major",
+   "pace": "moderate",
+   "character": [
+    "dance",
+    "tender"
+   ],
+   "confidence": "medium"
+  }
+ ]
+}

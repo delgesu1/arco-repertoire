@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { ChamberExplorer } from "@/components/chamber/ChamberExplorer";
 import { composers } from "@/lib/catalogue";
 import { chamberCatalogue, chamberPieces } from "@/lib/chamber/catalogue";
-import { CHAMBER_LIVE } from "@/lib/chamber/launch";
+import { section } from "@/lib/sections";
 import { CHAMBER_INTRO } from "@/lib/chamber/vocab";
 import { Ledger } from "@/components/Ledger";
 
@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   title: "Chamber music",
   description: `${TOTAL} graded chamber works for two to nine players, from duos to octets, sorted by ensemble, level and character.`,
   alternates: { canonical: "/chamber" },
-  // hidden until launch (lib/chamber/launch.ts)
-  ...(CHAMBER_LIVE ? {} : { robots: { index: false, follow: false } }),
+  // hidden until launch (lib/sections.ts)
+  ...(section("chamber").live ? {} : { robots: { index: false, follow: false } }),
 };
 
 // composer pages exist for the violin catalogue's composers; at launch they list chamber works too, and chamber-only composers get one
 const violinComposers = new Set(composers.map((c) => c.slug));
-const composerPages = [...new Set(chamberPieces.map((p) => p.composerSlug))].filter((s) => CHAMBER_LIVE || violinComposers.has(s));
+const composerPages = [...new Set(chamberPieces.map((p) => p.composerSlug))].filter((s) => section("chamber").live || violinComposers.has(s));
 
 export default function ChamberHome() {
   return (

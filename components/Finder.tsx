@@ -3,8 +3,10 @@
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import type { LevelInfo } from "@/lib/types";
 import type { Filters } from "@/lib/filter";
-import { SETTINGS, TYPES, levelPhrase, settingPhrase, typePhrase } from "@/lib/vocab";
+import { soloVocab } from "@/lib/solo/vocab";
+import { levelPhrase } from "@/lib/vocab";
 import type { Counts } from "./Explorer";
+import { useSolo } from "./SoloScope";
 
 /** a menu option, or a small heading over a group of options */
 export type PickOption = { value: string | null; label: string; count?: number } | { heading: string };
@@ -83,6 +85,7 @@ export function Finder({
   /** "How the 10 levels work", beside the hint under the levels */
   info?: ReactNode;
 }) {
+  const { types, settings, settingPhrase, typePhrase } = soloVocab(useSolo());
   const sp = settingPhrase(f.setting);
   const lp = levelPhrase(f.level, f.exact);
   const totalTypes = [...counts.type.values()].reduce((a, b) => a + b, 0);
@@ -98,7 +101,7 @@ export function Finder({
           onChange={(v) => update({ type: v as Filters["type"] })}
           options={[
             { value: null, label: "Any piece", count: totalTypes },
-            ...TYPES.map((t) => ({ value: t.key, label: t.label, count: counts.type.get(t.key) ?? 0 })),
+            ...types.map((t) => ({ value: t.key, label: t.label, count: counts.type.get(t.key) ?? 0 })),
           ]}
         />{" "}
         {sp.lead}{" "}
@@ -109,7 +112,7 @@ export function Finder({
           onChange={(v) => update({ setting: v as Filters["setting"] })}
           options={[
             { value: null, label: "Any setting" },
-            ...SETTINGS.map((s) => ({ value: s.key, label: s.label, count: counts.setting.get(s.key) ?? 0 })),
+            ...settings.map((s) => ({ value: s.key, label: s.label, count: counts.setting.get(s.key) ?? 0 })),
           ]}
         />{" "}
         {lp.lead}{" "}

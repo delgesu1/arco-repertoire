@@ -91,6 +91,7 @@ export interface ChamberWork {
   character?: string[];
   imslpPage?: string;
   violinId?: number; // the same work in the violin catalogue (title must match; the level too, or partLevels' violin part)
+  celloId?: number; // the same work in data/cello/works.json, which owns it (composer and title must match, and partLevels' cello part the cello level): scripts/cello/duos.ts
   benchmark?: "proposed" | "approved";
   basis?: string; // benchmarks: why this level
 }

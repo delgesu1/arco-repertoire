@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { isMovementList, loadDetails, programText, type WorkDetails } from "@/lib/details";
 import type { PieceBase } from "@/lib/types";
+import { useSolo } from "./SoloScope";
 
 type Work = PieceBase & { type?: string; settings?: string[] };
 
@@ -12,7 +13,7 @@ function useDetails(id: number, given?: WorkDetails | null) {
   useEffect(() => {
     if (given !== undefined) return;
     let live = true;
-    loadDetails().then((all) => live && setLoaded({ id, d: all[String(id)] ?? null }));
+    loadDetails(id).then((all) => live && setLoaded({ id, d: all[String(id)] ?? null }));
     return () => {
       live = false;
     };
@@ -67,13 +68,14 @@ export function WorkAbout({ piece, details, notes }: { piece: Work; details?: Wo
 /** Copies composer, program title, arranger when credited, and movements into a concert program. */
 export function CopyProgram({ piece, details }: { piece: Work; details?: WorkDetails | null }) {
   const d = useDetails(piece.id, details);
+  const { programName } = useSolo();
   const [copied, setCopied] = useState(false);
   return (
     <button
       className="dbtn small"
       onClick={async () => {
         try {
-          await navigator.clipboard.writeText(programText(piece, d));
+          await navigator.clipboard.writeText(programText(piece, d, programName));
           setCopied(true);
           setTimeout(() => setCopied(false), 2000);
         } catch {
