@@ -14,6 +14,11 @@
  *   npx tsx scripts/cello/recordings.ts export2 [--all]  # -> data/cello/recordings/to-judge/kNNN.json
  *   npx tsx scripts/cello/recordings.ts apply2           # choices/kNNN.json -> recordings-judged.json (a pick replaces the entry; otherwise it is marked pass2)
  *
+ * Third pass (2026-11-28), for the works the second left without a video (candidates from collect_recordings3.py: two more
+ * wordings per work; only videos neither earlier pass saw; same brief, BRIEF2.md):
+ *   npx tsx scripts/cello/recordings.ts export3          # -> data/cello/recordings/to-judge/mNNN.json
+ *   npx tsx scripts/cello/recordings.ts apply3           # choices/mNNN.json -> recordings-judged.json (marked pass3)
+ *
  * Export is incremental (it skips works already exported or judged), so it can run while collection is still going; it
  * holds back the last partial chunk while some works are not collected yet, unless called with --all.
  * Books of technique are never searched (collect_recordings.py skips them) and are left out here too. Cross-listed works
@@ -33,6 +38,7 @@ import { featuresExcludedPerformer } from "../recording-rules";
 const ROOT = join(__dirname, "..", "..");
 const CACHE = join(ROOT, "data/cache/yt-cello");
 const CACHE2 = join(ROOT, "data/cache/yt-cello-2");
+const CACHE3 = join(ROOT, "data/cache/yt-cello-3");
 const DIR = join(ROOT, "data/cello/recordings");
 const OUT = join(ROOT, "data/cello/recordings-judged.json");
 const CHUNK = 100;
@@ -96,6 +102,18 @@ function candidates2(w: SoloWork): Entry[] {
   const found = [...rawEntries(join(CACHE2, `${w.id}.json`)), ...(w.set ? rawEntries(join(CACHE2, "sets", `${setKey(w)}.json`)) : [])];
   const out = new Map<string, Entry>();
   for (const e of usable(w, found)) if (!seen.has(e.id) && !out.has(e.id)) out.set(e.id, e);
+  return [...out.values()];
+}
+
+/** third pass: the two new wordings, without any video either earlier pass had */
+function candidates3(w: SoloWork): Entry[] {
+  const seen = new Set([
+    ...rawEntries(join(CACHE, `${w.id}.json`)),
+    ...rawEntries(join(CACHE2, `${w.id}.json`)),
+    ...(w.set ? rawEntries(join(CACHE2, "sets", `${setKey(w)}.json`)) : []),
+  ].map((e) => e.id));
+  const out = new Map<string, Entry>();
+  for (const e of usable(w, rawEntries(join(CACHE3, `${w.id}.json`)))) if (!seen.has(e.id) && !out.has(e.id)) out.set(e.id, e);
   return [...out.values()];
 }
 
@@ -228,7 +246,7 @@ async function apply() {
 }
 
 // ── second pass ─────────────────────────────────────────────────────
-type Judged = { confidence: string; video: unknown; pass2?: string } & Record<string, unknown>;
+type Judged = { confidence: string; video: unknown; pass2?: string; pass3?: string } & Record<string, unknown>;
 const readJudged = (): Record<string, Judged> => (existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : {});
 const hasVideo = (j?: Judged) => !!j?.video && (j.confidence === "high" || j.confidence === "medium");
 
@@ -319,9 +337,82 @@ async function apply2() {
   console.log(`second pass: applied ${jobs.length} judgements, ${picked} new videos; ${empty} works had no new candidates`);
 }
 
+function exportChunks3() {
+  mkdirSync(join(DIR, "to-judge"), { recursive: true });
+  mkdirSync(join(DIR, "choices"), { recursive: true });
+  const judged = readJudged();
+  const files = readdirSync(join(DIR, "to-judge")).filter((f) => /^m\d+\.json$/.test(f));
+  const exported = new Set(files.flatMap((f) => (JSON.parse(readFileSync(join(DIR, "to-judge", f), "utf8")).items as { id: number }[]).map((it) => String(it.id))));
+  const items: unknown[] = [];
+  let none = 0;
+  for (const w of works) {
+    const j = judged[String(w.id)];
+    if (!j || hasVideo(j) || j.pass3 || exported.has(String(w.id)) || !existsSync(join(CACHE3, `${w.id}.json`))) continue;
+    const c = candidates3(w);
+    if (!c.length) {
+      none++;
+      continue;
+    }
+    items.push(judgeItem(w, c));
+  }
+  const n = Math.ceil(items.length / CHUNK);
+  for (let i = 0; i < n; i++) {
+    const name = `m${String(files.length + i + 1).padStart(3, "0")}`;
+    writeFileSync(join(DIR, "to-judge", `${name}.json`), JSON.stringify({ chunk: name, items: items.slice(i * CHUNK, (i + 1) * CHUNK) }, null, 1) + "\n");
+  }
+  console.log(`exported ${items.length} works in ${n} new chunks; ${none} without new usable candidates`);
+}
+
+async function apply3() {
+  const out = readJudged();
+  const byId = new Map(works.map((w) => [String(w.id), w]));
+  const files = readdirSync(join(DIR, "choices")).filter((f) => /^m\d+\.json$/.test(f)).sort();
+  const jobs: [string, Choice][] = [];
+  for (const f of files)
+    for (const [id, ch] of Object.entries(JSON.parse(readFileSync(join(DIR, "choices", f), "utf8")) as Record<string, Choice>))
+      if (byId.has(id) && !hasVideo(out[id]) && !out[id]?.pass3) jobs.push([id, ch]);
+  let picked = 0;
+  for (let i = 0; i < jobs.length; i += 6) {
+    await Promise.all(
+      jobs.slice(i, i + 6).map(async ([id, ch]) => {
+        const cands = candidates3(byId.get(id)!);
+        const meta = (v: string) => cands.find((e) => e.id === v);
+        const ids = [ch.choice, ...(ch.alternates ?? [])].filter((v) => v && v !== "none" && meta(v));
+        const ok: string[] = [];
+        if (ch.choice !== "none" && ch.confidence !== "low") for (const v of ids) if (await embeddable(v)) ok.push(v);
+        const best = ok[0] ? meta(ok[0])! : null;
+        if (best) {
+          out[id] = {
+            confidence: ch.confidence,
+            reason: ch.reason ?? "",
+            video: { id: best.id, title: best.title, channel: best.channel, seconds: best.duration, views: best.view_count },
+            alternates: ok.slice(1),
+            maxViews: Math.max(0, ...cands.filter((e) => ids.includes(e.id)).map((e) => e.view_count ?? 0)),
+            ...(ch.compilation ? { compilation: true } : {}),
+            pass3: "picked",
+          };
+          picked++;
+        } else out[id] = { ...(out[id] ?? { confidence: "none", video: null, alternates: [], maxViews: 0 }), pass3: ch.choice === "none" ? "none" : "low or not embeddable" };
+      }),
+    );
+  }
+  let empty = 0;
+  for (const w of works) {
+    const j = out[String(w.id)];
+    if (j && !hasVideo(j) && !j.pass3 && existsSync(join(CACHE3, `${w.id}.json`)) && !candidates3(w).length) {
+      out[String(w.id)] = { ...j, pass3: "no new candidates" };
+      empty++;
+    }
+  }
+  writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
+  console.log(`third pass: applied ${jobs.length} judgements, ${picked} new videos; ${empty} works had no new candidates`);
+}
+
 const cmd = process.argv[2];
 if (cmd === "export") exportChunks();
 else if (cmd === "apply") apply();
 else if (cmd === "export2") exportChunks2();
 else if (cmd === "apply2") apply2();
-else throw new Error("usage: recordings.ts export|apply|export2|apply2 [--all]");
+else if (cmd === "export3") exportChunks3();
+else if (cmd === "apply3") apply3();
+else throw new Error("usage: recordings.ts export|apply|export2|apply2|export3|apply3 [--all]");
