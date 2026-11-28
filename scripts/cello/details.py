@@ -86,28 +86,8 @@ def fetch():
         print(f"{min(i + BATCH, len(todo))}/{len(todo)} ({missing} without a work-info block)", flush=True)
 
 
-# Three faults of the shared parser, fixed here only (so the violin and chamber details stay as they are; the owner decides
-# whether to carry the fix over): a metronome mark ({{quarter|116}}) leaves "()" in a movement name; {{LinkDed|First|Last|
-# 1855|1920}} reads the birth year as the name; and an unknown field after a value ("|SearchKey-scores=…") runs into it.
-LINK_YEARS = re.compile(r"\{\{(Link(?:Ded|Name)\|[^|{}]*\|[^|{}]*)(?:\|\d{3,4}(?:\|\d{3,4})?)\}\}", re.I)
-
-
-def tidy_info(info):
-    info = LINK_YEARS.sub(r"{{\1}}", info)
-    return re.sub(r"(?m)^\|[A-Za-z]+-[A-Za-z-]+=.*$", "", info)
-
-
-def tidy_moves(names):
-    """names without the empty brackets a metronome mark leaves; None when an item is left without a name"""
-    out = []
-    for n in names:
-        n = re.sub(r"\s*\((?:\s*[.,]?\s*|[a-gA-G][#b]?\.\s*)\)", "", n)
-        n = re.sub(r"\(\.\s*\(([^()]*)\)\)", r"(\1)", n)  # "(. (in D minor.))", the mark gone
-        n = re.sub(r"\s+", " ", n).strip(" -–")
-        if not re.search(r"[A-Za-zÀ-ž]", n):
-            return None
-        out.append(n)
-    return out
+# the shared parser's markup fixes (scripts/parse_imslp_details.py: tidy_info, tidy_moves) began here
+tidy_info, tidy_moves = P.tidy_info, P.tidy_moves
 
 
 def is_collection(w):

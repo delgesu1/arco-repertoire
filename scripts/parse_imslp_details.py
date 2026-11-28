@@ -53,8 +53,10 @@ def template(m):
         words = [pos[i] for i in sorted(pos) if pos[i] and not re.fullmatch(r"\d+", pos[i])]
         if n.startswith("linkwork"):
             return " ".join(words[:2])
-        if n in ("linkname", "linkded") and pos.get(2):
-            return pos[2]  # first names, surname, and the name as the page shows it: "Princess Anna of Hesse"
+        # first names, surname, and the name as the page shows it: "Princess Anna of Hesse"; but a number there is the
+        # person's birth year ({{LinkDed|Pablo|de Sarasate|1844|1908}}), not a name
+        if n in ("linkname", "linkded") and pos.get(2) and not re.fullmatch(r"[\d\s?–-]+", pos[2]):
+            return pos[2]
         return " ".join(words[:2] if n in ("linkname", "linkded") else words)
     if n in ("mwv", "rism"):
         return " ".join([name, *args])
@@ -69,10 +71,31 @@ def clean(v):
     v = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", v)  # [[Breitkopf und Härtel]] -> Breitkopf und Härtel
     v = re.sub(r"\[https?://\S+\s+([^\]]*)\]", r"\1", v)
     v = re.sub(r"'{2,}", "", v)
+    v = v.replace("**", "")  # IMSLP's footnote marks ("Concerts-Colonne**")
     v = re.sub(r"\s*\|[A-Z][A-Za-z/ ]+=.*$", "", v, flags=re.S)  # the next field, when a page runs two onto one line
     v = re.sub(r"(?<=\s)=(?=\w)", "", v)  # a stray "=" from a malformed link: "Herrn Musikdirektor =Moritz Hauptmann"
     v = re.sub(r"\s+", " ", v)
     return v.strip(" ;:,")
+
+
+# IMSLP markup the plain reading gets wrong (found building the cello section, 2026-11, and fixed for all sections on
+# 2026-11-28): an unknown field after a value ("|SearchKey-scores=…") runs into it; a metronome mark ({{quarter|116}})
+# leaves "()" in a movement name; and a birth year in a name template read as the name (see template()).
+def tidy_info(info):
+    return re.sub(r"(?m)^\|[A-Za-z]+-[A-Za-z-]+=.*$", "", info)
+
+
+def tidy_moves(names):
+    """names without the empty brackets a metronome mark leaves; None when an item is left without a name"""
+    out = []
+    for n in names:
+        n = re.sub(r"\s*\((?:\s*[.,]?\s*|[a-gA-G][#b]?\.\s*)\)", "", n)
+        n = re.sub(r"\(\.\s*\(([^()]*)\)\)", r"(\1)", n)  # "(. (in D minor.))", the mark gone
+        n = re.sub(r"\s+", " ", n).strip(" -–")
+        if not re.search(r"[A-Za-zÀ-ž]", n):
+            return None
+        out.append(n)
+    return out
 
 
 def fields(info):
@@ -173,7 +196,9 @@ def main():
     pieces = {}
     for f in ("data/build/catalogue.json", "data/build/chamber.json"):
         for p in json.loads((ROOT / f).read_text())["pieces"]:
-            if p.get("imslpPage"):
+            # the cello section's works (ids from 200,001, lib/sections.ts), its duos in chamber among them, get their
+            # details from scripts/cello/details.py; an entry here would win over that one (lib/details-server.ts)
+            if p.get("imslpPage") and p["id"] < 200000:
                 ids.setdefault(p["imslpPage"], set()).add(p["id"])
                 pieces[p["id"]] = p
     out = {}
@@ -186,9 +211,10 @@ def main():
         if not rec["info"]:
             continue
         stats["pages"] += 1
-        fl = fields(rec["info"])
+        fl = fields(tidy_info(rec["info"]))
         d = {"page": rec["page"]}
         names, kind, count = movements(fl.get("Number of Movements/Sections", ""))
+        names = tidy_moves(names) if names else None
         if names:
             d["movements"] = names
             stats["movements"] += 1
@@ -201,7 +227,8 @@ def main():
         # one dedication per piece of a set comes as a "#" list
         if ded := prose(re.sub(r"(?m)^\s*#\s*", "; ", fl.get("Dedication", ""))):
             d["dedication"] = ded
-        if perf := prose(fl.get("First Performance", "")):
+        perf = re.sub(r"\b(1[5-9]\d\d)-(\d\d?)-(\d\d?)\b", lambda m: f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}", fl.get("First Performance", ""))
+        if perf := prose(perf):
             d["firstPerformance"] = perf
         if comp := prose(fl.get("Year/Date of Composition", "")):
             d["composed"] = comp
