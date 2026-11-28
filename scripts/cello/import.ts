@@ -95,6 +95,8 @@ const violin = (read("data/build/catalogue.json") as Catalogue).pieces;
 const chamber: ChamberWork[] = read("data/chamber/works.json");
 const chamberComposers: Record<string, ChamberComposer> = read("data/chamber/composers.json");
 const benchmarks: Benchmark[] = readIf("data/cello/benchmarks/benchmarks.json", []);
+// the owner approved the benchmarks as they stand (2026-11-28); a cellist's pick still sets the level where one exists
+const ownerApproved = readIf<{ date?: string } | null>("data/cello/benchmarks/owner-approved.json", null) != null;
 const registry: Record<string, number> = readIf("data/cello/id-registry.json", {});
 const violinById = new Map(violin.map((p) => [p.id, p]));
 const chamberById = new Map(chamber.map((w) => [w.id, w]));
@@ -352,7 +354,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     ...(c.imslpPage ? { imslpPage: c.imslpPage } : {}),
     ...(b
       ? {
-          benchmark: b.status === "approved" ? ("approved" as const) : ("proposed" as const),
+          benchmark: b.status === "approved" || ownerApproved ? ("approved" as const) : ("proposed" as const),
           basis:
             b.cellist != null
               ? `Set by the reviewing cellist${b.cellist.note ? `: ${b.cellist.note}` : ""}`
