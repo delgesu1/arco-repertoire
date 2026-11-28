@@ -8,9 +8,9 @@ By type: 775 sonatas, 666 short pieces, 546 concertos, 276 unaccompanied works, 
 | Measure | Target | Result | Met |
 |---|---|---|---|
 | In-scope reference works present | ≥ 98%, every miss explained | 97.7% (2,841 of 2,909); every miss is in a `skipped` list | no, by 0.3 points |
-| Repertoire works with a recording | ≥ 75% | 70% (2,015 of 2,882) | no |
+| Repertoire works with a recording | ≥ 75% | 73% (2,096 of 2,884) after a third search pass on 2026-11-28 (70% before) | no, by 2 points: the rest have no findable upload |
 | Well-known works with recording, year and movements | 100%, or a stated reason | recordings 164 of 166 on `/cello` (Glass's Concerto No. 1 and a Marais Gavotte have none); year 153 of 158 well-known works of its own; research details answered for all 116 works that needed them | nearly: two recordings and five years missing |
-| Works with an IMSLP link | all hosted ones (likely 60–65%) | 1,633 of 3,243 (50%) | below the estimate; whether every hosted work is linked was not measured |
+| Works with an IMSLP link | all hosted ones (likely 60–65%) | 1,830 of 3,395 (54%) after a link sweep on 2026-11-28 (108 added; every page checked to exist) | below the estimate: about 1,000 unlinked works are by composers IMSLP does not host |
 | Works at levels 1–3 | about 15%, not padded | 834 of 3,243 (26%; chamber 26%, violin 17%) | above the estimate; nothing was added to reach it |
 | Grader spread of 2+ levels | under 5% | 417 of 3,053 graded works (14%), each settled by an arbiter | no |
 | Works with an exam placement | as many as the syllabi support | 704 (22%; violin 24%) | yes |
