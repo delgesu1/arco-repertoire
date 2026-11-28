@@ -95,6 +95,8 @@ const violin = (read("data/build/catalogue.json") as Catalogue).pieces;
 const chamber: ChamberWork[] = read("data/chamber/works.json");
 const chamberComposers: Record<string, ChamberComposer> = read("data/chamber/composers.json");
 const benchmarks: Benchmark[] = readIf("data/cello/benchmarks/benchmarks.json", []);
+// IMSLP pages found later for works the curators left without one (scripts/cello/imslp_links.py)
+const imslpLinks = readIf<Record<string, { page: string }>>("data/cello/imslp-links.json", {});
 // the owner approved the benchmarks as they stand (2026-11-28); a cellist's pick still sets the level where one exists
 const ownerApproved = readIf<{ date?: string } | null>("data/cello/benchmarks/owner-approved.json", null) != null;
 const registry: Record<string, number> = readIf("data/cello/id-registry.json", {});
@@ -351,7 +353,7 @@ for (const { c, slice, b } of [...items.values()].sort((x, y) => (x.b?.composer 
     ...(b?.mode !== undefined ? { mode: b.mode } : g ? { mode: g.mode } : {}),
     ...(b?.pace ? { pace: b.pace } : g?.pace ? { pace: g.pace } : {}),
     ...(b?.character?.length ? { character: b.character } : g?.character?.length ? { character: g.character } : {}),
-    ...(c.imslpPage ? { imslpPage: c.imslpPage } : {}),
+    ...(c.imslpPage ? { imslpPage: c.imslpPage } : imslpLinks[String(id)] ? { imslpPage: imslpLinks[String(id)].page } : {}),
     ...(b
       ? {
           benchmark: b.status === "approved" || ownerApproved ? ("approved" as const) : ("proposed" as const),
