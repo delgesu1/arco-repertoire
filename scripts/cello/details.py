@@ -202,6 +202,9 @@ def merge():
             d["kind"], src["kind"] = "single", "research"
         if not d:
             continue
+        for k, v in d.items():
+            if isinstance(v, str):
+                d[k] = v.replace("**", "")  # IMSLP's footnote marks ("Concerts-Colonne**")
         d["source"] = src
         if "research" in src.values():
             # the cello answers give a source per field ("sourceFor"); the violin format's list stays the fallback

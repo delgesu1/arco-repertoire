@@ -129,6 +129,9 @@ const seenTitles = new Set<string>();
 /** "Op. 73 No. 1", "BWV 1007", "Hob. VIIb:1": the catalogue number and the number within it, as one key */
 const catalogueNumber = (title: string) =>
   title.match(/\b(Op\.|BWV|K\.|Hob\.|RV|HWV|WoO|Wq\.|WD|D\.|TWV|Sz\.|M\.|S\.|G\.|H\.|B\.)\s?([\w:.-]*\d[\w:.-]*?)(?:,? No\. (\d+))?(?=[\s,)]|$)/)?.slice(1).filter(Boolean).join(" ") ?? null;
+// numbers the publishers themselves gave to two works: Piatti's Notturno (Ricordi, 1865) and Rimembranze del
+// Trovatore (Siegel, 1865) are both Op. 20 on IMSLP, BnF and Presto, and no source renumbers either
+const SAME_NUMBER_IN_SOURCES = new Set(["Piatti, Alfredo|Op. 20"]);
 const numbers = new Map<string, SoloWork>();
 
 for (const w of works) {
@@ -165,7 +168,7 @@ for (const w of works) {
   if (n) {
     const k = `${w.composer}|${n}`;
     const other = numbers.get(k);
-    if (other && !(other.set && other.set === w.set)) err(w, `same composer and catalogue number (${n}) as ${other.id} ${other.title}`);
+    if (other && !(other.set && other.set === w.set) && !SAME_NUMBER_IN_SOURCES.has(k)) err(w, `same composer and catalogue number (${n}) as ${other.id} ${other.title}`);
     numbers.set(k, w);
   }
 }

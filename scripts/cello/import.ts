@@ -457,6 +457,13 @@ works.sort((a, b) => a.id - b.id);
       continue;
     }
     for (const r of results) {
+      if (!byId.has(r.id) && rejected[r.id] && (r.verdict === "confirmed" || r.verdict === "fixed")) {
+        // a later file (zz-resolved.json, the owner's calls) keeps a work an earlier check removed
+        const kept = { ...(rejected[r.id] as Record<string, unknown>) };
+        for (const k of ["rejectReason", "rejectNote", "rejectSources", "chunk"]) delete kept[k];
+        byId.set(r.id, kept as unknown as SoloWork);
+        delete rejected[r.id];
+      }
       const w = byId.get(r.id);
       if (!w) {
         doubts.delete(r.id);
