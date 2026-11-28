@@ -42,7 +42,7 @@ scripts with the Write tool into the scratchpad and run them separately.
 - **Doubts:** 9 still open (`verify/doubts.json`).
 
 ### For the owner
-- **Launch:** merge `cello` into `main` and push (deploys with the section hidden), then set `NEXT_PUBLIC_CELLO_LIVE=1` on Vercel and redeploy.
+- **Launched 2026-11-28:** `main` pushed (6da8f90) with `NEXT_PUBLIC_CELLO_LIVE=1` set on Vercel production first; https://atlas.arco.app/cello is live (3,395 works), the cello advisor answers there, and Cello is in the section menu.
 - **The cellist's review** of the 226 proposed benchmarks (page https://claude.ai/artifact/AzJDy1QsBgVYWxtRkQjHmi; no answers yet). When answers come: `review_apply.ts`, `benchmarks_apply.ts`, `grading.ts prep a`, import, re-grade works near moved benchmarks.
 - Whether violin and chamber get the cello's IMSLP parser fixes (a stray "()" on about 1,001 movement names; a bare year as the dedication on about 196 works) and the "**" strip. Whether an excerpt should show its parent work's details under the parent's name. The 9 open doubts. Whether chamber should have its own address for duos owned by another section. Vivaldi's concertos for four violins and cello are not listed in the cello section.
 
