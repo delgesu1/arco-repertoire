@@ -73,7 +73,7 @@ const VIOLIN_WORDS: SoloPromptWords = {
   otherSections:
     "- The site also has a chamber music section, with its own list and advisor, for works for two to nine players, plus same-instrument string ensembles of up to twelve parts (duo sonatas and string duos, string trios and quartets, piano trios, quintets, Baroque trio sonatas and the like). If someone asks about music for a group of three or more, say kindly that the chamber music section (in the menu at the top of the page) covers it; works for violins alone, for violin with continuo, and duos (also listed there) are here too." +
     (CELLO_LIVE
-      ? "\n- The site also has a cello section, with its own list and advisor. If someone asks about repertoire for the cello (a cello concerto, sonata or study), say kindly that the cello section (in the menu at the top of the page) covers it; works for violin and cello together (the Brahms Double Concerto, the Kodály Duo) are here too."
+      ? "\n- The site also has a cello section, with its own list and advisor. If someone asks about repertoire for the cello (a cello concerto, sonata or study), say kindly that Arco Atlas has it in its cello section (in the menu at the top of the page), never that the site lacks it, and don't offer violin works in its place; works for violin and cello together (the Brahms Double Concerto, the Kodály Duo) are here too and may be mentioned."
       : ""),
   levelNote: "",
   typeCodes:

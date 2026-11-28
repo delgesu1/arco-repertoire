@@ -42,3 +42,13 @@ Across all answers: no invented ids (the script checks), no "tagged"/"marked" ta
 ## Cost
 
 Haiku, about 75K cached tokens of prompt and tools per turn. The first turn writes the cache (1-hour TTL). Later turns read it, and tool rounds add a few thousand tokens each. The chamber section's comparable test, 21 questions, cost about $0.18 (`docs/chamber-music-plan.md`, phase 7). These 14 questions, plus at most a few second turns when the advisor asks something back, should cost **about $0.15, and not more than $0.25**. A rerun of a few questions with `--only` costs a few cents. `scripts/advisor-tokens.ts` costs nothing.
+
+## Results, 2026-11-28
+
+Run against the local dev server with the cello section on (`--base http://localhost:3220`), after the chat-log table was changed to take `cello`.
+
+- **Every linked id resolved** in all 14 questions, each to the right address: cello-owned works to `/piece/<id>/…`, cross-listed violin and chamber works to `/cello/piece/<id>/…` (the Brahms Double [[440]], the cello quartets 104906, 104925, 109xxx, Chen Yi's Happy Tune 4330). Every printed title matches the work the reply names, opus numbers included.
+- **Answers against the table above:** all 14 good. Grade 6 read as level 3 with the one-movement caveat (3); thumb-position books named only where the list has them (5); the Brahms Double's cello part given from the part levels, not the violin's (8); no Pärt for eight cellos offered to a quartet (9); piano trios and violin concertos sent kindly to the chamber and violin sections (11, 12); the chamber advisor links cello-owned sonatas and explains that a strong pianist opens works the piano grades (13).
+- **One fix:** the violin advisor first answered question 14 with "Cello concertos aren't on Arco Atlas" before pointing to the cello section, and on a second try offered violin concertos instead. Its cello line in `lib/advisor/prompt.ts` (flag on only) now says the site has them in the cello section, never that it lacks them, and not to offer violin works in their place. Asked again, 12 and 14 were both right.
+- **Size and cost:** a first cello turn reads about 70–86K tokens of context (under the 100K limit), writes the 80K cache once, then reads it; 17 turns in all, about $0.20.
+- **Logging:** 13 cello turns, plus the violin and chamber ones, landed in `atlas.advisor_turns`; no `advisor log failed`.
