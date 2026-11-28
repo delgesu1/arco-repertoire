@@ -155,7 +155,7 @@ describe("with the cello section on", () => {
     const onChamber = (await import("./chamber-prompt")).buildChamberSystem()[0].text.replace(onChamberText, "");
 
     const violinPointer =
-      "\n- The site also has a cello section, with its own list and advisor. If someone asks about repertoire for the cello (a cello concerto, sonata or study), say kindly that the cello section (in the menu at the top of the page) covers it; works for violin and cello together (the Brahms Double Concerto, the Kodály Duo) are here too.";
+      "\n- The site also has a cello section, with its own list and advisor. If someone asks about repertoire for the cello (a cello concerto, sonata or study), say kindly that Arco Atlas has it in its cello section (in the menu at the top of the page), never that the site lacks it, and don't offer violin works in its place; works for violin and cello together (the Brahms Double Concerto, the Kodály Duo) are here too and may be mentioned.";
     expect(onViolin).toContain(violinPointer);
     expect(onViolin.replace(violinPointer, "")).toBe(offViolin);
 
