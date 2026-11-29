@@ -3,6 +3,8 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { catalogue } from "@/lib/catalogue";
 import { chamberPieces } from "@/lib/chamber/catalogue";
+import { section } from "@/lib/sections";
+import { SOLO_CATALOGUES } from "@/lib/solo/catalogue";
 
 /**
  * The site's link-preview card, one for every page (app/opengraph-image.tsx): "Atlas by arco", the headline, the catalogue's
@@ -24,8 +26,10 @@ const INK = "#ECE6DA";
 const MUTED = "#A39B8D";
 const GOLD = "#C99A3F";
 
-// both sections; a duo listed in both is one work
-const works = new Map([...catalogue.pieces, ...chamberPieces].map((p) => [p.id, p]));
+// every live section; a work listed in two (a duo, a double concerto) is one work
+const works = new Map(
+  [...catalogue.pieces, ...chamberPieces, ...(section("cello").live ? SOLO_CATALOGUES.cello.pieces : [])].map((p) => [p.id, p]),
+);
 const WORKS = works.size.toLocaleString("en");
 const COMPOSERS = new Set([...works.values()].map((p) => p.composerSlug)).size.toLocaleString("en");
 
